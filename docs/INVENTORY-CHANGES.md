@@ -91,3 +91,7 @@ Six familles et 17 attestations annuelles ajoutées sans remplacement des 189 fi
 ## Lot 1934 — 9 décembre 2026
 
 Six fiches, 14 attestations de continuité et six photos Commons attribuées ajoutées ; total 201 fiches. Architecture et schéma conservés. [Sources, dédoublonnage et limites](inventories/1934.md). Import idempotent `npm run add:1934` ; tests dédiés inclus dans `npm test`.
+
+## Lot 1936 — 14 décembre 2026
+
+Six familles, 13 attestations annuelles, cinq photos Commons et un visuel de secours. Total 213 fiches, schéma inchangé. [Rapport du lot](inventories/1936.md). Import idempotent et tests dédiés inclus dans `npm test`.

@@ -14,7 +14,7 @@ Le build statique se trouve dans `dist`. Servir en HTTPS pour l’installation e
 
 ## Données et extension
 
-`public/inventory.json` contient 207 fiches normalisées, dont les anciennes fiches non validées conservées pour compatibilité. Les 54 nouvelles candidates du lot 1901–1910 sont séparées dans `research_batches`, hors de la liste des véhicules. C’est la source historique chargée par `HistoryProvider`, puis conservée dans IndexedDB. `data/models.json` et le catalogue généré `public/motos.json` alimentent le pipeline iconographique ; ils ne remplacent pas les assertions documentaires de l’inventaire. Pour plusieurs milliers d’entrées, prévoir une API paginée, déplacer les filtres et la recherche côté API et charger les pages avec le même IntersectionObserver. Les collections référencent les identifiants techniques stables.
+`public/inventory.json` contient 213 fiches normalisées, dont les anciennes fiches non validées conservées pour compatibilité. Les 54 nouvelles candidates du lot 1901–1910 sont séparées dans `research_batches`, hors de la liste des véhicules. C’est la source historique chargée par `HistoryProvider`, puis conservée dans IndexedDB. `data/models.json` et le catalogue généré `public/motos.json` alimentent le pipeline iconographique ; ils ne remplacent pas les assertions documentaires de l’inventaire. Pour plusieurs milliers d’entrées, prévoir une API paginée, déplacer les filtres et la recherche côté API et charger les pages avec le même IntersectionObserver. Les collections référencent les identifiants techniques stables.
 
 IndexedDB conserve les collections et les 20 dernières consultations. Workbox précache l’interface et le catalogue ; les images locales optimisées sont distribuées en trois tailles et mises en cache à la consultation. Un visuel de secours local remplace les photos absentes ou non validées. Les favoris restent propres à l’appareil ; pas de synchronisation serveur.
 
@@ -123,3 +123,7 @@ Six nouvelles fiches illustrées et 14 attestations de continuité ; 201 fiches 
 ## Lot 1935
 
 Six fiches et 12 attestations de continuité ajoutées ; catalogue de 207 fiches. [Sources et limites](docs/inventories/1935.md). Les photos non validées restent remplacées par le visuel de secours.
+
+## Lot 1936
+
+Six nouvelles fiches et 13 attestations annuelles ; catalogue de 213 fiches. Cinq photos Commons créditées et un visuel de secours pour la BSA Y13. [Sources et limites](docs/inventories/1936.md).
