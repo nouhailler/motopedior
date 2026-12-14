@@ -79,3 +79,15 @@ Version locale compilée et vérifiée. Après le refus initial du contrôle aut
 ## 2026-11-23 — Lot 1930
 
 20 fiches ajoutées, dont une variante commerciale ; quatre continuités annuelles. Les 125 fiches antérieures sont conservées. Registre de 145 références et rapport détaillé : `inventories/1930.md`. Photos Commons avec droits par fichier et WebP locaux ; illustrations d’autres millésimes signalées.
+
+## Ajouts 1931–1932 — 9 décembre 2026
+
+Rapports détaillés : [1931](inventories/1931.md) et [1932](inventories/1932.md). Le catalogue passe de 145 à 189 fiches, sans remplacement des fiches antérieures. Les sources réévaluées sont versionnées ; le champ optionnel `assessment` distingue les pistes probables et rejetées, sans changement du schéma IndexedDB. Les imports et leurs tests restent indépendants et idempotents.
+
+## Lot 1933 — 9 décembre 2026
+
+Six familles et 17 attestations annuelles ajoutées sans remplacement des 189 fiches antérieures ; cinq photos Commons locales, une fiche sans photo validée. [Rapport et sources](inventories/1933.md). Import idempotent `npm run add:1933` ; tests dédiés inclus dans `npm test`.
+
+## Lot 1934 — 9 décembre 2026
+
+Six fiches, 14 attestations de continuité et six photos Commons attribuées ajoutées ; total 201 fiches. Architecture et schéma conservés. [Sources, dédoublonnage et limites](inventories/1934.md). Import idempotent `npm run add:1934` ; tests dédiés inclus dans `npm test`.

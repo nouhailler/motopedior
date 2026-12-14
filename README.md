@@ -14,7 +14,7 @@ Le build statique se trouve dans `dist`. Servir en HTTPS pour l’installation e
 
 ## Données et extension
 
-`public/inventory.json` contient 70 fiches normalisées, dont les anciennes fiches non validées conservées pour compatibilité. Les 54 nouvelles candidates du lot 1901–1910 sont séparées dans `research_batches`, hors de la liste des véhicules. C’est la source historique chargée par `HistoryProvider`, puis conservée dans IndexedDB. `data/models.json` et le catalogue généré `public/motos.json` alimentent le pipeline iconographique ; ils ne remplacent pas les assertions documentaires de l’inventaire. Pour plusieurs milliers d’entrées, prévoir une API paginée, déplacer les filtres et la recherche côté API et charger les pages avec le même IntersectionObserver. Les collections référencent les identifiants techniques stables.
+`public/inventory.json` contient 207 fiches normalisées, dont les anciennes fiches non validées conservées pour compatibilité. Les 54 nouvelles candidates du lot 1901–1910 sont séparées dans `research_batches`, hors de la liste des véhicules. C’est la source historique chargée par `HistoryProvider`, puis conservée dans IndexedDB. `data/models.json` et le catalogue généré `public/motos.json` alimentent le pipeline iconographique ; ils ne remplacent pas les assertions documentaires de l’inventaire. Pour plusieurs milliers d’entrées, prévoir une API paginée, déplacer les filtres et la recherche côté API et charger les pages avec le même IntersectionObserver. Les collections référencent les identifiants techniques stables.
 
 IndexedDB conserve les collections et les 20 dernières consultations. Workbox précache l’interface et le catalogue ; les images locales optimisées sont distribuées en trois tailles et mises en cache à la consultation. Un visuel de secours local remplace les photos absentes ou non validées. Les favoris restent propres à l’appareil ; pas de synchronisation serveur.
 
@@ -107,3 +107,19 @@ Le catalogue contient désormais 34 fiches : les 14 références de ce lot réut
 ### Inventaire 1930
 
 Le lot 1930 ajoute 20 fiches (19 familles et une variante) et quatre attestations annuelles sans remplacer les fiches antérieures. Le catalogue contient désormais 145 véhicules. L’import `npm run add:1930` est idempotent ; les décisions et réserves sont détaillées dans [le rapport 1930](docs/inventories/1930.md). Les 120 dossiers encore insuffisants restent au registre de recherche.
+
+## Lots 1931 et 1932
+
+Le lot 1931 ajoute 38 fiches et 10 attestations annuelles ; le lot 1932 ajoute 6 fiches et 22 attestations, en réutilisant les modèles déjà présents. Voir les rapports [1931](docs/inventories/1931.md) et [1932](docs/inventories/1932.md) pour les sources, décisions individuelles, limites et photos. Les 189 fiches comprennent les anciennes données conservées pour compatibilité : ce nombre ne désigne pas 189 modèles tous intégralement vérifiés.
+
+## Lot 1933
+
+Six nouvelles familles et 17 attestations de continuité, soit 195 fiches au catalogue. Cinq nouvelles fiches sont illustrées par des photos Commons attribuées ; la Mechanical Marvel conserve un visuel de remplacement. Sources et limites : [rapport 1933](docs/inventories/1933.md).
+
+## Lot 1934
+
+Six nouvelles fiches illustrées et 14 attestations de continuité ; 201 fiches au catalogue. La BMW R7 reste classée comme prototype physique. Les photos d’autres millésimes ou configurations sont signalées. [Sources et limites du lot 1934](docs/inventories/1934.md).
+
+## Lot 1935
+
+Six fiches et 12 attestations de continuité ajoutées ; catalogue de 207 fiches. [Sources et limites](docs/inventories/1935.md). Les photos non validées restent remplacées par le visuel de secours.

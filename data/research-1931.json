@@ -1,0 +1,2924 @@
+{
+  "id": "historical-1931-v1",
+  "title": "Inventaire annuel1931",
+  "start": 1931,
+  "end": 1931,
+  "consulted_at": "2026-11-25",
+  "restored_at": "2026-12-09",
+  "references": [
+    {
+      "reference": "001",
+      "name": "BMW R2 Series 1",
+      "requested_year": "1931",
+      "region": "Allemagne",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1931-bmw-r2",
+      "group": "motorcycle",
+      "source_keys": [
+        "s1"
+      ],
+      "note": "Exemplaire construit le 30 octobre 1931 et livré à Schäfer BMW en mars 1932. Une famille R2, sans nouvelle fiche pour chaque série. La livraison ne devient pas une première commercialisation.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "002",
+      "name": "BMW R11 Series 3",
+      "requested_year": "1931",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1930-bmw-r11",
+      "group": "motorcycle",
+      "source_keys": [
+        "s2"
+      ],
+      "note": "Fabrication1931 couverte par la période1929–1934. Le numéro de série annuel n’est pas isolé ; famille existante réutilisée. BMW signale un contenu rédigé avec assistance IA.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "003",
+      "name": "BMW R16 Series 2",
+      "requested_year": "1931",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1930-bmw-r16",
+      "group": "motorcycle",
+      "source_keys": [
+        "s3"
+      ],
+      "note": "Fabrication1931 couverte par la période1929–1934. Le numéro de série annuel n’est pas isolé ; famille existante réutilisée. BMW signale un contenu rédigé avec assistance IA.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "004",
+      "name": "BMW R16 Series 3",
+      "requested_year": "1931",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1930-bmw-r16",
+      "group": "motorcycle",
+      "source_keys": [
+        "s3"
+      ],
+      "note": "Fabrication1931 couverte par la période1929–1934. Le numéro de série annuel n’est pas isolé ; famille existante réutilisée. BMW signale un contenu rédigé avec assistance IA.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "005",
+      "name": "BMW WR750",
+      "requested_year": "1931",
+      "region": "Allemagne",
+      "decision": "pending",
+      "assessment": "pending",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s4"
+      ],
+      "note": "Machine décrite dès1929, photographie de1930 ; ne prouve pas une fabrication nouvelle en1931. Le départ1930 proposé dans le corpus n’est pas assuré.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "006",
+      "name": "DKW Block 200",
+      "requested_year": "1931",
+      "region": "Allemagne",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1931-dkw-block200",
+      "group": "motorcycle",
+      "source_keys": [
+        "s5"
+      ],
+      "note": "Fabrication de la gamme Block en1931 explicitée dans cette synthèse historique. Les cylindrées approximatives du corpus restent non renseignées, sans mesure technique corroborée.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "007",
+      "name": "DKW Block 300",
+      "requested_year": "1931",
+      "region": "Allemagne",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1931-dkw-block300",
+      "group": "motorcycle",
+      "source_keys": [
+        "s5"
+      ],
+      "note": "Fabrication de la gamme Block en1931 explicitée dans cette synthèse historique. Les cylindrées approximatives du corpus restent non renseignées, sans mesure technique corroborée.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "008",
+      "name": "DKW E200",
+      "requested_year": "1931",
+      "region": "Allemagne",
+      "decision": "pending",
+      "assessment": "pending",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s6"
+      ],
+      "note": "Listes de pièces distinguant E200 et Block200/300 ; aucun exemplaire E200 fabriqué en1931 établi. Ne pas lui substituer la Block200.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "009",
+      "name": "DKW Schüttoff JS500",
+      "requested_year": "1931",
+      "region": "Allemagne",
+      "decision": "pending",
+      "assessment": "probable",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s7"
+      ],
+      "note": "JS5001930 déjà présente. Continuité1931 non établie ; moteurSchüttoff et châssisDKW restent distincts.",
+      "reviewed_at": "2026-12-09",
+      "proposed_vehicle_id": "1930-dkw-js500"
+    },
+    {
+      "reference": "010",
+      "name": "NSU 201TS",
+      "requested_year": "1931",
+      "region": "Allemagne",
+      "decision": "pending",
+      "assessment": "probable",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s8"
+      ],
+      "note": "Table1930–1934 et cadres850200–853769 en1931 ; traductions IOE/SV contradictoires. Source secondaire, pas de validation globale.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "011",
+      "name": "NSU 301TS",
+      "requested_year": "1931",
+      "region": "Allemagne",
+      "decision": "pending",
+      "assessment": "probable",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s8"
+      ],
+      "note": "Table1930–1931 mais cadres donnés seulement1930 ; registre incomplet ou contradiction à résoudre. Source secondaire, pas de validation globale.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "012",
+      "name": "NSU 351TS",
+      "requested_year": "1931",
+      "region": "Allemagne",
+      "decision": "pending",
+      "assessment": "probable",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s8"
+      ],
+      "note": "Table1930–1932, cadres1930–1931 ; exemplaire du muséeBottrop daté1930, pas1931. Source secondaire, pas de validation globale.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "013",
+      "name": "NSU501SS",
+      "requested_year": "1931",
+      "region": "Allemagne",
+      "decision": "pending",
+      "assessment": "probable",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s9"
+      ],
+      "note": "Base1931–1934 ; nomenclature500SS/501SS à corroborer. Aucun exemplaire1931 isolé.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "014",
+      "name": "NSU501TS",
+      "requested_year": "1931",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1930-nsu-501ts",
+      "group": "motorcycle",
+      "source_keys": [
+        "s10"
+      ],
+      "note": "Fabrication1930–1936 donnée par le musée. Fiche1930 réutilisée ; les494cm³ de cette famille ne remplacent pas les497cm³ de la plaque de l’exemplaire précédent.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "015",
+      "name": "NSU601TS",
+      "requested_year": "1931",
+      "region": "Allemagne",
+      "decision": "pending",
+      "assessment": "pending",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s11"
+      ],
+      "note": "Notice1938 situant la succession601TS en1937, contre tables1930–1939 et objet fahr(T)raum1934. Contradiction conservée ; aucune fabrication1931 validée.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "016",
+      "name": "Zündapp",
+      "requested_year": "1931",
+      "region": "Allemagne",
+      "decision": "pending",
+      "assessment": "probable",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s12"
+      ],
+      "note": "Z20086930–86999, S500/SS50095001–96000 et S200110000–113548 datés1931 dans une compilation approximative. Provenance et objet à contrôler.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "017",
+      "name": "Victoria",
+      "requested_year": "1931",
+      "region": "Allemagne",
+      "decision": "pending",
+      "assessment": "probable",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s13"
+      ],
+      "note": "KR50 donnée1930–1931 ; notice primaire de l’exemplaire KR50S deNeckarsulm non retrouvée. Ne pas inventer une varianteKR35.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "018",
+      "name": "Ardie",
+      "requested_year": "1931",
+      "region": "Allemagne",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1931-ardie-ss31",
+      "group": "motorcycle",
+      "source_keys": [
+        "s14"
+      ],
+      "note": "FabricationSS31 donnée1930–1932. L’exemplaire exposé est de1932 ; ses493cm³ et18ch ne sont pas projetés sur1931.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "019",
+      "name": "D-Rad",
+      "requested_year": "1931",
+      "region": "Allemagne",
+      "decision": "pending",
+      "assessment": "probable",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s15"
+      ],
+      "note": "R1054001–57000 datés1930–31, R1158001–60000 datés1931–32. Compilation personnelle annonçant erreurs et extrapolations possibles ; preuve primaire manquante.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "020",
+      "name": "Horex",
+      "requested_year": "1931",
+      "region": "Allemagne",
+      "decision": "pending",
+      "assessment": "probable",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s16"
+      ],
+      "note": "Sommaire1931 mentionnant S200/S300 ; chapitre de fabrication non consultable dans cet extrait.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "021",
+      "name": "Imperia",
+      "requested_year": "1931",
+      "region": "Allemagne",
+      "decision": "pending",
+      "assessment": "probable",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s17"
+      ],
+      "note": "Brochure200Junior1931 moteurVilliers ; date de catalogue seulement, ne démontre pas fabrication d’un exemplaire1931.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "022",
+      "name": "Tornax",
+      "requested_year": "1931",
+      "region": "Allemagne",
+      "decision": "pending",
+      "assessment": "probable",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s18"
+      ],
+      "note": "Titre1931 et fichier1930 divergents. Données de fabrication non isolées dans une notice patrimoniale.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "023",
+      "name": "Neander",
+      "requested_year": "1931",
+      "region": "Allemagne",
+      "decision": "pending",
+      "assessment": "pending",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s19"
+      ],
+      "note": "FabricationOpelMotoclub1928–1930. Piste Elite-OpelE-O sous licence1931 secondaire non corroborée ; pas d’assimilation constructeur/licencié.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "024",
+      "name": "Mabeco",
+      "requested_year": "1931",
+      "region": "Allemagne",
+      "decision": "pending",
+      "assessment": "rejected",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s20"
+      ],
+      "note": "Production donnée1922–1928, aucune construction1931 documentée. Écarté de ce lot selon les sources disponibles.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "025",
+      "name": "Ariel L1F31",
+      "requested_year": "1931",
+      "region": "Royaume-Uni",
+      "decision": "pending",
+      "assessment": "pending",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s21"
+      ],
+      "note": "Catalogue : un échappement ; parenté avec L2F à préciser. Aucun registre ou objet muséal de 1931 isolé.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "026",
+      "name": "Ariel L2F31",
+      "requested_year": "1931",
+      "region": "Royaume-Uni",
+      "decision": "pending",
+      "assessment": "pending",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s21"
+      ],
+      "note": "Catalogue : deux échappements ; ne pas créer une famille indépendante pour ce suffixe. Aucun registre ou objet muséal de 1931 isolé.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "027",
+      "name": "Ariel LB31",
+      "requested_year": "1931",
+      "region": "Royaume-Uni",
+      "decision": "pending",
+      "assessment": "pending",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s21"
+      ],
+      "note": "Catalogue : 248 cm³ SV ; une notice secondaire donne 250. Aucun registre ou objet muséal de 1931 isolé.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "028",
+      "name": "Ariel MF31",
+      "requested_year": "1931",
+      "region": "Royaume-Uni",
+      "decision": "pending",
+      "assessment": "pending",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s21"
+      ],
+      "note": "Catalogue : 350 cm³ OHV incliné. Aucun registre ou objet muséal de 1931 isolé.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "029",
+      "name": "Ariel SB31",
+      "requested_year": "1931",
+      "region": "Royaume-Uni",
+      "decision": "pending",
+      "assessment": "pending",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s21"
+      ],
+      "note": "Catalogue : 550 cm³ SV incliné ; valeur exacte de 557 non confirmée. Aucun registre ou objet muséal de 1931 isolé.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "030",
+      "name": "Ariel SF31",
+      "requested_year": "1931",
+      "region": "Royaume-Uni",
+      "decision": "pending",
+      "assessment": "pending",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s21"
+      ],
+      "note": "Catalogue et photos : SF 499 cm³ OHV ; millésime ne suffit pas à dater sa fabrication. Aucun registre ou objet muséal de 1931 isolé.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "031",
+      "name": "Ariel SG31",
+      "requested_year": "1931",
+      "region": "Royaume-Uni",
+      "decision": "pending",
+      "assessment": "pending",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s21"
+      ],
+      "note": "Catalogue : OHV quatre soupapes incliné. Aucun registre ou objet muséal de 1931 isolé.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "032",
+      "name": "Ariel VF31",
+      "requested_year": "1931",
+      "region": "Royaume-Uni",
+      "decision": "pending",
+      "assessment": "pending",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s21"
+      ],
+      "note": "Catalogue : OHV vertical à deux échappements. Aucun registre ou objet muséal de 1931 isolé.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "033",
+      "name": "Ariel VG31",
+      "requested_year": "1931",
+      "region": "Royaume-Uni",
+      "decision": "pending",
+      "assessment": "pending",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s21"
+      ],
+      "note": "Intitulé VG dans le document ; suffixe VG31 à vérifier. Aucun registre ou objet muséal de 1931 isolé.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "034",
+      "name": "Ariel 4F31 Square Four",
+      "requested_year": "1931",
+      "region": "Royaume-Uni",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1931-ariel-4f-square-four",
+      "group": "motorcycle",
+      "source_keys": [
+        "s22"
+      ],
+      "note": "Objet muséal daté 1931 : 497 cm³, quatre cylindres ; annonce de fin 1930 distincte de la construction de cet exemplaire.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "035",
+      "name": "Triumph CSD",
+      "requested_year": "1931",
+      "region": "Royaume-Uni",
+      "decision": "pending",
+      "assessment": "pending",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s23"
+      ],
+      "note": "Gamme 1931, 549 cm³ SV pour attelage, sans objet de fabrication daté.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "036",
+      "name": "Triumph CN",
+      "requested_year": "1931",
+      "region": "Royaume-Uni",
+      "decision": "pending",
+      "assessment": "pending",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s23"
+      ],
+      "note": "Gamme 1931 ; période TOMCC 1928–1931. Un exemplaire de construction à isoler.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "037",
+      "name": "Triumph CNF",
+      "requested_year": "1931",
+      "region": "Royaume-Uni",
+      "decision": "pending",
+      "assessment": "pending",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s23"
+      ],
+      "note": "Version économique CN : alias ou variante de finition, pas nouveau modèle automatique.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "038",
+      "name": "Triumph CTT",
+      "requested_year": "1931",
+      "region": "Royaume-Uni",
+      "decision": "pending",
+      "assessment": "pending",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s23",
+        "s24",
+        "s25"
+      ],
+      "note": "Contradiction de distribution : liste italienne SV, club et spécialiste OHV. Fin 1931 et présence au catalogue 1931 ne sont pas incompatibles ; premier exemplaire non daté.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "039",
+      "name": "Triumph NSD",
+      "requested_year": "1931",
+      "region": "Royaume-Uni",
+      "decision": "pending",
+      "assessment": "pending",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s23"
+      ],
+      "note": "Liste italienne : 549 cm³ OHV ; autre synthèse : SV. Conflit non résolu.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "040",
+      "name": "Triumph WO",
+      "requested_year": "1931",
+      "region": "Royaume-Uni",
+      "decision": "pending",
+      "assessment": "pending",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s23"
+      ],
+      "note": "Gamme italienne : 249 cm³ OHV incliné ; photo légendée 1931, construction physique non isolée.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "041",
+      "name": "Triumph WA",
+      "requested_year": "1931",
+      "region": "Royaume-Uni",
+      "decision": "pending",
+      "assessment": "pending",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s23"
+      ],
+      "note": "Version économique WO à un échappement ; apparition en 1931 ou 1932 à confirmer.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "042",
+      "name": "Triumph WL",
+      "requested_year": "1931",
+      "region": "Royaume-Uni",
+      "decision": "pending",
+      "assessment": "pending",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s23"
+      ],
+      "note": "Gamme 1931 : 348 cm³ SV ; exemplaire de fabrication non retrouvé.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "043",
+      "name": "Triumph WLF",
+      "requested_year": "1931",
+      "region": "Royaume-Uni",
+      "decision": "pending",
+      "assessment": "pending",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s23"
+      ],
+      "note": "Version économique WL, ne pas compter comme nouveau modèle.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "044",
+      "name": "Triumph NM",
+      "requested_year": "1931",
+      "region": "Royaume-Uni",
+      "decision": "pending",
+      "assessment": "pending",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s23"
+      ],
+      "note": "Gamme 1931 : 343 cm³ OHV ; pas de construction individuelle établie.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "045",
+      "name": "Triumph NT",
+      "requested_year": "1931",
+      "region": "Royaume-Uni",
+      "decision": "pending",
+      "assessment": "pending",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s23"
+      ],
+      "note": "Gamme 1931 : 493 cm³ OHV ; pas de construction individuelle établie.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "046",
+      "name": "Triumph ND de Luxe",
+      "requested_year": "1931",
+      "region": "Royaume-Uni",
+      "decision": "pending",
+      "assessment": "pending",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s23"
+      ],
+      "note": "Gamme 1931 : 549 cm³ SV ; ne pas déduire la fabrication de la seule présence au catalogue.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "047",
+      "name": "Triumph X",
+      "requested_year": "1931",
+      "region": "Royaume-Uni",
+      "decision": "pending",
+      "assessment": "pending",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s23"
+      ],
+      "note": "Gamme 1931 : 174 cm³ deux-temps ; moteur Villiers à distinguer du constructeur Triumph.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "048",
+      "name": "Triumph Z",
+      "requested_year": "1931",
+      "region": "Royaume-Uni",
+      "decision": "pending",
+      "assessment": "pending",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s23",
+        "s25"
+      ],
+      "note": "Liste italienne : 1931 ; TOMCC : 1932 exclusivement. Contradiction de datation conservée.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "049",
+      "name": "Matchless Model C SV",
+      "requested_year": "1931",
+      "region": "Royaume-Uni",
+      "decision": "pending",
+      "assessment": "pending",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s26"
+      ],
+      "note": "Manuel 1931 identifié pour Model C SV ; document de gamme, pas registre de fabrication. Variantes et moteurs à vérifier.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "050",
+      "name": "Matchless C/S OHV",
+      "requested_year": "1931",
+      "region": "Royaume-Uni",
+      "decision": "pending",
+      "assessment": "pending",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s26"
+      ],
+      "note": "Manuel 1931 identifié pour C/S OHV ; document de gamme, pas registre de fabrication. Variantes et moteurs à vérifier.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "051",
+      "name": "Matchless Model D SV",
+      "requested_year": "1931",
+      "region": "Royaume-Uni",
+      "decision": "pending",
+      "assessment": "pending",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s26"
+      ],
+      "note": "Manuel 1931 identifié pour Model D SV ; document de gamme, pas registre de fabrication. Variantes et moteurs à vérifier.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "052",
+      "name": "Matchless D/S OHV",
+      "requested_year": "1931",
+      "region": "Royaume-Uni",
+      "decision": "pending",
+      "assessment": "pending",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s26"
+      ],
+      "note": "Manuel 1931 identifié pour D/S OHV ; document de gamme, pas registre de fabrication. Variantes et moteurs à vérifier.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "053",
+      "name": "Matchless R7",
+      "requested_year": "1931",
+      "region": "Royaume-Uni",
+      "decision": "pending",
+      "assessment": "pending",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s26"
+      ],
+      "note": "Manuel 1931 identifié pour R7 ; document de gamme, pas registre de fabrication. Variantes et moteurs à vérifier.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "054",
+      "name": "Matchless X/3",
+      "requested_year": "1931",
+      "region": "Royaume-Uni",
+      "decision": "pending",
+      "assessment": "pending",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s26"
+      ],
+      "note": "Manuel 1931 identifié pour X/3 ; document de gamme, pas registre de fabrication. Variantes et moteurs à vérifier.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "055",
+      "name": "Matchless Silver Arrow",
+      "requested_year": "1931",
+      "region": "Royaume-Uni",
+      "decision": "pending",
+      "assessment": "pending",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s26"
+      ],
+      "note": "Manuel 1931 identifié pour Silver Arrow ; document de gamme, pas registre de fabrication. Variantes et moteurs à vérifier.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "056",
+      "name": "Matchless Silver Hawk",
+      "requested_year": "1931",
+      "region": "Royaume-Uni",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1931-matchless-silver-hawk",
+      "group": "motorcycle",
+      "source_keys": [
+        "s27",
+        "s28"
+      ],
+      "note": "Exemplaire Ivan Casson explicitement daté 1931, restauré ; lancement au salon 1930 distinct. Pièces non originales mentionnées. La fiche technique de cette source porte explicitement 1931 : 592 cm³ V4 OHC, quatre rapports.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "057",
+      "name": "Velocette KTT Mk II",
+      "requested_year": "1931",
+      "region": "Royaume-Uni",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1930-velocette-ktt",
+      "group": "motorcycle",
+      "source_keys": [
+        "s29"
+      ],
+      "note": "Mk II fabriquée de septembre 1930 à septembre 1931. Numéros KTT267–333 : seulement 32 motos complètes, les autres vendus comme moteurs. Évolution de la KTT existante ; pas nouvelle famille. Les caractéristiques de la fiche moteur 930 antérieure ne sont pas réécrites.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "058",
+      "name": "Velocette KSS",
+      "requested_year": "1931",
+      "region": "Royaume-Uni",
+      "decision": "pending",
+      "assessment": "probable",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s30"
+      ],
+      "note": "KSS/KTS3465–4299 regroupés d’octobre 1930 à octobre 1932 ; besoin d’une entrée KSS individuelle.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "059",
+      "name": "Velocette USS",
+      "requested_year": "1931",
+      "region": "Royaume-Uni",
+      "decision": "pending",
+      "assessment": "pending",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s30"
+      ],
+      "note": "Registre USS1–287 de janvier à novembre 1929 ; construction en 1931 non établie.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "060",
+      "name": "Velocette MAC",
+      "requested_year": "1931",
+      "region": "Royaume-Uni",
+      "decision": "pending",
+      "assessment": "rejected",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s30"
+      ],
+      "note": "Premiers MAC1–1061 d’octobre 1933 à avril 1935. Attribution d’un lancement en 1930 erronée.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "061",
+      "name": "Velocette KTP",
+      "requested_year": "1931",
+      "region": "Royaume-Uni",
+      "decision": "pending",
+      "assessment": "probable",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s30"
+      ],
+      "note": "Registre KTP1–1304 de novembre 1929 à février 1932 ; date 1931 de machine individuelle non isolée.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "062",
+      "name": "Velocette GTP — complément",
+      "requested_year": "1931",
+      "region": "Royaume-Uni",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1931-velocette-gtp",
+      "group": "motorcycle",
+      "source_keys": [
+        "s31"
+      ],
+      "note": "Production 1930–1940 explicitement documentée ; présentation à Olympia en 1929 distincte. Les valeurs tardives de poids et performances ne sont pas transposées à 1931.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "063",
+      "name": "Norton CS1",
+      "requested_year": "1931",
+      "region": "Royaume-Uni",
+      "decision": "pending",
+      "assessment": "pending",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s32"
+      ],
+      "note": "CS1 du musée datée 1933, pas 1931 ; ne pas transformer la période générale du modèle en date de cet objet.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "064",
+      "name": "Norton Model 18",
+      "requested_year": "1931",
+      "region": "Royaume-Uni",
+      "decision": "pending",
+      "assessment": "pending",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s33"
+      ],
+      "note": "Reproduction technique de gamme Norton 1931 ; pas de sortie d’usine individuelle Model 18 identifiée. Une immatriculation de 1931 ne prouve pas une fabrication en 1931.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "065",
+      "name": "Rudge Ulster",
+      "requested_year": "1931",
+      "region": "Royaume-Uni",
+      "decision": "pending",
+      "assessment": "probable",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s34"
+      ],
+      "note": "Le club identifie explicitement une spécification Ulster 1931. Page individuelle protégée par défi navigateur ; aucune entrée de fabrication de 1931 isolée.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "066",
+      "name": "Rudge 598 SV",
+      "requested_year": "1931",
+      "region": "Royaume-Uni",
+      "decision": "pending",
+      "assessment": "pending",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s34"
+      ],
+      "note": "Index du club : 250, 350, Ulster, Special, TT Rep et Dirt Track en 1931. Aucun 598 SV identifié ; possible confusion de ligne de tableau avec Raleigh. Pages individuelles protégées par défi navigateur, non contourné.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "067",
+      "name": "Scott Super Squirrel",
+      "requested_year": "1931",
+      "region": "Royaume-Uni",
+      "decision": "pending",
+      "assessment": "probable",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s35"
+      ],
+      "note": "Liste muséale secondaire : Super Squirrel 600 de 1931 immatriculée KF5104. Notice primaire et date de construction à obtenir ; ne pas confondre avec Flying Squirrel existante.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "068",
+      "name": "Sunbeam 95L Special",
+      "requested_year": "1931",
+      "region": "Royaume-Uni",
+      "decision": "pending",
+      "assessment": "pending",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s36"
+      ],
+      "note": "Le club fournit un registre 2026 des machines connues, non exhaustif. Fichier XLSX non encore exploité pour isoler une 95L de 1931. Les millésimes de Bikez ne constituent pas une preuve de construction.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "069",
+      "name": "Coventry Eagle Flying 350",
+      "requested_year": "1931",
+      "region": "Royaume-Uni",
+      "decision": "pending",
+      "assessment": "pending",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s37"
+      ],
+      "note": "Synthèse : Flying 350 à moteur JAP 344 dès 1929, changement de gamme en 1931 ; une autre liste donne N35 en 1937. Pas d’objet précis de 1931 validé. Les listes Bikez 1931–1937 ne suffisent pas.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "070",
+      "name": "AJS R7",
+      "requested_year": "1931",
+      "region": "Royaume-Uni",
+      "decision": "pending",
+      "assessment": "pending",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s38"
+      ],
+      "note": "R7 appartient au millésime R 1930 ; catalogue 1931 présente la série S. Une fabrication tardive R7 en 1931 reste à prouver.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "071",
+      "name": "AJS Model E",
+      "requested_year": "1931",
+      "region": "Royaume-Uni",
+      "decision": "pending",
+      "assessment": "pending",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s38"
+      ],
+      "note": "Préfixe E associé dans l’index à des séries plus anciennes ; absence de désignation de 1931 univoque.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "072",
+      "name": "Douglas",
+      "requested_year": "1931",
+      "region": "Royaume-Uni",
+      "decision": "pending",
+      "assessment": "pending",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s32"
+      ],
+      "note": "Douglas 346 du musée datée 1930, pas 1931 ; ne pas prolonger arbitrairement.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "073",
+      "name": "Royal Enfield",
+      "requested_year": "1931",
+      "region": "Royaume-Uni",
+      "decision": "pending",
+      "assessment": "pending",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s39"
+      ],
+      "note": "Chronologie constructeur sans objet de 1931 individuellement nommé dans cette recherche. La Bullet est présentée comme nouvelle en 1932 et ne doit pas être anticipée à 1931.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "074",
+      "name": "Brough Superior",
+      "requested_year": "1931",
+      "region": "Royaume-Uni",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1930-brough-ss80",
+      "group": "motorcycle",
+      "source_keys": [
+        "s40"
+      ],
+      "note": "SS80 existante, période 1922–1939 explicitement documentée ; objet de 1930. Continuité de fabrication en 1931 rattachée à la famille, sans nouvelle fiche.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "075",
+      "name": "New Imperial",
+      "requested_year": "1931",
+      "region": "Royaume-Uni",
+      "decision": "pending",
+      "assessment": "pending",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s41"
+      ],
+      "note": "Aucun modèle New Imperial de 1931 dans cet inventaire ; recherche d’un modèle exact à poursuivre.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "076",
+      "name": "James",
+      "requested_year": "1931",
+      "region": "Royaume-Uni",
+      "decision": "pending",
+      "assessment": "pending",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s32"
+      ],
+      "note": "James 500 datée 1928, aucune de 1931 dans l’inventaire ; ne suffit pas à rejeter toute production de 1931.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "077",
+      "name": "Francis-Barnett",
+      "requested_year": "1931",
+      "region": "Royaume-Uni",
+      "decision": "pending",
+      "assessment": "pending",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s42"
+      ],
+      "note": "Manuel 1929–1930 ne prouve pas une fabrication en 1931 ; modèle de 1931 à isoler.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "078",
+      "name": "P&M Panther",
+      "requested_year": "1931",
+      "region": "Royaume-Uni",
+      "decision": "pending",
+      "assessment": "pending",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s43"
+      ],
+      "note": "Manuel Panther 1931 localisé, 20 Mo : l’outil web ne lit pas le document trop volumineux. Aucune fabrication physique de 1931 affirmée depuis le seul titre.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "079",
+      "name": "Excelsior Royaume-Uni",
+      "requested_year": "1931",
+      "region": "Royaume-Uni",
+      "decision": "pending",
+      "assessment": "pending",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s41"
+      ],
+      "note": "Aucune désignation de 1931 physiquement identifiée ; ne pas confondre la bicyclette américaine appelée Motorbike.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "080",
+      "name": "Raleigh",
+      "requested_year": "1931",
+      "region": "Royaume-Uni",
+      "decision": "pending",
+      "assessment": "pending",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s32"
+      ],
+      "note": "Raleigh 500 du musée datée 1930 ; code et fabrication en 1931 à confirmer.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "081",
+      "name": "Calthorpe",
+      "requested_year": "1931",
+      "region": "Royaume-Uni",
+      "decision": "pending",
+      "assessment": "pending",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s44"
+      ],
+      "note": "Site du groupe patrimonial inaccessible (502). Aucune preuve de construction individuelle de 1931 récupérée ; recherche ouverte, pas rejet historique.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "082",
+      "name": "BSA — Sloper S31-9",
+      "requested_year": "1931",
+      "region": "Royaume-Uni",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1931-bsa-sloper-s31-9",
+      "group": "motorcycle",
+      "source_keys": [
+        "s45"
+      ],
+      "note": "Objet restauré S31-9 daté 1931 par le musée ; provenance ancienne inconnue, moteur historiquement remployé.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "083",
+      "name": "AJS S3 — complément",
+      "requested_year": "1931",
+      "region": "Royaume-Uni",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1931-ajs-s3",
+      "group": "motorcycle",
+      "source_keys": [
+        "s46"
+      ],
+      "note": "Objet de 1931 conservé par BMCT, restauré après collection autrichienne ; V-twin transversal.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "084",
+      "name": "Harley-Davidson 31-C",
+      "requested_year": "1931",
+      "region": "États-Unis",
+      "decision": "pending",
+      "assessment": "pending",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s47"
+      ],
+      "note": "C 30,50 ci présent dans la cote 1931 ; document de prix ne date pas la fabrication physique.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "085",
+      "name": "Harley-Davidson 31-D",
+      "requested_year": "1931",
+      "region": "États-Unis",
+      "decision": "pending",
+      "assessment": "pending",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s47"
+      ],
+      "note": "D 45 ci présent dans la cote 1931 ; période 1929–1931 à corroborer par registre ou objet de 1931.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "086",
+      "name": "Harley-Davidson 31-DS",
+      "requested_year": "1931",
+      "region": "États-Unis",
+      "decision": "pending",
+      "assessment": "pending",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s47"
+      ],
+      "note": "Transmission pour attelage : ne compte pas comme modèle supplémentaire.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "087",
+      "name": "Harley-Davidson 31-DL",
+      "requested_year": "1931",
+      "region": "États-Unis",
+      "decision": "pending",
+      "assessment": "pending",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s47"
+      ],
+      "note": "DL haute compression appartient à la famille D ; objet de 1931 nécessaire avant attestation.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "088",
+      "name": "Harley-Davidson 31-DLD",
+      "requested_year": "1931",
+      "region": "États-Unis",
+      "decision": "pending",
+      "assessment": "pending",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s47"
+      ],
+      "note": "Sport Solo dans la cote 1931 ; variante de famille D, pas nouveau modèle automatique.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "089",
+      "name": "Harley-Davidson 31-V",
+      "requested_year": "1931",
+      "region": "États-Unis",
+      "decision": "pending",
+      "assessment": "pending",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s47"
+      ],
+      "note": "Famille V déjà présente en 1930 ; objet danois de 1931 de 1200 cm³ sans code exact.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "090",
+      "name": "Harley-Davidson 31-VS",
+      "requested_year": "1931",
+      "region": "États-Unis",
+      "decision": "pending",
+      "assessment": "pending",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s47"
+      ],
+      "note": "Transmission pour attelage de V ; aucune fiche autonome.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "091",
+      "name": "Harley-Davidson 31-VL",
+      "requested_year": "1931",
+      "region": "États-Unis",
+      "decision": "pending",
+      "assessment": "pending",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s47",
+        "s48"
+      ],
+      "note": "VL déjà présente en 1930 ; exemplaire présenté comme 1931 de Robert Gustavsson documenté par AMCA, sortie usine de 1931 non obtenue.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "092",
+      "name": "Harley-Davidson 31-VC",
+      "requested_year": "1931",
+      "region": "États-Unis",
+      "decision": "pending",
+      "assessment": "pending",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s47"
+      ],
+      "note": "Variante commerciale V dans la cote 1931 ; ne suffit pas à prouver un objet individuel.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "093",
+      "name": "Indian 101 Scout — 37 ci",
+      "requested_year": "1931",
+      "region": "États-Unis",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1928-indian-101-scout",
+      "group": "motorcycle",
+      "source_keys": [
+        "s49"
+      ],
+      "note": "Production 101 terminée en 1931 ; moteurs 37 et 45 ci décrits. Réutiliser la famille, sans recopier les spécifications de 1930 en 1931.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "094",
+      "name": "Indian 101 Scout — 45 ci",
+      "requested_year": "1931",
+      "region": "États-Unis",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1928-indian-101-scout",
+      "group": "motorcycle",
+      "source_keys": [
+        "s49"
+      ],
+      "note": "Même famille que 37 ci ; pas nouvelle fiche de 1931. Objet motordrome Thibeault de 1931 mentionné, mais usage de compétition distinct.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "095",
+      "name": "Indian Chief",
+      "requested_year": "1931",
+      "region": "États-Unis",
+      "decision": "pending",
+      "assessment": "probable",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s50"
+      ],
+      "note": "1931 HEP/302 : moteurs EH1536+, cadre H1410+. Compilation guide en développement, ne constitue pas une source B suffisante seule.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "096",
+      "name": "Indian Four 402",
+      "requested_year": "1931",
+      "region": "États-Unis",
+      "decision": "pending",
+      "assessment": "probable",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s51"
+      ],
+      "note": "Objet Four de 1931 non restauré exposé ; code 402 non indiqué. Starklite attribue EA776–EA1509 à 1931 ; recouper code et objet avant fiche 402.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "097",
+      "name": "Henderson KJ Streamline",
+      "requested_year": "1931",
+      "region": "États-Unis",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1930-henderson-kj",
+      "group": "motorcycle",
+      "source_keys": [
+        "s52"
+      ],
+      "note": "Production 1929–1931 documentée ; réutiliser la fiche KJ existante, pas nouveauté de 1931.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "098",
+      "name": "Henderson KL Streamline — complément",
+      "requested_year": "1931",
+      "region": "États-Unis",
+      "decision": "added",
+      "assessment": "variant",
+      "vehicle_id": "1931-henderson-kl-streamline",
+      "group": "motorcycle",
+      "source_keys": [
+        "s53",
+        "s54"
+      ],
+      "note": "Exemplaire KL de 1931 conservé au musée ; variante sportive de KJ à relier, pas famille indépendante.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "099",
+      "name": "Excelsior Super-X — complément",
+      "requested_year": "1931",
+      "region": "États-Unis",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1931-excelsior-super-x",
+      "group": "motorcycle",
+      "source_keys": [
+        "s55"
+      ],
+      "note": "Objet Super-X daté 1931 dans le tableau Year of construction : 750 cm³ V-twin. Aucun side-car compté.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "100",
+      "name": "Autres constructeurs américains",
+      "requested_year": "1931",
+      "region": "États-Unis",
+      "decision": "pending",
+      "assessment": "pending",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s55"
+      ],
+      "note": "Super-X de 1931 traité ; aucun autre modèle de 1931 isolé dans cet inventaire. Recherche non exhaustive.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "101",
+      "name": "BSA B21 — contrôle des années voisines",
+      "requested_year": "1931",
+      "region": "Royaume-Uni",
+      "decision": "pending",
+      "assessment": "rejected",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s56"
+      ],
+      "note": "Référence B21 postérieure : gamme 1937–1939, exclue de 1931. Une notice Bonhams de 2023 rappelle la refonte Val Page de 1937 ; aucune fiche de 1931 créée.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "102",
+      "name": "Terrot HST",
+      "requested_year": "1931",
+      "region": "France",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1931-terrot-hst",
+      "group": "motorcycle",
+      "source_keys": [
+        "s57"
+      ],
+      "note": "Le musée documente une production de 1929 à 1932, incluant 1931 ; équivalence Magnat-Debon BST. Les 4 CV sont fiscaux, pas une puissance mécanique. La première construction n’est pas datée 1931.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "103",
+      "name": "Terrot HL",
+      "requested_year": "1931",
+      "region": "France",
+      "decision": "existing",
+      "assessment": "variant",
+      "vehicle_id": "1931-terrot-hst",
+      "group": "motorcycle",
+      "source_keys": [
+        "s58"
+      ],
+      "note": "Production 1930–1932. Variante luxe du HST avec cadre et fourche différents ; équivalence Magnat-Debon BL. Rattacher à la famille HST, sans deuxième famille comptée. Finition rattachée à la famille Terrot HST, sans fiche supplémentaire.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "104",
+      "name": "Terrot HSST",
+      "requested_year": "1931",
+      "region": "France",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1931-terrot-hsst",
+      "group": "motorcycle",
+      "source_keys": [
+        "s59"
+      ],
+      "note": "Production 1930–1933, équivalence Magnat-Debon BSST. Moteur culbuté distinct du HST latéral. Aucun début de modèle en 1931 supposé.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "105",
+      "name": "Terrot HSSL",
+      "requested_year": "1931",
+      "region": "France",
+      "decision": "existing",
+      "assessment": "variant",
+      "vehicle_id": "1931-terrot-hsst",
+      "group": "motorcycle",
+      "source_keys": [
+        "s60"
+      ],
+      "note": "Production 1930–1932. Variante HSST avec bielle et distribution modifiées, fourche différente ; pas nouvelle génération affirmée. Finition rattachée à la famille Terrot HSST, sans fiche supplémentaire.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "106",
+      "name": "Terrot RL",
+      "requested_year": "1931",
+      "region": "France",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1931-terrot-rl",
+      "group": "motorcycle",
+      "source_keys": [
+        "s61"
+      ],
+      "note": "Production 1930–1937. La notice donne 500 cm³ nominaux et 499 cm³ dans son texte tardif ; conserver le nominal sans projeter boîte 4, poids ou performances tardives en 1931. Équivalence Magnat-Debon CB.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "107",
+      "name": "Terrot LO",
+      "requested_year": "1931",
+      "region": "France",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1931-terrot-lo",
+      "group": "motorcycle",
+      "source_keys": [
+        "s58"
+      ],
+      "note": "Renvoi du musée identifiant LO 175 deux-temps et production 1930–1935. Le catalogue 1931 corrobore la gamme ; ce n’est pas une nouveauté 1931.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "108",
+      "name": "Terrot OSSE",
+      "requested_year": "1931",
+      "region": "France",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1931-terrot-osse",
+      "group": "motorcycle",
+      "source_keys": [
+        "s57"
+      ],
+      "note": "Renvoi du musée identifiant OSSE 250 culbutée et production 1929–1938. Modèle également au catalogue 1931 ; première construction non datée 1931.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "109",
+      "name": "Terrot LPP",
+      "requested_year": "1931",
+      "region": "France",
+      "decision": "pending",
+      "assessment": "pending",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s62"
+      ],
+      "note": "Le musée rattache LPP à 1929–1930, tandis que le corpus 1931 propose encore LPP. La source 1931 a été consultée dans son index, mais le PDF direct renvoyait 403. Construction 1931 non prouvée.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "110",
+      "name": "Terrot LDC",
+      "requested_year": "1931",
+      "region": "France",
+      "decision": "pending",
+      "assessment": "probable",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s62"
+      ],
+      "note": "Désignation Dame présente dans la gamme 1931 secondaire ; aucun exemplaire daté isolé. Ne pas inventer de génération.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "111",
+      "name": "Terrot FST",
+      "requested_year": "1931",
+      "region": "France",
+      "decision": "pending",
+      "assessment": "probable",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s62"
+      ],
+      "note": "250 deux-temps dans la gamme 1931 ; le catalogue seul ne prouve ni première construction ni date physique individuelle.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "112",
+      "name": "Terrot OSC",
+      "requested_year": "1931",
+      "region": "France",
+      "decision": "pending",
+      "assessment": "pending",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s62"
+      ],
+      "note": "250 quatre-temps ; OSC et OTC varient entre listes. Référence exacte à valider sur le facsimilé.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "113",
+      "name": "Terrot OTC",
+      "requested_year": "1931",
+      "region": "France",
+      "decision": "pending",
+      "assessment": "pending",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s62"
+      ],
+      "note": "La notice patrimoniale HST associe OTC à 1929–1930. Ne pas reconduire en 1931 par simple ancienneté de la marque.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "114",
+      "name": "Terrot NL",
+      "requested_year": "1931",
+      "region": "France",
+      "decision": "pending",
+      "assessment": "probable",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s62"
+      ],
+      "note": "Le catalogue 1931 identifie une 500 SV sport légère ; exemplaire ou registre de fabrication manquant.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "115",
+      "name": "Terrot NSSL",
+      "requested_year": "1931",
+      "region": "France",
+      "decision": "pending",
+      "assessment": "probable",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s62"
+      ],
+      "note": "Référence supersport de catalogue ; source physique 1931 non établie.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "116",
+      "name": "Terrot Type V / Magnat-Debon VMA",
+      "requested_year": "1931",
+      "region": "France",
+      "decision": "pending",
+      "assessment": "pending",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s63"
+      ],
+      "note": "VMA correspond ici à la VA 750 produite de 1934 à 1939, pas au Type V de 1931. Le catalogue 1931 donne Type V 600 et FMD 680 JAP. Désignation et cylindrée contradictoires : ne pas fusionner V 1931 avec VA/VMA 1934.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "117",
+      "name": "Peugeot P105",
+      "requested_year": "1931",
+      "region": "France",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1930-peugeot-p105",
+      "group": "motorcycle",
+      "source_keys": [
+        "s64"
+      ],
+      "note": "Registre pré-guerre : période 1928–1936, 350 cm³ nominaux. Pas de registre ou d’objet fabriqué individuellement en 1931 isolé dans cette recherche.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "118",
+      "name": "Peugeot P107",
+      "requested_year": "1931",
+      "region": "France",
+      "decision": "pending",
+      "assessment": "probable",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s64"
+      ],
+      "note": "Registre pré-guerre : période 1928–1936, 350 cm³ nominaux. Pas de registre ou d’objet fabriqué individuellement en 1931 isolé dans cette recherche.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "119",
+      "name": "Peugeot P108",
+      "requested_year": "1931",
+      "region": "France",
+      "decision": "pending",
+      "assessment": "probable",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s64"
+      ],
+      "note": "Registre pré-guerre : période 1928–1940, 250 cm³ nominaux. Pas de registre ou d’objet fabriqué individuellement en 1931 isolé dans cette recherche.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "120",
+      "name": "Peugeot P109",
+      "requested_year": "1931",
+      "region": "France",
+      "decision": "pending",
+      "assessment": "probable",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s64"
+      ],
+      "note": "Registre pré-guerre : période 1929–1935, 175 cm³ nominaux. Pas de registre ou d’objet fabriqué individuellement en 1931 isolé dans cette recherche.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "121",
+      "name": "Peugeot P110",
+      "requested_year": "1931",
+      "region": "France",
+      "decision": "pending",
+      "assessment": "probable",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s64"
+      ],
+      "note": "Registre pré-guerre : période 1929–1933, 250 cm³ nominaux. Valeur 250 du registre à confronter au moteur 220 mentionné ailleurs ; cylindrée exacte non retenue.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "122",
+      "name": "Peugeot P110A",
+      "requested_year": "1931",
+      "region": "France",
+      "decision": "pending",
+      "assessment": "probable",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s64"
+      ],
+      "note": "Registre pré-guerre : période 1929–1932, 250 cm³ nominaux. Valeur 250 du registre à confronter au moteur 220 mentionné ailleurs ; cylindrée exacte non retenue.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "123",
+      "name": "Peugeot P111",
+      "requested_year": "1931",
+      "region": "France",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1931-peugeot-p111",
+      "group": "motorcycle",
+      "source_keys": [
+        "s65"
+      ],
+      "note": "Essai routier contemporain prolongé de la P111, décrite comme nouvellement venue et en production. Le moteur 70 × 85 est donné pour un peu plus de 327 cm³ ; 327 est nominal, pas 350 exact. Atteste un exemplaire et une gamme physique en 1931, pas le premier exemplaire ni un jour de fabrication.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "124",
+      "name": "Peugeot P114",
+      "requested_year": "1931",
+      "region": "France",
+      "decision": "pending",
+      "assessment": "probable",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s64"
+      ],
+      "note": "Registre : P114, 1931, 175 cm³ nominaux et deux rapports. La chronologie officielle Peugeot illustre le lancement P114/P111 en 1931. Une vente privée date une P114 de 1932 ; absence de registre ou objet muséal 1931 individuel. Le lancement ne prouve pas la date du premier exemplaire.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "125",
+      "name": "Automoto A9",
+      "requested_year": "1931",
+      "region": "France",
+      "decision": "pending",
+      "assessment": "pending",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s66"
+      ],
+      "note": "La table secondaire 1931 identifie la référence mais pas un exemplaire fabriqué cette année. Motoriste Peugeot ou Chaise distinct du constructeur Automoto.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "126",
+      "name": "Automoto A12",
+      "requested_year": "1931",
+      "region": "France",
+      "decision": "pending",
+      "assessment": "pending",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s66"
+      ],
+      "note": "La table secondaire 1931 identifie la référence mais pas un exemplaire fabriqué cette année. Motoriste Peugeot ou Chaise distinct du constructeur Automoto. Contradiction : 250 cm³ dans le recensement français, 350 dans Cybermotorcycle ; aucune valeur fixée.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "127",
+      "name": "Automoto A14",
+      "requested_year": "1931",
+      "region": "France",
+      "decision": "pending",
+      "assessment": "pending",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s66"
+      ],
+      "note": "La table secondaire 1931 identifie la référence mais pas un exemplaire fabriqué cette année. Motoriste Peugeot ou Chaise distinct du constructeur Automoto. 200 nominal mais moteur P110 donné 250 dans une autre table : contradiction conservée.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "128",
+      "name": "Automoto A15",
+      "requested_year": "1931",
+      "region": "France",
+      "decision": "pending",
+      "assessment": "pending",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s66"
+      ],
+      "note": "La table secondaire 1931 identifie la référence mais pas un exemplaire fabriqué cette année. Motoriste Peugeot ou Chaise distinct du constructeur Automoto.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "129",
+      "name": "Automoto A16",
+      "requested_year": "1931",
+      "region": "France",
+      "decision": "pending",
+      "assessment": "pending",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s66"
+      ],
+      "note": "La table secondaire 1931 identifie la référence mais pas un exemplaire fabriqué cette année. Motoriste Peugeot ou Chaise distinct du constructeur Automoto. Point d’interrogation explicite sur A16 dans cette table.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "130",
+      "name": "Automoto A17",
+      "requested_year": "1931",
+      "region": "France",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1931-automoto-a17",
+      "group": "motorcycle",
+      "source_keys": [
+        "s67"
+      ],
+      "note": "Objet exposé par les Rétrocyclettes Villeneuvoises, explicitement A17 de 1931, moteur Peugeot latéral 350. Ne pas attribuer la fabrication de la moto au motoriste Peugeot.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "131",
+      "name": "Automoto A18",
+      "requested_year": "1931",
+      "region": "France",
+      "decision": "pending",
+      "assessment": "pending",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s66"
+      ],
+      "note": "La table secondaire 1931 identifie la référence mais pas un exemplaire fabriqué cette année. Motoriste Peugeot ou Chaise distinct du constructeur Automoto.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "132",
+      "name": "Automoto A19",
+      "requested_year": "1931",
+      "region": "France",
+      "decision": "pending",
+      "assessment": "pending",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s66"
+      ],
+      "note": "La table secondaire 1931 identifie la référence mais pas un exemplaire fabriqué cette année. Motoriste Peugeot ou Chaise distinct du constructeur Automoto.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "133",
+      "name": "Automoto A26",
+      "requested_year": "1931",
+      "region": "France",
+      "decision": "pending",
+      "assessment": "pending",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s66"
+      ],
+      "note": "La table secondaire 1931 identifie la référence mais pas un exemplaire fabriqué cette année. Motoriste Peugeot ou Chaise distinct du constructeur Automoto. Le moteur P112 est attribué à 1931 mais le tableau Peugeot le fait commencer en 1934 : contradiction non résolue.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "134",
+      "name": "Monet & Goyon MG35",
+      "requested_year": "1931",
+      "region": "France",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1931-monet-goyon-mg35",
+      "group": "motorcycle",
+      "source_keys": [
+        "s68"
+      ],
+      "note": "L’inventaire municipal de la collection physique de Melle date une MG35 de 350 cm³ en 1931. Le musée décrit sa présentation au salon 1930 ; ne pas confondre présentation et année de cet exemplaire.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "135",
+      "name": "Monet & Goyon MG10 BMA",
+      "requested_year": "1931",
+      "region": "France",
+      "decision": "pending",
+      "assessment": "pending",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s68"
+      ],
+      "note": "Melle inventorie une MG10 BMA 100 de 1931 ; l’histoire du musée situe la commercialisation des BMA en 1932. Une construction antérieure est possible mais la catégorie bicyclette motorisée doit être séparée des motos principales.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "136",
+      "name": "MGC350 N3",
+      "requested_year": "1931",
+      "region": "France",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1931-mgc-350-n3",
+      "group": "motorcycle",
+      "source_keys": [
+        "s67"
+      ],
+      "note": "Machine restaurée par Entretubes et exposée à Lyon, explicitement 350 N3 de 1931. Nouvelle coque mais châssis et fourche antérieurs ; première année de la famille inconnue.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "137",
+      "name": "MGC500 N3A",
+      "requested_year": "1931",
+      "region": "France",
+      "decision": "added",
+      "assessment": "variant",
+      "vehicle_id": "1931-mgc-500-n3a",
+      "group": "motorcycle",
+      "source_keys": [
+        "s67"
+      ],
+      "note": "Machine exposée à Lyon, explicitement 500 N3A de 1931. Ancien châssis, fourche Brampton et silencieux nouveaux. Variante de la famille N3, pas génération supplémentaire affirmée.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "138",
+      "name": "MGC N3BR course",
+      "requested_year": "1931",
+      "region": "France",
+      "decision": "pending",
+      "assessment": "pending",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s69"
+      ],
+      "note": "Contradiction interne : titre français 1931, tableau et version anglaise 1932. La victoire du 2 août 1931 prouve une existence au plus tard en 1931 mais pas la construction pendant cette année. Ne pas confirmer avant résolution.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "139",
+      "name": "Gnome & Rhône V2",
+      "requested_year": "1931",
+      "region": "France",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1931-gnome-rhone-v2",
+      "group": "motorcycle",
+      "source_keys": [
+        "s70"
+      ],
+      "note": "Recensement patrimonial de machines physiques avec années de construction 1930–1937. 17 machines V2 recensées.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "140",
+      "name": "Gnome & Rhône M1",
+      "requested_year": "1931",
+      "region": "France",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1931-gnome-rhone-m1",
+      "group": "motorcycle",
+      "source_keys": [
+        "s70"
+      ],
+      "note": "Recensement patrimonial de machines physiques avec années de construction 1930–1933. Le début 1930 de ce registre diffère de 1929 dans une chronologie secondaire ; contradiction à conserver.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "141",
+      "name": "Gnome & Rhône CM1",
+      "requested_year": "1931",
+      "region": "France",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1931-gnome-rhone-cm1",
+      "group": "motorcycle",
+      "source_keys": [
+        "s70"
+      ],
+      "note": "Recensement patrimonial de machines physiques avec années de construction 1931–1933. 14 machines CM1 recensées.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "142",
+      "name": "Dollar — R4 350",
+      "requested_year": "1931",
+      "region": "France",
+      "decision": "pending",
+      "assessment": "probable",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s71"
+      ],
+      "note": "R4 de 350 cm³ datée 1931, exposée à Rétromobile après restauration par son propriétaire Thibault. Décrite comme version luxueuse ; comparaison avec la R2 existante nécessaire pour éviter un modèle supplémentaire fondé sur la finition.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "143",
+      "name": "Majestic",
+      "requested_year": "1931",
+      "region": "France",
+      "decision": "pending",
+      "assessment": "pending",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s72"
+      ],
+      "note": "L’index spécialisé indique 1930–1931 mais aucune notice individuelle 1931 du modèle 500 n’a été vérifiée ici. La marque seule ne justifie pas une attestation annuelle sur la fiche 500 existante.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "144",
+      "name": "Motobécane",
+      "requested_year": "1931",
+      "region": "France",
+      "decision": "pending",
+      "assessment": "pending",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s73"
+      ],
+      "note": "L’étude des machines exposées décrit B5C 1934 puis un succès 1931 : chronologie à clarifier. Ne pas déduire une fabrication 1931 de résultats sportifs. La présentation de B7 en 1930 ne prouve pas nouvelle construction en 1931.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "145",
+      "name": "Motoconfort",
+      "requested_year": "1931",
+      "region": "France",
+      "decision": "pending",
+      "assessment": "pending",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s73"
+      ],
+      "note": "T7 est le label Motoconfort du B7 présenté en 1930. Aucun exemplaire fabriqué en 1931 isolé ; ne pas créer deux modèles ou constructeurs pour un simple changement de label.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "146",
+      "name": "Dresch",
+      "requested_year": "1931",
+      "region": "France",
+      "decision": "pending",
+      "assessment": "probable",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s74"
+      ],
+      "note": "Inventaire primaire du SHD : dossier moto side-car Dresch à cardan, dates extrêmes 1930–1931, avec photos, carton 41 question 423. Le dossier lui-même reste à consulter pour identifier le type et dater sa construction.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "147",
+      "name": "Alcyon — AR Blocvis",
+      "requested_year": "1931",
+      "region": "France",
+      "decision": "pending",
+      "assessment": "probable",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s75"
+      ],
+      "note": "Étude historique consacrée à une production limitée 1929–1932. Livraison sur commande et présence au catalogue 1932 ; aucun exemplaire individuellement fabriqué en 1931 identifié, donc probable seulement.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "148",
+      "name": "Griffon",
+      "requested_year": "1931",
+      "region": "France",
+      "decision": "pending",
+      "assessment": "pending",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s76"
+      ],
+      "note": "La collection du Museo Nicolis identifie Griffon Turismo 1920. Aucun objet 1931 avec code exact identifié dans cette recherche ; activité de marque et alias présumé G70 insuffisants.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "149",
+      "name": "René Gillet Type H",
+      "requested_year": "1931",
+      "region": "France",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1931-rene-gillet-type-h",
+      "group": "motorcycle",
+      "source_keys": [
+        "s77"
+      ],
+      "note": "Courrier technique contemporain d’un propriétaire : Type H 350, sortie d’usine le 15 octobre 1931. Date de cet exemplaire, jamais première construction du modèle. Le texte indexé a été consulté, le PDF direct échouait au chargement.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "150",
+      "name": "René Gillet Type J",
+      "requested_year": "1931",
+      "region": "France",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1931-rene-gillet-type-j",
+      "group": "motorcycle",
+      "source_keys": [
+        "s78"
+      ],
+      "note": "Le musée Motorworld présente, démarre et conduit sa Type J 1000 explicitement datée 1931. Début et fin de production non établis ici ; le side-car n’ajoute pas une moto.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "151",
+      "name": "Koehler-Escoffier",
+      "requested_year": "1931",
+      "region": "France",
+      "decision": "pending",
+      "assessment": "pending",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s79"
+      ],
+      "note": "Liste secondaire : K15 Villiers 147 en 1931 et K10/K10D 98 en 1931–1932. Aucun registre ou objet muséal individuel 1931 confirmé. K35 finit en 1930 selon cette liste ; éviter les doublons avec Monet & Goyon.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "152",
+      "name": "Aiglon",
+      "requested_year": "1931",
+      "region": "France",
+      "decision": "pending",
+      "assessment": "pending",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s80"
+      ],
+      "note": "A70 présenté comme alias du Peugeot P107 et A511 du P111 dans les synthèses complémentaires. Source primaire d’assemblage et datation 1931 non retrouvée ; pas de création automatique d’après le motoriste.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "153",
+      "name": "Ravat",
+      "requested_year": "1931",
+      "region": "France",
+      "decision": "pending",
+      "assessment": "pending",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s81"
+      ],
+      "note": "ER21 : période ouverte ?-1929-1931-? sans document lié. ER22 de 1931 repérée uniquement dans une vente (cadre 696, moteur 51080 MS), non corroborée. Une annonce seule ne valide pas la construction.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "154",
+      "name": "Ultima",
+      "requested_year": "1931",
+      "region": "France",
+      "decision": "pending",
+      "assessment": "pending",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s82"
+      ],
+      "note": "B2X 1931–1936 et publicité de gamme 1931 repérées. Aucun exemplaire patrimonial ou registre 1931 isolé. La D1 350 acatène datée 1931 n’était retrouvée que dans une vente privée.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "155",
+      "name": "Soyer Type08 / S8",
+      "requested_year": "1931",
+      "region": "France",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1931-soyer-type-08-s8-supersport",
+      "group": "motorcycle",
+      "source_keys": [
+        "s83"
+      ],
+      "note": "Étude illustrée : production 1928–1931, 350 cm³ nominaux, moteur ACT à cames rotatives Slate. Intitulé Type08 dans l’index et S8 dans le texte : conserver les appellations sans créer deux modèles.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "156",
+      "name": "FN M90",
+      "requested_year": "1931",
+      "region": "Belgique",
+      "decision": "pending",
+      "assessment": "probable",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s84"
+      ],
+      "note": "Chronologie patrimoniale : présentation de la M90 en 1931. Un objet 1931 apparaît chez un marchand, mais la publicité FN 500 Sport 1931 ne donne pas le code M90. Besoin de preuve de production ou d’objet patrimonial précise.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "157",
+      "name": "Gillet-Herstal Tourisme",
+      "requested_year": "1931",
+      "region": "Belgique",
+      "decision": "pending",
+      "assessment": "pending",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s85"
+      ],
+      "note": "Publicité 1931 : Luxe 350/400 quatre-temps pour le long tourisme et le side-car. Tourisme reste un usage générique sans code exact ; aucune date de fabrication individuelle établie.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "158",
+      "name": "Gillet-Herstal Sport",
+      "requested_year": "1931",
+      "region": "Belgique",
+      "decision": "pending",
+      "assessment": "probable",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s86"
+      ],
+      "note": "Table secondaire : Sport 350 1923–1931 et Super Sport 350 1931. Les objets 1931 retrouvés restent des ventes ; pas de musée ou registre isolé. Ne pas fusionner toutes les appellations Sport.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "159",
+      "name": "Saroléa gamme1931",
+      "requested_year": "1931",
+      "region": "Belgique",
+      "decision": "pending",
+      "assessment": "pending",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s87"
+      ],
+      "note": "Catalogue 1931 repéré en bibliothèque nationale finlandaise. Téléchargement 403 et outil web sans copie lisible : codes non lus, donc non inventés. Mention secondaire B31 350 insuffisante sans attestation de fabrication.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "160",
+      "name": "Benelli 175 Sport — famille monoarbre",
+      "requested_year": "1931",
+      "region": "Italie",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1931-benelli-175-monoarbre",
+      "group": "motorcycle",
+      "source_keys": [
+        "s88",
+        "s89"
+      ],
+      "note": "L’histoire officielle décrit la 175 quatre-temps monoarbre conçue en 1926 et fabriquée en plusieurs versions jusqu’en 1934. Présence de la famille en 1931, sans attribuer cette année au premier exemplaire. Une seule famille est proposée ; le code 4TS n’est pas certifié par cette histoire et les quatre suffixes ne justifient pas quatre modèles. La table du club donne 4TS Sport 1927–1934 mais cette URL a déjà un classement C dans le lot 1930.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "161",
+      "name": "Benelli 175 Turismo",
+      "requested_year": "1931",
+      "region": "Italie",
+      "decision": "pending",
+      "assessment": "probable",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s90"
+      ],
+      "note": "4TN Turismo donnée 1923–1931, début antérieur au développement monoarbre 1926–1927 de l’histoire constructeur. Identité de la version et début de production à recouper ; ne pas créer une famille supplémentaire sur ce seul suffixe.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "162",
+      "name": "Benelli 175 Gran Lusso",
+      "requested_year": "1931",
+      "region": "Italie",
+      "decision": "pending",
+      "assessment": "probable",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s90"
+      ],
+      "note": "4TGL Gran Lusso donnée comme fabriquée de 1930 à 1934. Rattachement en finition ou variante de la 175 à déterminer ; aucune différence structurelle démontrée ici.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "163",
+      "name": "Benelli 175 Gran Sport Monza",
+      "requested_year": "1931",
+      "region": "Italie",
+      "decision": "pending",
+      "assessment": "pending",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s90"
+      ],
+      "note": "4TGS Gran Sport Monza donnée 1927–1934 par le club, contre une introduction en 1931 dans le corpus. Divergence conservée : aucune première construction 1931 retenue, aucune famille distincte créée sans justification.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "164",
+      "name": "Benelli 175 Bialbero",
+      "requested_year": "1931",
+      "region": "Italie",
+      "decision": "pending",
+      "assessment": "probable",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s91"
+      ],
+      "note": "PDF téléchargé et lu le 25 novembre. Transformation monoarbre en bialbero décrite après les développements de 1930 ; la machine de Tonino est engagée au GP des Nations en 1931. Présence physique en 1931 établie, mais année de fabrication initiale non isolée. La participation de 1931 ne devient pas une preuve de construction cette année-là.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "165",
+      "name": "Moto Guzzi 250 compétition",
+      "requested_year": "1931",
+      "region": "Italie",
+      "decision": "pending",
+      "assessment": "pending",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s92"
+      ],
+      "note": "Le palmarès indique Alfredo Panella sur Moto Guzzi dans la classe 250 en 1931. Ni le modèle exact ni la fabrication d’un exemplaire en 1931 ne sont établis par ce résultat. Aucun nom inventé à partir de la classe de course.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "166",
+      "name": "Moto Guzzi 500 routière — Sport 15",
+      "requested_year": "1931",
+      "region": "Italie",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1931-moto-guzzi-sport-15",
+      "group": "motorcycle",
+      "source_keys": [
+        "s93",
+        "s94",
+        "s95"
+      ],
+      "note": "Objet photographié identifié Sport 15, année de construction 1931, cylindrée nominale 500 cm³ et trois rapports. Début de production laissé inconnu : la publication régionale et Piaggio Wide 2013 donnent 1931–1939, mais Piaggio Wide 2015 donne 1932–1939 après présentation au salon de 1931. La preuve d’exemplaire 1931 est conservée sans arbitrer la date de début de série.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "167",
+      "name": "Moto Guzzi autres 1931 — 2VT 500",
+      "requested_year": "1931",
+      "region": "Italie",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1931-moto-guzzi-2vt-500",
+      "group": "motorcycle",
+      "source_keys": [
+        "s96",
+        "s97"
+      ],
+      "note": "Notice donne 2VT 500 de 1931 à 1934 et vente en 1931. Une phrase indique le remplacement de la C2V en 1930 : cela ne fixe pas le premier exemplaire. La brochure constructeur de 1931 distingue Sport 15 et 2VT, malgré une confusion de noms sur une page constructeur actuelle. Ne pas fusionner automatiquement les deux modèles.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "168",
+      "name": "Gilera",
+      "requested_year": "1931",
+      "region": "Italie",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1931-gilera-500-vl-sei-giorni",
+      "group": "motorcycle",
+      "source_keys": [
+        "s98"
+      ],
+      "note": "Musée : machines 500 VL à Grenoble en 1930, succès à Merano en 1931, puis fabrication en série jusqu’en 1934. Le début de série n’est pas arbitré comme premier exemplaire en 1931. La version Sei Giorni a une admission modifiée et la première suspension arrière élastique Gilera. Source technique : 498,76 cm³, monocylindre quatre-temps à soupapes latérales.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "169",
+      "name": "Bianchi",
+      "requested_year": "1931",
+      "region": "Italie",
+      "decision": "pending",
+      "assessment": "probable",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s99",
+        "s100"
+      ],
+      "note": "Freccia Oro Turismo 175 première série indiquée en 1930 par le registre ; cela ne prouve pas une construction en 1931. Nicolis conserve une 1933 et le musée de Milan un objet immatriculé en 1933. La collection Pulcini revendique une Freccia Oro 1931, sans numéro de châssis dans la notice consultée. Recoupement nécessaire avant import.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "170",
+      "name": "Puch",
+      "requested_year": "1931",
+      "region": "Autriche",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1930-puch-250-sport",
+      "group": "motorcycle",
+      "source_keys": [
+        "s101"
+      ],
+      "note": "Fabrication de la 250 Sport de 1930 à 1932. En 1931, culasse Silumin et 9 PS, contre culasse bronze et 7 PS pour 1930. Ajouter une attestation de continuité à la fiche existante sans modifier ses caractéristiques de 1930.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "171",
+      "name": "Frera",
+      "requested_year": "1931",
+      "region": "Italie",
+      "decision": "pending",
+      "assessment": "probable",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s102",
+        "s103"
+      ],
+      "note": "Notice patrimoniale : modèle introduit en 1931, mais immatriculation de l’objet musée en 1933. Introduction et fabrication individuelle restent distinctes ; désignation exacte et datation de construction à confirmer avant import.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "172",
+      "name": "Sertum",
+      "requested_year": "1931",
+      "region": "Italie",
+      "decision": "pending",
+      "assessment": "rejected",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s93"
+      ],
+      "note": "Le catalogue patrimonial situe la première Sertum 175 VL en 1932. Aucun objet construit en 1931 établi. Exclusion de la proposition de 1931, sans effacer le dossier documentaire.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "173",
+      "name": "Garelli",
+      "requested_year": "1931",
+      "region": "Italie",
+      "decision": "pending",
+      "assessment": "probable",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s104"
+      ],
+      "note": "Tableau : 315 de 349 cm³ en 1931–1934, 316 de 349 cm³ en 1931–1935. Synthèse à compléter par registre ou objet documenté avant création de plusieurs variantes. La famille ancienne Garelli 350 existe, mais ces types ne lui sont pas assimilés arbitrairement.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "174",
+      "name": "MM",
+      "requested_year": "1931",
+      "region": "Italie",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1931-mm-175-exemplaire-pacor",
+      "group": "motorcycle",
+      "source_keys": [
+        "s105"
+      ],
+      "note": "Objet MM 175 de 1931 acquis par Massimo Pacor et présenté au club en mars 2019. La notice précise la vente en 1931 par Umberto Barbolini et sa conservation à Trieste. Aucun suffixe commercial confirmé : fiche d’exemplaire 175, sans inventer Sport ou A.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "175",
+      "name": "Sign",
+      "requested_year": "1931",
+      "region": "Italie",
+      "decision": "pending",
+      "assessment": "pending",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s92"
+      ],
+      "note": "Le palmarès confirme Sign en classe 175 en 1929, sans modèle ou fabrication en 1931. Aucun objet de 1931 isolé dans cette recherche.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "176",
+      "name": "Della Ferrera",
+      "requested_year": "1931",
+      "region": "Italie",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1931-della-ferrera-175",
+      "group": "motorcycle",
+      "source_keys": [
+        "s106"
+      ],
+      "note": "PDF téléchargé et texte contrôlé le 25 novembre : photographie légendée Della Ferrera 175 · 1931 à la p.39. Preuve de collection spécialisée ; aucun début de production, premier exemplaire ou code Piemonte déduit de la légende.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "177",
+      "name": "Galloni",
+      "requested_year": "1931",
+      "region": "Italie",
+      "decision": "pending",
+      "assessment": "pending",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s107"
+      ],
+      "note": "Objet musée daté de 1930, déjà rattaché à la fiche 1930-galloni-galloni-175. Aucune preuve de fabrication en 1931 : pas d’attestation annuelle déduite de l’existence de la marque.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "178",
+      "name": "Motosacoche — 316",
+      "requested_year": "1931",
+      "region": "Suisse",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1931-motosacoche-316",
+      "group": "motorcycle",
+      "source_keys": [
+        "s108"
+      ],
+      "note": "Photographie d’une 316 de 345 cm³, légendée du 1er juillet 1931. La nature du jour exact (fabrication ou immatriculation) n’est pas explicitée : retenir l’exemplaire de 1931, pas une première construction ni un début de série.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "179",
+      "name": "Motosacoche — 712",
+      "requested_year": "1931",
+      "region": "Suisse",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1931-motosacoche-type-712",
+      "group": "motorcycle",
+      "source_keys": [
+        "s109"
+      ],
+      "note": "Production 1931–1932. La fiche technique donne 741 cm³ pour le moteur MAG 2C14, malgré la classe nominale 750 en en-tête : V à 45°, quatre-temps, soupapes opposées et boîte à trois rapports. Le side-car ne crée pas de modèle supplémentaire ; MAG est le motoriste.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "180",
+      "name": "Moto-Rêve",
+      "requested_year": "1931",
+      "region": "Suisse",
+      "decision": "pending",
+      "assessment": "rejected",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s110"
+      ],
+      "note": "Notice institutionnelle : fabricant genevois de 1904 à 1925. Aucune nouvelle Moto-Rêve construite en 1931 démontrée. Un moteur ancien réemployé ne suffit pas à attribuer une moto à ce constructeur.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "181",
+      "name": "Husqvarna",
+      "requested_year": "1931",
+      "region": "Suède",
+      "decision": "pending",
+      "assessment": "pending",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s111",
+        "s112"
+      ],
+      "note": "Archives officielles de brochures 1931, sans objet ou code de modèle individuellement validé dans cette recherche. La vente Mecum 50 TVX a un titre 1932 et un texte 1931 ; conflit conservé et source commerciale seule écartée.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "182",
+      "name": "Monark",
+      "requested_year": "1931",
+      "region": "Suède",
+      "decision": "pending",
+      "assessment": "pending",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s113"
+      ],
+      "note": "Sommaire commercial : références 1/2, 3, 4/5, 7, 8/9, 10, 11/12, 13 et 14/15. Original non intégralement inspecté, aucun objet construit en 1931 confirmé. Ces codes de catalogue ne sont pas importés automatiquement comme neuf familles.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "183",
+      "name": "NV Nymansbolaget",
+      "requested_year": "1931",
+      "region": "Suède",
+      "decision": "pending",
+      "assessment": "pending",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s114",
+        "s115"
+      ],
+      "note": "Les Amis du patrimoine donnent NV 250 Rajah 1930–1931, 249 ou 250 cm³. La société de mémoire industrielle d’Uppsala donne fin de la production propre en 1930. Contradiction non résolue ; ne pas publier une date de construction 1931 certaine.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "184",
+      "name": "Nimbus",
+      "requested_year": "1931",
+      "region": "Danemark",
+      "decision": "pending",
+      "assessment": "rejected",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s116"
+      ],
+      "note": "Histoire patrimoniale de la police : ancien Nimbus fabriqué de 1919 à 1928, derniers assemblages sur stock en 1926–1928. Aucun exemplaire neuf construit en 1931. Les fiches anciennes sont conservées sans continuité 1931.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "185",
+      "name": "Eysink",
+      "requested_year": "1931",
+      "region": "Pays-Bas",
+      "decision": "pending",
+      "assessment": "pending",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s117",
+        "s118"
+      ],
+      "note": "Catalogue Motoren 1931 conservé au club, mais accès intégral réservé aux membres. Un tarif 1931 est également indexé. Nom exact et construction individuelle non établis ; le succès ISDT de 1931 ne suffit pas à dater une fabrication.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "186",
+      "name": "Simplex — Pays-Bas",
+      "requested_year": "1931",
+      "region": "Pays-Bas",
+      "decision": "pending",
+      "assessment": "pending",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s119"
+      ],
+      "note": "Étude citant le numéro thématique VMC et un tarif 1931–1932. Une machine présentée comme 1931 porte numéro de moteur et moyeu de 1932 ; équipement hybride possible. Datation 1931 non validée. Ne pas confondre avec Simplex italienne.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "187",
+      "name": "Böhmerland",
+      "requested_year": "1931",
+      "region": "Tchécoslovaquie",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1930-cechie-bohmerland-600-touring",
+      "group": "motorcycle",
+      "source_keys": [
+        "s120",
+        "s121"
+      ],
+      "note": "Notice officielle de l’émission 2013 : longue 600 à trois places et production transférée à Kunratice en 1931. Réutiliser la famille 600 Touring. Les chiffres de 3000 unités fin 1931 et l’existence d’un 700 produit en 1938 sont contestables : n’importer aucune quantité ni variante sur ces points.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "188",
+      "name": "Laurin & Klement",
+      "requested_year": "1931",
+      "region": "Tchécoslovaquie",
+      "decision": "pending",
+      "assessment": "rejected",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s122"
+      ],
+      "note": "Archive constructeur : fin de fabrication des motocyclettes en 1910. L’activité automobile ultérieure ne justifie aucune moto construite en 1931.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "189",
+      "name": "Espagne — Simó 250",
+      "requested_year": "1931",
+      "region": "Espagne",
+      "decision": "pending",
+      "assessment": "probable",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s123"
+      ],
+      "note": "Objet Simó 250 explicitement daté 1931 dans l’inventaire virtuel du musée de Barcelone. Retrouver la publication muséale originale ou sa notice détaillée avant confirmation ; 250 est une désignation nominale, pas une mesure certifiée.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "190",
+      "name": "Pologne — CWS M55",
+      "requested_year": "1931",
+      "region": "Pologne",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1931-cws-m55",
+      "group": "motorcycle",
+      "source_keys": [
+        "s124",
+        "s125"
+      ],
+      "note": "L’étude technique indique que la série modernisée S-III est encore produite en 1931. Les extraits indexés ont été lus ; le téléchargement PDF direct renvoyait 403. Aucun M111 de 1931 n’est déduit de sa conception. Première construction et fin de série non arbitrées ; caractéristiques inconnues conservées nulles.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "191",
+      "name": "Japon",
+      "requested_year": "1931",
+      "region": "Japon",
+      "decision": "pending",
+      "assessment": "pending",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "s126"
+      ],
+      "note": "Premier moteur de moto 500 terminé en 1930, mais modèles HA 1930 et HB commercialisé en 1931 décrits comme véhicules à trois roues, donc exclus du décompte motos. Les Asahi A/AA de 1933–1935 et Rikuo de 1935 ne doivent pas être antidatés. Aucun modèle japonais à deux roues construit en 1931 isolé ici.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "192",
+      "name": "URSS — L-300",
+      "requested_year": "1931",
+      "region": "URSS",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1931-l-300-l-300",
+      "group": "motorcycle",
+      "source_keys": [
+        "s127",
+        "s128"
+      ],
+      "note": "Histoire officielle du successeur industriel : L-300 fabriquée chez Krasny Oktyabr en 1931–1939. Le musée Divny donne 1931–1940 et décision de production en octobre 1931 ; présérie Promet de 1930 distincte. Proposition d’attestation 1931 uniquement, sans choisir arbitrairement début ou fin de série.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "193",
+      "name": "Autres indépendants — Simplex Italie",
+      "requested_year": "1931",
+      "region": "Italie",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1931-simplex-500-ala-doro",
+      "group": "motorcycle",
+      "source_keys": [
+        "s129"
+      ],
+      "note": "Simplex de Turin, distincte de la marque néerlandaise. Production de la 500 Ala d’Oro en 1931–1938 ; boîte à quatre rapports seulement en 1932, non transposée à 1931. La 175 antérieure de 1930 n’est pas confondue avec la 500. Cylindrée nominale non transformée en valeur mesurée.",
+      "reviewed_at": "2026-12-09"
+    }
+  ]
+}

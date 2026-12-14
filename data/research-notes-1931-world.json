@@ -1,0 +1,666 @@
+[
+  {
+    "name": "Benelli 175 Sport — famille monoarbre",
+    "country": "Italie",
+    "decision": "confirmed",
+    "url": "https://www.benellishop.com/it/content/7-la-storia-benelli",
+    "title": "La storia Benelli",
+    "organization": "Benelli Official Shop",
+    "reliability": "B",
+    "type": "historical_book",
+    "note": "L’histoire officielle décrit la 175 quatre-temps monoarbre conçue en 1926 et fabriquée en plusieurs versions jusqu’en 1934. Présence de la famille en 1931, sans attribuer cette année au premier exemplaire. Une seule famille est proposée ; le code 4TS n’est pas certifié par cette histoire et les quatre suffixes ne justifient pas quatre modèles. La table du club donne 4TS Sport 1927–1934 mais cette URL a déjà un classement C dans le lot 1930.",
+    "consulted_at": "2026-11-25",
+    "restored_at": "2026-12-09",
+    "restoration_note": "Recherche du 25 novembre restaurée depuis le contexte ; pas de nouvelle consultation web le 9 décembre.",
+    "model": {
+      "manufacturer": "Benelli",
+      "brand": "Benelli",
+      "name": "175 monoarbre",
+      "technical": {
+        "cylinders": 1,
+        "engine_type": "Monocylindre quatre-temps à arbre à cames en tête"
+      },
+      "construction_precision": "exact",
+      "production_start": null,
+      "production_end": 1934
+    },
+    "additional_sources": [
+      {
+        "url": "https://www.benelli.nl/wp-content/uploads/2023/02/When-is-what-type-Benelli-build.pdf",
+        "note": "Table de fabrication : 4TS Sport 1927–1934 ; maintenir le niveau antérieur de cette source dans le catalogue."
+      }
+    ]
+  },
+  {
+    "name": "Benelli 175 Turismo",
+    "country": "Italie",
+    "decision": "probable",
+    "url": "https://www.benelli.nl/wp-content/uploads/2023/02/When-is-what-type-Benelli-build.pdf",
+    "title": "When is what type Benelli built",
+    "organization": "Benelli Club Nederland",
+    "reliability": "B",
+    "type": "historical_book",
+    "note": "4TN Turismo donnée 1923–1931, début antérieur au développement monoarbre 1926–1927 de l’histoire constructeur. Identité de la version et début de production à recouper ; ne pas créer une famille supplémentaire sur ce seul suffixe.",
+    "consulted_at": "2026-11-25",
+    "restored_at": "2026-12-09",
+    "restoration_note": "Recherche du 25 novembre restaurée depuis le contexte ; pas de nouvelle consultation web le 9 décembre."
+  },
+  {
+    "name": "Benelli 175 Gran Lusso",
+    "country": "Italie",
+    "decision": "probable",
+    "url": "https://www.benelli.nl/wp-content/uploads/2023/02/When-is-what-type-Benelli-build.pdf",
+    "title": "When is what type Benelli built",
+    "organization": "Benelli Club Nederland",
+    "reliability": "B",
+    "type": "historical_book",
+    "note": "4TGL Gran Lusso donnée comme fabriquée de 1930 à 1934. Rattachement en finition ou variante de la 175 à déterminer ; aucune différence structurelle démontrée ici.",
+    "consulted_at": "2026-11-25",
+    "restored_at": "2026-12-09",
+    "restoration_note": "Recherche du 25 novembre restaurée depuis le contexte ; pas de nouvelle consultation web le 9 décembre."
+  },
+  {
+    "name": "Benelli 175 Gran Sport Monza",
+    "country": "Italie",
+    "decision": "pending",
+    "url": "https://www.benelli.nl/wp-content/uploads/2023/02/When-is-what-type-Benelli-build.pdf",
+    "title": "When is what type Benelli built",
+    "organization": "Benelli Club Nederland",
+    "reliability": "B",
+    "type": "historical_book",
+    "note": "4TGS Gran Sport Monza donnée 1927–1934 par le club, contre une introduction en 1931 dans le corpus. Divergence conservée : aucune première construction 1931 retenue, aucune famille distincte créée sans justification.",
+    "consulted_at": "2026-11-25",
+    "restored_at": "2026-12-09",
+    "restoration_note": "Recherche du 25 novembre restaurée depuis le contexte ; pas de nouvelle consultation web le 9 décembre."
+  },
+  {
+    "name": "Benelli 175 Bialbero",
+    "country": "Italie",
+    "decision": "probable",
+    "url": "https://www.aisastoryauto.it/wp-content/uploads/2015/02/AISA-Monografia23-Benelli.pdf",
+    "title": "Le Benelli Bialbero 1931–1951, conférence du 18 février 1995",
+    "organization": "Augusto Farneti / AISA / Museo Nazionale Scienza e Tecnologia",
+    "reliability": "B",
+    "type": "historical_book",
+    "note": "PDF téléchargé et lu le 25 novembre. Transformation monoarbre en bialbero décrite après les développements de 1930 ; la machine de Tonino est engagée au GP des Nations en 1931. Présence physique en 1931 établie, mais année de fabrication initiale non isolée. La participation de 1931 ne devient pas une preuve de construction cette année-là.",
+    "consulted_at": "2026-11-25",
+    "restored_at": "2026-12-09",
+    "restoration_note": "Recherche du 25 novembre restaurée depuis le contexte ; pas de nouvelle consultation web le 9 décembre."
+  },
+  {
+    "name": "Moto Guzzi 250 compétition",
+    "country": "Italie",
+    "decision": "pending",
+    "url": "https://www.civ.tv/wp-content/uploads/sites/9/2025/01/Albo-oro-CIV-al-2024.pdf",
+    "title": "Albo d’oro CIV 2024",
+    "organization": "Federazione Motociclistica Italiana",
+    "reliability": "A",
+    "type": "archive",
+    "note": "Le palmarès indique Alfredo Panella sur Moto Guzzi dans la classe 250 en 1931. Ni le modèle exact ni la fabrication d’un exemplaire en 1931 ne sont établis par ce résultat. Aucun nom inventé à partir de la classe de course.",
+    "consulted_at": "2026-11-25",
+    "restored_at": "2026-12-09",
+    "restoration_note": "Recherche du 25 novembre restaurée depuis le contexte ; pas de nouvelle consultation web le 9 décembre."
+  },
+  {
+    "name": "Moto Guzzi 500 routière — Sport 15",
+    "country": "Italie",
+    "decision": "confirmed",
+    "url": "https://www2.regione.sicilia.it/beniculturali/dirbenicult/info/pubblicazioni/ilruggitodellavelocita.pdf",
+    "title": "Il ruggito della velocità, p.137 — Sport 15",
+    "organization": "Regione Siciliana — Beni Culturali",
+    "reliability": "B",
+    "type": "museum",
+    "note": "Objet photographié identifié Sport 15, année de construction 1931, cylindrée nominale 500 cm³ et trois rapports. Début de production laissé inconnu : la publication régionale et Piaggio Wide 2013 donnent 1931–1939, mais Piaggio Wide 2015 donne 1932–1939 après présentation au salon de 1931. La preuve d’exemplaire 1931 est conservée sans arbitrer la date de début de série.",
+    "consulted_at": "2026-11-25",
+    "restored_at": "2026-12-09",
+    "restoration_note": "Recherche du 25 novembre restaurée depuis le contexte ; pas de nouvelle consultation web le 9 décembre.",
+    "model": {
+      "manufacturer": "Moto Guzzi",
+      "brand": "Moto Guzzi",
+      "name": "Sport 15",
+      "technical": {
+        "displacement_cc": 500,
+        "gears": 3
+      },
+      "construction_precision": "exact",
+      "production_start": null,
+      "production_end": 1939
+    },
+    "additional_sources": [
+      {
+        "url": "https://wide.piaggiogroup.com/archive/wide4/moto/mobile/index_en.html",
+        "note": "Magazine officiel : fabrication à Mandello de 1931 à 1939."
+      },
+      {
+        "url": "https://wide.piaggiogroup.com/archive/wide4_15/moto/index_en_m.html",
+        "note": "Autre article officiel : présentation en 1931, production 1932–1939 ; contradiction conservée."
+      }
+    ]
+  },
+  {
+    "name": "Moto Guzzi autres 1931 — 2VT 500",
+    "country": "Italie",
+    "decision": "confirmed",
+    "url": "https://guzzitek.org/guzzistoire/presse/MotoGuzzi-VehiculesHistoriques_I-F-GB-D.pdf",
+    "title": "100 Anni Moto Guzzi — Veicoli Storici, p.2",
+    "organization": "Museo Moto Guzzi / communiqué Piaggio reproduit par Guzzitek",
+    "reliability": "B",
+    "type": "museum",
+    "note": "Notice donne 2VT 500 de 1931 à 1934 et vente en 1931. Une phrase indique le remplacement de la C2V en 1930 : cela ne fixe pas le premier exemplaire. La brochure constructeur de 1931 distingue Sport 15 et 2VT, malgré une confusion de noms sur une page constructeur actuelle. Ne pas fusionner automatiquement les deux modèles.",
+    "consulted_at": "2026-11-25",
+    "restored_at": "2026-12-09",
+    "restoration_note": "Recherche du 25 novembre restaurée depuis le contexte ; pas de nouvelle consultation web le 9 décembre.",
+    "model": {
+      "manufacturer": "Moto Guzzi",
+      "brand": "Moto Guzzi",
+      "name": "2VT 500",
+      "technical": {},
+      "construction_precision": "exact",
+      "production_start": 1931,
+      "production_end": 1934
+    },
+    "additional_sources": [
+      {
+        "url": "https://guzzitek.org/guzzistoire/mono/sport/pub/Sport15-2VT_Brochure1931.pdf",
+        "note": "Brochure des types Turismo Sport 15 et 2VT, présentés séparément."
+      }
+    ]
+  },
+  {
+    "name": "Gilera",
+    "country": "Italie",
+    "decision": "confirmed",
+    "url": "https://www.museopiaggio.it/it/collezioni/3-gilera/60-500-vl-sei-giorni",
+    "title": "500 VL Sei Giorni",
+    "organization": "Museo Piaggio",
+    "reliability": "B",
+    "type": "museum",
+    "note": "Musée : machines 500 VL à Grenoble en 1930, succès à Merano en 1931, puis fabrication en série jusqu’en 1934. Le début de série n’est pas arbitré comme premier exemplaire en 1931. La version Sei Giorni a une admission modifiée et la première suspension arrière élastique Gilera. Source technique : 498,76 cm³, monocylindre quatre-temps à soupapes latérales.",
+    "consulted_at": "2026-11-25",
+    "restored_at": "2026-12-09",
+    "restoration_note": "Recherche du 25 novembre restaurée depuis le contexte ; pas de nouvelle consultation web le 9 décembre.",
+    "model": {
+      "manufacturer": "Gilera",
+      "brand": "Gilera",
+      "name": "500 VL Sei Giorni",
+      "technical": {
+        "displacement_cc": 498.76,
+        "cylinders": 1,
+        "engine_type": "Monocylindre quatre-temps à soupapes latérales"
+      },
+      "construction_precision": "exact",
+      "production_start": null,
+      "production_end": 1934
+    }
+  },
+  {
+    "name": "Bianchi",
+    "country": "Italie",
+    "decision": "probable",
+    "url": "https://www.registrostoricobianchi.it/la-bianchi/produzione-moto/",
+    "title": "Produzione moto",
+    "organization": "Registro Storico Bianchi",
+    "reliability": "B",
+    "type": "archive",
+    "note": "Freccia Oro Turismo 175 première série indiquée en 1930 par le registre ; cela ne prouve pas une construction en 1931. Nicolis conserve une 1933 et le musée de Milan un objet immatriculé en 1933. La collection Pulcini revendique une Freccia Oro 1931, sans numéro de châssis dans la notice consultée. Recoupement nécessaire avant import.",
+    "consulted_at": "2026-11-25",
+    "restored_at": "2026-12-09",
+    "restoration_note": "Recherche du 25 novembre restaurée depuis le contexte ; pas de nouvelle consultation web le 9 décembre.",
+    "additional_sources": [
+      {
+        "url": "https://motodepocaservizi.it/collezione/collezione-belle-sempre-di-ivo-pulcini/",
+        "note": "Notice de la collection privée Pulcini ; datation 1931 et provenance revendiquée, non recoupées par registre."
+      }
+    ]
+  },
+  {
+    "name": "Puch",
+    "country": "Autriche",
+    "decision": "existing",
+    "url": "https://www.puchklub.at/Home/index.php/ct-menu-item-17/ct-menu-item-19/ct-menu-item-27",
+    "title": "Puch 250 Sport / SL / S4",
+    "organization": "Puch Klub",
+    "reliability": "B",
+    "type": "historical_book",
+    "note": "Fabrication de la 250 Sport de 1930 à 1932. En 1931, culasse Silumin et 9 PS, contre culasse bronze et 7 PS pour 1930. Ajouter une attestation de continuité à la fiche existante sans modifier ses caractéristiques de 1930.",
+    "consulted_at": "2026-11-25",
+    "restored_at": "2026-12-09",
+    "restoration_note": "Recherche du 25 novembre restaurée depuis le contexte ; pas de nouvelle consultation web le 9 décembre.",
+    "vehicle_id": "1930-puch-250-sport"
+  },
+  {
+    "name": "Frera",
+    "country": "Italie",
+    "decision": "probable",
+    "url": "https://www.lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST120-00218/",
+    "title": "Frera — fiche ST120-00218",
+    "organization": "Lombardia Beni Culturali / Museo Nazionale Scienza e Tecnologia",
+    "reliability": "B",
+    "type": "museum",
+    "note": "Notice patrimoniale : modèle introduit en 1931, mais immatriculation de l’objet musée en 1933. Introduction et fabrication individuelle restent distinctes ; désignation exacte et datation de construction à confirmer avant import.",
+    "consulted_at": "2026-11-25",
+    "restored_at": "2026-12-09",
+    "restoration_note": "Recherche du 25 novembre restaurée depuis le contexte ; pas de nouvelle consultation web le 9 décembre.",
+    "additional_sources": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Motocicletta_-_Museo_scienza_tecnologia_Milano_08388_dia.jpg",
+        "note": "Photo muséale disponible ; les métadonnées iconographiques ne résolvent pas la date de construction."
+      }
+    ]
+  },
+  {
+    "name": "Sertum",
+    "country": "Italie",
+    "decision": "rejected",
+    "url": "https://www2.regione.sicilia.it/beniculturali/dirbenicult/info/pubblicazioni/ilruggitodellavelocita.pdf",
+    "title": "Il ruggito della velocità — Sertum",
+    "organization": "Regione Siciliana — Beni Culturali",
+    "reliability": "B",
+    "type": "museum",
+    "note": "Le catalogue patrimonial situe la première Sertum 175 VL en 1932. Aucun objet construit en 1931 établi. Exclusion de la proposition de 1931, sans effacer le dossier documentaire.",
+    "consulted_at": "2026-11-25",
+    "restored_at": "2026-12-09",
+    "restoration_note": "Recherche du 25 novembre restaurée depuis le contexte ; pas de nouvelle consultation web le 9 décembre."
+  },
+  {
+    "name": "Garelli",
+    "country": "Italie",
+    "decision": "probable",
+    "url": "https://www.cavec.it/file/ART0000000150/b00a8c137961aefa4c581f7d60d4ed13.pdf",
+    "title": "Répertoire des modèles historiques — Garelli",
+    "organization": "CAVEC",
+    "reliability": "B",
+    "type": "historical_book",
+    "note": "Tableau : 315 de 349 cm³ en 1931–1934, 316 de 349 cm³ en 1931–1935. Synthèse à compléter par registre ou objet documenté avant création de plusieurs variantes. La famille ancienne Garelli 350 existe, mais ces types ne lui sont pas assimilés arbitrairement.",
+    "consulted_at": "2026-11-25",
+    "restored_at": "2026-12-09",
+    "restoration_note": "Recherche du 25 novembre restaurée depuis le contexte ; pas de nouvelle consultation web le 9 décembre."
+  },
+  {
+    "name": "MM",
+    "country": "Italie",
+    "decision": "confirmed",
+    "url": "https://www.motoclubtrieste.com/pluginAppObj/pluginAppObj_24_01/doriode-2020.pdf",
+    "title": "Doriode janvier 2020, p.12 — La moto MM a Trieste",
+    "organization": "Moto Club Trieste",
+    "reliability": "B",
+    "type": "documented_private_collection",
+    "note": "Objet MM 175 de 1931 acquis par Massimo Pacor et présenté au club en mars 2019. La notice précise la vente en 1931 par Umberto Barbolini et sa conservation à Trieste. Aucun suffixe commercial confirmé : fiche d’exemplaire 175, sans inventer Sport ou A.",
+    "consulted_at": "2026-11-25",
+    "restored_at": "2026-12-09",
+    "restoration_note": "Recherche du 25 novembre restaurée depuis le contexte ; pas de nouvelle consultation web le 9 décembre.",
+    "model": {
+      "manufacturer": "MM",
+      "brand": "MM",
+      "name": "175 — exemplaire Pacor",
+      "technical": {
+        "displacement_cc": 175
+      },
+      "construction_precision": "exact"
+    }
+  },
+  {
+    "name": "Sign",
+    "country": "Italie",
+    "decision": "pending",
+    "url": "https://www.civ.tv/wp-content/uploads/sites/9/2025/01/Albo-oro-CIV-al-2024.pdf",
+    "title": "Albo d’oro CIV 2024",
+    "organization": "Federazione Motociclistica Italiana",
+    "reliability": "A",
+    "type": "archive",
+    "note": "Le palmarès confirme Sign en classe 175 en 1929, sans modèle ou fabrication en 1931. Aucun objet de 1931 isolé dans cette recherche.",
+    "consulted_at": "2026-11-25",
+    "restored_at": "2026-12-09",
+    "restoration_note": "Recherche du 25 novembre restaurée depuis le contexte ; pas de nouvelle consultation web le 9 décembre."
+  },
+  {
+    "name": "Della Ferrera",
+    "country": "Italie",
+    "decision": "confirmed",
+    "url": "https://www.cavec.it/file/ART0000000100/33aed2f549643e8139d94dfe7e04a33f.pdf",
+    "title": "Catalogue des motos exposées, p.39 — Della Ferrera 175",
+    "organization": "Club Auto e Moto d’Epoca Cremona",
+    "reliability": "B",
+    "type": "documented_private_collection",
+    "note": "PDF téléchargé et texte contrôlé le 25 novembre : photographie légendée Della Ferrera 175 · 1931 à la p.39. Preuve de collection spécialisée ; aucun début de production, premier exemplaire ou code Piemonte déduit de la légende.",
+    "consulted_at": "2026-11-25",
+    "restored_at": "2026-12-09",
+    "restoration_note": "Recherche du 25 novembre restaurée depuis le contexte ; pas de nouvelle consultation web le 9 décembre.",
+    "model": {
+      "manufacturer": "Della Ferrera",
+      "brand": "Della Ferrera",
+      "name": "175",
+      "technical": {
+        "displacement_cc": 175
+      },
+      "construction_precision": "exact"
+    }
+  },
+  {
+    "name": "Galloni",
+    "country": "Italie",
+    "decision": "pending",
+    "url": "https://collezioni-online.museoscienza.org/settori/trasporti-terrestri?startPage=372",
+    "title": "Motocicletta Galloni 175, IGB-7895",
+    "organization": "Museo Nazionale Scienza e Tecnologia",
+    "reliability": "B",
+    "type": "museum",
+    "note": "Objet musée daté de 1930, déjà rattaché à la fiche 1930-galloni-galloni-175. Aucune preuve de fabrication en 1931 : pas d’attestation annuelle déduite de l’existence de la marque.",
+    "consulted_at": "2026-11-25",
+    "restored_at": "2026-12-09",
+    "restoration_note": "Recherche du 25 novembre restaurée depuis le contexte ; pas de nouvelle consultation web le 9 décembre."
+  },
+  {
+    "name": "Motosacoche — 316",
+    "country": "Suisse",
+    "decision": "confirmed",
+    "url": "https://www.acs.ch/media/docs/sezioni/ticino/pdf-epoca/2018/Epoca2-2018.pdf",
+    "title": "Motosacoche, Epoca 2/2018, p.25",
+    "organization": "Automobile Club Svizzero / Elias Bertini",
+    "reliability": "B",
+    "type": "historical_book",
+    "note": "Photographie d’une 316 de 345 cm³, légendée du 1er juillet 1931. La nature du jour exact (fabrication ou immatriculation) n’est pas explicitée : retenir l’exemplaire de 1931, pas une première construction ni un début de série.",
+    "consulted_at": "2026-11-25",
+    "restored_at": "2026-12-09",
+    "restoration_note": "Recherche du 25 novembre restaurée depuis le contexte ; pas de nouvelle consultation web le 9 décembre.",
+    "model": {
+      "manufacturer": "Motosacoche SA",
+      "brand": "Motosacoche",
+      "name": "316",
+      "technical": {
+        "displacement_cc": 345
+      },
+      "construction_precision": "exact"
+    }
+  },
+  {
+    "name": "Motosacoche — 712",
+    "country": "Suisse",
+    "decision": "confirmed",
+    "url": "https://www.moto-collection.org/moto-collection/fmd-moto-Motosacoche-5413.htm",
+    "title": "750 type 712 et side-car Watsonian Oxford — 1931",
+    "organization": "François-Marie Dumas — MotoCollection",
+    "reliability": "B",
+    "type": "historical_book",
+    "note": "Production 1931–1932. La fiche technique donne 741 cm³ pour le moteur MAG 2C14, malgré la classe nominale 750 en en-tête : V à 45°, quatre-temps, soupapes opposées et boîte à trois rapports. Le side-car ne crée pas de modèle supplémentaire ; MAG est le motoriste.",
+    "consulted_at": "2026-11-25",
+    "restored_at": "2026-12-09",
+    "restoration_note": "Recherche du 25 novembre restaurée depuis le contexte ; pas de nouvelle consultation web le 9 décembre.",
+    "model": {
+      "manufacturer": "Motosacoche SA",
+      "brand": "Motosacoche",
+      "name": "type 712",
+      "technical": {
+        "displacement_cc": 741,
+        "cylinders": 2,
+        "engine_type": "Bicylindre en V à 45° quatre-temps à soupapes opposées",
+        "gears": 3
+      },
+      "construction_precision": "exact",
+      "production_start": 1931,
+      "production_end": 1932,
+      "mechanical_details": {
+        "engine_manufacturer": "MAG"
+      }
+    }
+  },
+  {
+    "name": "Moto-Rêve",
+    "country": "Suisse",
+    "decision": "rejected",
+    "url": "https://sammlung.verkehrshaus.ch/en/artists/artist/18046/",
+    "title": "Moto-Rêve — notice de constructeur",
+    "organization": "Verkehrshaus der Schweiz",
+    "reliability": "B",
+    "type": "museum",
+    "note": "Notice institutionnelle : fabricant genevois de 1904 à 1925. Aucune nouvelle Moto-Rêve construite en 1931 démontrée. Un moteur ancien réemployé ne suffit pas à attribuer une moto à ce constructeur.",
+    "consulted_at": "2026-11-25",
+    "restored_at": "2026-12-09",
+    "restoration_note": "Recherche du 25 novembre restaurée depuis le contexte ; pas de nouvelle consultation web le 9 décembre."
+  },
+  {
+    "name": "Husqvarna",
+    "country": "Suède",
+    "decision": "pending",
+    "url": "https://husqvarnamuseum.se/se/forsaljningsbroschyrer-1931/",
+    "title": "Försäljningsbroschyrer 1931",
+    "organization": "Husqvarna Museum",
+    "reliability": "B",
+    "type": "archive",
+    "note": "Archives officielles de brochures 1931, sans objet ou code de modèle individuellement validé dans cette recherche. La vente Mecum 50 TVX a un titre 1932 et un texte 1931 ; conflit conservé et source commerciale seule écartée.",
+    "consulted_at": "2026-11-25",
+    "restored_at": "2026-12-09",
+    "restoration_note": "Recherche du 25 novembre restaurée depuis le contexte ; pas de nouvelle consultation web le 9 décembre.",
+    "additional_sources": [
+      {
+        "url": "https://www.mecum.com/lots/362409/1932-husqvarna-model-50-tvx/",
+        "note": "Titre 1932, corps de notice 1931 ; ancienne présence au musée Hedemora revendiquée sans registre consulté."
+      }
+    ]
+  },
+  {
+    "name": "Monark",
+    "country": "Suède",
+    "decision": "pending",
+    "url": "https://www.motormobilia.de/product_info.php?info=p1874_monark-motorrad---fahrrad-katalog--48-seiten--1931--mona-p31.html&language=de",
+    "title": "Catalogue Monark motos et vélos 1931",
+    "organization": "Motormobilia — reproduction de catalogue",
+    "reliability": "D",
+    "type": "secondary",
+    "note": "Sommaire commercial : références 1/2, 3, 4/5, 7, 8/9, 10, 11/12, 13 et 14/15. Original non intégralement inspecté, aucun objet construit en 1931 confirmé. Ces codes de catalogue ne sont pas importés automatiquement comme neuf familles.",
+    "consulted_at": "2026-11-25",
+    "restored_at": "2026-12-09",
+    "restoration_note": "Recherche du 25 novembre restaurée depuis le contexte ; pas de nouvelle consultation web le 9 décembre."
+  },
+  {
+    "name": "NV Nymansbolaget",
+    "country": "Suède",
+    "decision": "pending",
+    "url": "https://xn--nymansvnner-r8a.se/nymans-egen-motorcykeltillverkning/",
+    "title": "Nymans egen motorcykeltillverkning",
+    "organization": "Nymans Vänner",
+    "reliability": "B",
+    "type": "historical_book",
+    "note": "Les Amis du patrimoine donnent NV 250 Rajah 1930–1931, 249 ou 250 cm³. La société de mémoire industrielle d’Uppsala donne fin de la production propre en 1930. Contradiction non résolue ; ne pas publier une date de construction 1931 certaine.",
+    "consulted_at": "2026-11-25",
+    "restored_at": "2026-12-09",
+    "restoration_note": "Recherche du 25 novembre restaurée depuis le contexte ; pas de nouvelle consultation web le 9 décembre.",
+    "additional_sources": [
+      {
+        "url": "https://www.uppsalaindustriminnesforening.se/nymans-verkstader-2/",
+        "note": "Fin de production propre 1930, modèle léger Sachs à partir de 1932 ; divergence avec Rajah 1931."
+      }
+    ]
+  },
+  {
+    "name": "Nimbus",
+    "country": "Danemark",
+    "decision": "rejected",
+    "url": "https://www.politihistoriskforening.dk/wp-content/uploads/2025/06/Motorcyklen_i_politiets_tjeneste-2.pdf",
+    "title": "Motorcyklen i politiets tjeneste, p.73",
+    "organization": "Politihistorisk Forening",
+    "reliability": "B",
+    "type": "historical_book",
+    "note": "Histoire patrimoniale de la police : ancien Nimbus fabriqué de 1919 à 1928, derniers assemblages sur stock en 1926–1928. Aucun exemplaire neuf construit en 1931. Les fiches anciennes sont conservées sans continuité 1931.",
+    "consulted_at": "2026-11-25",
+    "restored_at": "2026-12-09",
+    "restoration_note": "Recherche du 25 novembre restaurée depuis le contexte ; pas de nouvelle consultation web le 9 décembre."
+  },
+  {
+    "name": "Eysink",
+    "country": "Pays-Bas",
+    "decision": "pending",
+    "url": "https://eysinkclub.nl/folders/",
+    "title": "Folders — 1931 Motoren",
+    "organization": "Eysink Club",
+    "reliability": "B",
+    "type": "archive",
+    "note": "Catalogue Motoren 1931 conservé au club, mais accès intégral réservé aux membres. Un tarif 1931 est également indexé. Nom exact et construction individuelle non établis ; le succès ISDT de 1931 ne suffit pas à dater une fabrication.",
+    "consulted_at": "2026-11-25",
+    "restored_at": "2026-12-09",
+    "restoration_note": "Recherche du 25 novembre restaurée depuis le contexte ; pas de nouvelle consultation web le 9 décembre.",
+    "additional_sources": [
+      {
+        "url": "https://conam.info/historie/fabrikanten-autos-en-motorfietsen/fabrikanten-beschrijvingen/570-eysink-amersfoort",
+        "note": "Publication patrimoniale illustrant un monocylindre latéral 1931, sans code commercial suffisamment identifié."
+      }
+    ]
+  },
+  {
+    "name": "Simplex — Pays-Bas",
+    "country": "Pays-Bas",
+    "decision": "pending",
+    "url": "https://www.motorpaul.nl/klassiek/Simplex/SimplexStart.php",
+    "title": "Simplex 74cc 1932 — étude d’un exemplaire",
+    "organization": "Paul Essens",
+    "reliability": "C",
+    "type": "documented_private_collection",
+    "note": "Étude citant le numéro thématique VMC et un tarif 1931–1932. Une machine présentée comme 1931 porte numéro de moteur et moyeu de 1932 ; équipement hybride possible. Datation 1931 non validée. Ne pas confondre avec Simplex italienne.",
+    "consulted_at": "2026-11-25",
+    "restored_at": "2026-12-09",
+    "restoration_note": "Recherche du 25 novembre restaurée depuis le contexte ; pas de nouvelle consultation web le 9 décembre."
+  },
+  {
+    "name": "Böhmerland",
+    "country": "Tchécoslovaquie",
+    "decision": "existing",
+    "url": "https://www.ceskaposta.cz/sluzby/filatelie-a-postfila/katalog-produktu/detail-produktu/-/p/56/historicke_dopravni_prostredky_motocykl_cechie_33__bohmerland",
+    "title": "Motocykl Čechie 33 — Böhmerland",
+    "organization": "Česká pošta",
+    "reliability": "B",
+    "type": "historical_book",
+    "note": "Notice officielle de l’émission 2013 : longue 600 à trois places et production transférée à Kunratice en 1931. Réutiliser la famille 600 Touring. Les chiffres de 3000 unités fin 1931 et l’existence d’un 700 produit en 1938 sont contestables : n’importer aucune quantité ni variante sur ces points.",
+    "consulted_at": "2026-11-25",
+    "restored_at": "2026-12-09",
+    "restoration_note": "Recherche du 25 novembre restaurée depuis le contexte ; pas de nouvelle consultation web le 9 décembre.",
+    "vehicle_id": "1930-cechie-bohmerland-600-touring",
+    "additional_sources": [
+      {
+        "url": "https://www.bohmerland.cz/cz/blog/historie/z-historie-vyroby-cechie-bohmerland.html",
+        "note": "Résumé historique Jan Němec : déménagement et développement en 1931, pas une première construction."
+      }
+    ]
+  },
+  {
+    "name": "Laurin & Klement",
+    "country": "Tchécoslovaquie",
+    "decision": "rejected",
+    "url": "https://www.skoda-storyboard.com/cs/tiskove-zpravy-archiv/prvni-motocykly-z-mlade-boleslavi-se-predstavily-pred-125-lety/",
+    "title": "Premières motos de Mladá Boleslav, 125 ans",
+    "organization": "Škoda Auto",
+    "reliability": "A",
+    "type": "archive",
+    "note": "Archive constructeur : fin de fabrication des motocyclettes en 1910. L’activité automobile ultérieure ne justifie aucune moto construite en 1931.",
+    "consulted_at": "2026-11-25",
+    "restored_at": "2026-12-09",
+    "restoration_note": "Recherche du 25 novembre restaurée depuis le contexte ; pas de nouvelle consultation web le 9 décembre."
+  },
+  {
+    "name": "Espagne — Simó 250",
+    "country": "Espagne",
+    "decision": "probable",
+    "url": "https://360carmuseum.com/en/museum/17/exhibits",
+    "title": "Barcelona Motorcycle Museum — exhibits",
+    "organization": "360CarMuseum / Museu de la Moto",
+    "reliability": "C",
+    "type": "museum",
+    "note": "Objet Simó 250 explicitement daté 1931 dans l’inventaire virtuel du musée de Barcelone. Retrouver la publication muséale originale ou sa notice détaillée avant confirmation ; 250 est une désignation nominale, pas une mesure certifiée.",
+    "consulted_at": "2026-11-25",
+    "restored_at": "2026-12-09",
+    "restoration_note": "Recherche du 25 novembre restaurée depuis le contexte ; pas de nouvelle consultation web le 9 décembre."
+  },
+  {
+    "name": "Pologne — CWS M55",
+    "country": "Pologne",
+    "decision": "confirmed",
+    "url": "https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-87d90b48-34a8-42a0-983c-92e29cd951d9/c/Wozniak.pdf",
+    "title": "Polskie motocykle okresu przedwojennego — CWS M55",
+    "organization": "Dariusz Woźniak et Leon Kukiełka — publication technique BazTech",
+    "reliability": "B",
+    "type": "technical_publication",
+    "note": "L’étude technique indique que la série modernisée S-III est encore produite en 1931. Les extraits indexés ont été lus ; le téléchargement PDF direct renvoyait 403. Aucun M111 de 1931 n’est déduit de sa conception. Première construction et fin de série non arbitrées ; caractéristiques inconnues conservées nulles.",
+    "consulted_at": "2026-11-25",
+    "restored_at": "2026-12-09",
+    "restoration_note": "Recherche du 25 novembre restaurée depuis le contexte ; pas de nouvelle consultation web le 9 décembre.",
+    "model": {
+      "manufacturer": "Państwowe Zakłady Inżynierii",
+      "brand": "CWS",
+      "name": "M55",
+      "technical": {},
+      "construction_precision": "exact",
+      "specializations": [
+        "military"
+      ]
+    },
+    "additional_sources": [
+      {
+        "url": "https://bibliotekanauki.pl/articles/315287.pdf",
+        "note": "Autre accès au même article : extrait indexé indiquant fabrication M55 en 1931 ; PDF direct également 403."
+      }
+    ]
+  },
+  {
+    "name": "Japon",
+    "country": "Japon",
+    "decision": "pending",
+    "url": "https://www.daihatsu.com/company/history/E_history110/",
+    "title": "Daihatsu History",
+    "organization": "Daihatsu",
+    "reliability": "A",
+    "type": "archive",
+    "note": "Premier moteur de moto 500 terminé en 1930, mais modèles HA 1930 et HB commercialisé en 1931 décrits comme véhicules à trois roues, donc exclus du décompte motos. Les Asahi A/AA de 1933–1935 et Rikuo de 1935 ne doivent pas être antidatés. Aucun modèle japonais à deux roues construit en 1931 isolé ici.",
+    "consulted_at": "2026-11-25",
+    "restored_at": "2026-12-09",
+    "restoration_note": "Recherche du 25 novembre restaurée depuis le contexte ; pas de nouvelle consultation web le 9 décembre."
+  },
+  {
+    "name": "URSS — L-300",
+    "country": "URSS",
+    "decision": "confirmed",
+    "url": "https://rostec.ru/en/media/news/asphalt-heroes-/",
+    "title": "Asphalt Heroes",
+    "organization": "Rostec / UEC-Klimov",
+    "reliability": "B",
+    "type": "museum",
+    "note": "Histoire officielle du successeur industriel : L-300 fabriquée chez Krasny Oktyabr en 1931–1939. Le musée Divny donne 1931–1940 et décision de production en octobre 1931 ; présérie Promet de 1930 distincte. Proposition d’attestation 1931 uniquement, sans choisir arbitrairement début ou fin de série.",
+    "consulted_at": "2026-11-25",
+    "restored_at": "2026-12-09",
+    "restoration_note": "Recherche du 25 novembre restaurée depuis le contexte ; pas de nouvelle consultation web le 9 décembre.",
+    "model": {
+      "manufacturer": "Krasny Oktyabr",
+      "brand": "L-300",
+      "name": "L-300",
+      "technical": {},
+      "construction_precision": "exact"
+    },
+    "additional_sources": [
+      {
+        "url": "https://www.kskdivniy.ru/museum/eksponaty/l-300/",
+        "note": "Notice musée : production 1931–1940 ; divergence de fin avec Rostec 1939 conservée."
+      }
+    ]
+  },
+  {
+    "name": "Autres indépendants — Simplex Italie",
+    "country": "Italie",
+    "decision": "confirmed",
+    "url": "https://www.moto-collection.org/moto-collection/fmd-moto2-Simplex-1212.htm",
+    "title": "Simplex 500 Ala d’Oro",
+    "organization": "François-Marie Dumas — MotoCollection",
+    "reliability": "B",
+    "type": "historical_book",
+    "note": "Simplex de Turin, distincte de la marque néerlandaise. Production de la 500 Ala d’Oro en 1931–1938 ; boîte à quatre rapports seulement en 1932, non transposée à 1931. La 175 antérieure de 1930 n’est pas confondue avec la 500. Cylindrée nominale non transformée en valeur mesurée.",
+    "consulted_at": "2026-11-25",
+    "restored_at": "2026-12-09",
+    "restoration_note": "Recherche du 25 novembre restaurée depuis le contexte ; pas de nouvelle consultation web le 9 décembre.",
+    "model": {
+      "manufacturer": "Simplex (Italie)",
+      "brand": "Simplex",
+      "name": "500 Ala d’Oro",
+      "technical": {},
+      "construction_precision": "exact",
+      "production_start": 1931,
+      "production_end": 1938
+    }
+  }
+]

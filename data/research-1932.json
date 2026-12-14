@@ -1,0 +1,429 @@
+{
+  "id": "historical-1932-v1",
+  "title": "Inventaire annuel1932",
+  "start": 1932,
+  "end": 1932,
+  "consulted_at": "2026-12-09",
+  "references": [
+    {
+      "reference": "001",
+      "name": "BMW R 4",
+      "requested_year": "1932",
+      "region": "Allemagne",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1932-bmw-r4",
+      "group": "motorcycle",
+      "source_keys": [
+        "r4"
+      ],
+      "note": "BMW documente la fabrication de la R4 de1932 à1937. Les séries annuelles ne créent pas de modèles supplémentaires ; les12ch initiaux ne sont pas remplacés par les14ch de1934.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "002",
+      "name": "DKW Sport 500",
+      "requested_year": "1932",
+      "region": "Allemagne",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1932-dkw-sport500",
+      "group": "motorcycle",
+      "source_keys": [
+        "sport500"
+      ],
+      "note": "Le musée identifie une Sport500 de1932 dans son exposition2022. Les caractéristiques non données par cette notice restent inconnues ; la SB200de1937 présentée à côté est un autre modèle.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "003",
+      "name": "Royal Enfield Bullet — première famille britannique",
+      "requested_year": "1932",
+      "region": "Royaume-Uni",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1932-enfield-bullet",
+      "group": "motorcycle",
+      "source_keys": [
+        "bullet"
+      ],
+      "note": "La revue contemporaine de septembre1932 documente les nouvelles Bullet destinées au millésime1933 et leur essai. Construction physique1932 et millésime1933 sont distincts. Les versions250/350/500 ne sont pas créées comme trois familles ; pas de transposition des Bullet modernes.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "004",
+      "name": "Sertum 175 VL",
+      "requested_year": "1932",
+      "region": "Italie",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1932-sertum-175vl",
+      "group": "motorcycle",
+      "source_keys": [
+        "sertum"
+      ],
+      "note": "La publication patrimoniale situe le début de fabricationSertum en1932 et décrit la175VL comme premier modèle. La Batua arrive ensuite : elle n’est pas assimilée à cette175. La date exacte du premier exemplaire demeure inconnue.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "005",
+      "name": "Gnome & Rhône CV2",
+      "requested_year": "1932",
+      "region": "France",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1932-gnome-rhone-cv2",
+      "group": "motorcycle",
+      "source_keys": [
+        "cv2"
+      ],
+      "note": "Le recensement patrimonial distingue laCV2, construite de1932 à1938, des V2 et CM1 déjà enregistrées. Les22machines recensées ne sont pas un chiffre de production totale.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "006",
+      "name": "Calthorpe Ivory Minor",
+      "requested_year": "1932",
+      "region": "Royaume-Uni",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1932-calthorpe-minor",
+      "group": "motorcycle",
+      "source_keys": [
+        "minor"
+      ],
+      "note": "Le musée répertorie la reproduction d’un essai routier du27juillet1932 consacré à la250IvoryCalthorpeMinor. La bibliographie atteste ce modèle essayé en1932 ; elle ne fixe ni son premier exemplaire ni sa période complète de production.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "007",
+      "name": "Harley-Davidson Model V",
+      "requested_year": "1932",
+      "region": "États-Unis",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1930-harley-v",
+      "group": "motorcycle",
+      "source_keys": [
+        "object-1930-harley-v"
+      ],
+      "note": "Le conservateur et le régisseur présentent la ModelV1932 de la collection ; fiche de famille conservée. Attestation annuelle ; caractéristiques antérieures conservées.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "008",
+      "name": "Harley-Davidson VL — small case, 1930",
+      "requested_year": "1932",
+      "region": "États-Unis",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1930-harley-vl",
+      "group": "motorcycle",
+      "source_keys": [
+        "object-1930-harley-vl"
+      ],
+      "note": "Exemplaire1932 modifié ultérieurement pour les cascades ; la préparation n’est pas un nouveau modèle usine. Attestation annuelle ; caractéristiques antérieures conservées.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "009",
+      "name": "Scott Flying Squirrel 498",
+      "requested_year": "1932",
+      "region": "Royaume-Uni",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1925-scott-flying-squirrel",
+      "group": "motorcycle",
+      "source_keys": [
+        "object-1925-scott-flying-squirrel"
+      ],
+      "note": "Exemplaire de1932 conservé au musée ; les600cm³ de sa désignation ne remplacent pas les498cm³ de la fiche historique précédente. Attestation annuelle ; caractéristiques antérieures conservées.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "010",
+      "name": "BMW R 11",
+      "requested_year": "1932",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1930-bmw-r11",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-99ec0bed"
+      ],
+      "note": "La période de fabrication déjà documentée 1929–1934 comprend1932. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "011",
+      "name": "BMW R 16",
+      "requested_year": "1932",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1930-bmw-r16",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-761b9d55"
+      ],
+      "note": "La période de fabrication déjà documentée 1929–1934 comprend1932. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "012",
+      "name": "Puch 250 Sport",
+      "requested_year": "1932",
+      "region": "Autriche",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1930-puch-250-sport",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-48f65fd7"
+      ],
+      "note": "La période de fabrication déjà documentée 1930–1932 comprend1932. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "013",
+      "name": "BMW R 2 — exemplaire série I",
+      "requested_year": "1932",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1931-bmw-r2",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-86d90db0"
+      ],
+      "note": "La période de fabrication déjà documentée 1931–1936 comprend1932. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "014",
+      "name": "Ardie SS31 Silberpfeil",
+      "requested_year": "1932",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1931-ardie-ss31",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-d0074d4"
+      ],
+      "note": "La période de fabrication déjà documentée 1930–1932 comprend1932. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "015",
+      "name": "Matchless Motorcycles (Colliers) Limited Silver Hawk",
+      "requested_year": "1932",
+      "region": "Royaume-Uni",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1931-matchless-silver-hawk",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-41e5867a"
+      ],
+      "note": "La période de fabrication déjà documentée 1931–1935 comprend1932. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "016",
+      "name": "Veloce Ltd GTP",
+      "requested_year": "1932",
+      "region": "Royaume-Uni",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1931-velocette-gtp",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-4a5c6535"
+      ],
+      "note": "La période de fabrication déjà documentée 1930–1940 comprend1932. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "017",
+      "name": "Birmingham Small Arms Company Sloper — S31-9",
+      "requested_year": "1932",
+      "region": "Royaume-Uni",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1931-bsa-sloper-s31-9",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-43b49f32"
+      ],
+      "note": "La période de fabrication déjà documentée 1927–1935 comprend1932. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "018",
+      "name": "Terrot HST",
+      "requested_year": "1932",
+      "region": "France",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1931-terrot-hst",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-4acefde3"
+      ],
+      "note": "La période de fabrication déjà documentée 1929–1932 comprend1932. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "019",
+      "name": "Terrot HSST",
+      "requested_year": "1932",
+      "region": "France",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1931-terrot-hsst",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-f71b3542"
+      ],
+      "note": "La période de fabrication déjà documentée 1930–1933 comprend1932. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "020",
+      "name": "Terrot RL",
+      "requested_year": "1932",
+      "region": "France",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1931-terrot-rl",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-1e6772ee"
+      ],
+      "note": "La période de fabrication déjà documentée 1930–1937 comprend1932. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "021",
+      "name": "Terrot LO",
+      "requested_year": "1932",
+      "region": "France",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1931-terrot-lo",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-23328540"
+      ],
+      "note": "La période de fabrication déjà documentée 1930–1935 comprend1932. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "022",
+      "name": "Terrot OSSE",
+      "requested_year": "1932",
+      "region": "France",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1931-terrot-osse",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-4acefde3"
+      ],
+      "note": "La période de fabrication déjà documentée 1929–1938 comprend1932. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "023",
+      "name": "Gnome & Rhône V2",
+      "requested_year": "1932",
+      "region": "France",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1931-gnome-rhone-v2",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-e13e63fd"
+      ],
+      "note": "La période de fabrication déjà documentée 1930–1937 comprend1932. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "024",
+      "name": "Gnome & Rhône M1",
+      "requested_year": "1932",
+      "region": "France",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1931-gnome-rhone-m1",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-e13e63fd"
+      ],
+      "note": "La période de fabrication déjà documentée 1930–1933 comprend1932. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "025",
+      "name": "Gnome & Rhône CM1",
+      "requested_year": "1932",
+      "region": "France",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1931-gnome-rhone-cm1",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-e13e63fd"
+      ],
+      "note": "La période de fabrication déjà documentée 1931–1933 comprend1932. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "026",
+      "name": "Moto Guzzi 2VT 500",
+      "requested_year": "1932",
+      "region": "Italie",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1931-moto-guzzi-2vt-500",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-9c6b96b8"
+      ],
+      "note": "La période de fabrication déjà documentée 1931–1934 comprend1932. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "027",
+      "name": "Motosacoche SA type 712",
+      "requested_year": "1932",
+      "region": "Suisse",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1931-motosacoche-type-712",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-b0ddfc67"
+      ],
+      "note": "La période de fabrication déjà documentée 1931–1932 comprend1932. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "028",
+      "name": "Simplex (Italie) 500 Ala d’Oro",
+      "requested_year": "1932",
+      "region": "Italie",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1931-simplex-500-ala-doro",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-69c2f827"
+      ],
+      "note": "La période de fabrication déjà documentée 1931–1938 comprend1932. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-09"
+    }
+  ]
+}

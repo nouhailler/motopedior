@@ -8,7 +8,7 @@ import {attestedVehicle} from '../src/history/attestations.js';
 import {appendSeedAdditions} from '../src/history/seed-update.js';
 import {exportJSON,parseInventoryJSON,exportCSV,parseInventoryCSV} from '../src/history/serialization.js';
 const read=async p=>JSON.parse(await readFile(new URL(p,import.meta.url),'utf8'));
-const [before,actual,curated,batch]=await Promise.all(['../data/migrations/catalogue-125-before-1930.json','../public/inventory.json','../data/verified-1930.json','../data/research-1930.json'].map(read));
+const [before,actual,curated,batch]=await Promise.all(['../data/migrations/catalogue-125-before-1930.json','../data/migrations/catalogue-145-before-1931.json','../data/verified-1930.json','../data/research-1930.json'].map(read));
 const vehicle=id=>actual.vehicles.find(v=>v.id===id);
 test('1930 preserves prior records and a second import changes nothing',()=>{
  for(const table of ['vehicles','manufacturers','brands'])assert.deepEqual(actual[table].slice(0,before[table].length),before[table]);

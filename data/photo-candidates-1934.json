@@ -1,0 +1,3038 @@
+{
+  "provider": "Wikimedia Commons",
+  "generatedAt": "2026-12-09T17:20:00.581829+00:00",
+  "models": [
+    {
+      "modelId": "1934-bmw-r7",
+      "queries": [
+        "BMW R7"
+      ],
+      "candidates": [
+        {
+          "fileTitle": "File:BMW R7 profile.jpg",
+          "pageId": 11008219,
+          "query": "BMW R7",
+          "sourceSha1": "33ba92781ebf82e61580dcd3eb867be67ddf3571",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/BMW_R7_profile.jpg/960px-BMW_R7_profile.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/01/BMW_R7_profile.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:BMW_R7_profile.jpg",
+          "author": "ElfeJoyeux",
+          "attribution": "",
+          "creditLine": "Own work",
+          "description": "The unique BMW R7 presented in the BMW museum (Munich).",
+          "width": 4272,
+          "height": 2840,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2010-07-26 15:13:23",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "BMW R7 profile",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "GFDL|Taken with Canon EOS 450D|CC-BY-SA-3.0,2.5,2.0,1.0|License migration redundant|BMW R7|Self-published work",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "The unique BMW R7 presented in the BMW museum (Munich).",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2010-07-04",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:ElfeJoyeux&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:ElfeJoyeux (page does not exist)\">ElfeJoyeux</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 3.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 3.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/3.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-3.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2026-12-09T17:20:00.581829+00:00",
+          "score": 100.0,
+          "match": "unreviewed"
+        },
+        {
+          "fileTitle": "File:Paris - Salon de la photo 2010 -BMW R7 Streamliner - 1934 - 01.jpg",
+          "pageId": 12160770,
+          "query": "BMW R7",
+          "sourceSha1": "2592d3802da014f074a1c527ea77b5e8c74ca124",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Paris_-_Salon_de_la_photo_2010_-BMW_R7_Streamliner_-_1934_-_01.jpg/960px-Paris_-_Salon_de_la_photo_2010_-BMW_R7_Streamliner_-_1934_-_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/40/Paris_-_Salon_de_la_photo_2010_-BMW_R7_Streamliner_-_1934_-_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Paris_-_Salon_de_la_photo_2010_-BMW_R7_Streamliner_-_1934_-_01.jpg",
+          "author": "Thesupermat",
+          "attribution": "",
+          "creditLine": "Own work",
+          "description": "Unique prototype de la BMW R7 Streamliner, restaurée en 2005 et exposée au musée BMW à Munich.",
+          "width": 3279,
+          "height": 3177,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2010-11-27 16:57:42",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Paris - Salon de la photo 2010 -BMW R7 Streamliner - 1934 - 01",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Taken with Canon EOS 50D|Salon de la photo de Paris 2010|BMW R7|Self-published work|Files by User:Thesupermat",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Unique prototype de la BMW R7 Streamliner, restaurée en 2005 et exposée au musée BMW à Munich.",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2010-11-04 04:15:58",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:Thesupermat\" title=\"User:Thesupermat\">Thesupermat</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 3.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 3.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/3.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-3.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2026-12-09T17:20:00.581829+00:00",
+          "score": 100.0,
+          "match": "unreviewed"
+        },
+        {
+          "fileTitle": "File:Paris - Salon de la photo 2010 -BMW R7 Streamliner - 1934 - 02.jpg",
+          "pageId": 12160786,
+          "query": "BMW R7",
+          "sourceSha1": "0dc053192007f4a5592edc6c02123fcffd2a199b",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Paris_-_Salon_de_la_photo_2010_-BMW_R7_Streamliner_-_1934_-_02.jpg/960px-Paris_-_Salon_de_la_photo_2010_-BMW_R7_Streamliner_-_1934_-_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Paris_-_Salon_de_la_photo_2010_-BMW_R7_Streamliner_-_1934_-_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Paris_-_Salon_de_la_photo_2010_-BMW_R7_Streamliner_-_1934_-_02.jpg",
+          "author": "Thesupermat",
+          "attribution": "",
+          "creditLine": "Own work",
+          "description": "Unique prototype de la BMW R7 Streamliner, restaurée en 2005 et exposée au musée BMW à Munich.",
+          "width": 2755,
+          "height": 3177,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2010-11-27 16:59:19",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Paris - Salon de la photo 2010 -BMW R7 Streamliner - 1934 - 02",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Taken with Canon EOS 50D|Salon de la photo de Paris 2010|BMW R7|Self-published work|Files by User:Thesupermat",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Unique prototype de la BMW R7 Streamliner, restaurée en 2005 et exposée au musée BMW à Munich.",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2010-11-04 04:17:49",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:Thesupermat\" title=\"User:Thesupermat\">Thesupermat</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 3.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 3.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/3.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-3.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2026-12-09T17:20:00.581829+00:00",
+          "score": 100.0,
+          "match": "unreviewed"
+        },
+        {
+          "fileTitle": "File:Paris - Salon de la photo 2010 -BMW R7 Streamliner - 1934 - 03.jpg",
+          "pageId": 12160806,
+          "query": "BMW R7",
+          "sourceSha1": "670439aa3ece2d51fbfe06101a75606ff80898bd",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Paris_-_Salon_de_la_photo_2010_-BMW_R7_Streamliner_-_1934_-_03.jpg/960px-Paris_-_Salon_de_la_photo_2010_-BMW_R7_Streamliner_-_1934_-_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Paris_-_Salon_de_la_photo_2010_-BMW_R7_Streamliner_-_1934_-_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Paris_-_Salon_de_la_photo_2010_-BMW_R7_Streamliner_-_1934_-_03.jpg",
+          "author": "Thesupermat",
+          "attribution": "",
+          "creditLine": "Own work",
+          "description": "Unique prototype de la BMW R7 Streamliner, restaurée en 2005 et exposée au musée BMW à Munich.",
+          "width": 4295,
+          "height": 3177,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2010-11-27 17:01:49",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Paris - Salon de la photo 2010 -BMW R7 Streamliner - 1934 - 03",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Taken with Canon EOS 50D|Salon de la photo de Paris 2010|BMW R7|Self-published work|Files by User:Thesupermat",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Unique prototype de la BMW R7 Streamliner, restaurée en 2005 et exposée au musée BMW à Munich.",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2010-11-04 04:18:46",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:Thesupermat\" title=\"User:Thesupermat\">Thesupermat</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 3.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 3.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/3.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-3.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2026-12-09T17:20:00.581829+00:00",
+          "score": 100.0,
+          "match": "unreviewed"
+        },
+        {
+          "fileTitle": "File:Paris - Salon de la photo 2010 -BMW R7 Streamliner - 1934 - 04.jpg",
+          "pageId": 12160821,
+          "query": "BMW R7",
+          "sourceSha1": "0a0bc3c82ddf05e6c3aa11de529dfffb826acc3b",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Paris_-_Salon_de_la_photo_2010_-BMW_R7_Streamliner_-_1934_-_04.jpg/960px-Paris_-_Salon_de_la_photo_2010_-BMW_R7_Streamliner_-_1934_-_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Paris_-_Salon_de_la_photo_2010_-BMW_R7_Streamliner_-_1934_-_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Paris_-_Salon_de_la_photo_2010_-BMW_R7_Streamliner_-_1934_-_04.jpg",
+          "author": "Thesupermat",
+          "attribution": "",
+          "creditLine": "Own work",
+          "description": "Unique prototype de la BMW R7 Streamliner, restaurée en 2005 et exposée au musée BMW à Munich.",
+          "width": 3457,
+          "height": 3177,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2020-10-10 20:06:41",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Paris - Salon de la photo 2010 -BMW R7 Streamliner - 1934 - 04",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Taken with Canon EOS 50D|Salon de la photo de Paris 2010|BMW R7|Self-published work|Files by User:Thesupermat",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Unique prototype de la BMW R7 Streamliner, restaurée en 2005 et exposée au musée BMW à Munich.",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2010-11-04 04:21:31",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:Thesupermat\" title=\"User:Thesupermat\">Thesupermat</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 3.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 3.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/3.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-3.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2026-12-09T17:20:00.581829+00:00",
+          "score": 100.0,
+          "match": "unreviewed"
+        },
+        {
+          "fileTitle": "File:Paris - Salon de la photo 2010 -BMW R7 Streamliner - 1934 - 05.jpg",
+          "pageId": 12160836,
+          "query": "BMW R7",
+          "sourceSha1": "539790c81c32f824b3d4727412b8579b94251b42",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Paris_-_Salon_de_la_photo_2010_-BMW_R7_Streamliner_-_1934_-_05.jpg/960px-Paris_-_Salon_de_la_photo_2010_-BMW_R7_Streamliner_-_1934_-_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/45/Paris_-_Salon_de_la_photo_2010_-BMW_R7_Streamliner_-_1934_-_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Paris_-_Salon_de_la_photo_2010_-BMW_R7_Streamliner_-_1934_-_05.jpg",
+          "author": "Thesupermat",
+          "attribution": "",
+          "creditLine": "Own work",
+          "description": "Unique prototype de la BMW R7 Streamliner, restaurée en 2005 et exposée au musée BMW à Munich.",
+          "width": 4044,
+          "height": 3177,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2010-11-27 17:06:54",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Paris - Salon de la photo 2010 -BMW R7 Streamliner - 1934 - 05",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Taken with Canon EOS 50D|Salon de la photo de Paris 2010|BMW R7|Self-published work|Files by User:Thesupermat",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Unique prototype de la BMW R7 Streamliner, restaurée en 2005 et exposée au musée BMW à Munich.",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2010-11-04 04:21:52",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:Thesupermat\" title=\"User:Thesupermat\">Thesupermat</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 3.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 3.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/3.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-3.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2026-12-09T17:20:00.581829+00:00",
+          "score": 100.0,
+          "match": "unreviewed"
+        },
+        {
+          "fileTitle": "File:BMW R7 display model.jpg",
+          "pageId": 67607622,
+          "query": "BMW R7",
+          "sourceSha1": "961ad5f46c9ba8de605567de8e4662b72ffa6573",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/BMW_R7_display_model.jpg/960px-BMW_R7_display_model.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/00/BMW_R7_display_model.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:BMW_R7_display_model.jpg",
+          "author": "Ominae",
+          "attribution": "",
+          "creditLine": "Own work",
+          "description": "Display Model of the BMW R7.",
+          "width": 4032,
+          "height": 3024,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2018-03-23 11:15:44",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "BMW R7 display model",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "BMW R7|Self-published work|1930s motorcycles in the BMW-Museum",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Display Model of the BMW R7.",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2017-10-22 15:14:24",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:Ominae\" title=\"User:Ominae\">Ominae</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2026-12-09T17:20:00.581829+00:00",
+          "score": 100.0,
+          "match": "unreviewed"
+        },
+        {
+          "fileTitle": "File:BMW R7 1934.jpg",
+          "pageId": 9864627,
+          "query": "BMW R7",
+          "sourceSha1": "38e0a01dbea3da33159ef9d858c446a45b413c1a",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/BMW_R7_1934.jpg/960px-BMW_R7_1934.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/44/BMW_R7_1934.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:BMW_R7_1934.jpg",
+          "author": "Museumsfotografierer",
+          "attribution": "",
+          "creditLine": "Own work",
+          "description": "1934 BMW R7 motorcycle prototype",
+          "width": 1454,
+          "height": 1015,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY 3.0",
+            "url": "https://creativecommons.org/licenses/by/3.0/",
+            "shareAlike": false,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2010-03-29 09:14:13",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "BMW R7 1934",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "GFDL|License migration redundant|BMW R7|Self-published work|1930s motorcycles in the BMW-Museum",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "1934 BMW R7 motorcycle prototype",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2010-03-14, BMW museum Munich",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "Museumsfotografierer",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY 3.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution 3.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by/3.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-3.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2026-12-09T17:20:00.581829+00:00",
+          "score": 94.5,
+          "match": "unreviewed"
+        }
+      ]
+    },
+    {
+      "modelId": "1934-peugeot-p515",
+      "queries": [
+        "Peugeot P515"
+      ],
+      "candidates": [
+        {
+          "fileTitle": "File:Rétromobile 2011 - Peugeot P515 'des records' - 1934 - 008.jpg",
+          "pageId": 13443850,
+          "query": "Peugeot P515",
+          "sourceSha1": "c04bb6676b30ec938fdcde28f040747daa04a100",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/R%C3%A9tromobile_2011_-_Peugeot_P515_%27des_records%27_-_1934_-_008.jpg/960px-R%C3%A9tromobile_2011_-_Peugeot_P515_%27des_records%27_-_1934_-_008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/95/R%C3%A9tromobile_2011_-_Peugeot_P515_%27des_records%27_-_1934_-_008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:R%C3%A9tromobile_2011_-_Peugeot_P515_%27des_records%27_-_1934_-_008.jpg",
+          "author": "Thesupermat",
+          "attribution": "",
+          "creditLine": "Own work",
+          "description": "Photographie prise lors du salon rétromobile 2011 à Paris, porte de Versailles.",
+          "width": 4752,
+          "height": 3168,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2011-02-19 20:54:35",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Rétromobile 2011 - Peugeot P515 'des records' - 1934 - 008",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Taken with Canon EOS 50D|Self-published work|Files by User:Thesupermat|Media supported by Wikimedia France|Blue motorcycles|Rétromobile 2011 - Supported by Wikimedia France|1934 Peugeot vehicles|Motorcycles in Paris|Files by User:Thesupermat/Rétromobile 2011|Vehicles images Supported by Wikimedia France|Peugeot at the Rétromobile 2011|Peugeot 515",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Photographie prise lors du salon rétromobile 2011 à Paris, porte de Versailles.",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2011-02-02 08:51:07",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:Thesupermat\" title=\"User:Thesupermat\">Thesupermat</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 3.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 3.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/3.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-3.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2026-12-09T17:20:00.581829+00:00",
+          "score": 100.0,
+          "match": "unreviewed"
+        },
+        {
+          "fileTitle": "File:Rétromobile 2011 - Peugeot P515 'des records' - 1934 - 009.jpg",
+          "pageId": 13443879,
+          "query": "Peugeot P515",
+          "sourceSha1": "61dbf1a779740913c894cd2527a9ee1ae523d26c",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/R%C3%A9tromobile_2011_-_Peugeot_P515_%27des_records%27_-_1934_-_009.jpg/960px-R%C3%A9tromobile_2011_-_Peugeot_P515_%27des_records%27_-_1934_-_009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/68/R%C3%A9tromobile_2011_-_Peugeot_P515_%27des_records%27_-_1934_-_009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:R%C3%A9tromobile_2011_-_Peugeot_P515_%27des_records%27_-_1934_-_009.jpg",
+          "author": "Thesupermat",
+          "attribution": "",
+          "creditLine": "Own work",
+          "description": "Photographie prise lors du salon rétromobile 2011 à Paris, porte de Versailles.",
+          "width": 4752,
+          "height": 3168,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2011-02-19 20:57:44",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Rétromobile 2011 - Peugeot P515 'des records' - 1934 - 009",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Taken with Canon EOS 50D|Self-published work|Files by User:Thesupermat|Media supported by Wikimedia France|Blue motorcycles|Rétromobile 2011 - Supported by Wikimedia France|Motorcycles in Paris|Files by User:Thesupermat/Rétromobile 2011|Vehicles images Supported by Wikimedia France|Peugeot at the Rétromobile 2011|Peugeot 515",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Photographie prise lors du salon rétromobile 2011 à Paris, porte de Versailles.",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2011-02-02 08:51:22",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:Thesupermat\" title=\"User:Thesupermat\">Thesupermat</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 3.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 3.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/3.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-3.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2026-12-09T17:20:00.581829+00:00",
+          "score": 100.0,
+          "match": "unreviewed"
+        },
+        {
+          "fileTitle": "File:Peugeot P515 - 1934 - Mondial de l'Automobile de Paris 2018 - 001.jpg",
+          "pageId": 73891324,
+          "query": "Peugeot P515",
+          "sourceSha1": "a9f010c931d2a3c627a123a9005a48cfb79aaa23",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Peugeot_P515_-_1934_-_Mondial_de_l%27Automobile_de_Paris_2018_-_001.jpg/960px-Peugeot_P515_-_1934_-_Mondial_de_l%27Automobile_de_Paris_2018_-_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/15/Peugeot_P515_-_1934_-_Mondial_de_l%27Automobile_de_Paris_2018_-_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Peugeot_P515_-_1934_-_Mondial_de_l%27Automobile_de_Paris_2018_-_001.jpg",
+          "author": "Thesupermat",
+          "attribution": "",
+          "creditLine": "Own work",
+          "description": "Une Peugeot P 515 exposée lors du mondial de l'automobile de Paris 2018.",
+          "width": 5760,
+          "height": 3840,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2018-10-26 19:06:38",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Peugeot P515 - 1934 - Mondial de l'Automobile de Paris 2018 - 001",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Taken with Canon EOS 5D Mark III and Canon EF 24-70mm F2.8L II USM|Self-published work|Files by User:Thesupermat|Media supported by Wikimedia France|Images supported by Wikimedia France - Atget|1934 Peugeot vehicles|Motorcycles at Mondial de l'Automobile de Paris 2018|Vehicles images Supported by Wikimedia France|Peugeot at Mondial de l'Automobile de Paris 2018|Files by User:Thesupermat/Mondial de l'Automobile de Paris 2018|Mondial de l'Automobile de Paris 2018 - Supported by Wikimedia France|Peugeot 515",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Une Peugeot P 515 exposée lors du mondial de l'automobile de Paris 2018.",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2018-10-11 11:27:46",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:Thesupermat\" title=\"User:Thesupermat\">Thesupermat</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2026-12-09T17:20:00.581829+00:00",
+          "score": 100.0,
+          "match": "unreviewed"
+        },
+        {
+          "fileTitle": "File:Peugeot P515 \"des records\" 1934.jpg",
+          "pageId": 204491962,
+          "query": "Peugeot P515",
+          "sourceSha1": "d7b9f32ed44c2364d4e9ef5b78489db912f48352",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Peugeot_P515_%22des_records%22_1934.jpg/960px-Peugeot_P515_%22des_records%22_1934.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/15/Peugeot_P515_%22des_records%22_1934.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Peugeot_P515_%22des_records%22_1934.jpg",
+          "author": "2022mmbcu",
+          "attribution": "",
+          "creditLine": "Own work",
+          "description": "Peugeot P515 \"des records\" 1934",
+          "width": 1678,
+          "height": 945,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY 4.0",
+            "url": "https://creativecommons.org/licenses/by/4.0/",
+            "shareAlike": false,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2026-12-08 11:01:01",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Peugeot P515 \"des records\" 1934",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Self-published work|EICMA 2022|Peugeot 515",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Peugeot P515 \"des records\" 1934",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2022-11-08",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:2022mmbcu&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:2022mmbcu (page does not exist)\">2022mmbcu</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2026-12-09T17:20:00.581829+00:00",
+          "score": 96.8,
+          "match": "unreviewed"
+        },
+        {
+          "fileTitle": "File:Peugeot P515 \"des Records\" 1934 rear.jpg",
+          "pageId": 204373591,
+          "query": "Peugeot P515",
+          "sourceSha1": "79a1e84e0c74aa36a7d77a6eb143331c011c876f",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Peugeot_P515_%22des_Records%22_1934_rear.jpg/960px-Peugeot_P515_%22des_Records%22_1934_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/38/Peugeot_P515_%22des_Records%22_1934_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Peugeot_P515_%22des_Records%22_1934_rear.jpg",
+          "author": "2022mmbcu",
+          "attribution": "",
+          "creditLine": "Own work",
+          "description": "Peugeot P515 \"des Records\" 1934",
+          "width": 1438,
+          "height": 922,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2026-12-06 10:48:40",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Peugeot P515 \"des Records\" 1934 rear",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Peugeot motorcycles|Creative Commons Attribution-Share Alike missing SDC copyright status|Self-published work|Creative Commons Attribution-Share Alike 4.0 missing SDC copyright license|Self-published work missing SDC copyright license|EICMA 2022|Peugeot P515",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Peugeot P515 \"des Records\" 1934",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2022-11-08",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:2022mmbcu&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:2022mmbcu (page does not exist)\">2022mmbcu</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2026-12-09T17:20:00.581829+00:00",
+          "score": 94.4,
+          "match": "unreviewed"
+        }
+      ]
+    },
+    {
+      "modelId": "1934-indian-sport-scout",
+      "queries": [
+        "Indian Sport Scout"
+      ],
+      "candidates": [
+        {
+          "fileTitle": "File:1939 Indian Sport Scout FCI.jpg",
+          "pageId": 11789838,
+          "query": "Indian Sport Scout",
+          "sourceSha1": "d9102ef59c9ae4afb24ef408ebb4017d732ee9c4",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/1939_Indian_Sport_Scout_FCI.jpg/960px-1939_Indian_Sport_Scout_FCI.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7b/1939_Indian_Sport_Scout_FCI.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:1939_Indian_Sport_Scout_FCI.jpg",
+          "author": "Qflieger",
+          "attribution": "",
+          "creditLine": "Own work",
+          "description": "Indian Sport Scout 1939 V2, seitengesteuert, 744 ccm, 25 PS",
+          "width": 3112,
+          "height": 1943,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2010-10-15 15:02:05",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "1939 Indian Sport Scout FCI",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "GFDL|Taken with Pentax ME Super|License migration redundant|Indian Scout|Self-published work|Files with coordinates missing SDC location of creation (55° N, 4° W)",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "GPSLatitude": {
+              "value": "55.606461",
+              "source": "commons-desc-page"
+            },
+            "GPSLongitude": {
+              "value": "-3.067016",
+              "source": "commons-desc-page"
+            },
+            "GPSMapDatum": {
+              "value": "WGS-84",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Indian Sport Scout 1939\nV2, seitengesteuert, 744 ccm, 25 PS",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "1995-07-29",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:Qflieger\" title=\"User:Qflieger\">Qflieger</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 3.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 3.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/3.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-3.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2026-12-09T17:20:00.581829+00:00",
+          "score": 100.0,
+          "match": "unreviewed"
+        },
+        {
+          "fileTitle": "File:Harley014.jpg",
+          "pageId": 15692718,
+          "query": "Indian Sport Scout",
+          "sourceSha1": "b316d7c10dabd57e9412e1a23a0afcdf50edfc6f",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Harley014.jpg/960px-Harley014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Harley014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Harley014.jpg",
+          "author": "Jean-Luc 2005 at German Wikipedia",
+          "attribution": "Jean-Luc 2005 at German Wikipedia",
+          "creditLine": "Own work",
+          "description": "Harley Davidson - Harley Davidson Ausstellung Berlin Ostbahnhof Indian Sport Scouts, Baujahr 1937, 24PS, 750ccm",
+          "width": 2736,
+          "height": 2118,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2011-07-03 16:13:57",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Harley014",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "GFDL|Indian motorcycles|License migration redundant|Self-published work",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Harley Davidson - Harley Davidson Ausstellung Berlin Ostbahnhof Indian Sport Scouts, Baujahr 1937, 24PS, 750ccm",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2010-05-30",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"https://en.wikipedia.org/wiki/de:User:Jean-Luc_2005\" class=\"extiw\" title=\"w:de:User:Jean-Luc 2005\">Jean-Luc 2005</a> at <a href=\"https://en.wikipedia.org/wiki/de:\" class=\"extiw\" title=\"w:de:\">German Wikipedia</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 3.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 3.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Attribution": {
+              "value": "<a href=\"https://en.wikipedia.org/wiki/de:User:Jean-Luc_2005\" class=\"extiw\" title=\"w:de:User:Jean-Luc 2005\">Jean-Luc 2005</a> at <a href=\"https://en.wikipedia.org/wiki/de:\" class=\"extiw\" title=\"w:de:\">German Wikipedia</a>",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "http://creativecommons.org/licenses/by-sa/3.0/",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-3.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2026-12-09T17:20:00.581829+00:00",
+          "score": 100.0,
+          "match": "unreviewed"
+        },
+        {
+          "fileTitle": "File:1934 Indian Sport Scout - Lyman & Merrie Wood Museum of Springfield History - DSC04172.JPG",
+          "pageId": 25584373,
+          "query": "Indian Sport Scout",
+          "sourceSha1": "36e9e782a0ca98acd11142989ba9f720b0042afe",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/1934_Indian_Sport_Scout_-_Lyman_%26_Merrie_Wood_Museum_of_Springfield_History_-_DSC04172.JPG/960px-1934_Indian_Sport_Scout_-_Lyman_%26_Merrie_Wood_Museum_of_Springfield_History_-_DSC04172.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c4/1934_Indian_Sport_Scout_-_Lyman_%26_Merrie_Wood_Museum_of_Springfield_History_-_DSC04172.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:1934_Indian_Sport_Scout_-_Lyman_%26_Merrie_Wood_Museum_of_Springfield_History_-_DSC04172.JPG",
+          "author": "Daderot",
+          "attribution": "",
+          "creditLine": "Own work",
+          "description": "Exhibit in the Lyman & Merrie Wood Museum of Springfield History, Springfield, Massachusetts, USA. This exhibit is old enough so that it is in the public domain. Photography was permitted in the museum without restriction.",
+          "width": 4217,
+          "height": 2246,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC0",
+            "url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "shareAlike": false,
+            "attributionRequired": false,
+            "reason": "Domaine public ou CC0 identifié dans extmetadata"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2013-04-14 10:02:17",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "1934 Indian Sport Scout - Lyman & Merrie Wood Museum of Springfield History - DSC04172",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Taken with Sony DSC-H55|CC-Zero|Indian Scout|Self-published work|Files uploaded by Daderot|Motorcycles in the Lyman & Merrie Wood Museum of Springfield History",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Exhibit in the Lyman &amp; Merrie Wood Museum of Springfield History, Springfield, Massachusetts, USA. This exhibit is old enough so that it is in the public domain. Photography was permitted in the museum without restriction.",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2012-12-19 15:35:14",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:Daderot\" title=\"User:Daderot\">Daderot</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Zero, Public Domain Dedication",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "false",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2026-12-09T17:20:00.581829+00:00",
+          "score": 100.0,
+          "match": "unreviewed"
+        },
+        {
+          "fileTitle": "File:The scout and ranger- being the personal adventures of Corporal Pike, of the Fourth Ohio cavalry. As a Texan ranger, in the Indian wars, delineating western adventure; afterwards a scout and spy, in (14576073438).jpg",
+          "pageId": 43577068,
+          "query": "Indian Sport Scout",
+          "sourceSha1": "7b4d81bebd601d29cfb377e75907bc2a0c4bd41e",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/The_scout_and_ranger-_being_the_personal_adventures_of_Corporal_Pike%2C_of_the_Fourth_Ohio_cavalry._As_a_Texan_ranger%2C_in_the_Indian_wars%2C_delineating_western_adventure%3B_afterwards_a_scout_and_spy%2C_in_%2814576073438%29.jpg/960px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0c/The_scout_and_ranger-_being_the_personal_adventures_of_Corporal_Pike%2C_of_the_Fourth_Ohio_cavalry._As_a_Texan_ranger%2C_in_the_Indian_wars%2C_delineating_western_adventure%3B_afterwards_a_scout_and_spy%2C_in_%2814576073438%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:The_scout_and_ranger-_being_the_personal_adventures_of_Corporal_Pike,_of_the_Fourth_Ohio_cavalry._As_a_Texan_ranger,_in_the_Indian_wars,_delineating_western_adventure;_afterwards_a_scout_and_spy,_in_(14576073438).jpg",
+          "author": "Internet Archive Book Images",
+          "attribution": "",
+          "creditLine": "https://www.flickr.com/photos/internetarchivebookimages/14576073438/ Source book page: https://archive.org/stream/scoutrangerbeing00pike/scoutrangerbeing00pike#page/n128/mode/1up",
+          "description": "Identifier : scoutrangerbeing00pike ( find matches ) Title : The scout and ranger: being the personal adventures of Corporal Pike, of the Fourth Ohio cavalry. As a Texan ranger, in the Indian wars, delineating western adventure; afterwards a scout and spy, in Tennessee, Alabama, Georgia, and the Carolinas, under General Mitchell, Rosecrans, Stanley, Sheridan, Lytle, Thomas, Crook, and Sherman. Fully illustrating the secret service. Twenty-five full-page engravings Year : 1865 ( 1860s ) Authors : Pike, James, 1834-1867 Subjects : Texas Rangers Indians of North America -- Wars 1815-1875 United States -- History Civil War, 1861-1865 Scouts and scouting United States -- History Civil War, 1861-1865 Personal narratives Publisher : Cincinnati, New York, J.R. Hawley & co. Contributing Library : The Library of Congress Digitizing Sponsor : Sloan Foundation View Book Page : Book Viewer About This Book : Catalog Entry View All Images : All Images From Book Click here to view book online to see this illustration in context in a browseable online version of this book. Text Appearing Before Image: . As for theother companies—they needed not to be awakened by theirofficers ; the Avild, piercing war whoop sounded in their ears, andeach man in an instant had his hand upon his trusty rifle.There was no mistaking the shout—it was the war whoop of thewild Comanche ; and no sooner had its echo died away in thedistance, than the whole body of warriors charged down uponour horses, and stampeded them ; and but for the presence ofmind of a few of the rangers, all of them must have escaped.However, about twenty of the men ran in among them, and byconstant firing, got up a counter fright, and saved about halfour animals. The savages, having thus obtained possession of a part of ourhorses, rode away in triumph. Capt. Fitzhugh at once gaveorders to his m^.n to mount, and pursue ; but before he was off,another party of Comanchos raised a demoniac yell, and camedown upon us ; but discovering that we were prepared to re- in *i o s •MR K i-s p ap wi» ►J. ^» I—TO •. p. ? D* Text Appearing After Image: INDIAN DRESS. 127 ccive them, tliey retired out of gun shot range ; but they keptup such a noise, during the bahince of the night, that furthersleep was impossible, and we stood by our arms till daylight, bywhich time the last savage had disappeared. The first party numbered about sixty, and were splendidlymounted—some of them on fine American horses of great size;the second gang chiefly riding ponies. They were armed withrifles, bows, lances and pistols, which they used promiscuously—some being busily engaged shooting arrows, though at the sametime they had six shooters dangling to their wrists and fastenedby a string. They were for the most part naked, except thatthey wore breech clouts, though some sported leggins, and allhad head dresses and moccasins. A few only were in full dress.The Comanche people wore the buffalo scalp, while most ofthe stampede party sported Kiowa feather caps, some of whichfell into our hands. They were very nicely made of long whiteplumes, like swan fe Note About Images Please note that these images are extracted from scanned page images that may have been digitally enhanced for readability - coloration and appearance of these illustrations may not perfectly resemble the original work.",
+          "width": 2580,
+          "height": 1440,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "excluded",
+            "reason": "Licence absente ou non prise en charge : No restrictions"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2015-12-13 17:01:24",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "The scout and ranger- being the personal adventures of Corporal Pike, of the Fourth Ohio cavalry. As a Texan ranger, in the Indian wars, delineating western adventure; afterwards a scout and spy, in (14576073438)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Texas Ranger Division|1865 books|Photos uploaded from Flickr by Fæ using a script|Flickr images reviewed by FlickreviewR|Files from Internet Archive Book Images Flickr stream|Files from Flickr's 'The Commons'|Media needing category review as of 24 September 2015|Flickr images missing SDC Flickr photo ID|Flickr images missing SDC published in",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "<br>\n<p><b>Identifier</b>: scoutrangerbeing00pike (<a class=\"external text\" href=\"https://commons.wikimedia.org/w/index.php?title=Special%3ASearch&amp;profile=default&amp;fulltext=Search&amp;search=insource%3A%2Fscoutrangerbeing00pike%2F\">find matches</a>)<br>\n<b>Title</b>: <a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/internetarchivebookimages/tags/bookidscoutrangerbeing00pike\">The scout and ranger: being the personal adventures of Corporal Pike, of the Fourth Ohio cavalry. As a Texan ranger, in the Indian wars, delineating western adventure; afterwards a scout and spy, in Tennessee, Alabama, Georgia, and the Carolinas, under General Mitchell, Rosecrans, Stanley, Sheridan, Lytle, Thomas, Crook, and Sherman. Fully illustrating the secret service. Twenty-five full-page engravings</a><br>\n<b>Year</b>: <a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/internetarchivebookimages/tags/bookyear1865\">1865</a> (<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/internetarchivebookimages/tags/bookdecade1860\">1860s</a>)<br>\n<b>Authors</b>:  <a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/internetarchivebookimages/tags/bookauthorPike__James__1834_1867\">Pike, James, 1834-1867</a><br>\n<b>Subjects</b>:  <a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/internetarchivebookimages/tags/booksubjectTexas_Rangers\">Texas Rangers</a> <a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/internetarchivebookimages/tags/booksubjectIndians_of_North_America____Wars_1815_1875\">Indians of North America -- Wars 1815-1875</a> <a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/internetarchivebookimages/tags/booksubjectUnited_States____History_Civil_War__1861_1865_Scouts_and_scouting\">United States -- History Civil War, 1861-1865 Scouts and scouting</a> <a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/internetarchivebookimages/tags/booksubjectUnited_States____History_Civil_War__1861_1865_Personal_narratives\">United States -- History Civil War, 1861-1865 Personal narratives</a><br>\n<b>Publisher</b>:  <a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/internetarchivebookimages/tags/bookpublisherCincinnati__New_York__J_R__Hawley___co_\">Cincinnati, New York, J.R. Hawley &amp; co.</a><br>\n<b>Contributing Library</b>:  <a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/internetarchivebookimages/tags/bookcontributorThe_Library_of_Congress\">The Library of Congress</a><br>\n<b>Digitizing Sponsor</b>:  <a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/internetarchivebookimages/tags/booksponsorSloan_Foundation\">Sloan Foundation</a><br>\n<br>\n<b>View Book Page</b>: <a rel=\"nofollow\" class=\"external text\" href=\"https://archive.org/stream/scoutrangerbeing00pike/scoutrangerbeing00pike#page/n128/mode/1up\">Book Viewer</a><br>\n<b>About This Book</b>: <a rel=\"nofollow\" class=\"external text\" href=\"https://archive.org/details/scoutrangerbeing00pike\">Catalog Entry</a><br>\n<b>View All Images</b>: <a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/internetarchivebookimages/tags/bookidscoutrangerbeing00pike\">All Images From Book</a><br>\nClick here to <a rel=\"nofollow\" class=\"external text\" href=\"https://archive.org/stream/scoutrangerbeing00pike/scoutrangerbeing00pike#page/n128/mode/1up\"><b>view book online</b></a> to see this illustration in context in a browseable online version of this book.<br>\n<br>\n<b>Text Appearing Before Image:</b><br>\n<i>. As for theother companies—they needed not to be awakened by theirofficers ; the Avild, piercing war whoop sounded in their ears, andeach man in an instant had his hand upon his trusty rifle.There was no mistaking the shout—it was the war whoop of thewild Comanche ; and no sooner had its echo died away in thedistance, than the whole body of warriors charged down uponour horses, and stampeded them ; and but for the presence ofmind of a few of the rangers, all of them must have escaped.However, about twenty of the men ran in among them, and byconstant firing, got up a counter fright, and saved about halfour animals. The savages, having thus obtained possession of a part of ourhorses, rode away in triumph. Capt. Fitzhugh at once gaveorders to his m^.n to mount, and pursue ; but before he was off,another party of Comanchos raised a demoniac yell, and camedown upon us ; but discovering that we were prepared to re- in *i o s •MR K i-s p ap wi» ►J. ^» I—TO •. p. ? D*</i><br>\n<b>Text Appearing After Image:</b><br>\n<i>INDIAN DRESS. 127 ccive them, tliey retired out of gun shot range ; but they keptup such a noise, during the bahince of the night, that furthersleep was impossible, and we stood by our arms till daylight, bywhich time the last savage had disappeared. The first party numbered about sixty, and were splendidlymounted—some of them on fine American horses of great size;the second gang chiefly riding ponies. They were armed withrifles, bows, lances and pistols, which they used promiscuously—some being busily engaged shooting arrows, though at the sametime they had six shooters dangling to their wrists and fastenedby a string. They were for the most part naked, except thatthey wore breech clouts, though some sported leggins, and allhad head dresses and moccasins. A few only were in full dress.The Comanche people wore the buffalo scalp, while most ofthe stampede party sported Kiowa feather caps, some of whichfell into our hands. They were very nicely made of long whiteplumes, like swan fe</i><br>\n<br>\n<b>Note About Images</b><br>\n</p>\n<i>Please note that these images are extracted from scanned page images that may have been digitally enhanced for readability - coloration and appearance of these illustrations may not perfectly resemble the original work.</i>",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "1865",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<p><a rel=\"nofollow\" class=\"external free\" href=\"https://www.flickr.com/photos/internetarchivebookimages/14576073438/\">https://www.flickr.com/photos/internetarchivebookimages/14576073438/</a>\n</p>\n<ul><li>Source book page: <a rel=\"nofollow\" class=\"external free\" href=\"https://archive.org/stream/scoutrangerbeing00pike/scoutrangerbeing00pike#page/n128/mode/1up\">https://archive.org/stream/scoutrangerbeing00pike/scoutrangerbeing00pike#page/n128/mode/1up</a></li></ul>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/126377022@N07\">Internet Archive Book Images</a>",
+              "source": "commons-desc-page"
+            },
+            "Permission": {
+              "value": "At the time of upload, the image license was automatically confirmed using the Flickr <a href=\"https://en.wikipedia.org/wiki/API\" class=\"extiw\" title=\"en:API\">API</a>. For more information see <a href=\"//commons.wikimedia.org/wiki/User:F%C3%A6/Flickr_API_detail\" title=\"User:Fæ/Flickr API detail\">Flickr API detail</a>.",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseShortName": {
+              "value": "No restrictions",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "No known copyright restrictions",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "false",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://www.flickr.com/commons/usage/",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2026-12-09T17:20:00.581829+00:00",
+          "score": 80.0,
+          "match": "unreviewed"
+        },
+        {
+          "fileTitle": "File:Daniel Boone, wilderness scout (1922) (14580455857).jpg",
+          "pageId": 43678596,
+          "query": "Indian Sport Scout",
+          "sourceSha1": "36edd1b27715e6dcb26f52cbdc5cb6e0040f0282",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Daniel_Boone%2C_wilderness_scout_%281922%29_%2814580455857%29.jpg/960px-Daniel_Boone%2C_wilderness_scout_%281922%29_%2814580455857%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Daniel_Boone%2C_wilderness_scout_%281922%29_%2814580455857%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Daniel_Boone,_wilderness_scout_(1922)_(14580455857).jpg",
+          "author": "Internet Archive Book Images",
+          "attribution": "",
+          "creditLine": "https://www.flickr.com/photos/internetarchivebookimages/14580455857/ Source book page: https://archive.org/stream/danielboonewilder00whit/danielboonewilder00whit#page/n92/mode/1up",
+          "description": "Identifier : danielboonewilder00whit ( find matches ) Title : Daniel Boone, wilderness scout Year : 1922 ( 1920s ) Authors : White, Stewart Edward, 1873-1946 Schuyler, Remington, 1884-1955 Subjects : Boone, Daniel, 1734-1820 Frontier and pioneer life Publisher : Garden City, N.Y. : Doubleday, Page & Co. Contributing Library : University Library, University of North Carolina at Chapel Hill Digitizing Sponsor : University of North Carolina at Chapel Hill View Book Page : Book Viewer About This Book : Catalog Entry View All Images : All Images From Book Click here to view book online to see this illustration in context in a browseable online version of this book. Text Appearing Before Image: uldbe crowded on, and they were on that account hostileto anything like permanent occupation. No matterhow attractive the picture or how much a brand-newgame country appealed to these bold men, there wasa lot to be thought of before one sold his farm andventured. Two years passed before Boone made the move.In that period, however, he several times visitedKentucky, alone or in company with two or threecompanions, partly for the purpose of further ex-ploration, but mainly to enjoy his favourite sport ofhunting. Other parties of hunters also went in.Many of these marked with their tomahawks possiblefarm sites. One party, called the Long Hunters,were just making camp for the night when theyheard a singular noise proceeding from a considerabledistance in the forest. The leader told his man tokeep perfectly still and he himself sneaked carefullyfrom one tree to another toward this singular noise.He was thunderstruck to find a man bareheaded,stretched flat on his back on a deerskin spread on Text Appearing After Image: 2= 5S oa, =0 50 50 05 Daniel Boone: Wilderness Scout 75 the ground, singing merrily at the top of his voice. Itwas Daniel Boone who was whiling away the timewaiting for his brother, Squire. The report does notseem to be a very high testimony for Daniels singing! He and his companions had many interesting ad-ventures in this free gypsying around. There wasno formal Indian war on, but in the dark andbloody ground every mans hand was against everyothers. As we have said before, there were noIndian settlements in Kentucky; but there wereswarms of hunters and raiders. The villages wereall at a distance. There was no need, therefore, toconciliate the whites, as they had to do when thevillages were near enough to suffer retaliation. Onthe other hand, the Indians could never carry on avery long war at a time because they were so far fromtheir base, which made it easier for the pioneers. In this situation it happened that two white huntershad their camps a few miles apart, but withoutknowing i Note About Images Please note that these images are extracted from scanned page images that may have been digitally enhanced for readability - coloration and appearance of these illustrations may not perfectly resemble the original work.",
+          "width": 2912,
+          "height": 1452,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "excluded",
+            "reason": "Licence absente ou non prise en charge : No restrictions"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2015-09-29 03:31:48",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Daniel Boone, wilderness scout (1922) (14580455857)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Photos uploaded from Flickr by Fæ using a script|Flickr images reviewed by FlickreviewR|Files from Internet Archive Book Images Flickr stream|Files from Flickr's 'The Commons'|Daniel Boone, wilderness scout (1922)",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "<br>\n<p><b>Identifier</b>: danielboonewilder00whit (<a class=\"external text\" href=\"https://commons.wikimedia.org/w/index.php?title=Special%3ASearch&amp;profile=default&amp;fulltext=Search&amp;search=insource%3A%2Fdanielboonewilder00whit%2F\">find matches</a>)<br>\n<b>Title</b>: <a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/internetarchivebookimages/tags/bookiddanielboonewilder00whit\">Daniel Boone, wilderness scout</a><br>\n<b>Year</b>: <a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/internetarchivebookimages/tags/bookyear1922\">1922</a> (<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/internetarchivebookimages/tags/bookdecade1920\">1920s</a>)<br>\n<b>Authors</b>:  <a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/internetarchivebookimages/tags/bookauthorWhite__Stewart_Edward__1873_1946\">White, Stewart Edward, 1873-1946</a> <a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/internetarchivebookimages/tags/bookauthorSchuyler__Remington__1884_1955\">Schuyler, Remington, 1884-1955</a><br>\n<b>Subjects</b>:  <a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/internetarchivebookimages/tags/booksubjectBoone__Daniel__1734_1820\">Boone, Daniel, 1734-1820</a> <a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/internetarchivebookimages/tags/booksubjectFrontier_and_pioneer_life\">Frontier and pioneer life</a><br>\n<b>Publisher</b>:  <a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/internetarchivebookimages/tags/bookpublisherGarden_City__N_Y____Doubleday__Page___Co_\">Garden City, N.Y. : Doubleday, Page &amp; Co.</a><br>\n<b>Contributing Library</b>:  <a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/internetarchivebookimages/tags/bookcontributorUniversity_Library__University_of_North_Carolina_at_Chapel_Hill\">University Library, University of North Carolina at Chapel Hill</a><br>\n<b>Digitizing Sponsor</b>:  <a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/internetarchivebookimages/tags/booksponsorUniversity_of_North_Carolina_at_Chapel_Hill\">University of North Carolina at Chapel Hill</a><br>\n<br>\n<b>View Book Page</b>: <a rel=\"nofollow\" class=\"external text\" href=\"https://archive.org/stream/danielboonewilder00whit/danielboonewilder00whit#page/n92/mode/1up\">Book Viewer</a><br>\n<b>About This Book</b>: <a rel=\"nofollow\" class=\"external text\" href=\"https://archive.org/details/danielboonewilder00whit\">Catalog Entry</a><br>\n<b>View All Images</b>: <a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/internetarchivebookimages/tags/bookiddanielboonewilder00whit\">All Images From Book</a><br>\nClick here to <a rel=\"nofollow\" class=\"external text\" href=\"https://archive.org/stream/danielboonewilder00whit/danielboonewilder00whit#page/n92/mode/1up\"><b>view book online</b></a> to see this illustration in context in a browseable online version of this book.<br>\n<br>\n<b>Text Appearing Before Image:</b><br>\n<i>uldbe crowded on, and they were on that account hostileto anything like permanent occupation. No matterhow attractive the picture or how much a brand-newgame country appealed to these bold men, there wasa lot to be thought of before one sold his farm andventured. Two years passed before Boone made the move.In that period, however, he several times visitedKentucky, alone or in company with two or threecompanions, partly for the purpose of further ex-ploration, but mainly to enjoy his favourite sport ofhunting. Other parties of hunters also went in.Many of these marked with their tomahawks possiblefarm sites. One party, called the Long Hunters,were just making camp for the night when theyheard a singular noise proceeding from a considerabledistance in the forest. The leader told his man tokeep perfectly still and he himself sneaked carefullyfrom one tree to another toward this singular noise.He was thunderstruck to find a man bareheaded,stretched flat on his back on a deerskin spread on</i><br>\n<b>Text Appearing After Image:</b><br>\n<i>2= 5S oa, =0 50 50 05 Daniel Boone: Wilderness Scout 75 the ground, singing merrily at the top of his voice. Itwas Daniel Boone who was whiling away the timewaiting for his brother, Squire. The report does notseem to be a very high testimony for Daniels singing! He and his companions had many interesting ad-ventures in this free gypsying around. There wasno formal Indian war on, but in the dark andbloody ground every mans hand was against everyothers. As we have said before, there were noIndian settlements in Kentucky; but there wereswarms of hunters and raiders. The villages wereall at a distance. There was no need, therefore, toconciliate the whites, as they had to do when thevillages were near enough to suffer retaliation. Onthe other hand, the Indians could never carry on avery long war at a time because they were so far fromtheir base, which made it easier for the pioneers. In this situation it happened that two white huntershad their camps a few miles apart, but withoutknowing i</i><br>\n<br>\n<b>Note About Images</b><br>\n</p>\n<i>Please note that these images are extracted from scanned page images that may have been digitally enhanced for readability - coloration and appearance of these illustrations may not perfectly resemble the original work.</i>",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "1922",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<p><a rel=\"nofollow\" class=\"external free\" href=\"https://www.flickr.com/photos/internetarchivebookimages/14580455857/\">https://www.flickr.com/photos/internetarchivebookimages/14580455857/</a>\n</p>\n<ul><li>Source book page: <a rel=\"nofollow\" class=\"external free\" href=\"https://archive.org/stream/danielboonewilder00whit/danielboonewilder00whit#page/n92/mode/1up\">https://archive.org/stream/danielboonewilder00whit/danielboonewilder00whit#page/n92/mode/1up</a></li></ul>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/126377022@N07\">Internet Archive Book Images</a>",
+              "source": "commons-desc-page"
+            },
+            "Permission": {
+              "value": "At the time of upload, the image license was automatically confirmed using the Flickr <a href=\"https://en.wikipedia.org/wiki/API\" class=\"extiw\" title=\"en:API\">API</a>. For more information see <a href=\"//commons.wikimedia.org/wiki/User:F%C3%A6/Flickr_API_detail\" title=\"User:Fæ/Flickr API detail\">Flickr API detail</a>.",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseShortName": {
+              "value": "No restrictions",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "No known copyright restrictions",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "false",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://www.flickr.com/commons/usage/",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2026-12-09T17:20:00.581829+00:00",
+          "score": 80.0,
+          "match": "unreviewed"
+        },
+        {
+          "fileTitle": "File:Conquering the wilderness; or, New pictorial history of the life and times of the pioneer heroes and heroines of America, a full account of the romantic deeds, lofty achievements, and marvellous (14585272299).jpg",
+          "pageId": 43678779,
+          "query": "Indian Sport Scout",
+          "sourceSha1": "d7bbc931453dee1dd3dc67a683175af496a67260",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Conquering_the_wilderness%3B_or%2C_New_pictorial_history_of_the_life_and_times_of_the_pioneer_heroes_and_heroines_of_America%2C_a_full_account_of_the_romantic_deeds%2C_lofty_achievements%2C_and_marvellous_%2814585272299%29.jpg/960px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Conquering_the_wilderness%3B_or%2C_New_pictorial_history_of_the_life_and_times_of_the_pioneer_heroes_and_heroines_of_America%2C_a_full_account_of_the_romantic_deeds%2C_lofty_achievements%2C_and_marvellous_%2814585272299%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Conquering_the_wilderness;_or,_New_pictorial_history_of_the_life_and_times_of_the_pioneer_heroes_and_heroines_of_America,_a_full_account_of_the_romantic_deeds,_lofty_achievements,_and_marvellous_(14585272299).jpg",
+          "author": "Internet Archive Book Images",
+          "attribution": "",
+          "creditLine": "https://www.flickr.com/photos/internetarchivebookimages/14585272299/ Source book page: https://archive.org/stream/conqueringwilder00tripuoft/conqueringwilder00tripuoft#page/n744/mode/1up",
+          "description": "Identifier : conqueringwilder00tripuoft ( find matches ) Title : Conquering the wilderness; or, New pictorial history of the life and times of the pioneer heroes and heroines of America, a full account of the romantic deeds, lofty achievements, and marvellous adventures of Boone, Kenton, Clark, Logan, Harrod, the Wetzel brothers, the Bradys, Poe and other celebrated frontiersmen and Indian fighters ... with picturesque skteches of border life past and present, backwoods camp-meeting, schools and Sunday-schools; heoric fortitude and noble deeds of the pioneer wives and mothers, flatboating, the overland route and its horrors; the gold fever and filibustering expeditions; ... eccentricities and self-sacrificing labors of Cartwright, Axley and other celebrated pioneer preachers, and describing life and adventure on the plains .. Year : 1895 ( 1890s ) Authors : Triplett, Frank Subjects : Indians of North America Frontier and pioneer life Publisher : Chicago, Werner Contributing Library : Robarts - University of Toronto Digitizing Sponsor : MSN View Book Page : Book Viewer About This Book : Catalog Entry View All Images : All Images From Book Click here to view book online to see this illustration in context in a browseable online version of this book. Text Appearing Before Image: rty that a fitting climax might end and crown a life without a stain and without a fear. David Crockett was born in the eastern part of Tennessee on the 17th day of August, 1786, when the Indians still roamed over a por- tion of that State and committed their midnight murders and other atrocities. One of his uncles was a captive with the Creek Indians for eighteen years; his infirmities, he being a deaf mute, rendering it almost impossible for him to effect his escape. Crocketts child- hood and youth possessed more than the usual share of trouble, but he surmounted all of them in a manly way. In 1809, having married, he moved across the mountains to Lincoln County, where he remained two years and from there went to Frank- lin County. While living here the war of 1812 broke out and in 738 DAVY CROCKETT. 739 1813 the Indians, stirred up by the British emissaries, began hostilities. At the first call for recruits Crockett volunteered under Andrew Jackson and distinguished himself as a spy, scout and Text Appearing After Image: DAVID CROCKETT . sharp-shooter. His wife having died during his term of service, Crockett married again and was now elected magistrate, and from the necessity which arose for a knowledge of legal forms, obtained 740 CONQUERING THE WILDERNESS. the best part of his education. He studied bard to understand the duties of his office and to perform them honestly and conscientiously. His next office was that of colonel of militia, which at that time was an important position. He was next elected to the State Legisla- ture, wbere be performed his duties with the good, common sense that in every phase of life distinguished him. Loosing what money be bad accumulated, by a disastrous fire, Crockett moved farther West. While in bis new location be fol- lowed his favorite sport of bear hunting with renewed relish, and many of these animals fell beneath bis deadly aim. Once when out of ammunition be was forced to cross a stream known as Ruther- fords Fork to obtain a fresh supply. It was in the dead of winter and the stream had flooded a large extent of country, rendering its Note About Images Please note that these images are extracted from scanned page images that may have been digitally enhanced for readability - coloration and appearance of these illustrations may not perfectly resemble the original work.",
+          "width": 1792,
+          "height": 2098,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "excluded",
+            "reason": "Licence absente ou non prise en charge : No restrictions"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2015-09-26 17:39:17",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Conquering the wilderness; or, New pictorial history of the life and times of the pioneer heroes and heroines of America, a full account of the romantic deeds, lofty achievements, and marvellous (14585272299)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Photos uploaded from Flickr by Fæ using a script|Flickr images reviewed by FlickreviewR|Files from Internet Archive Book Images Flickr stream|Files from Flickr's 'The Commons'|Media needing category review as of 26 September 2015|Portrait of David Crockett by John Gadsby Chapman|Conquering the wilderness; or, New pictorial history of the life and times of the pioneer heroes and heroines of America (1895)",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "<br>\n<p><b>Identifier</b>: conqueringwilder00tripuoft (<a class=\"external text\" href=\"https://commons.wikimedia.org/w/index.php?title=Special%3ASearch&amp;profile=default&amp;fulltext=Search&amp;search=insource%3A%2Fconqueringwilder00tripuoft%2F\">find matches</a>)<br>\n<b>Title</b>: <a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/internetarchivebookimages/tags/bookidconqueringwilder00tripuoft\">Conquering the wilderness; or, New pictorial history of the life and times of the pioneer heroes and heroines of America, a full account of the romantic deeds, lofty achievements, and marvellous adventures of Boone, Kenton, Clark, Logan, Harrod, the Wetzel brothers, the Bradys, Poe and other celebrated frontiersmen and Indian fighters ... with picturesque skteches of border life past and present, backwoods camp-meeting, schools and Sunday-schools; heoric fortitude and noble deeds of the pioneer wives and mothers, flatboating, the overland route and its horrors; the gold fever and filibustering expeditions; ... eccentricities and self-sacrificing labors of Cartwright, Axley and other celebrated pioneer preachers, and describing life and adventure on the plains ..</a><br>\n<b>Year</b>: <a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/internetarchivebookimages/tags/bookyear1895\">1895</a> (<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/internetarchivebookimages/tags/bookdecade1890\">1890s</a>)<br>\n<b>Authors</b>:  <a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/internetarchivebookimages/tags/bookauthorTriplett__Frank\">Triplett, Frank</a><br>\n<b>Subjects</b>:  <a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/internetarchivebookimages/tags/booksubjectIndians_of_North_America\">Indians of North America</a> <a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/internetarchivebookimages/tags/booksubjectFrontier_and_pioneer_life\">Frontier and pioneer life</a><br>\n<b>Publisher</b>:  <a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/internetarchivebookimages/tags/bookpublisherChicago__Werner\">Chicago, Werner</a><br>\n<b>Contributing Library</b>:  <a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/internetarchivebookimages/tags/bookcontributorRobarts___University_of_Toronto\">Robarts - University of Toronto</a><br>\n<b>Digitizing Sponsor</b>:  <a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/internetarchivebookimages/tags/booksponsorMSN\">MSN</a><br>\n<br>\n<b>View Book Page</b>: <a rel=\"nofollow\" class=\"external text\" href=\"https://archive.org/stream/conqueringwilder00tripuoft/conqueringwilder00tripuoft#page/n744/mode/1up\">Book Viewer</a><br>\n<b>About This Book</b>: <a rel=\"nofollow\" class=\"external text\" href=\"https://archive.org/details/conqueringwilder00tripuoft\">Catalog Entry</a><br>\n<b>View All Images</b>: <a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/internetarchivebookimages/tags/bookidconqueringwilder00tripuoft\">All Images From Book</a><br>\nClick here to <a rel=\"nofollow\" class=\"external text\" href=\"https://archive.org/stream/conqueringwilder00tripuoft/conqueringwilder00tripuoft#page/n744/mode/1up\"><b>view book online</b></a> to see this illustration in context in a browseable online version of this book.<br>\n<br>\n<b>Text Appearing Before Image:</b><br>\n<i>rty that a fitting climax<br>might end and crown a life without a stain and without a fear.<br>David Crockett was born in the eastern part of Tennessee on the<br>17th day of August, 1786, when the Indians still roamed over a por-<br>tion of that State and committed their midnight murders and other<br>atrocities. One of his uncles was a captive with the Creek Indians<br>for eighteen years; his infirmities, he being a deaf mute, rendering<br>it almost impossible for him to effect his escape. Crocketts child-<br>hood and youth possessed more than the usual share of trouble, but<br>he surmounted all of them in a manly way.<br>In 1809, having married, he moved across the mountains to Lincoln<br>County, where he remained two years and from there went to Frank-<br>lin County. While living here the war of 1812 broke out and in<br><br>738<br><br>DAVY CROCKETT.<br><br>739 1813<br><br>the Indians, stirred up by the British emissaries, began<br>hostilities. At the first call for recruits Crockett volunteered<br>under Andrew Jackson and distinguished himself as a spy, scout and</i><br>\n<b>Text Appearing After Image:</b><br>\n<i><a href=\"https://en.wikipedia.org/wiki/Davy_Crockett\" class=\"extiw\" title=\"w:Davy Crockett\">DAVID CROCKETT</a>.<br><br>sharp-shooter. His wife having died during his term of service,<br>Crockett married again and was now elected magistrate, and from<br>the necessity which arose for a knowledge of legal forms, obtained<br><br>740 CONQUERING THE WILDERNESS.<br><br>the best part of his education. He studied bard to understand the<br>duties of his office and to perform them honestly and conscientiously.<br>His next office was that of colonel of militia, which at that time was<br>an important position. He was next elected to the State Legisla-<br>ture, wbere be performed his duties with the good, common sense<br>that in every phase of life distinguished him.<br> Loosing what money be bad accumulated, by a disastrous fire,<br>Crockett moved farther West. While in bis new location be fol-<br>lowed his favorite sport of bear hunting with renewed relish, and<br>many of these animals fell beneath bis deadly aim. Once when out<br>of ammunition be was forced to cross a stream known as Ruther-<br>fords Fork to obtain a fresh supply. It was in the dead of winter<br>and the stream had flooded a large extent of country, rendering its</i><br>\n<br>\n<b>Note About Images</b><br>\n</p>\n<i>Please note that these images are extracted from scanned page images that may have been digitally enhanced for readability - coloration and appearance of these illustrations may not perfectly resemble the original work.</i>",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "1895",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<p><a rel=\"nofollow\" class=\"external free\" href=\"https://www.flickr.com/photos/internetarchivebookimages/14585272299/\">https://www.flickr.com/photos/internetarchivebookimages/14585272299/</a>\n</p>\n<ul><li>Source book page: <a rel=\"nofollow\" class=\"external free\" href=\"https://archive.org/stream/conqueringwilder00tripuoft/conqueringwilder00tripuoft#page/n744/mode/1up\">https://archive.org/stream/conqueringwilder00tripuoft/conqueringwilder00tripuoft#page/n744/mode/1up</a></li></ul>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/126377022@N07\">Internet Archive Book Images</a>",
+              "source": "commons-desc-page"
+            },
+            "Permission": {
+              "value": "At the time of upload, the image license was automatically confirmed using the Flickr <a href=\"https://en.wikipedia.org/wiki/API\" class=\"extiw\" title=\"en:API\">API</a>. For more information see <a href=\"//commons.wikimedia.org/wiki/User:F%C3%A6/Flickr_API_detail\" title=\"User:Fæ/Flickr API detail\">Flickr API detail</a>.",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseShortName": {
+              "value": "No restrictions",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "No known copyright restrictions",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "false",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://www.flickr.com/commons/usage/",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2026-12-09T17:20:00.581829+00:00",
+          "score": 77.9,
+          "match": "unreviewed"
+        },
+        {
+          "fileTitle": "File:Life of Kit Carson- the great western hunter and guide. Comprising wild and romantic exploits as a hunter and trapper in the Rocky Mountains; thrilling adventures and hairbreadth escapes among the (14772926892).jpg",
+          "pageId": 44242318,
+          "query": "Indian Sport Scout",
+          "sourceSha1": "12114b84099e52a8664736a8aa5795a2586ad059",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Life_of_Kit_Carson-_the_great_western_hunter_and_guide._Comprising_wild_and_romantic_exploits_as_a_hunter_and_trapper_in_the_Rocky_Mountains%3B_thrilling_adventures_and_hairbreadth_escapes_among_the_%2814772926892%29.jpg/960px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/07/Life_of_Kit_Carson-_the_great_western_hunter_and_guide._Comprising_wild_and_romantic_exploits_as_a_hunter_and_trapper_in_the_Rocky_Mountains%3B_thrilling_adventures_and_hairbreadth_escapes_among_the_%2814772926892%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Life_of_Kit_Carson-_the_great_western_hunter_and_guide._Comprising_wild_and_romantic_exploits_as_a_hunter_and_trapper_in_the_Rocky_Mountains;_thrilling_adventures_and_hairbreadth_escapes_among_the_(14772926892).jpg",
+          "author": "Internet Archive Book Images",
+          "attribution": "",
+          "creditLine": "https://www.flickr.com/photos/internetarchivebookimages/14772926892/ Source book page: https://archive.org/stream/lifeofkitcarsong00burd/lifeofkitcarsong00burd#page/n96/mode/1up",
+          "description": "Identifier : lifeofkitcarsong00burd ( find matches ) Title : Life of Kit Carson: the great western hunter and guide. Comprising wild and romantic exploits as a hunter and trapper in the Rocky Mountains; thrilling adventures and hairbreadth escapes among the Indians and Mexicans; his daring and invaluable services as a guide to scouting and other parties, etc., etc. With an account of various government expeditions to the far West Year : 1869 ( 1860s ) Authors : Burdett, Charles, b. 1815 Subjects : Carson, Kit, 1809-1868 Frontier and pioneer life Publisher : Philadelphia, J. E. Potter and company Contributing Library : The Library of Congress Digitizing Sponsor : Sloan Foundation View Book Page : Book Viewer About This Book : Catalog Entry View All Images : All Images From Book Click here to view book online to see this illustration in context in a browseable online version of this book. Text Appearing Before Image: e best of his way into camp,which he reached about daylight. The elkhad been devoured by wolves before it couldbe found, and his three companions were onlytoo glad to see him, to be troubled aboutbreakfasting on beaver, as they had suppedthe night before; for trappers in camp en-gaged in their business had this resort forfood when all others failed. Laramie river flows into the JNorth Platte,upon the south side. The country throughwhich it flows is open, yet the stream is borderedwith a variety of shrubbery, and in many spotsthe Cottonwood grows luxuriantly, and for thisreason, the locality is favorable for the grizzlybear. Baird says of this bear : While the blackbear is the bear of the forest, the gTizzly is thebear of the chapparal, the latter choosing anopen country, whether plain or mountain, whosesurface is covered with dense thickets of man-zanita or shrub oak, which furnish him with hisfavorite food, and clumps of service bushes, andlow cherry; and whose streams are lined with Text Appearing After Image: WHEN THE BEARS CLIMBED SO NEAR AS TO REACH HIM,HE GAVE THEM SMART RAPS ON THE NOSE. LIFE OF CHRISTOPHER CARSON. 89 tangled thickets of low grape vine and wildplumb. The grizzly is not so good at climb-ing as the black bear, and can best manage byresting upon his haunches and mounting withbis fore arms upon the bushes that he cannotpull over, to gather the berries, of which he isvery fond. Only in a condition of hunger will he at-tack a man unprovoked, but when he does,the energy with which he fights, prevents theIndians from seeking the sport of a hunt forthe grizzly bear. He is monarch of the plain,with only their opposition, and has departedonly before the rifle of the white hunter. AnIndian, who would, alone, undertake to con-quer a dozen braves of another tribe, wouldshrink from attacking a grizzly bear; and tohave killed one, furnishes a story for a lifetime, and gives a reputation that descends toposterity. The mounted hunter can rarelybring his horse to approach him near enough Note About Images Please note that these images are extracted from scanned page images that may have been digitally enhanced for readability - coloration and appearance of these illustrations may not perfectly resemble the original work.",
+          "width": 1660,
+          "height": 2484,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "excluded",
+            "reason": "Licence absente ou non prise en charge : No restrictions"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2015-10-15 05:53:47",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Life of Kit Carson- the great western hunter and guide. Comprising wild and romantic exploits as a hunter and trapper in the Rocky Mountains; thrilling adventures and hairbreadth escapes among the (14772926892)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Photos uploaded from Flickr by Fæ using a script|Flickr images reviewed by FlickreviewR|Files from Internet Archive Book Images Flickr stream|Files from Flickr's 'The Commons'|People in trees|Bears in art of the United States|Life of Kit Carson - the great western hunter and guide (1869)",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "<br>\n<p><b>Identifier</b>: lifeofkitcarsong00burd (<a class=\"external text\" href=\"https://commons.wikimedia.org/w/index.php?title=Special%3ASearch&amp;profile=default&amp;fulltext=Search&amp;search=insource%3A%2Flifeofkitcarsong00burd%2F\">find matches</a>)<br>\n<b>Title</b>: <a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/internetarchivebookimages/tags/bookidlifeofkitcarsong00burd\">Life of Kit Carson: the great western hunter and guide. Comprising wild and romantic exploits as a hunter and trapper in the Rocky Mountains; thrilling adventures and hairbreadth escapes among the Indians and Mexicans; his daring and invaluable services as a guide to scouting and other parties, etc., etc. With an account of various government expeditions to the far West</a><br>\n<b>Year</b>: <a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/internetarchivebookimages/tags/bookyear1869\">1869</a> (<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/internetarchivebookimages/tags/bookdecade1860\">1860s</a>)<br>\n<b>Authors</b>:  <a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/internetarchivebookimages/tags/bookauthorBurdett__Charles__b__1815\">Burdett, Charles, b. 1815</a><br>\n<b>Subjects</b>:  <a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/internetarchivebookimages/tags/booksubjectCarson__Kit__1809_1868\">Carson, Kit, 1809-1868</a> <a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/internetarchivebookimages/tags/booksubjectFrontier_and_pioneer_life\">Frontier and pioneer life</a><br>\n<b>Publisher</b>:  <a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/internetarchivebookimages/tags/bookpublisherPhiladelphia__J__E__Potter_and_company\">Philadelphia, J. E. Potter and company</a><br>\n<b>Contributing Library</b>:  <a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/internetarchivebookimages/tags/bookcontributorThe_Library_of_Congress\">The Library of Congress</a><br>\n<b>Digitizing Sponsor</b>:  <a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/internetarchivebookimages/tags/booksponsorSloan_Foundation\">Sloan Foundation</a><br>\n<br>\n<b>View Book Page</b>: <a rel=\"nofollow\" class=\"external text\" href=\"https://archive.org/stream/lifeofkitcarsong00burd/lifeofkitcarsong00burd#page/n96/mode/1up\">Book Viewer</a><br>\n<b>About This Book</b>: <a rel=\"nofollow\" class=\"external text\" href=\"https://archive.org/details/lifeofkitcarsong00burd\">Catalog Entry</a><br>\n<b>View All Images</b>: <a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/internetarchivebookimages/tags/bookidlifeofkitcarsong00burd\">All Images From Book</a><br>\nClick here to <a rel=\"nofollow\" class=\"external text\" href=\"https://archive.org/stream/lifeofkitcarsong00burd/lifeofkitcarsong00burd#page/n96/mode/1up\"><b>view book online</b></a> to see this illustration in context in a browseable online version of this book.<br>\n<br>\n<b>Text Appearing Before Image:</b><br>\n<i>e best of his way into camp,which he reached about daylight. The elkhad been devoured by wolves before it couldbe found, and his three companions were onlytoo glad to see him, to be troubled aboutbreakfasting on beaver, as they had suppedthe night before; for trappers in camp en-gaged in their business had this resort forfood when all others failed. Laramie river flows into the JNorth Platte,upon the south side. The country throughwhich it flows is open, yet the stream is borderedwith a variety of shrubbery, and in many spotsthe Cottonwood grows luxuriantly, and for thisreason, the locality is favorable for the grizzlybear. Baird says of this bear : While the blackbear is the bear of the forest, the gTizzly is thebear of the chapparal, the latter choosing anopen country, whether plain or mountain, whosesurface is covered with dense thickets of man-zanita or shrub oak, which furnish him with hisfavorite food, and clumps of service bushes, andlow cherry; and whose streams are lined with</i><br>\n<b>Text Appearing After Image:</b><br>\n<i>WHEN THE BEARS CLIMBED SO NEAR AS TO REACH HIM,HE GAVE THEM SMART RAPS ON THE NOSE. LIFE OF CHRISTOPHER CARSON. 89 tangled thickets of low grape vine and wildplumb. The grizzly is not so good at climb-ing as the black bear, and can best manage byresting upon his haunches and mounting withbis fore arms upon the bushes that he cannotpull over, to gather the berries, of which he isvery fond. Only in a condition of hunger will he at-tack a man unprovoked, but when he does,the energy with which he fights, prevents theIndians from seeking the sport of a hunt forthe grizzly bear. He is monarch of the plain,with only their opposition, and has departedonly before the rifle of the white hunter. AnIndian, who would, alone, undertake to con-quer a dozen braves of another tribe, wouldshrink from attacking a grizzly bear; and tohave killed one, furnishes a story for a lifetime, and gives a reputation that descends toposterity. The mounted hunter can rarelybring his horse to approach him near enough</i><br>\n<br>\n<b>Note About Images</b><br>\n</p>\n<i>Please note that these images are extracted from scanned page images that may have been digitally enhanced for readability - coloration and appearance of these illustrations may not perfectly resemble the original work.</i>",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "1869",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<p><a rel=\"nofollow\" class=\"external free\" href=\"https://www.flickr.com/photos/internetarchivebookimages/14772926892/\">https://www.flickr.com/photos/internetarchivebookimages/14772926892/</a>\n</p>\n<ul><li>Source book page: <a rel=\"nofollow\" class=\"external free\" href=\"https://archive.org/stream/lifeofkitcarsong00burd/lifeofkitcarsong00burd#page/n96/mode/1up\">https://archive.org/stream/lifeofkitcarsong00burd/lifeofkitcarsong00burd#page/n96/mode/1up</a></li></ul>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/126377022@N07\">Internet Archive Book Images</a>",
+              "source": "commons-desc-page"
+            },
+            "Permission": {
+              "value": "At the time of upload, the image license was automatically confirmed using the Flickr <a href=\"https://en.wikipedia.org/wiki/API\" class=\"extiw\" title=\"en:API\">API</a>. For more information see <a href=\"//commons.wikimedia.org/wiki/User:F%C3%A6/Flickr_API_detail\" title=\"User:Fæ/Flickr API detail\">Flickr API detail</a>.",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseShortName": {
+              "value": "No restrictions",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "No known copyright restrictions",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "false",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://www.flickr.com/commons/usage/",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2026-12-09T17:20:00.581829+00:00",
+          "score": 76.6,
+          "match": "unreviewed"
+        },
+        {
+          "fileTitle": "File:1929 Indian Model 101 right.JPG",
+          "pageId": 31203729,
+          "query": "Indian Sport Scout",
+          "sourceSha1": "f1811c33ad4b4cc3f07e771425b6bfda59763732",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/1929_Indian_Model_101_right.JPG/960px-1929_Indian_Model_101_right.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dd/1929_Indian_Model_101_right.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:1929_Indian_Model_101_right.JPG",
+          "author": "Dennis Bratland",
+          "attribution": "",
+          "creditLine": "Own work",
+          "description": "2014 Seattle International Motorcycle Show",
+          "width": 2936,
+          "height": 1936,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2014-02-17 01:15:37",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "1929 Indian Model 101 right",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Taken with Leica CL|Images with annotations|Indian Scout|Self-published work|Files with coordinates missing SDC location of creation|Photographs taken with Nokton lenses|Photographs taken on Kodak Portra films|2014 Seattle International Motorcycle Show",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "GPSLatitude": {
+              "value": "47.611910",
+              "source": "commons-desc-page"
+            },
+            "GPSLongitude": {
+              "value": "-122.331330",
+              "source": "commons-desc-page"
+            },
+            "GPSMapDatum": {
+              "value": "WGS-84",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "2014 Seattle <a href=\"https://en.wikipedia.org/wiki/International_Motorcycle_Shows\" class=\"extiw\" title=\"w:International Motorcycle Shows\">International Motorcycle Show</a>",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2014-02-15",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:Dennis_Bratland\" title=\"User:Dennis Bratland\">Dennis Bratland</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 3.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 3.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/3.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-3.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2026-12-09T17:20:00.581829+00:00",
+          "score": 60.0,
+          "match": "unreviewed"
+        }
+      ]
+    },
+    {
+      "modelId": "1934-jawa-350sv",
+      "queries": [
+        "Jawa 350 SV"
+      ],
+      "candidates": [
+        {
+          "fileTitle": "File:110 let založení autoklubu v Liberci 23.JPG",
+          "pageId": 45488745,
+          "query": "Jawa 350 SV",
+          "sourceSha1": "6691eb7dbe5ec882da256db650e949b2935249d7",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/110_let_zalo%C5%BEen%C3%AD_autoklubu_v_Liberci_23.JPG/960px-110_let_zalo%C5%BEen%C3%AD_autoklubu_v_Liberci_23.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7b/110_let_zalo%C5%BEen%C3%AD_autoklubu_v_Liberci_23.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:110_let_zalo%C5%BEen%C3%AD_autoklubu_v_Liberci_23.JPG",
+          "author": "Miloslav Rejha",
+          "attribution": "",
+          "creditLine": "Own work",
+          "description": "Jawa 350 SV, 110 let založení autoklubu v Liberci",
+          "width": 4245,
+          "height": 2830,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2015-12-07 19:47:13",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "110 let založení autoklubu v Liberci 23",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Jawa 350 SV|Self-published work",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Jawa 350 SV, 110 let založení autoklubu v Liberci",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2015-09-12 15:31:44",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:M.Rejha\" title=\"User:M.Rejha\">Miloslav Rejha</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2026-12-09T17:20:00.581829+00:00",
+          "score": 100.0,
+          "match": "unreviewed"
+        },
+        {
+          "fileTitle": "File:Jawa 350 SV in NTM Prague.JPG",
+          "pageId": 48723875,
+          "query": "Jawa 350 SV",
+          "sourceSha1": "0a10f6e372069d586be5f3a8f4c13c0b1d7588c8",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Jawa_350_SV_in_NTM_Prague.JPG/960px-Jawa_350_SV_in_NTM_Prague.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Jawa_350_SV_in_NTM_Prague.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Jawa_350_SV_in_NTM_Prague.JPG",
+          "author": "Addvisor",
+          "attribution": "",
+          "creditLine": "Own work",
+          "description": "Jawa 350 SV v NTM Praha",
+          "width": 3264,
+          "height": 2448,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2016-05-12 07:44:46",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Jawa 350 SV in NTM Prague",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Jawa 350 SV|Self-published work",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Jawa 350 SV v NTM Praha",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2016-05-03 20:25:59",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:Addvisor\" title=\"User:Addvisor\">Addvisor</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2026-12-09T17:20:00.581829+00:00",
+          "score": 100.0,
+          "match": "unreviewed"
+        },
+        {
+          "fileTitle": "File:Jawa 350 SV (1936).JPG",
+          "pageId": 48837196,
+          "query": "Jawa 350 SV",
+          "sourceSha1": "af67a2e04d8602899c53f97667c8ef4506c97830",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Jawa_350_SV_%281936%29.JPG/960px-Jawa_350_SV_%281936%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Jawa_350_SV_%281936%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Jawa_350_SV_(1936).JPG",
+          "author": "Addvisor",
+          "attribution": "",
+          "creditLine": "Own work",
+          "description": "Jawa 350 SV (1936)",
+          "width": 2664,
+          "height": 1998,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2016-05-17 09:16:49",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Jawa 350 SV (1936)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Jawa 350 SV|Self-published work",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Jawa 350 SV (1936)",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2016-05-07 00:36:58",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:Addvisor\" title=\"User:Addvisor\">Addvisor</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2026-12-09T17:20:00.581829+00:00",
+          "score": 100.0,
+          "match": "unreviewed"
+        },
+        {
+          "fileTitle": "File:Jawa 350 SV (1934).jpg",
+          "pageId": 50098419,
+          "query": "Jawa 350 SV",
+          "sourceSha1": "75fdcdb56cf45ff32ce506022c67ead650b2a40f",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Jawa_350_SV_%281934%29.jpg/960px-Jawa_350_SV_%281934%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/75/Jawa_350_SV_%281934%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Jawa_350_SV_(1934).jpg",
+          "author": "Addvisor",
+          "attribution": "",
+          "creditLine": "Own work",
+          "description": "Jawa 350 SV (1934)",
+          "width": 2524,
+          "height": 1893,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2016-07-12 12:58:04",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Jawa 350 SV (1934)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Jawa 350 SV|Self-published work",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Jawa 350 SV (1934)",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2016-06-17 21:59:34",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:Addvisor\" title=\"User:Addvisor\">Addvisor</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2026-12-09T17:20:00.581829+00:00",
+          "score": 100.0,
+          "match": "unreviewed"
+        },
+        {
+          "fileTitle": "File:Jawa 350 SV (1935).JPG",
+          "pageId": 43209391,
+          "query": "Jawa 350 SV",
+          "sourceSha1": "da5850dff8851b91e4d19927d77f48c39eabe735",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Jawa_350_SV_%281935%29.JPG/960px-Jawa_350_SV_%281935%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Jawa_350_SV_%281935%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Jawa_350_SV_(1935).JPG",
+          "author": "Addvisor",
+          "attribution": "",
+          "creditLine": "Own work",
+          "description": "Jawa 350 SV (1935)",
+          "width": 1796,
+          "height": 1347,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2015-09-14 06:09:11",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Jawa 350 SV (1935)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Jawa 350 SV|Self-published work",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Jawa 350 SV (1935)",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2015-09-13 15:26:49",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:Addvisor\" title=\"User:Addvisor\">Addvisor</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2026-12-09T17:20:00.581829+00:00",
+          "score": 98.0,
+          "match": "unreviewed"
+        },
+        {
+          "fileTitle": "File:Motorcycle Jawa 350 SV 01.JPG",
+          "pageId": 42490906,
+          "query": "Jawa 350 SV",
+          "sourceSha1": "956081a3a619d3e81de2acfeafae8355665a0ae9",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Motorcycle_Jawa_350_SV_01.JPG/960px-Motorcycle_Jawa_350_SV_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/68/Motorcycle_Jawa_350_SV_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Motorcycle_Jawa_350_SV_01.JPG",
+          "author": "Addvisor",
+          "attribution": "",
+          "creditLine": "Own work",
+          "description": "Jawa 350 SV (1934)",
+          "width": 1488,
+          "height": 1984,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2015-08-19 12:45:06",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Motorcycle Jawa 350 SV 01",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Taken with Olympus C-725UZ|Jawa 350 SV|Self-published work|Files by User:Addvisor",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Jawa 350 SV (1934)",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2015-08-15",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:Addvisor\" title=\"User:Addvisor\">Addvisor</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2026-12-09T17:20:00.581829+00:00",
+          "score": 94.9,
+          "match": "unreviewed"
+        },
+        {
+          "fileTitle": "File:Motorcycle Jawa 350 SV.JPG",
+          "pageId": 42490907,
+          "query": "Jawa 350 SV",
+          "sourceSha1": "23cf9afacddfadc8d54a161f6c9f537f6dd768ca",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Motorcycle_Jawa_350_SV.JPG/960px-Motorcycle_Jawa_350_SV.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/df/Motorcycle_Jawa_350_SV.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Motorcycle_Jawa_350_SV.JPG",
+          "author": "Addvisor",
+          "attribution": "",
+          "creditLine": "Own work",
+          "description": "Jawa 350 SV (1934)",
+          "width": 1488,
+          "height": 1984,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2015-08-19 12:45:06",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Motorcycle Jawa 350 SV",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Taken with Olympus C-725UZ|Jawa 350 SV|Self-published work|Files by User:Addvisor",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Jawa 350 SV (1934)",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2015-08-15",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:Addvisor\" title=\"User:Addvisor\">Addvisor</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2026-12-09T17:20:00.581829+00:00",
+          "score": 94.9,
+          "match": "unreviewed"
+        },
+        {
+          "fileTitle": "File:Zadar BW 2024-09-29 10-12-15 v1.jpg",
+          "pageId": 155069873,
+          "query": "Jawa 350 SV",
+          "sourceSha1": "26fa3c08373c35005051bd9cbf305897108dffed",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Zadar_BW_2024-09-29_10-12-15_v1.jpg/960px-Zadar_BW_2024-09-29_10-12-15_v1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Zadar_BW_2024-09-29_10-12-15_v1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Zadar_BW_2024-09-29_10-12-15_v1.jpg",
+          "author": "Berthold Werner",
+          "attribution": "",
+          "creditLine": "Own work",
+          "description": "Croatia, Zadar, Church of St. Donatus, Crkva sv. Donata, with the belltower of Katedrala sv. Stošije",
+          "width": 5741,
+          "height": 5719,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2024-11-10 13:56:28",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Zadar BW 2024-09-29 10-12-15 v1",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Church of St. Donatus in Zadar|Self-published work|Files with coordinates missing SDC location of creation|Photographs by User:Berthold Werner/Kroatien/Zadar",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "quality",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "GPSLatitude": {
+              "value": "44.115389",
+              "source": "commons-desc-page"
+            },
+            "GPSLongitude": {
+              "value": "15.224461",
+              "source": "commons-desc-page"
+            },
+            "GPSMapDatum": {
+              "value": "WGS-84",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Croatia, Zadar, Church of St. Donatus, Crkva sv. Donata, with the belltower of  Katedrala sv. Stošije",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2024-09-29 10:12:15",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:Berthold_Werner\" title=\"User:Berthold Werner\">Berthold Werner</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2026-12-09T17:20:00.581829+00:00",
+          "score": 60.0,
+          "match": "unreviewed"
+        }
+      ]
+    },
+    {
+      "modelId": "1934-nimbus-c",
+      "queries": [
+        "Category:Nimbus C"
+      ],
+      "candidates": []
+    },
+    {
+      "modelId": "1934-velocette-mac",
+      "queries": [
+        "Category:Velocette MAC"
+      ],
+      "candidates": []
+    }
+  ]
+}

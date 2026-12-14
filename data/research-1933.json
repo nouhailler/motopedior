@@ -1,0 +1,354 @@
+{
+  "id": "historical-1933-v1",
+  "title": "Inventaire annuel1933",
+  "start": 1933,
+  "end": 1933,
+  "consulted_at": "2026-12-09",
+  "references": [
+    {
+      "reference": "001",
+      "name": "Zündapp K 800",
+      "requested_year": "1933",
+      "region": "Allemagne",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1933-zundapp-k800",
+      "group": "motorcycle",
+      "source_keys": [
+        "k800"
+      ],
+      "note": "Le musée de Nuremberg identifie une K800 construite en 1933. Ce quatre-cylindres appartient à la nouvelle gamme à transmission par arbre ; l’attelage éventuel ne constitue pas un modèle supplémentaire.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "002",
+      "name": "Velocette MOV",
+      "requested_year": "1933",
+      "region": "Royaume-Uni",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1933-velocette-mov",
+      "group": "motorcycle",
+      "source_keys": [
+        "mov"
+      ],
+      "note": "Le club documente la fabrication de la MOV à partir de 1933 et la vente du premier moteur M1 en octobre de cette année. Cette 248 cm³ à soupapes en tête ouvre la série M ; elle reste distincte de la GTP à deux temps. La production a connu une interruption pendant la guerre.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "003",
+      "name": "Brough Superior 11/50",
+      "requested_year": "1933",
+      "region": "Royaume-Uni",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1933-brough-1150",
+      "group": "motorcycle",
+      "source_keys": [
+        "1150"
+      ],
+      "note": "Le National Motorcycle Museum documente une 11/50 de 1933 dotée d’un moteur JAP à soupapes latérales. Cette grande routière est distincte de la SS80 déjà présente. La notice décrit l’exemplaire conservé, sans fixer la date exacte du premier modèle.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "004",
+      "name": "Excelsior (Royaume-Uni) Mechanical Marvel 250",
+      "requested_year": "1933",
+      "region": "Royaume-Uni",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1933-excelsior-mechanical-marvel",
+      "group": "motorcycle",
+      "source_keys": [
+        "marvel"
+      ],
+      "note": "Le dossier décrit les machines d’usine engagées au TT 1933 et leur moteur Blackburne à quatre soupapes radiales. L’exemplaire de musée TT22 / BTD104 est un remontage restauré à partir de pièces d’époque, pas une machine de 1933 restée intacte. La famille de compétition ne se confond pas avec la Manxman ultérieure.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "005",
+      "name": "Indian Motoplane",
+      "requested_year": "1933",
+      "region": "États-Unis",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1933-indian-motoplane",
+      "group": "motorcycle",
+      "source_keys": [
+        "motoplane"
+      ],
+      "note": "Le reportage présente la Motoplane de 1933 conservée dans la collection De Veteraan, aux Pays-Bas. Ce bicylindre sportif doit être distingué de la Standard Scout et de la Sport Scout ultérieure. Les quantités produites et le jour de première construction restent non renseignés.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "006",
+      "name": "Moto Guzzi 500 Bicilindrica",
+      "requested_year": "1933",
+      "region": "Italie",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1933-guzzi-bicilindrica",
+      "group": "motorcycle",
+      "source_keys": [
+        "bicilindrica"
+      ],
+      "note": "Le dossier du musée situe les débuts en course de la Bicilindrica à Rome le 15 octobre 1933 avec Omobono Tenni, puis une victoire à Naples en décembre. Cette machine de compétition évoluera jusqu’en 1951. Les caractéristiques des versions tardives ne sont pas attribuées à l’exemplaire initial.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "007",
+      "name": "BMW R 11",
+      "requested_year": "1933",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1930-bmw-r11",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-99ec0bed"
+      ],
+      "note": "La période de fabrication déjà documentée 1929–1934 comprend1933. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "008",
+      "name": "BMW R 16",
+      "requested_year": "1933",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1930-bmw-r16",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-761b9d55"
+      ],
+      "note": "La période de fabrication déjà documentée 1929–1934 comprend1933. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "009",
+      "name": "BMW R 2 — exemplaire série I",
+      "requested_year": "1933",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1931-bmw-r2",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-86d90db0"
+      ],
+      "note": "La période de fabrication déjà documentée 1931–1936 comprend1933. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "010",
+      "name": "Matchless Motorcycles (Colliers) Limited Silver Hawk",
+      "requested_year": "1933",
+      "region": "Royaume-Uni",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1931-matchless-silver-hawk",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-41e5867a"
+      ],
+      "note": "La période de fabrication déjà documentée 1931–1935 comprend1933. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "011",
+      "name": "Veloce Ltd GTP",
+      "requested_year": "1933",
+      "region": "Royaume-Uni",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1931-velocette-gtp",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-4a5c6535"
+      ],
+      "note": "La période de fabrication déjà documentée 1930–1940 comprend1933. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "012",
+      "name": "Birmingham Small Arms Company Sloper — S31-9",
+      "requested_year": "1933",
+      "region": "Royaume-Uni",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1931-bsa-sloper-s31-9",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-43b49f32"
+      ],
+      "note": "La période de fabrication déjà documentée 1927–1935 comprend1933. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "013",
+      "name": "Terrot HSST",
+      "requested_year": "1933",
+      "region": "France",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1931-terrot-hsst",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-f71b3542"
+      ],
+      "note": "La période de fabrication déjà documentée 1930–1933 comprend1933. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "014",
+      "name": "Terrot RL",
+      "requested_year": "1933",
+      "region": "France",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1931-terrot-rl",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-1e6772ee"
+      ],
+      "note": "La période de fabrication déjà documentée 1930–1937 comprend1933. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "015",
+      "name": "Terrot LO",
+      "requested_year": "1933",
+      "region": "France",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1931-terrot-lo",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-23328540"
+      ],
+      "note": "La période de fabrication déjà documentée 1930–1935 comprend1933. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "016",
+      "name": "Terrot OSSE",
+      "requested_year": "1933",
+      "region": "France",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1931-terrot-osse",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-4acefde3"
+      ],
+      "note": "La période de fabrication déjà documentée 1929–1938 comprend1933. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "017",
+      "name": "Gnome & Rhône V2",
+      "requested_year": "1933",
+      "region": "France",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1931-gnome-rhone-v2",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-e13e63fd"
+      ],
+      "note": "La période de fabrication déjà documentée 1930–1937 comprend1933. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "018",
+      "name": "Gnome & Rhône M1",
+      "requested_year": "1933",
+      "region": "France",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1931-gnome-rhone-m1",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-e13e63fd"
+      ],
+      "note": "La période de fabrication déjà documentée 1930–1933 comprend1933. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "019",
+      "name": "Gnome & Rhône CM1",
+      "requested_year": "1933",
+      "region": "France",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1931-gnome-rhone-cm1",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-e13e63fd"
+      ],
+      "note": "La période de fabrication déjà documentée 1931–1933 comprend1933. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "020",
+      "name": "Moto Guzzi 2VT 500",
+      "requested_year": "1933",
+      "region": "Italie",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1931-moto-guzzi-2vt-500",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-9c6b96b8"
+      ],
+      "note": "La période de fabrication déjà documentée 1931–1934 comprend1933. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "021",
+      "name": "Simplex (Italie) 500 Ala d’Oro",
+      "requested_year": "1933",
+      "region": "Italie",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1931-simplex-500-ala-doro",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-69c2f827"
+      ],
+      "note": "La période de fabrication déjà documentée 1931–1938 comprend1933. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "022",
+      "name": "BMW R 4",
+      "requested_year": "1933",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1932-bmw-r4",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-427a803f"
+      ],
+      "note": "La période de fabrication déjà documentée 1932–1937 comprend1933. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "023",
+      "name": "Gnome & Rhône CV2",
+      "requested_year": "1933",
+      "region": "France",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1932-gnome-rhone-cv2",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-e13e63fd"
+      ],
+      "note": "La période de fabrication déjà documentée 1932–1938 comprend1933. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-09"
+    }
+  ]
+}

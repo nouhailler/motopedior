@@ -2,14 +2,14 @@ import {appendResearchReferences} from '../src/history/research-updates.js';
 import {fileURLToPath} from 'node:url';
 import {resolve} from 'node:path';
 import {readFile,writeFile} from 'node:fs/promises';
-import {createVehicle,emptyDate,stableId,normalize,validateInventory} from '../src/history/domain.js';
+import {createVehicle,emptyDate,stableId,sourceRecordId,normalize,validateInventory} from '../src/history/domain.js';
 import {insertVehicle} from '../src/history/operations.js';
 const read=async file=>JSON.parse(await readFile(file,'utf8'));
 
 
 export function integrateHistoricalBatch(inventory,curated,batch,photos=[],{start=1911,end=1920,at='2026-11-07'}={}){
 inventory=structuredClone(inventory);batch=structuredClone(batch);const added=[];
-function sourceFor(key){const input=curated.sources[key];if(!input)throw Error('Source éditoriale absente : '+key);const id=stableId('source',input.url);let source=inventory.sources.find(s=>s.id===id);if(!source){source={id,...structuredClone(input),confirmed_fields:[],notes:input.notes||'Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot.'};inventory.sources.push(source)}return source;}
+function sourceFor(key){const input=curated.sources[key];if(!input)throw Error('Source éditoriale absente : '+key);const id=sourceRecordId(input);let source=inventory.sources.find(s=>s.id===id);if(!source){source={id,...structuredClone(input),confirmed_fields:[],notes:input.notes||'Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot.'};inventory.sources.push(source)}return source;}
 for(const m of curated.models){
  if(inventory.vehicles.some(v=>v.id===m.id)||inventory.redirects?.[m.id])continue;
  const proof=curated.sources[m.sources?.[0]],d=m.construction;

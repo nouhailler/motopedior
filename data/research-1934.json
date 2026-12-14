@@ -1,0 +1,309 @@
+{
+  "id": "historical-1934-v1",
+  "title": "Inventaire annuel 1934",
+  "start": 1934,
+  "end": 1934,
+  "consulted_at": "2026-12-09",
+  "references": [
+    {
+      "reference": "001",
+      "name": "BMW R 7",
+      "requested_year": "1934",
+      "region": "Allemagne",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1934-bmw-r7",
+      "group": "motorcycle",
+      "source_keys": [
+        "r7"
+      ],
+      "note": "BMW confirme que la R7 a été construite en 1934, sans entrer en production de série. Ce prototype au dessin Art déco a ensuite été conservé puis restauré. Sa date de construction reste distincte de celle de la restauration ; aucune commercialisation n’est supposée.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "002",
+      "name": "Nimbus Type C — Humlebien",
+      "requested_year": "1934",
+      "region": "Danemark",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1934-nimbus-c",
+      "group": "motorcycle",
+      "source_keys": [
+        "nimbus-c"
+      ],
+      "note": "L’histoire patrimoniale du club présente une machine de 1934, numéro de production 1492, documentée dans l’ouvrage de Jens Bisbjerg Andersen. La Type C constitue une nouvelle génération après les Nimbus des années 1910–1920 déjà enregistrées. Les équipements des versions tardives ne sont pas transposés à cette fiche.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "003",
+      "name": "Velocette MAC — cadre rigide",
+      "requested_year": "1934",
+      "region": "Royaume-Uni",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1934-velocette-mac",
+      "group": "motorcycle",
+      "source_keys": [
+        "mac"
+      ],
+      "note": "Le livre reproduit par le VOC décrit la fabrication de la MAC dès fin 1933 et donne un prix pour 1934. La fiche atteste sa présence en 1934 sans prétendre que le premier exemplaire date de cette année. Son moteur de 349 cm³ allonge la course de la MOV ; la MAC à suspension arrière des années 1950 reste distincte.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "004",
+      "name": "Peugeot P515",
+      "requested_year": "1934",
+      "region": "France",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1934-peugeot-p515",
+      "group": "motorcycle",
+      "source_keys": [
+        "p515"
+      ],
+      "note": "L’histoire du constructeur documente la P515 en 1934, notamment sa participation victorieuse au Bol d’Or avec Camille Narcy et ses records. Ce monocylindre culbuté appartient à la classe 500 cm³. Les machines préparées pour les records ne deviennent pas des modèles routiers supplémentaires ; la date exacte du premier exemplaire reste inconnue.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "005",
+      "name": "Indian Sport Scout",
+      "requested_year": "1934",
+      "region": "États-Unis",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1934-indian-sport-scout",
+      "group": "motorcycle",
+      "source_keys": [
+        "sport-scout"
+      ],
+      "note": "Le musée situe la production de la Sport Scout de 1934 à 1942 et distingue son cadre ouvert de celui des anciennes Scout. La famille reste séparée de la Motoplane et de la 101 Scout déjà présentes. La préparation de course de l’exemplaire muséal de 1940 n’est pas attribuée aux machines de série de 1934.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "006",
+      "name": "JAWA 350 SV",
+      "requested_year": "1934",
+      "region": "Tchécoslovaquie",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1934-jawa-350sv",
+      "group": "motorcycle",
+      "source_keys": [
+        "jawa350"
+      ],
+      "note": "Les archives du constructeur rattachent la 350 SV à 1934 et la décrivent comme la première JAWA dotée d’un moteur de conception propre. Elle ne se confond pas avec la 350 OHV introduite en 1935 dans le même cadre. Les caractéristiques non précisées par cette chronologie restent inconnues.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "007",
+      "name": "BMW R 11",
+      "requested_year": "1934",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1930-bmw-r11",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-99ec0bed"
+      ],
+      "note": "La période de fabrication déjà documentée 1929–1934 comprend1934. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "008",
+      "name": "BMW R 16",
+      "requested_year": "1934",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1930-bmw-r16",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-761b9d55"
+      ],
+      "note": "La période de fabrication déjà documentée 1929–1934 comprend1934. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "009",
+      "name": "BMW R 2 — exemplaire série I",
+      "requested_year": "1934",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1931-bmw-r2",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-86d90db0"
+      ],
+      "note": "La période de fabrication déjà documentée 1931–1936 comprend1934. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "010",
+      "name": "Matchless Motorcycles (Colliers) Limited Silver Hawk",
+      "requested_year": "1934",
+      "region": "Royaume-Uni",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1931-matchless-silver-hawk",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-41e5867a"
+      ],
+      "note": "La période de fabrication déjà documentée 1931–1935 comprend1934. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "011",
+      "name": "Veloce Ltd GTP",
+      "requested_year": "1934",
+      "region": "Royaume-Uni",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1931-velocette-gtp",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-4a5c6535"
+      ],
+      "note": "La période de fabrication déjà documentée 1930–1940 comprend1934. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "012",
+      "name": "Birmingham Small Arms Company Sloper — S31-9",
+      "requested_year": "1934",
+      "region": "Royaume-Uni",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1931-bsa-sloper-s31-9",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-43b49f32"
+      ],
+      "note": "La période de fabrication déjà documentée 1927–1935 comprend1934. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "013",
+      "name": "Terrot RL",
+      "requested_year": "1934",
+      "region": "France",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1931-terrot-rl",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-1e6772ee"
+      ],
+      "note": "La période de fabrication déjà documentée 1930–1937 comprend1934. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "014",
+      "name": "Terrot LO",
+      "requested_year": "1934",
+      "region": "France",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1931-terrot-lo",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-23328540"
+      ],
+      "note": "La période de fabrication déjà documentée 1930–1935 comprend1934. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "015",
+      "name": "Terrot OSSE",
+      "requested_year": "1934",
+      "region": "France",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1931-terrot-osse",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-4acefde3"
+      ],
+      "note": "La période de fabrication déjà documentée 1929–1938 comprend1934. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "016",
+      "name": "Gnome & Rhône V2",
+      "requested_year": "1934",
+      "region": "France",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1931-gnome-rhone-v2",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-e13e63fd"
+      ],
+      "note": "La période de fabrication déjà documentée 1930–1937 comprend1934. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "017",
+      "name": "Moto Guzzi 2VT 500",
+      "requested_year": "1934",
+      "region": "Italie",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1931-moto-guzzi-2vt-500",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-9c6b96b8"
+      ],
+      "note": "La période de fabrication déjà documentée 1931–1934 comprend1934. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "018",
+      "name": "Simplex (Italie) 500 Ala d’Oro",
+      "requested_year": "1934",
+      "region": "Italie",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1931-simplex-500-ala-doro",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-69c2f827"
+      ],
+      "note": "La période de fabrication déjà documentée 1931–1938 comprend1934. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "019",
+      "name": "BMW R 4",
+      "requested_year": "1934",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1932-bmw-r4",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-427a803f"
+      ],
+      "note": "La période de fabrication déjà documentée 1932–1937 comprend1934. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-09"
+    },
+    {
+      "reference": "020",
+      "name": "Gnome & Rhône CV2",
+      "requested_year": "1934",
+      "region": "France",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1932-gnome-rhone-cv2",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-e13e63fd"
+      ],
+      "note": "La période de fabrication déjà documentée 1932–1938 comprend1934. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-09"
+    }
+  ]
+}
