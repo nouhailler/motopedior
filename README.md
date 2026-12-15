@@ -12,6 +12,15 @@ npm run build
 
 Le build statique se trouve dans `dist`. Servir en HTTPS pour l’installation et le service worker (localhost fonctionne pour le développement). Le service worker est généré uniquement pour le build de production.
 
+## Interface éditoriale (*Heritage & Engineering*)
+
+L’interface suit une présentation muséale sombre (`src/style.css`, tokens `--mp-*`) structurée autour de composants modulaires (`src/components/`) :
+
+- **Accueil éditorial (`HomeView.jsx`)** : sélection à la une vérifiée avec crédits, recherche rapide, métriques calculées depuis `public/inventory.json`, grandes périodes de l’histoire, machines emblématiques vérifiées, consultations récentes (IndexedDB) et principaux constructeurs.
+- **Encyclopédie & Collections (`CatalogueView.jsx`, `BikeCard.jsx`)** : modes Grille, Découverte (clavier/tactile), **Chronologie** (`ChronologyView.jsx`, basée sur `constructionBounds`, `research_batches` et `construction_attestations`) et **Constructeurs** (`ManufacturersDirectory.jsx`), avec création inline de collections sans `prompt()` natif.
+- **Dossier documentaire en 10 rubriques (`VehicleModal.jsx`, `src/history/Detail.jsx`)** : identité, validation et crédits photo, présentation historique, chronologie multi-dates, spécifications, relations, sources, confiance `A`–`D`, contradictions conservées, collections et partage (`#moto=<id>`).
+- **Rapports d’évolution** : l’audit initial, la direction artistique, le plan, le rapport de non-régression et le bilan final sont conservés dans `reports/design-evolution/`.
+
 ## Données et extension
 
 `public/inventory.json` contient 213 fiches normalisées, dont les anciennes fiches non validées conservées pour compatibilité. Les 54 nouvelles candidates du lot 1901–1910 sont séparées dans `research_batches`, hors de la liste des véhicules. C’est la source historique chargée par `HistoryProvider`, puis conservée dans IndexedDB. `data/models.json` et le catalogue généré `public/motos.json` alimentent le pipeline iconographique ; ils ne remplacent pas les assertions documentaires de l’inventaire. Pour plusieurs milliers d’entrées, prévoir une API paginée, déplacer les filtres et la recherche côté API et charger les pages avec le même IntersectionObserver. Les collections référencent les identifiants techniques stables.
