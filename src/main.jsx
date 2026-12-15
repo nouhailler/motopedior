@@ -17,8 +17,17 @@ const db=dbPromise;
 const readCollections=async()=>(await db).get('state','collections');
 const initialCollections={'Mes favoris':[],'À tester':[],'Ma prochaine moto':[]};
 
+function readInitialTheme(){
+ try{
+  const saved=localStorage.getItem('motopedia-theme');
+  if(saved==='ivory'||saved==='noir')return saved;
+ }catch{}
+ return 'noir';
+}
+
 function App(){
  const historical=useHistory();
+ const [theme,setTheme]=useState(readInitialTheme);
  const [historyTab,setHistoryTab]=useState('Inventaire');
  const [data,setData]=useState([]);
  const [hydrated,setHydrated]=useState(false);
@@ -30,7 +39,7 @@ function App(){
  const [country,setCountry]=useState('');
  const [era,setEra]=useState('');
  const [statusFilter,setStatusFilter]=useState('');
- const [sortBy,setSortBy]=useState('default');
+ const [sortBy,setSortBy]=useState('curated');
  const [chronologyPeriod,setChronologyPeriod]=useState('all');
  const [selectedMakerId,setSelectedMakerId]=useState(null);
  const [modal,setModal]=useState(null);
@@ -43,6 +52,20 @@ function App(){
  const [install,setInstall]=useState(null);
  const [photoCatalog,setPhotoCatalog]=useState(null);
  const searchInputRef=useRef(null);
+
+ useEffect(()=>{
+  const root=document.documentElement;
+  if(theme==='ivory'){
+   root.dataset.theme='ivory';
+   root.classList.remove('dark');
+  }else{
+   root.dataset.theme='noir';
+   root.classList.add('dark');
+  }
+  const meta=document.querySelector('meta[name="theme-color"]');
+  if(meta)meta.setAttribute('content',theme==='ivory'?'#f5f0e5':'#080909');
+  try{localStorage.setItem('motopedia-theme',theme);}catch{}
+ },[theme]);
 
  useEffect(()=>{
   const controller=new AbortController();
@@ -230,6 +253,8 @@ function App(){
    <Header
     page={page}
     favoritesCount={favorites.length}
+    theme={theme}
+    onToggleTheme={()=>setTheme(t=>t==='noir'?'ivory':'noir')}
     onNavigate={handleNavigate}
     onQuickSearch={handleQuickSearch}
    />
@@ -338,9 +363,9 @@ function App(){
 
       <footer className="mp-footer">
        <a className="logo" href="#top" onClick={e=>{e.preventDefault();handleNavigate('Découvrir');}}>
-        moto<span>pedia</span><i>®</i>
+        Moto<span>Pedia</span>
        </a>
-       <span>HERITAGE &amp; ENGINEERING · 1867–{new Date().getFullYear()}</span>
+       <span>THE MOTORCYCLE HERITAGE ARCHIVE · 1867–{new Date().getFullYear()}</span>
        <span>Inventaire documenté · {data.length} machines</span>
        {install&&(
         <button type="button" className="btn-secondary" onClick={()=>{install.prompt();setInstall(null);}}>

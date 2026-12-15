@@ -47,7 +47,7 @@ export function VehicleStatusLine({vehicle}){
 export function EmptyState({icon:Icon=Compass,title,description,actionLabel,onAction}){
  return (
   <div className="empty">
-   <Icon size={34} aria-hidden="true"/>
+   <Icon size={32} aria-hidden="true"/>
    <h3>{title}</h3>
    {description&&<p>{description}</p>}
    {actionLabel&&onAction&&<button className="btn-primary" type="button" onClick={onAction}>{actionLabel}</button>}

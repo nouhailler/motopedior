@@ -1,5 +1,5 @@
 import React from 'react';
-import {Bookmark,Compass,Grid2X2,Layers,Search} from 'lucide-react';
+import {Bookmark,Compass,Grid2X2,Layers,Moon,Search,Sun} from 'lucide-react';
 
 const NAV_ITEMS=[
  {id:'Découvrir',label:'Découvrir',Icon:Compass},
@@ -8,13 +8,15 @@ const NAV_ITEMS=[
  {id:'Inventaire',label:'Inventaire',Icon:Layers}
 ];
 
-export function Header({page,favoritesCount,onNavigate,onQuickSearch}){
+export function Header({page,favoritesCount,theme,onToggleTheme,onNavigate,onQuickSearch}){
+ const isIvory=theme==='ivory';
  return (
   <>
    <header className="mp-header">
     <a className="logo" href="#top" onClick={e=>{e.preventDefault();onNavigate('Découvrir');}}>
-     moto<span>pedia</span><i>®</i>
+     Moto<span>Pedia</span>
     </a>
+
     <nav aria-label="Navigation principale">
      {NAV_ITEMS.map(({id,label})=>(
       <button
@@ -25,18 +27,29 @@ export function Header({page,favoritesCount,onNavigate,onQuickSearch}){
        onClick={()=>onNavigate(id)}
       >
        {label}
-       {id==='Collections'&&<span className="nav-count">{favoritesCount}</span>}
+       {id==='Collections'&&favoritesCount>0&&<span className="nav-count">{favoritesCount}</span>}
       </button>
      ))}
     </nav>
+
     <div className="header-actions">
+     <button
+      type="button"
+      className="theme-switch"
+      onClick={onToggleTheme}
+      aria-label={isIvory?'Basculer vers le thème Noir Musée':'Basculer vers le thème clair Ivoire d’Archive'}
+      title={isIvory?'Passer au thème Noir Musée':'Passer au thème Ivoire d’Archive'}
+     >
+      {isIvory?<Moon size={14} aria-hidden="true"/>:<Sun size={14} aria-hidden="true"/>}
+      <span>{isIvory?'Noir':'Ivoire'}</span>
+     </button>
      <button
       type="button"
       className="header-icon-btn"
       aria-label="Rechercher dans l’encyclopédie"
       onClick={onQuickSearch}
      >
-      <Search size={19}/>
+      <Search size={18}/>
      </button>
      <span className="header-divider" aria-hidden="true"/>
      <button
@@ -45,12 +58,13 @@ export function Header({page,favoritesCount,onNavigate,onQuickSearch}){
       onClick={()=>onNavigate('Collections')}
       aria-label={`Mon garage (${favoritesCount} favoris)`}
      >
-      <Bookmark size={15} aria-hidden="true"/>
+      <Bookmark size={14} aria-hidden="true"/>
       <span className="garage-label">Mon garage</span>
       <span className="avatar">{favoritesCount}</span>
      </button>
     </div>
    </header>
+
    <nav className="mobile-nav" aria-label="Navigation mobile">
     {NAV_ITEMS.map(({id,label,Icon})=>(
      <button
@@ -60,7 +74,7 @@ export function Header({page,favoritesCount,onNavigate,onQuickSearch}){
       aria-current={page===id?'page':undefined}
       onClick={()=>onNavigate(id)}
      >
-      <Icon size={19} aria-hidden="true"/>
+      <Icon size={18} aria-hidden="true"/>
       <span>{label}</span>
      </button>
     ))}

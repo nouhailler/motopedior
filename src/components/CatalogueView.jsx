@@ -16,7 +16,7 @@ import {
  X
 } from 'lucide-react';
 import Fuse from 'fuse.js';
-import {Photo,PhotoCredit} from '../photos.jsx';
+import {Photo,PhotoCredit,isApproved} from '../photos.jsx';
 import {BikeCard} from './BikeCard.jsx';
 import {ChronologyView} from './ChronologyView.jsx';
 import {ManufacturersDirectory} from './ManufacturersDirectory.jsx';
@@ -58,6 +58,13 @@ function matchesEra(year,era){
  return true;
 }
 
+function editorialScore(bike){
+ const verified=bike.historyVehicle?.review?.status==='verified'?100:0;
+ const exact=bike.photo?.match==='exact'?40:isApproved(bike.photo)?20:0;
+ const photoKind=bike.photo?.mediaKind==='photo'?10:0;
+ return verified+exact+photoKind;
+}
+
 export function CatalogueView({
  page,
  data,
@@ -94,7 +101,7 @@ export function CatalogueView({
  onResultsChange
 }){
  const [filtersOpen,setFiltersOpen]=useState(false);
- const [limit,setLimit]=useState(9);
+ const [limit,setLimit]=useState(10);
  const [carouselIndex,setCarouselIndex]=useState(0);
  const [creatingCol,setCreatingCol]=useState(false);
  const [newColName,setNewColName]=useState('');
@@ -114,19 +121,19 @@ export function CatalogueView({
    return true;
   });
 
-  if(sortBy==='year-asc'||(sortBy==='default'&&cat==='Pionnière')){
-   list=[...list].sort((a,b)=>(a.year??Infinity)-(b.year??Infinity)||a.model.localeCompare(b.model,'fr'));
-  }else if(sortBy==='year-desc'){
-   list=[...list].sort((a,b)=>(b.year??-Infinity)-(a.year??-Infinity)||a.model.localeCompare(b.model,'fr'));
-  }else if(sortBy==='alpha'){
-   list=[...list].sort((a,b)=>a.brand.localeCompare(b.brand,'fr')||a.model.localeCompare(b.model,'fr'));
-  }
-
   if(query){
    list=new Fuse(list,{
     keys:['aliases','brand','model','category','country','year','propulsion','vehicleType','historicalLabel','dateLabel'],
     threshold:0.35
    }).search(query).map(x=>x.item);
+  }else if(sortBy==='curated'){
+   list=[...list].sort((a,b)=>editorialScore(b)-editorialScore(a)||(a.year??Infinity)-(b.year??Infinity));
+  }else if(sortBy==='year-asc'||(sortBy==='default'&&cat==='Pionnière')){
+   list=[...list].sort((a,b)=>(a.year??Infinity)-(b.year??Infinity)||a.model.localeCompare(b.model,'fr'));
+  }else if(sortBy==='year-desc'){
+   list=[...list].sort((a,b)=>(b.year??-Infinity)-(a.year??-Infinity)||a.model.localeCompare(b.model,'fr'));
+  }else if(sortBy==='alpha'){
+   list=[...list].sort((a,b)=>a.brand.localeCompare(b.brand,'fr')||a.model.localeCompare(b.model,'fr'));
   }
 
   if(page==='Collections'){
@@ -140,7 +147,7 @@ export function CatalogueView({
  },[results,onResultsChange]);
 
  useEffect(()=>{
-  setLimit(9);
+  setLimit(10);
   setCarouselIndex(0);
  },[cat,query,brand,country,era,statusFilter,sortBy,page,collection,viewMode]);
 
@@ -149,7 +156,7 @@ export function CatalogueView({
   const el=sentinelRef.current;
   if(!el)return;
   const observer=new IntersectionObserver(([entry])=>{
-   if(entry.isIntersecting)setLimit(n=>n+9);
+   if(entry.isIntersecting)setLimit(n=>n+10);
   },{rootMargin:'360px'});
   observer.observe(el);
   return ()=>observer.disconnect();
@@ -175,13 +182,13 @@ export function CatalogueView({
   setCountry('');
   setEra('');
   setStatusFilter('');
-  setSortBy('default');
+  setSortBy('curated');
   setQuery('');
   setCat(CATEGORIES[0]);
  };
 
  const featured=results[carouselIndex%Math.max(1,results.length)];
- const activeFiltersCount=[brand,country,era,statusFilter,sortBy!=='default'?sortBy:''].filter(Boolean).length;
+ const activeFiltersCount=[brand,country,era,statusFilter,sortBy!=='curated'?sortBy:''].filter(Boolean).length;
  const favorites=collections['Mes favoris']||[];
 
  const handleCreateSubmit=e=>{
@@ -192,6 +199,34 @@ export function CatalogueView({
   setNewColName('');
   setCreatingCol(false);
  };
+
+ const headerTitle=page==='Collections'
+  ?collection
+  :viewMode==='chronology'
+   ?'Chronologie des constructions'
+   :viewMode==='manufacturers'
+    ?'Constructeurs & marques'
+    :viewMode==='discovery'
+     ?'Mode Découverte'
+     :'Galerie photographique';
+
+ const headerEyebrow=page==='Collections'
+  ?'Collection personnelle'
+  :viewMode==='chronology'
+   ?'Axe chronologique · 1867 à aujourd’hui'
+   :viewMode==='manufacturers'
+    ?'Patrimoine industriel · Données sourcées'
+    :'Fonds documentaire';
+
+ const headerSubtitle=page==='Encyclopédie'&&viewMode==='chronology'
+  ?'Classement par année de premier prototype ou exemplaire documenté ; les attestations annuelles ultérieures et les présentations restent signalées séparément.'
+  :page==='Encyclopédie'&&viewMode==='manufacturers'
+   ?'Les dates juridiques de fondation ou de dissolution restent explicitement marquées « Non documentée » lorsqu’aucune source primaire n’est enregistrée.'
+   :undefined;
+
+ const headerCount=page==='Encyclopédie'&&viewMode==='manufacturers'
+  ?(inventory?.manufacturers?.length||0)
+  :results.length;
 
  return (
   <>
@@ -234,23 +269,24 @@ export function CatalogueView({
 
    <section className="catalogue">
     <SectionHeader
-     eyebrow={page==='Collections'?'Collection personnelle':'Fonds documentaire'}
-     title={page==='Collections'?collection:'Encyclopédie des machines'}
-     count={page==='Encyclopédie'&&viewMode==='manufacturers'?(inventory?.manufacturers?.length||0):results.length}
+     eyebrow={headerEyebrow}
+     title={headerTitle}
+     count={page==='Encyclopédie'&&viewMode==='chronology'?undefined:headerCount}
+     subtitle={headerSubtitle}
      right={
       page==='Encyclopédie'&&(
        <div className="view-switch" role="group" aria-label="Mode d’exploration">
         <button type="button" className={viewMode==='grid'?'selected':''} onClick={()=>setViewMode('grid')}>
-         <Grid2X2 size={15}/> Grille
+         <Grid2X2 size={14}/> Galerie
         </button>
         <button type="button" className={viewMode==='discovery'?'selected':''} onClick={()=>setViewMode('discovery')}>
-         <Layers size={15}/> Découverte
+         <Layers size={14}/> Découverte
         </button>
         <button type="button" className={viewMode==='chronology'?'selected':''} onClick={()=>setViewMode('chronology')}>
-         <Clock size={15}/> Chronologie
+         <Clock size={14}/> Chronologie
         </button>
         <button type="button" className={viewMode==='manufacturers'?'selected':''} onClick={()=>setViewMode('manufacturers')}>
-         <Factory size={15}/> Constructeurs
+         <Factory size={14}/> Constructeurs
         </button>
        </div>
       )
@@ -298,7 +334,7 @@ export function CatalogueView({
        >
         <SlidersHorizontal size={15}/>
         <span>Filtres</span>
-        {activeFiltersCount>0&&<b aria-label={`${activeFiltersCount} filtre(s) actif(s)`}/>}
+        {activeFiltersCount>0&&<b aria-label={`${activeFiltersCount} filtre(s) actif(s)`}>({activeFiltersCount})</b>}
        </button>
       </div>
 
@@ -357,10 +393,11 @@ export function CatalogueView({
         <label>
          Tri
          <select aria-label="Ordre d’affichage" value={sortBy} onChange={e=>setSortBy(e.target.value)}>
-          <option value="default">Ordre du catalogue</option>
+          <option value="curated">Sélection vérifiée &amp; illustrée</option>
           <option value="year-asc">Chronologique croissant</option>
           <option value="year-desc">Chronologique décroissant</option>
           <option value="alpha">Alphabétique (marque / modèle)</option>
+          <option value="default">Ordre brut du catalogue</option>
          </select>
         </label>
         <button type="button" className="filter-reset" onClick={resetFilters}>
@@ -418,10 +455,11 @@ export function CatalogueView({
       ):(
        <>
         <div className="moto-grid">
-         {results.slice(0,limit).map(m=>(
+         {results.slice(0,limit).map((m,idx)=>(
           <BikeCard
            key={m.id}
            bike={m}
+           featured={page==='Encyclopédie'&&results.length>=5&&idx%7===0}
            isFavorite={favorites.includes(m.id)}
            onOpen={onOpenVehicle}
            onToggleFavorite={onToggleFavorite}
@@ -430,7 +468,7 @@ export function CatalogueView({
         </div>
         <div ref={sentinelRef}/>
         {limit<results.length&&(
-         <div style={{display:'flex',justifyContent:'center',marginTop:28}}>
+         <div style={{display:'flex',justifyContent:'center',marginTop:30}}>
           <button type="button" className="btn-secondary" onClick={()=>setLimit(n=>n+12)}>
            Afficher plus ({results.length-limit} restantes)
           </button>

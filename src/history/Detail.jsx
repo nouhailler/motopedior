@@ -22,7 +22,7 @@ export function HistoricalDetail({vehicle,onDocumentation,onSelectVehicle}){
   <section className="historical-detail" aria-label="Dossier documentaire complet">
    <div className="dossier-section">
     <h3 className="dossier-section-title">04 · Chronologie &amp; datation</h3>
-    <div className="history-summary" style={{marginBottom:12}}>
+    <div className="history-summary" style={{marginBottom:10}}>
      <Reliability level={v.confidence.dates}/>
      <span>{STATUS[v.historical_status]}</span>
      {v.specializations.map(u=><span key={u}>· {USES[u]}</span>)}
@@ -47,38 +47,48 @@ export function HistoricalDetail({vehicle,onDocumentation,onSelectVehicle}){
      </article>
     ))}
     <details open>
-     <summary>Six dates indépendantes &amp; repères <Reliability level={v.confidence.dates}/></summary>
-     <dl>
-      {DATE_KEYS.map(k=>(
-       <React.Fragment key={k}>
-        <dt>{DATE_LABELS[k]}</dt>
-        <dd>
-         {dateText(v.dates[k])}
-         {v.dates[k].source_ids.length>0&&(
+     <summary>Ligne chronologique des six dates indépendantes <Reliability level={v.confidence.dates}/></summary>
+     <ol className="chrono-rail">
+      {DATE_KEYS.map(k=>{
+       const d=v.dates[k];
+       const isUnknown=d.precision==='unknown'||(!d.year&&!d.display);
+       return (
+        <li key={k} className={isUnknown?'is-unknown':''}>
+         <div className="chrono-rail-head">
+          <span>{DATE_LABELS[k]}</span>
+          <strong>{dateText(d)}</strong>
+         </div>
+         {d.source_ids.length>0&&(
           <span className="claim-sources">
-           {v.dates[k].source_ids.map(id=>{
+           {d.source_ids.map(id=>{
             const s=inventory.sources.find(x=>x.id===id);
             return s&&<a href={s.url} target="_blank" rel="noreferrer" key={id}>{s.organization||s.author} ↗</a>;
            })}
           </span>
          )}
-         {v.dates[k].note&&<small>{v.dates[k].note}</small>}
-        </dd>
-       </React.Fragment>
-      ))}
+         {d.note&&<small>{d.note}</small>}
+        </li>
+       );
+      })}
       {v.presentation_date&&(
-       <>
-        <dt>Présentation publique</dt>
-        <dd>{dateText(v.presentation_date)}<small>{v.presentation_date.note}</small></dd>
-       </>
+       <li>
+        <div className="chrono-rail-head">
+         <span>Présentation publique</span>
+         <strong>{dateText(v.presentation_date)}</strong>
+        </div>
+        {v.presentation_date.note&&<small>{v.presentation_date.note}</small>}
+       </li>
       )}
       {v.documented_construction&&(
-       <>
-        <dt>Exemplaire documenté</dt>
-        <dd>{dateText(v.documented_construction)}<small>{v.documented_construction.note}</small></dd>
-       </>
+       <li>
+        <div className="chrono-rail-head">
+         <span>Exemplaire documenté</span>
+         <strong>{dateText(v.documented_construction)}</strong>
+        </div>
+        {v.documented_construction.note&&<small>{v.documented_construction.note}</small>}
+       </li>
       )}
-     </dl>
+     </ol>
     </details>
    </div>
 

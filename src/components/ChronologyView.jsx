@@ -3,7 +3,7 @@ import {ArrowUpRight} from 'lucide-react';
 import {Photo} from '../photos.jsx';
 import {Reliability} from '../history/context.jsx';
 import {constructionBounds} from '../history/domain.js';
-import {EmptyState,SectionHeader,VehicleStatusLine} from './ui.jsx';
+import {EmptyState,VehicleStatusLine} from './ui.jsx';
 
 const PERIODS=[
  {id:'all',label:'Toutes les périodes',start:1867,end:9999},
@@ -73,14 +73,7 @@ export function ChronologyView({data,inventory,initialPeriod='all',onOpenVehicle
 
  return (
   <section className="chronology-shell" aria-label="Exploration chronologique">
-   <SectionHeader
-    eyebrow="Axe chronologique · 1867 à aujourd’hui"
-    title="Chronologie des constructions documentées"
-    count={periodId==='unknown'?undated.length:visibleGroups.reduce((n,g)=>n+g.machines.length,0)}
-    subtitle="Classement par année de premier prototype ou exemplaire documenté ; les attestations annuelles ultérieures et les présentations restent signalées séparément."
-   />
-
-   <div className="era-pills" role="group" aria-label="Filtrer par grande période">
+   <div className="chronology-period-bar" role="group" aria-label="Filtrer par grande période">
     {PERIODS.map(p=>(
      <button
       key={p.id}
@@ -94,7 +87,8 @@ export function ChronologyView({data,inventory,initialPeriod='all',onOpenVehicle
    </div>
 
    {periodId!=='unknown'&&decades.length>0&&(
-    <div className="era-pills" aria-label="Accès rapide par décennie">
+    <div className="decade-rail" aria-label="Accès rapide par décennie">
+     <span className="decade-rail-label">Décennies</span>
      {decades.map(dec=>{
       const targetYear=yearGroups.find(g=>Math.floor(g.year/10)*10===dec&&visibleGroups.includes(g))?.year;
       if(!targetYear)return null;
@@ -104,7 +98,7 @@ export function ChronologyView({data,inventory,initialPeriod='all',onOpenVehicle
         type="button"
         onClick={()=>document.getElementById(`year-${targetYear}`)?.scrollIntoView({behavior:'smooth',block:'start'})}
        >
-        Années {dec}
+        {dec}
        </button>
       );
      })}
@@ -115,54 +109,54 @@ export function ChronologyView({data,inventory,initialPeriod='all',onOpenVehicle
     const batch=batchByYear.get(group.year);
     return (
      <div className="timeline-year-group" key={group.year} id={`year-${group.year}`}>
-      <div className="timeline-year-header">
+      <div className="timeline-year-rail">
        <h3>{group.year}</h3>
-       <span>
+       <p>
         {group.machines.length} {group.machines.length>1?'constructions':'construction'}
         {group.attestations.length>0?` · ${group.attestations.length} continuité${group.attestations.length>1?'s':''} attestée${group.attestations.length>1?'s':''}`:''}
-        {batch?` · ${batch.references.length} références examinées dans le lot`:''}
-       </span>
+        {batch?` · ${batch.references.length} références examinées`:''}
+       </p>
       </div>
+
       <div className="timeline-items">
        {group.machines.map(({bike})=>(
         <button
          key={bike.id}
          type="button"
-         className="timeline-item"
+         className="timeline-plate"
          onClick={()=>onOpenVehicle(bike)}
         >
-         <div className="timeline-thumb">
+         <div className="timeline-plate-media">
           <Photo m={bike}/>
          </div>
-         <div className="timeline-item-body">
+         <div className="timeline-plate-body">
           <small>{bike.brand} · {bike.country}</small>
           <strong>{bike.model}</strong>
-          <div className="timeline-item-meta">
-           <VehicleStatusLine vehicle={bike}/>{' '}
+          <div className="timeline-plate-meta">
+           <VehicleStatusLine vehicle={bike}/>
            {bike.historyVehicle&&<Reliability level={bike.historyVehicle.confidence.global}/>}
           </div>
          </div>
-         <ArrowUpRight size={16} aria-hidden="true"/>
         </button>
        ))}
        {group.attestations.map(({bike,attestation})=>(
         <button
          key={`att-${attestation.id}`}
          type="button"
-         className="timeline-item"
+         className="timeline-plate"
          onClick={()=>onOpenVehicle(bike)}
         >
-         <div className="timeline-thumb">
+         <div className="timeline-plate-media">
           <Photo m={bike}/>
          </div>
-         <div className="timeline-item-body">
+         <div className="timeline-plate-body">
           <small>{bike.brand} · Continuité {attestation.date.year}</small>
           <strong>{bike.model}</strong>
-          <div className="timeline-item-meta">
-           Construction attestée en {attestation.date.year} <Reliability level={attestation.confidence}/>
+          <div className="timeline-plate-meta">
+           <span>Attestation {attestation.date.year}</span>
+           <Reliability level={attestation.confidence}/>
           </div>
          </div>
-         <ArrowUpRight size={16} aria-hidden="true"/>
         </button>
        ))}
       </div>
@@ -172,30 +166,29 @@ export function ChronologyView({data,inventory,initialPeriod='all',onOpenVehicle
 
    {showUndated&&undated.length>0&&(
     <div className="timeline-year-group" id="year-unknown">
-     <div className="timeline-year-header">
-      <h3>Date de construction non documentée</h3>
-      <span>{undated.length} fiches conservées (présentation seule ou repère initial à vérifier)</span>
+     <div className="timeline-year-rail">
+      <h3 style={{fontSize:'1.75rem',lineHeight:1.15}}>Non datée</h3>
+      <p>{undated.length} fiches conservées (présentation seule ou repère initial à vérifier)</p>
      </div>
      <div className="timeline-items">
       {undated.map(bike=>(
        <button
         key={bike.id}
         type="button"
-        className="timeline-item"
+        className="timeline-plate"
         onClick={()=>onOpenVehicle(bike)}
        >
-        <div className="timeline-thumb">
+        <div className="timeline-plate-media">
          <Photo m={bike}/>
         </div>
-        <div className="timeline-item-body">
+        <div className="timeline-plate-body">
          <small>{bike.brand} · {bike.dateLabel}</small>
          <strong>{bike.model}</strong>
-         <div className="timeline-item-meta">
-          <VehicleStatusLine vehicle={bike}/>{' '}
+         <div className="timeline-plate-meta">
+          <VehicleStatusLine vehicle={bike}/>
           {bike.historyVehicle&&<Reliability level={bike.historyVehicle.confidence.global}/>}
          </div>
         </div>
-        <ArrowUpRight size={16} aria-hidden="true"/>
        </button>
       ))}
      </div>

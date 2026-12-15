@@ -12,14 +12,14 @@ npm run build
 
 Le build statique se trouve dans `dist`. Servir en HTTPS pour l’installation et le service worker (localhost fonctionne pour le développement). Le service worker est généré uniquement pour le build de production.
 
-## Interface éditoriale (*Heritage & Engineering*)
+## Interface éditoriale (*The Motorcycle Heritage Archive*)
 
-L’interface suit une présentation muséale sombre (`src/style.css`, tokens `--mp-*`) structurée autour de composants modulaires (`src/components/`) :
+L’interface suit une présentation muséale double thème (**Noir Musée** par défaut et **Ivoire d’Archive** via le sélecteur d’en-tête, tokens CSS `--mp-*` dans `src/style.css` et `src/history/history.css`), structurée autour de composants modulaires (`src/components/`) :
 
-- **Accueil éditorial (`HomeView.jsx`)** : sélection à la une vérifiée avec crédits, recherche rapide, métriques calculées depuis `public/inventory.json`, grandes périodes de l’histoire, machines emblématiques vérifiées, consultations récentes (IndexedDB) et principaux constructeurs.
-- **Encyclopédie & Collections (`CatalogueView.jsx`, `BikeCard.jsx`)** : modes Grille, Découverte (clavier/tactile), **Chronologie** (`ChronologyView.jsx`, basée sur `constructionBounds`, `research_batches` et `construction_attestations`) et **Constructeurs** (`ManufacturersDirectory.jsx`), avec création inline de collections sans `prompt()` natif.
-- **Dossier documentaire en 10 rubriques (`VehicleModal.jsx`, `src/history/Detail.jsx`)** : identité, validation et crédits photo, présentation historique, chronologie multi-dates, spécifications, relations, sources, confiance `A`–`D`, contradictions conservées, collections et partage (`#moto=<id>`).
-- **Rapports d’évolution** : l’audit initial, la direction artistique, le plan, le rapport de non-régression et le bilan final sont conservés dans `reports/design-evolution/`.
+- **Accueil éditorial (`HomeView.jsx`)** : couverture magazine asymétrique visible dès le premier écran (desktop et mobile) avec sélection vérifiée et crédits, recherche intégrée, index documentaire calculé depuis `public/inventory.json`, exposition permanente (`1 + 4`), 6 salles chronologiques illustrées, consultations récentes (IndexedDB) et principaux constructeurs.
+- **Encyclopédie & Collections (`CatalogueView.jsx`, `BikeCard.jsx`)** : galerie rythmée (cartes panoramiques périodiques et tri éditorial vérifié par défaut), mode Découverte (clavier/tactile), **Chronologie** (`ChronologyView.jsx` avec rail collant par décennie), **Constructeurs** (`ManufacturersDirectory.jsx` avec vignettes représentatives et monographies) et création inline de collections sans `prompt()` natif.
+- **Dossier documentaire en 10 rubriques (`VehicleModal.jsx`, `src/history/Detail.jsx`)** : identité, validation et crédits photo, présentation historique, tableau technique, rail chronologique multi-dates, relations, sources, confiance `A`–`D`, contradictions conservées, collections et partage (`#moto=<id>`).
+- **Rapports d’évolution** : l’audit initial, l’audit visuel correctif, les captures comparatives avant/après et le bilan final sont conservés dans `reports/design-evolution/`.
 
 ## Données et extension
 

@@ -1,8 +1,9 @@
 import React,{useEffect,useMemo,useRef,useState} from 'react';
 import {ArrowUpRight,BookOpen,Search,X} from 'lucide-react';
+import {Photo,isApproved} from '../photos.jsx';
 import {Reliability} from '../history/context.jsx';
 import {constructionBounds} from '../history/domain.js';
-import {EmptyState,SectionHeader} from './ui.jsx';
+import {EmptyState} from './ui.jsx';
 import {BikeCard} from './BikeCard.jsx';
 
 export function ManufacturersDirectory({
@@ -36,7 +37,10 @@ export function ManufacturersDirectory({
     .filter(y=>y!==null&&y!==undefined);
    const minYear=years.length?Math.min(...years):null;
    const maxYear=years.length?Math.max(...years):null;
-   return {...m,bikes:makerBikes,brands:makerBrands,minYear,maxYear};
+   const coverBike=makerBikes.find(b=>b.historyVehicle?.review?.status==='verified'&&isApproved(b.photo)&&b.photo.match==='exact')
+    ||makerBikes.find(b=>isApproved(b.photo))
+    ||null;
+   return {...m,bikes:makerBikes,brands:makerBrands,minYear,maxYear,coverBike};
   }).sort((a,b)=>b.bikes.length-a.bikes.length||a.name.localeCompare(b.name,'fr'));
  },[manufacturers,brands,data]);
 
@@ -64,24 +68,10 @@ export function ManufacturersDirectory({
 
  return (
   <section className="makers-shell" aria-label="Espace constructeurs">
-   <SectionHeader
-    eyebrow="Patrimoine industriel · Données sourcées"
-    title="Constructeurs & marques"
-    count={filtered.length}
-    subtitle="Les dates juridiques de fondation ou de dissolution restent explicitement marquées « Non documentée » lorsqu’aucune source primaire n’est enregistrée."
-    right={
-     onOpenInventoryMakers&&(
-      <button type="button" className="btn-secondary" onClick={onOpenInventoryMakers}>
-       <BookOpen size={15}/> Documenter dans l’Inventaire
-      </button>
-     )
-    }
-   />
-
-   <div className="filter-panel" style={{marginBottom:0}}>
+   <div className="filter-panel" style={{marginBottom:0,alignItems:'end'}}>
     <label>
      Rechercher un constructeur ou une marque
-     <div className="inventory-search" style={{background:'var(--mp-surface-2)',padding:'8px 12px',borderRadius:'4px',border:'1px solid var(--mp-border-strong)',display:'flex',alignItems:'center',gap:8}}>
+     <div style={{background:'var(--mp-surface-2)',padding:'8px 12px',border:'1px solid var(--mp-border-strong)',display:'flex',alignItems:'center',gap:8,minHeight:40}}>
       <Search size={16} aria-hidden="true"/>
       <input
        value={query}
@@ -99,49 +89,66 @@ export function ManufacturersDirectory({
       {countries.map(c=><option key={c} value={c}>{c}</option>)}
      </select>
     </label>
+    {onOpenInventoryMakers&&(
+     <button type="button" className="btn-secondary" onClick={onOpenInventoryMakers} style={{justifySelf:'end'}}>
+      <BookOpen size={15}/> Documenter dans l’Inventaire
+     </button>
+    )}
    </div>
 
    {activeMaker&&(
     <article className="maker-dossier" ref={dossierRef} aria-label={`Dossier constructeur ${activeMaker.name}`}>
-     <div className="maker-dossier-head">
-      <div>
-       <span className="eyebrow" style={{marginBottom:6}}>
-        {activeMaker.origin_country||'Pays non documenté'}{activeMaker.city?` · ${activeMaker.city}`:''}
-       </span>
-       <h3>{activeMaker.name}</h3>
-       <Reliability level={activeMaker.confidence}/>
+     <div className="maker-dossier-hero">
+      <div className="maker-dossier-media">
+       {activeMaker.coverBike?(
+        <Photo m={activeMaker.coverBike} eager/>
+       ):(
+        <div className="maker-monogram" aria-hidden="true">{activeMaker.name.slice(0,2).toUpperCase()}</div>
+       )}
       </div>
-      <button type="button" className="icon-btn" aria-label="Fermer le dossier constructeur" onClick={()=>onSelectMaker(null)}>
-       <X size={18}/>
-      </button>
+
+      <div>
+       <div className="maker-dossier-head">
+        <div>
+         <span className="eyebrow" style={{marginBottom:6}}>
+          {activeMaker.origin_country||'Pays non documenté'}{activeMaker.city?` · ${activeMaker.city}`:''}
+         </span>
+         <h3>{activeMaker.name}</h3>
+         <Reliability level={activeMaker.confidence}/>
+        </div>
+        <button type="button" className="icon-btn" aria-label="Fermer le dossier constructeur" onClick={()=>onSelectMaker(null)}>
+         <X size={18}/>
+        </button>
+       </div>
+
+       <dl className="maker-facts">
+        <div>
+         <dt>Nom officiel</dt>
+         <dd>{activeMaker.official_name||'Non documenté'}</dd>
+        </div>
+        <div>
+         <dt>Création / dissolution</dt>
+         <dd>{activeMaker.foundation_year??'Non documentée'} / {activeMaker.dissolution_year??'Non documentée'}</dd>
+        </div>
+        <div>
+         <dt>Marques associées</dt>
+         <dd>{activeMaker.brands.map(b=>b.name).join(', ')||'Aucune marque distincte'}</dd>
+        </div>
+        <div>
+         <dt>Repères catalogués</dt>
+         <dd>
+          {activeMaker.bikes.length} {activeMaker.bikes.length>1?'modèles':'modèle'}
+          {activeMaker.minYear!==null?` (${activeMaker.minYear}${activeMaker.maxYear&&activeMaker.maxYear!==activeMaker.minYear?`–${activeMaker.maxYear}`:''})`:''}
+         </dd>
+        </div>
+       </dl>
+      </div>
      </div>
 
-     <dl className="maker-facts">
-      <div>
-       <dt>Nom officiel</dt>
-       <dd>{activeMaker.official_name||'Non documenté'}</dd>
-      </div>
-      <div>
-       <dt>Création / dissolution</dt>
-       <dd>{activeMaker.foundation_year??'Non documentée'} / {activeMaker.dissolution_year??'Non documentée'}</dd>
-      </div>
-      <div>
-       <dt>Marques associées</dt>
-       <dd>{activeMaker.brands.map(b=>b.name).join(', ')||'Aucune marque distincte'}</dd>
-      </div>
-      <div>
-       <dt>Machines cataloguées (repères observés)</dt>
-       <dd>
-        {activeMaker.bikes.length} {activeMaker.bikes.length>1?'modèles':'modèle'}
-        {activeMaker.minYear!==null?` (${activeMaker.minYear}${activeMaker.maxYear&&activeMaker.maxYear!==activeMaker.minYear?`–${activeMaker.maxYear}`:''})`:''}
-       </dd>
-      </div>
-     </dl>
-
-     {activeMaker.history&&<p className="lead" style={{fontSize:14,color:'var(--mp-text-muted)',margin:'0 0 14px'}}>{activeMaker.history}</p>}
+     {activeMaker.history&&<p style={{fontSize:14.5,lineHeight:1.65,color:'var(--mp-text-muted)',margin:0,maxWidth:'72ch'}}>{activeMaker.history}</p>}
 
      {activeMaker.source_ids?.length>0&&(
-      <div className="documentation-links" style={{marginBottom:20}}>
+      <div className="documentation-links" style={{margin:0}}>
        {activeMaker.source_ids.map(id=>{
         const s=sources.find(x=>x.id===id);
         return s&&<a key={id} href={s.url} target="_blank" rel="noreferrer">{s.title} ({s.reliability}) ↗</a>;
@@ -178,6 +185,13 @@ export function ManufacturersDirectory({
     <div className="manufacturer-grid">
      {filtered.map(m=>(
       <article key={m.id}>
+       <div className="maker-card-visual">
+        {m.coverBike?(
+         <Photo m={m.coverBike}/>
+        ):(
+         <div className="maker-monogram" aria-hidden="true">{m.name.slice(0,2).toUpperCase()}</div>
+        )}
+       </div>
        <div style={{display:'flex',justifyContent:'space-between',alignItems:'center',gap:8}}>
         <Reliability level={m.confidence}/>
         <span className="section-count">{m.bikes.length} {m.bikes.length>1?'fiches':'fiche'}</span>
@@ -189,7 +203,7 @@ export function ManufacturersDirectory({
         <dd>{m.brands.map(b=>b.name).join(', ')||'Non documentées'}</dd>
         <dt>Création</dt>
         <dd>{m.foundation_year??'Non documentée'}</dd>
-        <dt>Repères catalogue</dt>
+        <dt>Repères</dt>
         <dd>{m.minYear!==null?`${m.minYear}${m.maxYear&&m.maxYear!==m.minYear?`–${m.maxYear}`:''}`:'Non daté'}</dd>
        </dl>
        <p>{m.history}</p>

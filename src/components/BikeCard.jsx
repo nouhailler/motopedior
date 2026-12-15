@@ -4,9 +4,9 @@ import {Photo,PhotoCredit} from '../photos.jsx';
 import {Reliability} from '../history/context.jsx';
 import {VehicleStatusLine} from './ui.jsx';
 
-export function BikeCard({bike,isFavorite,onOpen,onToggleFavorite}){
+export function BikeCard({bike,isFavorite,featured=false,onOpen,onToggleFavorite}){
  return (
-  <article className="moto-card">
+  <article className={`moto-card ${featured?'is-featured':''}`}>
    <div className="card-photo">
     <button
      type="button"
@@ -16,24 +16,21 @@ export function BikeCard({bike,isFavorite,onOpen,onToggleFavorite}){
     >
      <Photo m={bike}/>
     </button>
-    <div className="card-photo-bar">
-     <span className="card-category">{bike.category}</span>
-     <button
-      type="button"
-      className={`card-heart ${isFavorite?'saved':''}`}
-      onClick={()=>onToggleFavorite(bike)}
-      aria-label={isFavorite?`Retirer ${bike.model} des favoris`:`Ajouter ${bike.model} aux favoris`}
-      aria-pressed={isFavorite}
-     >
-      <Heart size={17} fill={isFavorite?'currentColor':'none'}/>
-     </button>
-    </div>
+    <button
+     type="button"
+     className={`card-heart ${isFavorite?'saved':''}`}
+     onClick={()=>onToggleFavorite(bike)}
+     aria-label={isFavorite?`Retirer ${bike.model} des favoris`:`Ajouter ${bike.model} aux favoris`}
+     aria-pressed={isFavorite}
+    >
+     <Heart size={17} fill={isFavorite?'currentColor':'none'}/>
+    </button>
     {(bike.photoStatus!=='exact'||bike.photo?.mediaKind==='illustration')&&(
      <span className="photo-caption">
       {bike.photo?.mediaKind==='illustration'
-       ?'Illustration'
+       ?'Illustration d’archive'
        :bike.photoStatus==='approximate'
-        ?'Variante / exemplaire proche'
+        ?'Exemplaire ou variante proche'
         :'Visuel de remplacement'}
      </span>
     )}
@@ -41,19 +38,19 @@ export function BikeCard({bike,isFavorite,onOpen,onToggleFavorite}){
 
    <div className="card-body">
     <button type="button" className="card-info" onClick={()=>onOpen(bike)}>
-     <div>
+     <div className="card-meta-row">
       <div className="card-meta-line">
        <strong>{bike.brand}</strong>
        <span aria-hidden="true">·</span>
        <span>{bike.country}</span>
+       <span aria-hidden="true">·</span>
+       <span>{bike.category}</span>
       </div>
-      <h3>{bike.model}</h3>
-      {bike.historicalLabel&&<small className="historical-card-label">{bike.historicalLabel}</small>}
+      <ArrowUpRight size={15} className="card-arrow" aria-hidden="true"/>
      </div>
-     <span className="year">
-      {bike.dateLabel}
-      <ArrowUpRight size={15} aria-hidden="true"/>
-     </span>
+     <h3>{bike.model}</h3>
+     <span className="year">{bike.dateLabel}</span>
+     {bike.historicalLabel&&<small className="historical-card-label">{bike.historicalLabel}</small>}
     </button>
 
     <div className="card-status-row">
