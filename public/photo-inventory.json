@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T13:56:47.549207+00:00",
+  "generatedAt": "2026-12-15T19:53:44.179670+00:00",
   "models": [
     {
       "modelId": "1",
@@ -26287,6 +26287,1474 @@
               }
             },
             "checkedAt": "2026-12-15T13:56:47.549207+00:00"
+          }
+        }
+      ]
+    },
+    {
+      "modelId": "1940-harley-wla",
+      "brand": "Harley-Davidson",
+      "model": "WLA — premières séries militaires",
+      "status": "approximate",
+      "note": "WLA donnée comme 1940 dans Commons ; autre exemplaire restauré. Les accessoires visibles ne certifient pas la configuration des premières séries et ne représentent pas le prototype de 1939.",
+      "reviewedAt": "2026-12-15",
+      "files": [
+        {
+          "fileTitle": "File:Harley Davidson 1940 WLA 1.jpg",
+          "match": "approximate",
+          "approved": true,
+          "reviewNote": "WLA donnée comme 1940 dans Commons ; autre exemplaire restauré. Les accessoires visibles ne certifient pas la configuration des premières séries et ne représentent pas le prototype de 1939.",
+          "reason": "Licence et auteur identifiés dans extmetadata",
+          "photo": {
+            "fileTitle": "File:Harley Davidson 1940 WLA 1.jpg",
+            "pageId": 2952323,
+            "query": null,
+            "sourceSha1": "5b33403dc6fa716920c3526a2edd273b2525cb4f",
+            "thumbnailUrl": "https://upload.wikimedia.org/wikipedia/commons/7/71/Harley_Davidson_1940_WLA_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/71/Harley_Davidson_1940_WLA_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:Harley_Davidson_1940_WLA_1.jpg",
+            "author": "Piero at Dutch Wikipedia",
+            "attribution": "Yesterdays Antique Motorcycles en Classic Motorcycle Archive",
+            "creditLine": "Transferred from nl.wikipedia to Commons.",
+            "description": "Een forty five: de Harley-Davidson WLA uit 1940. Liberator.",
+            "width": 640,
+            "height": 480,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY-SA 3.0",
+              "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+              "shareAlike": true,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "metadata": {
+              "DateTime": {
+                "value": "2007-10-21 14:02:39",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Harley Davidson 1940 WLA 1",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "GFDL|License migration completed|Harley-Davidson WLA|Self-published work|Items with VRTS permission confirmed",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Een forty five: de Harley-Davidson WLA uit 1940. Liberator.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "15 October 2005 (original upload date)",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<bdi lang=\"en\" dir=\"ltr\">Transferred from <span class=\"plainlinks\"><a class=\"external text\" data-mw-original-href=\"//nl.wikipedia.org\" href=\"https://nl.wikipedia.org\">nl.wikipedia</a></span> to Commons.</bdi>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"https://en.wikipedia.org/wiki/nl:User:Piero\" class=\"extiw\" title=\"w:nl:User:Piero\">Piero</a> at <a href=\"https://en.wikipedia.org/wiki/nl:\" class=\"extiw\" title=\"w:nl:\">Dutch Wikipedia</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 3.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Attribution": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"http://www.yesterdays.nl/\">Yesterdays Antique Motorcycles</a> en <a rel=\"nofollow\" class=\"external text\" href=\"http://www.motorarchive.com/\">Classic Motorcycle Archive</a>",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "http://creativecommons.org/licenses/by-sa/3.0/",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-3.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "checkedAt": "2026-12-15T19:41:01.733546+00:00"
+          }
+        }
+      ]
+    },
+    {
+      "modelId": "1940-bsa-wm20",
+      "brand": "BSA",
+      "model": "W-M20 — série militaire",
+      "status": "approximate",
+      "note": "M20 militaire donnée comme 1940 à la Shuttleworth Collection ; autre exemplaire restauré. La cylindrée nominale ne fixe pas une valeur précise importée.",
+      "reviewedAt": "2026-12-15",
+      "files": [
+        {
+          "fileTitle": "File:C4197997 1940 BSA M20.jpg",
+          "match": "approximate",
+          "approved": true,
+          "reviewNote": "M20 militaire donnée comme 1940 à la Shuttleworth Collection ; autre exemplaire restauré. La cylindrée nominale ne fixe pas une valeur précise importée.",
+          "reason": "Licence et auteur identifiés dans extmetadata",
+          "photo": {
+            "fileTitle": "File:C4197997 1940 BSA M20.jpg",
+            "pageId": 125741322,
+            "query": null,
+            "sourceSha1": "35476b9565b47e9fd04f2b7c28956554b1f9fade",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/C4197997_1940_BSA_M20.jpg/960px-C4197997_1940_BSA_M20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/93/C4197997_1940_BSA_M20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:C4197997_1940_BSA_M20.jpg",
+            "author": "kitmasterbloke",
+            "attribution": "",
+            "creditLine": "Flickr",
+            "description": "Famous for its aircraft collection, the Shuttleworth Trust at Old Warden is also home to Richard Shuttleworth's extensive collection of vintage vehicles with many more that have been added to the museum subsequently.",
+            "width": 4573,
+            "height": 2893,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY 2.0",
+              "url": "https://creativecommons.org/licenses/by/2.0/",
+              "shareAlike": false,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "metadata": {
+              "DateTime": {
+                "value": "2022-11-20 17:34:35",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "C4197997 1940 BSA M20",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Shuttleworth Collection|Blue motorcycles|1940 motorcycles|Military motorcycles of the United Kingdom|Flickr images reviewed by FlickreviewR 2|Files with coordinates missing SDC location of creation (52° N, 1° W)|Files from Steve Knight Flickr stream|World War II ground equipment and vehicles of the RAF|BSA M20|Motorcycles in Bedfordshire",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "GPSLatitude": {
+                "value": "52.088846",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "-0.322229",
+                "source": "commons-desc-page"
+              },
+              "GPSMapDatum": {
+                "value": "WGS-84",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Famous for its aircraft collection, the Shuttleworth Trust at Old Warden is also home to Richard Shuttleworth's extensive collection of vintage vehicles with many more that have been added to the museum subsequently.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2022-11-17",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/58415659@N00/52505260917/\">Flickr</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "kitmasterbloke",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY 2.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution 2.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by/2.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-2.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "checkedAt": "2026-12-15T19:41:01.733546+00:00"
+          }
+        }
+      ]
+    },
+    {
+      "modelId": "1940-royal-enfield-wdc",
+      "brand": "Royal Enfield",
+      "model": "WD/C",
+      "status": "approximate",
+      "note": "WD/C à soupapes latérales ; millésime de la moto photographiée non confirmé. Autre exemplaire restauré, distinct de la WD/CO à soupapes en tête.",
+      "reviewedAt": "2026-12-15",
+      "files": [
+        {
+          "fileTitle": "File:Royal Enfield WD C.JPG",
+          "match": "approximate",
+          "approved": true,
+          "reviewNote": "WD/C à soupapes latérales ; millésime de la moto photographiée non confirmé. Autre exemplaire restauré, distinct de la WD/CO à soupapes en tête.",
+          "reason": "Domaine public ou CC0 identifié dans extmetadata",
+          "photo": {
+            "fileTitle": "File:Royal Enfield WD C.JPG",
+            "pageId": 24021435,
+            "query": null,
+            "sourceSha1": "11f3ceed0daf67f65119180599977b91ad83d905",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Royal_Enfield_WD_C.JPG/960px-Royal_Enfield_WD_C.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Royal_Enfield_WD_C.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:Royal_Enfield_WD_C.JPG",
+            "author": "Alf van Beem",
+            "attribution": "",
+            "creditLine": "Own work",
+            "description": "Royal Enfield WD C.",
+            "width": 3648,
+            "height": 2736,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC0",
+              "url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+              "shareAlike": false,
+              "attributionRequired": false,
+              "reason": "Domaine public ou CC0 identifié dans extmetadata"
+            },
+            "metadata": {
+              "DateTime": {
+                "value": "2013-01-20 12:35:24",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Royal Enfield WD C",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Taken with Olympus E-520|CC-Zero|Military related photographs by Alf van Beem|Military vehicles in the Cavaleriemuseum Amersfoort|Royal Enfield military motorcycles",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Royal Enfield WD C.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2010-01-26 11:48:15",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "Alf van Beem",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Zero, Public Domain Dedication",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "checkedAt": "2026-12-15T19:41:01.733546+00:00"
+          }
+        }
+      ]
+    },
+    {
+      "modelId": "1940-matchless-g3wo",
+      "brand": "Matchless",
+      "model": "G3/WO — fourche à parallélogramme",
+      "status": "approximate",
+      "note": "G3 en configuration civile, donnée comme circa 1940, à fourche à parallélogramme : variante proche, pas la G3/WO militaire du musée. Ne représente pas la G3L à fourche télescopique.",
+      "reviewedAt": "2026-12-15",
+      "files": [
+        {
+          "fileTitle": "File:1940 Matchless G3.jpg",
+          "match": "approximate",
+          "approved": true,
+          "reviewNote": "G3 en configuration civile, donnée comme circa 1940, à fourche à parallélogramme : variante proche, pas la G3/WO militaire du musée. Ne représente pas la G3L à fourche télescopique.",
+          "reason": "Licence et auteur identifiés dans extmetadata",
+          "photo": {
+            "fileTitle": "File:1940 Matchless G3.jpg",
+            "pageId": 80198972,
+            "query": null,
+            "sourceSha1": "802ed302b8fba115f81706cf21a17a61da34cf42",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/1940_Matchless_G3.jpg/960px-1940_Matchless_G3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/de/1940_Matchless_G3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:1940_Matchless_G3.jpg",
+            "author": "Yesterdays Antique Motorcycles",
+            "attribution": "",
+            "creditLine": "https://www.yesterdays.nl/product/matchless-1940-g3-350-cc-1-cyl-ohv/",
+            "description": "ca. 1940 Matchless G3 350cc OHV motorcycle",
+            "width": 1011,
+            "height": 710,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY-SA 4.0",
+              "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+              "shareAlike": true,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "metadata": {
+              "DateTime": {
+                "value": "2019-07-06 10:03:06",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "1940 Matchless G3",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Self-published work|Items with VRTS permission confirmed|Motorcycles facing right|Black motorcycles|Files from Yesterdays Antique Motorcycles or the Classic Motorcycle Archive|Matchless G3",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "ca. 1940 Matchless G3 350cc OHV motorcycle",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "6-7-2019",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.yesterdays.nl/product/matchless-1940-g3-350-cc-1-cyl-ohv/\">https://www.yesterdays.nl/product/matchless-1940-g3-350-cc-1-cyl-ohv/</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "Yesterdays Antique Motorcycles",
+                "source": "commons-desc-page"
+              },
+              "Permission": {
+                "value": "<div style=\"margin:.5em auto; border:2px solid #e0e0e0; background-color:#f0f0f0; padding:4px 8px\">\n<div style=\"text-align:center;\">This image comes from <a rel=\"nofollow\" class=\"external text\" href=\"http://www.yesterdays.nl/\">Yesterdays Antique Motorcycles</a> or from the <a rel=\"nofollow\" class=\"external text\" href=\"http://www.motorarchive.com/\">Classic Motorcycle Archive</a>. From 2007-april 2020, this image was licensed under both <a href=\"//commons.wikimedia.org/wiki/Commons:GNU_Free_Documentation_License\" title=\"Commons:GNU Free Documentation License\">GFDL</a> and CC-BY-SA-2.5. <br>The current license is CC-BY-SA-4.0.</div>\n<div class=\"responsive-license-cc layouttemplate licensetpl\" dir=\"ltr\" lang=\"en\"><div class=\"rlicense-icons\"><span class=\"skin-invert\" typeof=\"mw:File\"><span title=\"w:en:Creative Commons\"><img alt=\"w:en:Creative Commons\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/CC_some_rights_reserved.svg/120px-CC_some_rights_reserved.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"90\" height=\"36\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/CC_some_rights_reserved.svg/250px-CC_some_rights_reserved.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"744\" data-file-height=\"300\"></span></span><br>\n<span class=\"skin-invert\" typeof=\"mw:File\"><span title=\"attribution\"><img alt=\"attribution\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Cc-by_new_white.svg/40px-Cc-by_new_white.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"24\" height=\"24\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Cc-by_new_white.svg/60px-Cc-by_new_white.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"64\" data-file-height=\"64\"></span></span> <span class=\"skin-invert\" typeof=\"mw:File\"><span title=\"share alike\"><img alt=\"share alike\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Cc-sa_white.svg/40px-Cc-sa_white.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"24\" height=\"24\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Cc-sa_white.svg/60px-Cc-sa_white.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"64\" data-file-height=\"64\"></span></span></div><div class=\"rlicense-text\"><div class=\"rlicense-declaration\">This file is licensed under the <a href=\"https://en.wikipedia.org/wiki/en:Creative_Commons\" class=\"extiw\" title=\"w:en:Creative Commons\">Creative Commons</a> <a href=\"//creativecommons.org/licenses/by-sa/4.0/deed.en\" class=\"extiw\" title=\"creativecommons:by-sa/4.0/deed.en\">Attribution-Share Alike 4.0 International</a> license.</div><div class=\"rlicense-desc\" style=\"text-align:start;\" lang=\"en\">\n<dl><dd>You are free:\n<ul><li><b>to share</b> – to copy, distribute and transmit the work</li>\n<li><b>to remix</b> – to adapt the work</li></ul></dd>\n<dd>Under the following conditions:\n<ul><li><b>attribution</b> – You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use.</li>\n<li><b>share alike</b> – If you remix, transform, or build upon the material, you must distribute your contributions under the <a href=\"https://creativecommons.org/share-your-work/licensing-considerations/compatible-licenses\" class=\"extiw\" title=\"ccorg:share-your-work/licensing-considerations/compatible-licenses\">same or compatible license</a> as the original.</li></ul></dd></dl></div><span class=\"licensetpl_link\" style=\"display:none;\">https://creativecommons.org/licenses/by-sa/4.0</span><span class=\"licensetpl_short\" style=\"display:none;\">CC BY-SA 4.0 </span><span class=\"licensetpl_long\" style=\"display:none;\">Creative Commons Attribution-Share Alike 4.0 </span><span class=\"licensetpl_link_req\" style=\"display:none;\">true</span><span class=\"licensetpl_attr_req\" style=\"display:none;\">true</span></div></div>\n<p><span class=\"layouttemplateargs\" style=\"display:none;speak:none;\" title=\"template=PermissionTicket 1%3Dhttps%3A%2F%2Fticket.wikimedia.org%2Fotrs%2Findex.pl%3FAction%3DAgentTicketZoom%26TicketNumber%3D2007071710013063 2%3D2007071710013063\"> </span>\n</p>\n<style data-mw-deduplicate=\"TemplateStyles:r1254222110\">.mw-parser-output .messagebox{margin:4px 0;width:auto;border-collapse:collapse;border:2px solid var(--border-color-progressive,#6485d1);background-color:var(--background-color-neutral-subtle,#fbfcff);color:var(--color-base,#202122);box-sizing:border-box;border-inline-start-width:8px}.mw-parser-output .messagebox.mbox-small{font-size:88%;line-height:1.25em}.mw-parser-output .mbox-warning,.mw-parser-output .mbox-speedy{border:2px solid var(--border-color-error,#b22222);background:var(--background-color-error-subtle,#ffdbdb);border-inline-start-width:8px}.mw-parser-output .mbox-serious,.mw-parser-output .mbox-delete,.mw-parser-output .mbox-stop{border:2px solid var(--border-color-error,#b22222);border-inline-start-width:8px}.mw-parser-output .mbox-issue,.mw-parser-output .mbox-content{border:2px solid #f28500;background:var(--background-color-warning-subtle,#ffe);border-inline-start-width:8px}.mw-parser-output .mbox-query,.mw-parser-output .mbox-style{border:2px solid #f4c430;background:var(--background-color-warning-subtle,#ffe);border-inline-start-width:8px}.mw-parser-output .mbox-shit{border:2px solid #960;border-inline-start-width:8px}.mw-parser-output .mbox-license{border:2px solid #88a;border-inline-start-width:initial}.mw-parser-output .mbox-legal{border:2px solid var(--border-color-notice,#666);background:var(--background-color-base,#fff);border-inline-start-width:8px}.mw-parser-output .mbox-honor{border:2px solid #ca3;background:var(--background-color-warning-subtle,#fcf4db);border-inline-start-width:8px}.mw-parser-output .mbox-growth{border:2px solid #8d4;background:var(--background-color-success-subtle,#d5fdf4);border-inline-start-width:8px}.mw-parser-output .mbox-move{border:2px solid #93c;border-inline-start-width:8px}.mw-parser-output .mbox-protection,.mw-parser-output .mbox-message{border:2px solid var(--border-color-base,#aaa);border-inline-start-width:8px}.mw-parser-output .messagebox .mbox-text{border:none;padding:0.25em 0.9em;width:100%}.mw-parser-output .messagebox .mbox-image{border:none;padding-top:2px;padding-bottom:2px;padding-inline-start:0.9em;padding-inline-end:0;text-align:center}.mw-parser-output .messagebox .mbox-imageright{border:none;padding-top:2px;padding-bottom:2px;padding-inline-start:0;padding-inline-end:0.9em;text-align:center}.mw-parser-output .messagebox .mbox-empty-cell{border:none;padding:0;width:1px}.mw-parser-output .messagebox .mbox-invalid-type{text-align:center}@media(min-width:720px){.mw-parser-output .messagebox{margin:4px 10%}.mw-parser-output .messagebox.mbox-small{clear:right;float:right;margin:4px 0 4px 1em;width:238px}}body.skin--responsive .mw-parser-output table.messagebox img{max-width:none!important}</style><table class=\"plainlinks messagebox mbox-notice layouttemplate\" role=\"presentation\" style=\"margin:0.3em 0;width:100%;\"><tbody><tr><td class=\"mbox-image\"><span typeof=\"mw:File\"><span title=\"VRT Wikimedia\"><img alt=\"VRT Wikimedia\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Permission_logo_2021.svg/120px-Permission_logo_2021.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"75\" height=\"48\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Permission_logo_2021.svg/250px-Permission_logo_2021.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"935\" data-file-height=\"600\"></span></span></td><td class=\"mbox-text\">This work is <a href=\"https://freedomdefined.org/Definition\" class=\"extiw\" title=\"freedomdefined:Definition\">free</a> and may be used by anyone for any purpose. If you wish to <b><a href=\"//commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia\" title=\"Commons:Reusing content outside Wikimedia\">use this content</a></b>, you do not need to request permission as long as you follow any licensing requirements mentioned on this page.\n<p>The Wikimedia Foundation has received an e-mail confirming that the copyright holder has approved publication under the terms mentioned on this page. This correspondence has been <strong style=\"color: var(--color-content-added, darkgreen);\">reviewed</strong> by a <a href=\"//commons.wikimedia.org/wiki/Template:PermissionTicket/Users\" title=\"Template:PermissionTicket/Users\">Volunteer Response Team (VRT) member</a> and stored in our <a href=\"//commons.wikimedia.org/wiki/Commons:Volunteer_Response_Team\" title=\"Commons:Volunteer Response Team\">permission archive</a>. The correspondence is available to trusted volunteers as <b><a href=\"https://ticket.wikimedia.org/otrs/index.pl?Action=AgentTicketZoom&amp;TicketNumber=2007071710013063\" class=\"extiw\" title=\"ticket:2007071710013063\">ticket #2007071710013063</a></b>.\n</p><p><small>If you have questions about the archived correspondence, please use the <a href=\"//commons.wikimedia.org/wiki/Commons:Volunteer_Response_Team/Noticeboard\" title=\"Commons:Volunteer Response Team/Noticeboard\">VRT noticeboard</a>.</small>\n<small>Ticket link: <a class=\"external free\" href=\"https://ticket.wikimedia.org/otrs/index.pl?Action=AgentTicketZoom&amp;TicketNumber=2007071710013063\">https://ticket.wikimedia.org/otrs/index.pl?Action=AgentTicketZoom&amp;TicketNumber=2007071710013063</a></small>\n<br><small>Find other files from the same ticket:</small> <span typeof=\"mw:File\"><a href=\"https://wcqs-beta.wmflabs.org/#%23defaultView%3AImageGrid%09%0ASELECT%20%3Fimage%20%20%20%7B%0A%20%20%3Ffile%20wdt%3AP6305%20%222007071710013063%22%20.%0A%20%20%3Ffile%20schema%3Aurl%20%3Fimage.%0A%7D%20%0A\" title=\"SDC query (SPARQL)\" rel=\"nofollow\"><img alt=\"SDC query (SPARQL)\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Wikimedia_Commons_Query_Service_Logo.svg/20px-Wikimedia_Commons_Query_Service_Logo.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"15\" height=\"20\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Wikimedia_Commons_Query_Service_Logo.svg/40px-Wikimedia_Commons_Query_Service_Logo.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"512\" data-file-height=\"688\"></a></span>\n</p>\n<span id=\"field-otrs\" title=\"https://ticket.wikimedia.org/otrs/index.pl?Action=AgentTicketZoom&amp;TicketNumber=2007071710013063\"></span></td></tr></tbody></table>\n</div>",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "checkedAt": "2026-12-15T19:41:01.733546+00:00"
+          }
+        }
+      ]
+    },
+    {
+      "modelId": "1940-ariel-wng",
+      "brand": "Ariel",
+      "model": "W/NG",
+      "status": "approximate",
+      "note": "Ariel W/NG militaire, millésime photographié non confirmé. Autre exemplaire restauré ; ne certifie pas la configuration de l’exemplaire de 1940 documenté.",
+      "reviewedAt": "2026-12-15",
+      "files": [
+        {
+          "fileTitle": "File:Ariel W NG 350.JPG",
+          "match": "approximate",
+          "approved": true,
+          "reviewNote": "Ariel W/NG militaire, millésime photographié non confirmé. Autre exemplaire restauré ; ne certifie pas la configuration de l’exemplaire de 1940 documenté.",
+          "reason": "Domaine public ou CC0 identifié dans extmetadata",
+          "photo": {
+            "fileTitle": "File:Ariel W NG 350.JPG",
+            "pageId": 24021350,
+            "query": null,
+            "sourceSha1": "c198091bcac44c2568473323940d14dd4fb66f7d",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Ariel_W_NG_350.JPG/960px-Ariel_W_NG_350.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/93/Ariel_W_NG_350.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:Ariel_W_NG_350.JPG",
+            "author": "Alf van Beem",
+            "attribution": "",
+            "creditLine": "Own work",
+            "description": "Ariel W/NG 350",
+            "width": 3488,
+            "height": 2616,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC0",
+              "url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+              "shareAlike": false,
+              "attributionRequired": false,
+              "reason": "Domaine public ou CC0 identifié dans extmetadata"
+            },
+            "metadata": {
+              "DateTime": {
+                "value": "2013-01-20 12:31:47",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Ariel W NG 350",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Taken with Fujifilm FinePix S9500|CC-Zero|Ariel W/NG|Military related photographs by Alf van Beem",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Ariel W/NG 350",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2008-09-27 08:34:46",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "Alf van Beem",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Zero, Public Domain Dedication",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "checkedAt": "2026-12-15T19:41:01.733546+00:00"
+          }
+        }
+      ]
+    },
+    {
+      "modelId": "1940-moto-guzzi-alce",
+      "brand": "Moto Guzzi",
+      "model": "Alce",
+      "status": "approximate",
+      "note": "Alce de 1939 : autre millésime/exemplaire de la famille, sans certifier la livrée ni la configuration de l’Alce de 1940 documentée.",
+      "reviewedAt": "2026-12-15",
+      "files": [
+        {
+          "fileTitle": "File:Moto Guzzi Alce 500 1939.jpg",
+          "match": "approximate",
+          "approved": true,
+          "reviewNote": "Alce de 1939 : autre millésime/exemplaire de la famille, sans certifier la livrée ni la configuration de l’Alce de 1940 documentée.",
+          "reason": "Licence et auteur identifiés dans extmetadata",
+          "photo": {
+            "fileTitle": "File:Moto Guzzi Alce 500 1939.jpg",
+            "pageId": 17832056,
+            "query": null,
+            "sourceSha1": "62b76ee32de66ef0996adf4bcebda7eb083a45d1",
+            "thumbnailUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Moto_Guzzi_Alce_500_1939.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Moto_Guzzi_Alce_500_1939.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:Moto_Guzzi_Alce_500_1939.jpg",
+            "author": "Yesterdays Antique Motorcycles",
+            "attribution": "",
+            "creditLine": "http://www.yesterdays.nl/moto-guzzi-1939-alce-p-1631.html",
+            "description": "Moto Guzzi Alce from 1939",
+            "width": 671,
+            "height": 474,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY-SA 4.0",
+              "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+              "shareAlike": true,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "metadata": {
+              "DateTime": {
+                "value": "2011-12-28 20:30:01",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Moto Guzzi Alce 500 1939",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "GFDL|Moto Guzzi Alce|License migration redundant|CC-BY-SA-4.0,3.0,2.5,2.0,1.0|Self-published work|Items with VRTS permission confirmed|Files from Yesterdays Antique Motorcycles or the Classic Motorcycle Archive",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Moto Guzzi Alce from 1939",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2011-12-29",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external free\" href=\"http://www.yesterdays.nl/moto-guzzi-1939-alce-p-1631.html\">http://www.yesterdays.nl/moto-guzzi-1939-alce-p-1631.html</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "Yesterdays Antique Motorcycles",
+                "source": "commons-desc-page"
+              },
+              "Permission": {
+                "value": "<div style=\"margin:.5em auto; border:2px solid #e0e0e0; background-color:#f0f0f0; padding:4px 8px\">\n<div style=\"text-align:center;\">This image comes from <a rel=\"nofollow\" class=\"external text\" href=\"http://www.yesterdays.nl/\">Yesterdays Antique Motorcycles</a> or from the <a rel=\"nofollow\" class=\"external text\" href=\"http://www.motorarchive.com/\">Classic Motorcycle Archive</a>. From 2007-april 2020, this image was licensed under both <a href=\"//commons.wikimedia.org/wiki/Commons:GNU_Free_Documentation_License\" title=\"Commons:GNU Free Documentation License\">GFDL</a> and CC-BY-SA-2.5. <br>The current license is CC-BY-SA-4.0.</div>\n<div class=\"responsive-license-cc layouttemplate licensetpl\" dir=\"ltr\" lang=\"en\"><div class=\"rlicense-icons\"><span class=\"skin-invert\" typeof=\"mw:File\"><span title=\"w:en:Creative Commons\"><img alt=\"w:en:Creative Commons\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/CC_some_rights_reserved.svg/120px-CC_some_rights_reserved.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"90\" height=\"36\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/CC_some_rights_reserved.svg/250px-CC_some_rights_reserved.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"744\" data-file-height=\"300\"></span></span><br>\n<span class=\"skin-invert\" typeof=\"mw:File\"><span title=\"attribution\"><img alt=\"attribution\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Cc-by_new_white.svg/40px-Cc-by_new_white.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"24\" height=\"24\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Cc-by_new_white.svg/60px-Cc-by_new_white.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"64\" data-file-height=\"64\"></span></span> <span class=\"skin-invert\" typeof=\"mw:File\"><span title=\"share alike\"><img alt=\"share alike\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Cc-sa_white.svg/40px-Cc-sa_white.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"24\" height=\"24\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Cc-sa_white.svg/60px-Cc-sa_white.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"64\" data-file-height=\"64\"></span></span></div><div class=\"rlicense-text\"><div class=\"rlicense-declaration\">This file is licensed under the <a href=\"https://en.wikipedia.org/wiki/en:Creative_Commons\" class=\"extiw\" title=\"w:en:Creative Commons\">Creative Commons</a> <a href=\"//creativecommons.org/licenses/by-sa/4.0/deed.en\" class=\"extiw\" title=\"creativecommons:by-sa/4.0/deed.en\">Attribution-Share Alike 4.0 International</a> license.</div><div class=\"rlicense-desc\" style=\"text-align:start;\" lang=\"en\">\n<dl><dd>You are free:\n<ul><li><b>to share</b> – to copy, distribute and transmit the work</li>\n<li><b>to remix</b> – to adapt the work</li></ul></dd>\n<dd>Under the following conditions:\n<ul><li><b>attribution</b> – You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use.</li>\n<li><b>share alike</b> – If you remix, transform, or build upon the material, you must distribute your contributions under the <a href=\"https://creativecommons.org/share-your-work/licensing-considerations/compatible-licenses\" class=\"extiw\" title=\"ccorg:share-your-work/licensing-considerations/compatible-licenses\">same or compatible license</a> as the original.</li></ul></dd></dl></div><span class=\"licensetpl_link\" style=\"display:none;\">https://creativecommons.org/licenses/by-sa/4.0</span><span class=\"licensetpl_short\" style=\"display:none;\">CC BY-SA 4.0 </span><span class=\"licensetpl_long\" style=\"display:none;\">Creative Commons Attribution-Share Alike 4.0 </span><span class=\"licensetpl_link_req\" style=\"display:none;\">true</span><span class=\"licensetpl_attr_req\" style=\"display:none;\">true</span></div></div>\n<p><span class=\"layouttemplateargs\" style=\"display:none;speak:none;\" title=\"template=PermissionTicket 1%3Dhttps%3A%2F%2Fticket.wikimedia.org%2Fotrs%2Findex.pl%3FAction%3DAgentTicketZoom%26TicketNumber%3D2007071710013063 2%3D2007071710013063\"> </span>\n</p>\n<style data-mw-deduplicate=\"TemplateStyles:r1254222110\">.mw-parser-output .messagebox{margin:4px 0;width:auto;border-collapse:collapse;border:2px solid var(--border-color-progressive,#6485d1);background-color:var(--background-color-neutral-subtle,#fbfcff);color:var(--color-base,#202122);box-sizing:border-box;border-inline-start-width:8px}.mw-parser-output .messagebox.mbox-small{font-size:88%;line-height:1.25em}.mw-parser-output .mbox-warning,.mw-parser-output .mbox-speedy{border:2px solid var(--border-color-error,#b22222);background:var(--background-color-error-subtle,#ffdbdb);border-inline-start-width:8px}.mw-parser-output .mbox-serious,.mw-parser-output .mbox-delete,.mw-parser-output .mbox-stop{border:2px solid var(--border-color-error,#b22222);border-inline-start-width:8px}.mw-parser-output .mbox-issue,.mw-parser-output .mbox-content{border:2px solid #f28500;background:var(--background-color-warning-subtle,#ffe);border-inline-start-width:8px}.mw-parser-output .mbox-query,.mw-parser-output .mbox-style{border:2px solid #f4c430;background:var(--background-color-warning-subtle,#ffe);border-inline-start-width:8px}.mw-parser-output .mbox-shit{border:2px solid #960;border-inline-start-width:8px}.mw-parser-output .mbox-license{border:2px solid #88a;border-inline-start-width:initial}.mw-parser-output .mbox-legal{border:2px solid var(--border-color-notice,#666);background:var(--background-color-base,#fff);border-inline-start-width:8px}.mw-parser-output .mbox-honor{border:2px solid #ca3;background:var(--background-color-warning-subtle,#fcf4db);border-inline-start-width:8px}.mw-parser-output .mbox-growth{border:2px solid #8d4;background:var(--background-color-success-subtle,#d5fdf4);border-inline-start-width:8px}.mw-parser-output .mbox-move{border:2px solid #93c;border-inline-start-width:8px}.mw-parser-output .mbox-protection,.mw-parser-output .mbox-message{border:2px solid var(--border-color-base,#aaa);border-inline-start-width:8px}.mw-parser-output .messagebox .mbox-text{border:none;padding:0.25em 0.9em;width:100%}.mw-parser-output .messagebox .mbox-image{border:none;padding-top:2px;padding-bottom:2px;padding-inline-start:0.9em;padding-inline-end:0;text-align:center}.mw-parser-output .messagebox .mbox-imageright{border:none;padding-top:2px;padding-bottom:2px;padding-inline-start:0;padding-inline-end:0.9em;text-align:center}.mw-parser-output .messagebox .mbox-empty-cell{border:none;padding:0;width:1px}.mw-parser-output .messagebox .mbox-invalid-type{text-align:center}@media(min-width:720px){.mw-parser-output .messagebox{margin:4px 10%}.mw-parser-output .messagebox.mbox-small{clear:right;float:right;margin:4px 0 4px 1em;width:238px}}body.skin--responsive .mw-parser-output table.messagebox img{max-width:none!important}</style><table class=\"plainlinks messagebox mbox-notice layouttemplate\" role=\"presentation\" style=\"margin:0.3em 0;width:100%;\"><tbody><tr><td class=\"mbox-image\"><span typeof=\"mw:File\"><span title=\"VRT Wikimedia\"><img alt=\"VRT Wikimedia\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Permission_logo_2021.svg/120px-Permission_logo_2021.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"75\" height=\"48\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Permission_logo_2021.svg/250px-Permission_logo_2021.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"935\" data-file-height=\"600\"></span></span></td><td class=\"mbox-text\">This work is <a href=\"https://freedomdefined.org/Definition\" class=\"extiw\" title=\"freedomdefined:Definition\">free</a> and may be used by anyone for any purpose. If you wish to <b><a href=\"//commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia\" title=\"Commons:Reusing content outside Wikimedia\">use this content</a></b>, you do not need to request permission as long as you follow any licensing requirements mentioned on this page.\n<p>The Wikimedia Foundation has received an e-mail confirming that the copyright holder has approved publication under the terms mentioned on this page. This correspondence has been <strong style=\"color: var(--color-content-added, darkgreen);\">reviewed</strong> by a <a href=\"//commons.wikimedia.org/wiki/Template:PermissionTicket/Users\" title=\"Template:PermissionTicket/Users\">Volunteer Response Team (VRT) member</a> and stored in our <a href=\"//commons.wikimedia.org/wiki/Commons:Volunteer_Response_Team\" title=\"Commons:Volunteer Response Team\">permission archive</a>. The correspondence is available to trusted volunteers as <b><a href=\"https://ticket.wikimedia.org/otrs/index.pl?Action=AgentTicketZoom&amp;TicketNumber=2007071710013063\" class=\"extiw\" title=\"ticket:2007071710013063\">ticket #2007071710013063</a></b>.\n</p><p><small>If you have questions about the archived correspondence, please use the <a href=\"//commons.wikimedia.org/wiki/Commons:Volunteer_Response_Team/Noticeboard\" title=\"Commons:Volunteer Response Team/Noticeboard\">VRT noticeboard</a>.</small>\n<small>Ticket link: <a class=\"external free\" href=\"https://ticket.wikimedia.org/otrs/index.pl?Action=AgentTicketZoom&amp;TicketNumber=2007071710013063\">https://ticket.wikimedia.org/otrs/index.pl?Action=AgentTicketZoom&amp;TicketNumber=2007071710013063</a></small>\n<br><small>Find other files from the same ticket:</small> <span typeof=\"mw:File\"><a href=\"https://wcqs-beta.wmflabs.org/#%23defaultView%3AImageGrid%09%0ASELECT%20%3Fimage%20%20%20%7B%0A%20%20%3Ffile%20wdt%3AP6305%20%222007071710013063%22%20.%0A%20%20%3Ffile%20schema%3Aurl%20%3Fimage.%0A%7D%20%0A\" title=\"SDC query (SPARQL)\" rel=\"nofollow\"><img alt=\"SDC query (SPARQL)\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Wikimedia_Commons_Query_Service_Logo.svg/20px-Wikimedia_Commons_Query_Service_Logo.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"15\" height=\"20\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Wikimedia_Commons_Query_Service_Logo.svg/40px-Wikimedia_Commons_Query_Service_Logo.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"512\" data-file-height=\"688\"></a></span>\n</p>\n<span id=\"field-otrs\" title=\"https://ticket.wikimedia.org/otrs/index.pl?Action=AgentTicketZoom&amp;TicketNumber=2007071710013063\"></span></td></tr></tbody></table>\n</div>",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "checkedAt": "2026-12-15T19:41:01.733546+00:00"
+          }
+        }
+      ]
+    },
+    {
+      "modelId": "1941-bmw-r75",
+      "brand": "BMW",
+      "model": "R 75 — attelage militaire",
+      "status": "approximate",
+      "note": "BMW R75 militaire avec side-car ; millésime de l’exemplaire photographié non confirmé. Autre exemplaire/configuration restaurée, distinct des R75/5 et des R71.",
+      "reviewedAt": "2026-12-15",
+      "files": [
+        {
+          "fileTitle": "File:Ebermannstadt BMW R75 military 17RM1329.jpg",
+          "match": "approximate",
+          "approved": true,
+          "reviewNote": "BMW R75 militaire avec side-car ; millésime de l’exemplaire photographié non confirmé. Autre exemplaire/configuration restaurée, distinct des R75/5 et des R71.",
+          "reason": "Licence et auteur identifiés dans extmetadata",
+          "photo": {
+            "fileTitle": "File:Ebermannstadt BMW R75 military 17RM1329.jpg",
+            "pageId": 60827150,
+            "query": null,
+            "sourceSha1": "c3bb10cedcba9ce0b72d886ef97fef48e6e9a8bb",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Ebermannstadt_BMW_R75_military_17RM1329.jpg/960px-Ebermannstadt_BMW_R75_military_17RM1329.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/48/Ebermannstadt_BMW_R75_military_17RM1329.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:Ebermannstadt_BMW_R75_military_17RM1329.jpg",
+            "author": "Ermell",
+            "attribution": "",
+            "creditLine": "Own work",
+            "description": "Motorradgespann BMW R 75 der Wehrmacht",
+            "width": 5184,
+            "height": 3888,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY-SA 4.0",
+              "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+              "shareAlike": true,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "metadata": {
+              "DateTime": {
+                "value": "2017-07-11 07:42:30",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Ebermannstadt BMW R75 military 17RM1329",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Motorcycles in Germany|Germany photographs taken on 2017-07-09|Blackout lights|Motorcycles facing left|BMW R75 in military service|Brown motorcycles|Uploaded with LrMediaWiki|Photographs by Ermell|2017 photographs of Bavaria|Files with coordinates missing SDC location of creation (49° N, 11° E)|Transport in Ebermannstadt|Images by User:Ermell taken in 2017|Taken with Olympus E-M1 Mark II and Olympus M.Zuiko Digital ED 12-40mm f/2.8 PRO|Unlawful worn military uniforms",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "quality",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "GPSLatitude": {
+                "value": "49.776872",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "11.186325",
+                "source": "commons-desc-page"
+              },
+              "GPSMapDatum": {
+                "value": "WGS-84",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Motorradgespann BMW R 75 der Wehrmacht",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2017-07-09",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Ermell\" title=\"User:Ermell\">Ermell</a>",
+                "source": "commons-desc-page"
+              },
+              "Permission": {
+                "value": "<table class=\"toccolours\" style=\"width:100%; margin-top:10px;\" cellpadding=\"2\">\n\n<tbody><tr class=\"plainlinks\">\n<td><span typeof=\"mw:File\"><a href=\"//commons.wikimedia.org/wiki/File:Twemoji_1f4f7.svg\" class=\"mw-file-description\"><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Twemoji_1f4f7.svg/40px-Twemoji_1f4f7.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"25\" height=\"25\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Twemoji_1f4f7.svg/60px-Twemoji_1f4f7.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"512\" data-file-height=\"512\"></a></span>  <a href=\"https://upload.wikimedia.org/wikipedia/commons/4/48/Ebermannstadt_BMW_R75_military_17RM1329.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=api&amp;utm_content=original\" class=\"internal\" title=\"Ebermannstadt BMW R75 military 17RM1329.jpg\">This Photo</a> was taken by <i><b><a href=\"//commons.wikimedia.org/wiki/User:Ermell\" title=\"User:Ermell\">Reinhold Möller</a></b></i>.  <span typeof=\"mw:File\"><a href=\"//commons.wikimedia.org/wiki/File:Twemoji_1f468.svg\" class=\"mw-file-description\"><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Twemoji_1f468.svg/40px-Twemoji_1f468.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"25\" height=\"25\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Twemoji_1f468.svg/60px-Twemoji_1f468.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"512\" data-file-height=\"512\"></a></span>\n</td>\n<td align=\"right\">Feel free to use my photos, but please mention me as the author and send me a  <a class=\"external text\" data-mw-original-href=\"http://commons.wikimedia.org/w/index.php?title=User_talk:Ermell&amp;action=edit&amp;section=new\" href=\"https://commons.wikimedia.org/w/index.php?title=User_talk:Ermell&amp;action=edit&amp;section=new\">message</a>. <span typeof=\"mw:File\"><a href=\"//commons.wikimedia.org/wiki/File:Crystal_128_mail.png\" class=\"mw-file-description\"><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Crystal_128_mail.png/40px-Crystal_128_mail.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"25\" height=\"25\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Crystal_128_mail.png/60px-Crystal_128_mail.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"128\" data-file-height=\"128\"></a></span>\n</td></tr></tbody></table>\n<div style=\"clear:both; border:2px solid #00cc00; background-color:#f7f7f7; margin-top:6px;\">\n<table><tbody><tr><td style=\"padding:4px;\"><span typeof=\"mw:File\"><a href=\"//commons.wikimedia.org/wiki/File:Telif_inceleme.png\" class=\"mw-file-description\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/a/a5/Telif_inceleme.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail_unscaled\" decoding=\"async\" loading=\"lazy\" width=\"64\" height=\"64\" class=\"mw-file-element\" data-file-width=\"110\" data-file-height=\"110\"></a></span>\n</td><td style=\"padding:4px;\"><div style=\"margin-top:0.5em;\">This image is <b>not <a href=\"https://en.wikipedia.org/wiki/Public_domain\" class=\"extiw\" title=\"en:Public domain\">public domain</a></b>. Please respect the copyright protection. It may only be used according to the rules mentioned here. This specifically <b>excludes use in social media</b>, if applicable terms of the licenses listed here not appropriate.</div>\n</td></tr></tbody></table>\n<table><tbody><tr><td style=\"padding:4px;\"><span typeof=\"mw:File\"><a href=\"//commons.wikimedia.org/wiki/File:Upload-problem2.svg\" class=\"mw-file-description\"><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Upload-problem2.svg/120px-Upload-problem2.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"64\" height=\"57\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Upload-problem2.svg/250px-Upload-problem2.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"159\" data-file-height=\"142\"></a></span>\n</td><td style=\"padding:4px;\"><div style=\"margin-top:0.5em;\">Please do not upload an updated image here without consultation with the Author. The author would like to make corrections only at his own source. This ensures that the changes are preserved.<br>Please if you think that any changes should be required, please inform the author.<br>Otherwise you can upload a new image with a new name. Please use one of the templates <a href=\"//commons.wikimedia.org/wiki/Template:Derived_from\" title=\"Template:Derived from\">derivative</a> or <a href=\"//commons.wikimedia.org/wiki/Template:Extracted_from\" title=\"Template:Extracted from\">extract</a>.</div>\n</td></tr></tbody></table></div>",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "checkedAt": "2026-12-15T19:53:44.179670+00:00"
+          }
+        }
+      ]
+    },
+    {
+      "modelId": "1941-zundapp-ks750",
+      "brand": "Zündapp",
+      "model": "KS 750",
+      "status": "approximate",
+      "note": "KS750 photographiée au War & Peace Show2010 ; autre exemplaire restauré, millésime non confirmé. Les accessoires ne certifient pas la configuration des premières séries de1941.",
+      "reviewedAt": "2026-12-15",
+      "files": [
+        {
+          "fileTitle": "File:Zundapp KS750 WH108675 at the War & Peace show 2010.JPG",
+          "match": "approximate",
+          "approved": true,
+          "reviewNote": "KS750 photographiée au War & Peace Show2010 ; autre exemplaire restauré, millésime non confirmé. Les accessoires ne certifient pas la configuration des premières séries de1941.",
+          "reason": "Domaine public ou CC0 identifié dans extmetadata",
+          "photo": {
+            "fileTitle": "File:Zundapp KS750 WH108675 at the War & Peace show 2010.JPG",
+            "pageId": 45892452,
+            "query": null,
+            "sourceSha1": "77ae7d88a1d0d6d9197f7648eb201f26905cd9f6",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Zundapp_KS750_WH108675_at_the_War_%26_Peace_show_2010.JPG/960px-Zundapp_KS750_WH108675_at_the_War_%26_Peace_show_2010.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Zundapp_KS750_WH108675_at_the_War_%26_Peace_show_2010.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:Zundapp_KS750_WH108675_at_the_War_%26_Peace_show_2010.JPG",
+            "author": "Alf van Beem",
+            "attribution": "",
+            "creditLine": "Own work",
+            "description": "Photographed at the War & Peace show.",
+            "width": 3113,
+            "height": 2334,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC0",
+              "url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+              "shareAlike": false,
+              "attributionRequired": false,
+              "reason": "Domaine public ou CC0 identifié dans extmetadata"
+            },
+            "metadata": {
+              "DateTime": {
+                "value": "2015-12-26 16:01:48",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Zundapp KS750 WH108675 at the War & Peace show 2010",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "CC-Zero|Zündapp motorcycles|Photographs by Alf van Beem|Military motorcycles at the War and Peace Show 2010",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Photographed at the War &amp; Peace show.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2010-07-23 16:28:50",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "Alf van Beem",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Zero, Public Domain Dedication",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "checkedAt": "2026-12-15T19:53:44.179670+00:00"
+          }
+        }
+      ]
+    },
+    {
+      "modelId": "1941-matchless-g3l",
+      "brand": "Matchless",
+      "model": "G3L — fourche télescopique",
+      "status": "approximate",
+      "note": "G3L donnée comme1941 au rassemblement du Speichenmuseum ; autre exemplaire/configuration restaurée. La fourche télescopique la distingue de la G3/WO.",
+      "reviewedAt": "2026-12-15",
+      "files": [
+        {
+          "fileTitle": "File:Matchless G3L 350 (1941).jpg",
+          "match": "approximate",
+          "approved": true,
+          "reviewNote": "G3L donnée comme1941 au rassemblement du Speichenmuseum ; autre exemplaire/configuration restaurée. La fourche télescopique la distingue de la G3/WO.",
+          "reason": "Licence et auteur identifiés dans extmetadata",
+          "photo": {
+            "fileTitle": "File:Matchless G3L 350 (1941).jpg",
+            "pageId": 11815604,
+            "query": null,
+            "sourceSha1": "c975664e8ed2370a778053993b21d64dce69f4fe",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Matchless_G3L_350_%281941%29.jpg/960px-Matchless_G3L_350_%281941%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/37/Matchless_G3L_350_%281941%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:Matchless_G3L_350_(1941).jpg",
+            "author": "Huhu Uet",
+            "attribution": "",
+            "creditLine": "Own work",
+            "description": "Matchless G3/L 350ccm Baujahr 1941 beim Oldtimertreffen auf dem Gelände des Speichenmuseums in Klein Offenseth-Sparrieshoop",
+            "width": 2637,
+            "height": 1857,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY 3.0",
+              "url": "https://creativecommons.org/licenses/by/3.0/",
+              "shareAlike": false,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "metadata": {
+              "DateTime": {
+                "value": "2010-10-18 16:47:38",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Matchless G3L 350 (1941)",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "GFDL|License migration redundant|Matchless G3L|Speichenmuseum (Klein Offenseth-Sparrieshoop)|Self-published work|1941 motorcycles|Military motorcycles of the United Kingdom",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Matchless G3/L 350ccm Baujahr 1941 beim Oldtimertreffen auf dem Gelände des Speichenmuseums in Klein Offenseth-Sparrieshoop",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2010-09-05",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Huhu_Uet\" title=\"User:Huhu Uet\">Huhu Uet</a>",
+                "source": "commons-desc-page"
+              },
+              "Permission": {
+                "value": "<table style=\"background:lightyellow; width:100%;\">\n<tbody><tr>\n<td valign=\"top\" width=\"49%\" lang=\"de\"><b>Hinweis zur Lizenzierung und Nutzung meiner Bilder und Filme</b><figure class=\"mw-halign-left\" typeof=\"mw:File\"><span><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Flag_of_Germany.svg/60px-Flag_of_Germany.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"60\" height=\"36\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Flag_of_Germany.svg/120px-Flag_of_Germany.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"1000\" data-file-height=\"600\"></span><figcaption></figcaption></figure></td>\n<td> \n</td>\n<td valign=\"top\" width=\"49%\" lang=\"en\"><b>Information about licensing and usage of my images and videos</b><figure class=\"mw-halign-left\" typeof=\"mw:File\"><span><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Flag_of_the_United_Kingdom_%283-5%29.svg/60px-Flag_of_the_United_Kingdom_%283-5%29.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"60\" height=\"36\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Flag_of_the_United_Kingdom_%283-5%29.svg/120px-Flag_of_the_United_Kingdom_%283-5%29.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"1000\" data-file-height=\"600\"></span><figcaption></figcaption></figure>\n</td></tr>\n<tr>\n<td valign=\"top\" width=\"49%\" lang=\"de\"><b>„Freie Enzyklopädie“ bedeutet: Kostenlos verfügbare Inhalte, aber urheberrechtlich geschützt. <i>Frei</i> bedeutet in dem Zusammenhang nicht <i>Freiwild</i>!</b></td>\n<td> \n</td>\n<td valign=\"top\" width=\"49%\" lang=\"en\"><b>\"Free encyclopedia\" means: Contents free of charge, but protected by copyright laws. In this context <i>free</i> does not mean <i>fair game</i>!</b>\n</td></tr>\n<tr>\n<td valign=\"top\" width=\"49%\" lang=\"de\">Meine Bilder und Filme sind unter der GNU Lizenz für freie Dokumention (GFDL) und/oder der CreativeCommons (CC) lizensiert. Das bedeutet, daß Sie die Bilder und Filme gegen eine kleine immaterielle Gegenleistung kostenlos verwenden dürfen: Nennung des Autors<big> <b>Frank Schwichtenberg</b> </big> und der <b>Lizenz</b>. Das bedeutet im Einzelnen:\n<p>Wenn Sie meine Bilder und Filme verwenden wollen, tun Sie dies einfach und problemlos konform der entsprechenden Lizenzen, eine weitere Rücksprache ist nicht erforderlich. D.h., Sie müssen den Bildautor und die Lizenz nennen. \n</p>\n</td>\n<td valign=\"top\" width=\"2%\"> \n</td>\n<td valign=\"top\" width=\"49%\" lang=\"en\">\n<p>My images and videos are licensed under the GNU Free Documentation License (GFDL) and/or CreativeCommons (CC). That means you may use my images and videos free of charge against a little immaterial equivalent, naming the author <big> <b>Frank Schwichtenberg </b> </big> and <b>license</b>. That means in detail:\n</p><p>If you'd like to use one of my images and videos, please use it simply and without difficulty according to the terms of the respective licence without any further requests. I.e., you have to name the author and the license. \n</p>\n</td></tr></tbody></table>",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "CC BY 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution 3.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by/3.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-3.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "checkedAt": "2026-12-15T19:53:44.179670+00:00"
+          }
+        }
+      ]
+    },
+    {
+      "modelId": "1941-indian-741",
+      "brand": "Indian",
+      "model": "741 — Scout militaire",
+      "status": "approximate",
+      "note": "Indian741-B de1942 : autre millésime/exemplaire de la famille militaire. Ne représente pas l’exemplaire1941 civilisé et modifié à596cm³ décrit par l’essai.",
+      "reviewedAt": "2026-12-15",
+      "files": [
+        {
+          "fileTitle": "File:Indian Scout 741-B (1942) - 14525939738.jpg",
+          "match": "approximate",
+          "approved": true,
+          "reviewNote": "Indian741-B de1942 : autre millésime/exemplaire de la famille militaire. Ne représente pas l’exemplaire1941 civilisé et modifié à596cm³ décrit par l’essai.",
+          "reason": "Licence et auteur identifiés dans extmetadata",
+          "photo": {
+            "fileTitle": "File:Indian Scout 741-B (1942) - 14525939738.jpg",
+            "pageId": 58370067,
+            "query": null,
+            "sourceSha1": "517de578382ea209cab569824b1d4c83a6b946d2",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Indian_Scout_741-B_%281942%29_-_14525939738.jpg/960px-Indian_Scout_741-B_%281942%29_-_14525939738.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Indian_Scout_741-B_%281942%29_-_14525939738.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:Indian_Scout_741-B_(1942)_-_14525939738.jpg",
+            "author": "SG2012",
+            "attribution": "",
+            "creditLine": "https://www.flickr.com/photos/57664366@N08/14525939738/",
+            "description": "Heskin Hall Steam Fair 31/05/2014",
+            "width": 2000,
+            "height": 1325,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY 2.0",
+              "url": "https://creativecommons.org/licenses/by/2.0/",
+              "shareAlike": false,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "metadata": {
+              "DateTime": {
+                "value": "2017-04-29 03:47:27",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Indian Scout 741-B (1942) - 14525939738",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Indian Scout|Green motorcycles|1942 motorcycles|Flickr images verified by UploadWizard|Files with coordinates missing SDC location of creation (53° N, 3° W)|World War II military motorcycles of the United States|Photographs by Steve Glover|Heskin photographs taken on 2014-05-31|2014 Heskin Hall Steam Fair",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "GPSLatitude": {
+                "value": "53.636528",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "-2.715693",
+                "source": "commons-desc-page"
+              },
+              "GPSMapDatum": {
+                "value": "WGS-84",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Heskin Hall Steam Fair 31/05/2014",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2014-05-31 12:29:35",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.flickr.com/photos/57664366@N08/14525939738/\">https://www.flickr.com/photos/57664366@N08/14525939738/</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "SG2012",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY 2.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution 2.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by/2.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-2.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "checkedAt": "2026-12-15T19:53:44.179670+00:00"
+          }
+        }
+      ]
+    },
+    {
+      "modelId": "1941-mmz-m72",
+      "brand": "MMZ",
+      "model": "M-72 — premières productions soviétiques",
+      "status": "approximate",
+      "note": "M-72 de production IMZ/Irbit photographiée à Bobowa : production ultérieure à la série moscovite de1941. Illustration de famille uniquement ; usine et millésime1941 ne sont pas attribués à la moto photographiée.",
+      "reviewedAt": "2026-12-15",
+      "files": [
+        {
+          "fileTitle": "File:Bobowa IMZ M-72 (2).jpg",
+          "match": "approximate",
+          "approved": true,
+          "reviewNote": "M-72 de production IMZ/Irbit photographiée à Bobowa : production ultérieure à la série moscovite de1941. Illustration de famille uniquement ; usine et millésime1941 ne sont pas attribués à la moto photographiée.",
+          "reason": "Licence et auteur identifiés dans extmetadata",
+          "photo": {
+            "fileTitle": "File:Bobowa IMZ M-72 (2).jpg",
+            "pageId": 29792434,
+            "query": null,
+            "sourceSha1": "70abee292dd6596a2ac1427dfc7cd0d7b6de0cea",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Bobowa_IMZ_M-72_%282%29.jpg/960px-Bobowa_IMZ_M-72_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/41/Bobowa_IMZ_M-72_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:Bobowa_IMZ_M-72_(2).jpg",
+            "author": "Andrzej Otrębski",
+            "attribution": "",
+            "creditLine": "Own work",
+            "description": "Bobowa - Market Square - IMZ M-72 motorcycle",
+            "width": 2816,
+            "height": 2112,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY-SA 3.0",
+              "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+              "shareAlike": true,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "metadata": {
+              "DateTime": {
+                "value": "2013-11-23 10:27:47",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Bobowa IMZ M-72 (2)",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Taken with Olympus SP-500UZ|Bobowa|Motorcycles in Poland|Self-published work|Motorcycles facing left|Green motorcycles|Photos by User:Andrzej O|Poland photographs taken on 2013-08-23|IMZ M-72 with sidecars",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Bobowa - Market Square - IMZ M-72 motorcycle",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "Taken on 23 August 2013, 13:22:46",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Andrzej_O\" title=\"User:Andrzej O\">Andrzej Otrębski</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 3.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-3.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "checkedAt": "2026-12-15T19:53:44.179670+00:00"
+          }
+        }
+      ]
+    },
+    {
+      "modelId": "1941-dkw-rt125",
+      "brand": "DKW",
+      "model": "RT 125 — première série",
+      "status": "approximate",
+      "note": "RT125 donnée comme série1940–1941 dans Commons ; autre exemplaire photographié, année individuelle non confirmée. Les versions militaires RT125-1 et les productions d’après-guerre ne sont pas substituées.",
+      "reviewedAt": "2026-12-15",
+      "files": [
+        {
+          "fileTitle": "File:DKW RT 125 (1940–1941).jpg",
+          "match": "approximate",
+          "approved": true,
+          "reviewNote": "RT125 donnée comme série1940–1941 dans Commons ; autre exemplaire photographié, année individuelle non confirmée. Les versions militaires RT125-1 et les productions d’après-guerre ne sont pas substituées.",
+          "reason": "Licence et auteur identifiés dans extmetadata",
+          "photo": {
+            "fileTitle": "File:DKW RT 125 (1940–1941).jpg",
+            "pageId": 151079362,
+            "query": null,
+            "sourceSha1": "5fa0ce2483aafebbd13ad1ac89dca4f2a5c155d3",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/DKW_RT_125_%281940%E2%80%931941%29.jpg/960px-DKW_RT_125_%281940%E2%80%931941%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1b/DKW_RT_125_%281940%E2%80%931941%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:DKW_RT_125_(1940%E2%80%931941).jpg",
+            "author": "Ch vik",
+            "attribution": "",
+            "creditLine": "Own work",
+            "description": "Motorradmodell DKW RT 125 (Baujahre 1940–1941) der Auto Union AG. Ausgestellt im Museum MotorradTräume auf Schloss Wildeck in Zschopau.",
+            "width": 3965,
+            "height": 2889,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY 3.0",
+              "url": "https://creativecommons.org/licenses/by/3.0/",
+              "shareAlike": false,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "metadata": {
+              "DateTime": {
+                "value": "2024-08-02 10:16:58",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "DKW RT 125 (1940–1941)",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "GFDL|License migration redundant|Self-published work|DKW RT 125",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Motorradmodell DKW RT 125 (Baujahre 1940–1941) der Auto Union AG. Ausgestellt im Museum MotorradTräume auf Schloss Wildeck in Zschopau.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2023-10-13",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Ch_vik\" title=\"User:Ch vik\">Ch vik</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution 3.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by/3.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-3.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "checkedAt": "2026-12-15T19:53:44.179670+00:00"
           }
         }
       ]

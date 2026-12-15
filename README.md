@@ -148,3 +148,11 @@ Six nouvelles fiches et 12 attestations annuelles, soit 224 fiches au catalogue.
 ## Lot 1939
 
 Six nouvelles fiches et 14 attestations annuelles, soit 230 fiches au catalogue. Cinq photos Commons créditées ; la Red Hunter250 conserve le visuel de secours. [Sources et limites](docs/inventories/1939.md).
+
+## Lot 1940
+
+Six nouvelles familles militaires et onze continuités de modèles existants, soit 236 fiches au catalogue. La WLA distingue prototype1939 et production limitée1940 grâce à une attestation supplémentaire. Six photos Commons créditées. [Sources et limites](docs/inventories/1940.md).
+
+## Lot 1941
+
+Six nouvelles fiches et neuf continuités, soit 242 fiches au catalogue. Six photos Commons créditées, avec les variantes et autres millésimes signalés. La WD/CO reste reportée en raison de sa datation contradictoire. [Sources et limites](docs/inventories/1941.md).

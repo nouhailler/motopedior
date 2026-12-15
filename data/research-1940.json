@@ -1,0 +1,264 @@
+{
+  "id": "historical-1940-v1",
+  "title": "Inventaire annuel 1940",
+  "start": 1940,
+  "end": 1940,
+  "consulted_at": "2026-12-15",
+  "references": [
+    {
+      "reference": "001",
+      "name": "Harley-Davidson WLA — premières séries militaires",
+      "requested_year": "1940",
+      "region": "États-Unis",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1940-harley-wla",
+      "group": "motorcycle",
+      "source_keys": [
+        "wla"
+      ],
+      "note": "Le musée documente le début des fabrications limitées de WLA pour l’armée américaine en 1940, après les essais du prototype de 1939. Cette famille à bicylindre en V à soupapes latérales reste distincte de la WLC canadienne. Les équipements et numéros portant le préfixe 42 ne sont pas assimilés à une configuration exacte de 1940.",
+      "reviewed_at": "2026-12-15"
+    },
+    {
+      "reference": "002",
+      "name": "BSA W-M20 — série militaire",
+      "requested_year": "1940",
+      "region": "Royaume-Uni",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1940-bsa-wm20",
+      "group": "motorcycle",
+      "source_keys": [
+        "m20"
+      ],
+      "note": "La notice du musée décrit la production de la M20 et sa reprise rapide après le bombardement de l’usine en novembre 1940. La W-M20 militaire emploie un monocylindre à soupapes latérales. Les caractéristiques de l’exemplaire muséal de 1941 ne sont pas recopiées comme spécification exacte du millésime 1940.",
+      "reviewed_at": "2026-12-15"
+    },
+    {
+      "reference": "003",
+      "name": "Royal Enfield WD/C",
+      "requested_year": "1940",
+      "region": "Royaume-Uni",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1940-royal-enfield-wdc",
+      "group": "motorcycle",
+      "source_keys": [
+        "wdc"
+      ],
+      "note": "Le Reynolds-Alberta Museum situe la WD/C à soupapes latérales au début de la production militaire de 1940. Cette famille est distincte de la WD/CO à soupapes en tête illustrée dans la même notice. La commande australienne de 1940 complète la documentation, sans fixer à elle seule la date du premier exemplaire.",
+      "reviewed_at": "2026-12-15"
+    },
+    {
+      "reference": "004",
+      "name": "Matchless G3/WO — fourche à parallélogramme",
+      "requested_year": "1940",
+      "region": "Royaume-Uni",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1940-matchless-g3wo",
+      "group": "motorcycle",
+      "source_keys": [
+        "g3"
+      ],
+      "note": "Le musée britannique conserve une G3 militaire de 1940 donnée par John Moore. Elle possède une fourche à parallélogramme et un monocylindre à soupapes en tête. La G3L ultérieure à fourche télescopique reste distincte ; le camouflage maltais de l’exemplaire du musée ne caractérise pas toute la production.",
+      "reviewed_at": "2026-12-15"
+    },
+    {
+      "reference": "005",
+      "name": "Ariel W/NG",
+      "requested_year": "1940",
+      "region": "Royaume-Uni",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1940-ariel-wng",
+      "group": "motorcycle",
+      "source_keys": [
+        "wng"
+      ],
+      "note": "La collection du National Military History Center documente une Ariel W/NG construite en 1940. Son monocylindre de 348 cm³ à soupapes en tête entraîne une boîte à quatre rapports. L’adaptation militaire se distingue de la NG civile et de la Red Hunter ; les finitions restaurées ne prouvent pas la configuration d’origine.",
+      "reviewed_at": "2026-12-15"
+    },
+    {
+      "reference": "006",
+      "name": "Moto Guzzi Alce",
+      "requested_year": "1940",
+      "region": "Italie",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1940-moto-guzzi-alce",
+      "group": "motorcycle",
+      "source_keys": [
+        "alce"
+      ],
+      "note": "Le musée Sicilia 1943 identifie une Alce de 1940 utilisée par l’armée italienne. Ce monocylindre à quatre temps appartient à une famille antérieure à 1940. Il ne se confond pas avec le tricycle TriAlce ni avec la Superalce d’après-guerre ; la livrée Afrique décrite est celle de l’exemplaire conservé.",
+      "reviewed_at": "2026-12-15"
+    },
+    {
+      "reference": "007",
+      "name": "Harley-Davidson EL — Knucklehead",
+      "requested_year": "1940",
+      "region": "États-Unis",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1936-harley-el",
+      "group": "motorcycle",
+      "source_keys": [
+        "el1940"
+      ],
+      "note": "Le musée identifie des EL de 1940 dans la collection Dan Auerbach. La fiche EL existante est réutilisée sans transposer les accessoires de ces exemplaires.",
+      "reviewed_at": "2026-12-15"
+    },
+    {
+      "reference": "008",
+      "name": "Veloce Ltd GTP",
+      "requested_year": "1940",
+      "region": "Royaume-Uni",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1931-velocette-gtp",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-4a5c6535"
+      ],
+      "note": "La période de fabrication déjà documentée 1930–1940 comprend1940. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-15"
+    },
+    {
+      "reference": "009",
+      "name": "Indian Sport Scout",
+      "requested_year": "1940",
+      "region": "États-Unis",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1934-indian-sport-scout",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-af22ea74"
+      ],
+      "note": "La période de fabrication déjà documentée 1934–1942 comprend1940. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-15"
+    },
+    {
+      "reference": "010",
+      "name": "BMW R 12",
+      "requested_year": "1940",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1935-bmw-r12",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-dc01f658"
+      ],
+      "note": "La période de fabrication déjà documentée 1935–1942 comprend1940. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-15"
+    },
+    {
+      "reference": "011",
+      "name": "JAWA 350 OHV",
+      "requested_year": "1940",
+      "region": "Tchécoslovaquie",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1935-jawa-350ohv",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-27a83515"
+      ],
+      "note": "La période de fabrication déjà documentée 1935–1946 comprend1940. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-15"
+    },
+    {
+      "reference": "012",
+      "name": "BMW R 35 — série d’avant-guerre",
+      "requested_year": "1940",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1937-bmw-r35",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-febbf5ef"
+      ],
+      "note": "La période de fabrication déjà documentée 1937–1940 comprend1940. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-15"
+    },
+    {
+      "reference": "013",
+      "name": "BMW R 23",
+      "requested_year": "1940",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1938-bmw-r23",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-b9c24355"
+      ],
+      "note": "La période de fabrication déjà documentée 1938–1940 comprend1940. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-15"
+    },
+    {
+      "reference": "014",
+      "name": "BMW R 51",
+      "requested_year": "1940",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1938-bmw-r51",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-77e6c2d0"
+      ],
+      "note": "La période de fabrication déjà documentée 1938–1940 comprend1940. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-15"
+    },
+    {
+      "reference": "015",
+      "name": "BMW R 61",
+      "requested_year": "1940",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1938-bmw-r61",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-8c0b78d2"
+      ],
+      "note": "La période de fabrication déjà documentée 1938–1941 comprend1940. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-15"
+    },
+    {
+      "reference": "016",
+      "name": "BMW R 66",
+      "requested_year": "1940",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1938-bmw-r66",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-d8a16778"
+      ],
+      "note": "La période de fabrication déjà documentée 1938–1941 comprend1940. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-15"
+    },
+    {
+      "reference": "017",
+      "name": "BMW R 71",
+      "requested_year": "1940",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1938-bmw-r71",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-94c3d82f"
+      ],
+      "note": "La période de fabrication déjà documentée 1938–1941 comprend1940. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-15"
+    }
+  ]
+}

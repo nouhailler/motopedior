@@ -7,7 +7,7 @@
     "build": "vite build && node scripts/check-offline-catalog.mjs",
     "preview": "vite preview --host 0.0.0.0",
     "test:photos": "python3 scripts/test_commons.py",
-    "test:history": "node tests/history.test.js && node tests/storage.test.js && node tests/early-additions.test.js && node tests/peugeot-de-dion.test.js && node tests/period-1890-1900.test.js && node tests/period-1901-1910.test.js && node tests/period-1911-1920.test.js && node tests/year-1921.test.js && node tests/year-1922.test.js && node tests/year-1923.test.js && node tests/year-1924.test.js && node tests/year-1925.test.js && node tests/year-1926.test.js && node tests/year-1928.test.js && node tests/year-1930.test.js && node tests/year-1931.test.js && node tests/year-1932.test.js && node tests/year-1933.test.js && node tests/year-1934.test.js && node tests/year-1935.test.js && node tests/year-1936.test.js && node tests/year-1937.test.js && node tests/year-1938.test.js && node tests/year-1939.test.js && node tests/design-evolution.test.js",
+    "test:history": "node tests/history.test.js && node tests/storage.test.js && node tests/early-additions.test.js && node tests/peugeot-de-dion.test.js && node tests/period-1890-1900.test.js && node tests/period-1901-1910.test.js && node tests/period-1911-1920.test.js && node tests/year-1921.test.js && node tests/year-1922.test.js && node tests/year-1923.test.js && node tests/year-1924.test.js && node tests/year-1925.test.js && node tests/year-1926.test.js && node tests/year-1928.test.js && node tests/year-1930.test.js && node tests/year-1931.test.js && node tests/year-1932.test.js && node tests/year-1933.test.js && node tests/year-1934.test.js && node tests/year-1935.test.js && node tests/year-1936.test.js && node tests/year-1937.test.js && node tests/year-1938.test.js && node tests/year-1939.test.js && node tests/design-evolution.test.js && node tests/year-1940.test.js && node tests/year-1941.test.js",
     "test": "npm run test:history && npm run test:photos",
     "migrate:history": "node scripts/migrate-inventory.mjs",
     "add:early-history": "node scripts/add-early-inventory.mjs",
@@ -54,7 +54,13 @@
     "prepare:1938-media": "node scripts/prepare-1938-media.mjs",
     "add:1939": "node scripts/add-1939.mjs",
     "prepare:1939-data": "python3 scripts/prepare-1939-data.py",
-    "prepare:1939-media": "node scripts/prepare-1939-media.mjs"
+    "prepare:1939-media": "node scripts/prepare-1939-media.mjs",
+    "add:1940": "node scripts/add-1940.mjs",
+    "prepare:1940-data": "python3 scripts/prepare-1940-data.py",
+    "prepare:1940-media": "node scripts/prepare-1940-media.mjs",
+    "add:1941": "node scripts/add-1941.mjs",
+    "prepare:1941-data": "python3 scripts/prepare-1941-data.py",
+    "prepare:1941-media": "node scripts/prepare-1941-media.mjs"
   },
   "dependencies": {
     "fuse.js": "^7.0.0",

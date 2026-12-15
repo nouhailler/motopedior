@@ -1,0 +1,234 @@
+{
+  "id": "historical-1941-v1",
+  "title": "Inventaire annuel 1941",
+  "start": 1941,
+  "end": 1941,
+  "consulted_at": "2026-12-15",
+  "references": [
+    {
+      "reference": "001",
+      "name": "BMW R 75 — attelage militaire",
+      "requested_year": "1941",
+      "region": "Allemagne",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1941-bmw-r75",
+      "group": "motorcycle",
+      "source_keys": [
+        "r75"
+      ],
+      "note": "La documentation BMW Club situe le début de fabrication de la R75 militaire en 1941. Ce boxer de 745 cm³ entraîne un attelage avec roue de side-car motrice. Cette R75 reste distincte de la R71 et des R75/5, R75/6 et R75/7 d’après-guerre ; le side-car ne constitue pas un modèle de tricycle indépendant.",
+      "reviewed_at": "2026-12-15"
+    },
+    {
+      "reference": "002",
+      "name": "Zündapp KS 750",
+      "requested_year": "1941",
+      "region": "Allemagne",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1941-zundapp-ks750",
+      "group": "motorcycle",
+      "source_keys": [
+        "ks750"
+      ],
+      "note": "L’archive technique de Hans-Peter Hommes documente 288 KS750 construites en 1941 et leurs plages de numéros. Cet attelage à bicylindre opposé reste distinct de la KS600 et de la BMW R75. La fabrication de 1941 ne fixe pas la date exacte du premier prototype ; les assemblages d’après-guerre ne sont pas ajoutés à une période continue supposée.",
+      "reviewed_at": "2026-12-15"
+    },
+    {
+      "reference": "003",
+      "name": "Matchless G3L — fourche télescopique",
+      "requested_year": "1941",
+      "region": "Royaume-Uni",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1941-matchless-g3l",
+      "group": "motorcycle",
+      "source_keys": [
+        "g3l"
+      ],
+      "note": "Le National Army Museum documente l’entrée en service de la G3L en 1941 après le projet de 1940. Son monocylindre de 347 cm³ est associé à une fourche Teledraulic. Cette évolution est distincte de la G3/WO à fourche à parallélogramme ; l’exemplaire du musée est daté circa1942 et n’est pas redaté en 1941.",
+      "reviewed_at": "2026-12-15"
+    },
+    {
+      "reference": "004",
+      "name": "Indian 741 — Scout militaire",
+      "requested_year": "1941",
+      "region": "États-Unis",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1941-indian-741",
+      "group": "motorcycle",
+      "source_keys": [
+        "741"
+      ],
+      "note": "L’essai spécialisé identifie une Indian741 de 1941 par le préfixe moteur GDA. Cette famille militaire à bicylindre en V est distincte de la Junior Scout et de la Sport Scout. L’exemplaire de Paul Preston a été civilisé et son moteur modifié à 596 cm³ : cette cylindrée n’est pas importée comme caractéristique d’origine.",
+      "reviewed_at": "2026-12-15"
+    },
+    {
+      "reference": "005",
+      "name": "MMZ M-72 — premières productions soviétiques",
+      "requested_year": "1941",
+      "region": "URSS",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1941-mmz-m72",
+      "group": "motorcycle",
+      "source_keys": [
+        "m72"
+      ],
+      "note": "L’institut historique militaire slovaque documente le prototype au printemps 1941 et les premières livraisons de série en août. La production initiale est moscovite ; la reprise à Irbit date de 1942. Cette M-72 reste distincte de la BMW R71 et des M-72M de 1956–1960, dont les caractéristiques ne sont pas transposées à 1941.",
+      "reviewed_at": "2026-12-15"
+    },
+    {
+      "reference": "006",
+      "name": "DKW RT 125 — première série",
+      "requested_year": "1941",
+      "region": "Allemagne",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1941-dkw-rt125",
+      "group": "motorcycle",
+      "source_keys": [
+        "rt125"
+      ],
+      "note": "Le musée de České Budějovice situe cette première série de RT125 en 1940–1941. Ce monocylindre deux-temps dispose d’une boîte à trois rapports. La présentation de 1940 reste distincte de la construction documentée pour 1941 ; les RT125-1 militaires et les versions d’après-guerre ne sont pas confondues avec cette série civile.",
+      "reviewed_at": "2026-12-15"
+    },
+    {
+      "reference": "007",
+      "name": "Harley-Davidson EL — Knucklehead",
+      "requested_year": "1941",
+      "region": "États-Unis",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1936-harley-el",
+      "group": "motorcycle",
+      "source_keys": [
+        "el1941"
+      ],
+      "note": "Le musée identifie une EL de1941 dans la collection Dan Auerbach. La fiche existante est réutilisée sans transposer les accessoires.",
+      "reviewed_at": "2026-12-15"
+    },
+    {
+      "reference": "008",
+      "name": "Birmingham Small Arms Company W-M20 — série militaire",
+      "requested_year": "1941",
+      "region": "Royaume-Uni",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1940-bsa-wm20",
+      "group": "motorcycle",
+      "source_keys": [
+        "m20-1941"
+      ],
+      "note": "Le musée conserve une W-M20 de1941. Attestation annuelle pour la famille existante, sans remplacer les spécifications antérieures.",
+      "reviewed_at": "2026-12-15"
+    },
+    {
+      "reference": "009",
+      "name": "Royal Enfield WD/C",
+      "requested_year": "1941",
+      "region": "Royaume-Uni",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1940-royal-enfield-wdc",
+      "group": "motorcycle",
+      "source_keys": [
+        "wdc-1941"
+      ],
+      "note": "La notice du musée situe la production de la WD/C pendant les deux années suivant son introduction en1940, avant son remplacement en1942. La date1941 de la WD/CO du musée est contradictoire avec ce texte et ne crée pas de nouvelle fiche WD/CO vérifiée.",
+      "reviewed_at": "2026-12-15"
+    },
+    {
+      "reference": "010",
+      "name": "Indian Sport Scout",
+      "requested_year": "1941",
+      "region": "États-Unis",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1934-indian-sport-scout",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-af22ea74"
+      ],
+      "note": "La période de fabrication déjà documentée 1934–1942 comprend1941. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-15"
+    },
+    {
+      "reference": "011",
+      "name": "BMW R 12",
+      "requested_year": "1941",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1935-bmw-r12",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-dc01f658"
+      ],
+      "note": "La période de fabrication déjà documentée 1935–1942 comprend1941. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-15"
+    },
+    {
+      "reference": "012",
+      "name": "JAWA 350 OHV",
+      "requested_year": "1941",
+      "region": "Tchécoslovaquie",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1935-jawa-350ohv",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-27a83515"
+      ],
+      "note": "La période de fabrication déjà documentée 1935–1946 comprend1941. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-15"
+    },
+    {
+      "reference": "013",
+      "name": "BMW R 61",
+      "requested_year": "1941",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1938-bmw-r61",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-8c0b78d2"
+      ],
+      "note": "La période de fabrication déjà documentée 1938–1941 comprend1941. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-15"
+    },
+    {
+      "reference": "014",
+      "name": "BMW R 66",
+      "requested_year": "1941",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1938-bmw-r66",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-d8a16778"
+      ],
+      "note": "La période de fabrication déjà documentée 1938–1941 comprend1941. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-15"
+    },
+    {
+      "reference": "015",
+      "name": "BMW R 71",
+      "requested_year": "1941",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1938-bmw-r71",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-94c3d82f"
+      ],
+      "note": "La période de fabrication déjà documentée 1938–1941 comprend1941. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-15"
+    }
+  ]
+}

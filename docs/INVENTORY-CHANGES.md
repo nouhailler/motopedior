@@ -101,3 +101,7 @@ Lot 1937 : cinq nouvelles fiches, 16 continuités et quatre photos Commons. Voir
 Lot1938 : six fiches et 12 continuités ; six photos Commons. Voir [rapport1938](inventories/1938.md).
 
 Lot 1939 : six fiches, 14 continuités et cinq photos Commons. Voir [rapport1939](inventories/1939.md).
+
+Lot1940 : six fiches, onze continuités et une attestation de production WLA ; six photos Commons. Voir [rapport1940](inventories/1940.md).
+
+Lot1941 : six nouvelles fiches, neuf continuités et six photos Commons. [Rapport1941](inventories/1941.md).
