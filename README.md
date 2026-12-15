@@ -136,3 +136,15 @@ Six fiches et 12 attestations de continuité ajoutées ; catalogue de 207 fiches
 ## Lot 1936
 
 Six nouvelles fiches et 13 attestations annuelles ; catalogue de 213 fiches. Cinq photos Commons créditées et un visuel de secours pour la BSA Y13. [Sources et limites](docs/inventories/1936.md).
+
+## Lot 1937
+
+Cinq nouvelles fiches et 16 attestations annuelles, soit 218 fiches au catalogue. Quatre photos Commons attribuées ; BMW R6 conserve le visuel de secours. [Sources et limites](docs/inventories/1937.md).
+
+## Lot 1938
+
+Six nouvelles fiches et 12 attestations annuelles, soit 224 fiches au catalogue. Six photos Commons créditées, avec les autres millésimes signalés. [Sources et limites](docs/inventories/1938.md).
+
+## Lot 1939
+
+Six nouvelles fiches et 14 attestations annuelles, soit 230 fiches au catalogue. Cinq photos Commons créditées ; la Red Hunter250 conserve le visuel de secours. [Sources et limites](docs/inventories/1939.md).

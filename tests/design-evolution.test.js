@@ -7,10 +7,11 @@ import {filterHistoricalVehicles} from '../src/history/period.js';
 const inventory = JSON.parse(await readFile(new URL('../public/inventory.json', import.meta.url), 'utf8'));
 const motos = JSON.parse(await readFile(new URL('../public/motos.json', import.meta.url), 'utf8'));
 
-test('inventory.json keeps all 213 vehicles, 99 manufacturers, 526 sources and passes schema validation', () => {
- assert.equal(inventory.vehicles.length, 213);
- assert.equal(inventory.manufacturers.length, 99);
- assert.equal(inventory.sources.length, 526);
+test('inventory.json preserves the initial catalogue and passes schema validation', () => {
+ assert.ok(inventory.vehicles.length >= 213);
+ assert.equal(new Set(inventory.vehicles.map(v => v.id)).size, inventory.vehicles.length);
+ assert.ok(inventory.manufacturers.length >= 99);
+ assert.ok(inventory.sources.length >= 526);
  const errors = validateInventory(inventory).filter(i => i.severity === 'error');
  assert.equal(errors.length, 0);
 });
@@ -43,10 +44,11 @@ test('no native prompt(), alert(), or location.reload() regressions remain in UI
  }
 });
 
-test('motos.json photo catalog preserves 213 entries and filterHistoricalVehicles returns consistent bounds', () => {
- assert.equal(motos.length, 213);
+test('motos.json photo catalog matches the historical catalogue and filterHistoricalVehicles returns consistent bounds', () => {
+ assert.equal(motos.length, inventory.vehicles.length);
+ assert.deepEqual(new Set(motos.map(v => String(v.id))), new Set(inventory.vehicles.map(v => String(v.id))));
  const withBounds = inventory.vehicles.filter(v => constructionBounds(v) !== null).length;
- assert.equal(withBounds, 192);
+ assert.ok(withBounds >= 192);
  const pioneers = filterHistoricalVehicles(inventory, {from: 1867, to: 1900, includeUnknown: false});
  assert.ok(pioneers.length >= 12);
 });

@@ -1,0 +1,309 @@
+{
+  "id": "historical-1939-v1",
+  "title": "Inventaire annuel 1939",
+  "start": 1939,
+  "end": 1939,
+  "consulted_at": "2026-12-15",
+  "references": [
+    {
+      "reference": "001",
+      "name": "Triumph Tiger 100 — série d’avant-guerre",
+      "requested_year": "1939",
+      "region": "Royaume-Uni",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1939-triumph-tiger100",
+      "group": "motorcycle",
+      "source_keys": [
+        "tiger100"
+      ],
+      "note": "Le musée documente une Tiger100 de 1939, version sportive à bicylindre parallèle de 497 cm³. Elle complète la Speed Twin et conserve une fourche à parallélogramme. Les modèles d’après-guerre à fourche télescopique restent distincts de cette fiche.",
+      "reviewed_at": "2026-12-15"
+    },
+    {
+      "reference": "002",
+      "name": "Indian Junior Scout",
+      "requested_year": "1939",
+      "region": "États-Unis",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1939-indian-junior-scout",
+      "group": "motorcycle",
+      "source_keys": [
+        "junior-scout"
+      ],
+      "note": "Le musée présente une Junior Scout de 1939 non restaurée, issue de la collection John et Jill Parham. Cette petite Indian à bicylindre en V de 493 cm³ est distincte de la Sport Scout et de la 101. Le nom Junior Scout apparaît en 1938 après la Scout Pony ; les garde-boue enveloppants ultérieurs ne sont pas attribués à cet exemplaire.",
+      "reviewed_at": "2026-12-15"
+    },
+    {
+      "reference": "003",
+      "name": "Ariel Red Hunter 250",
+      "requested_year": "1939",
+      "region": "Royaume-Uni",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1939-ariel-red-hunter250",
+      "group": "motorcycle",
+      "source_keys": [
+        "redhunter"
+      ],
+      "note": "Le musée documente une Red Hunter 250 de 1939, monocylindre sportif à soupapes en tête. Son moteur de 248 cm³ entraîne une boîte Burman à quatre rapports. Cette fiche reste distincte des Red Hunter 350 et 500, ainsi que des versions d’après-guerre à fourche télescopique.",
+      "reviewed_at": "2026-12-15"
+    },
+    {
+      "reference": "004",
+      "name": "Sunbeam B24S — 350 Sports",
+      "requested_year": "1939",
+      "region": "Royaume-Uni",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1939-sunbeam-b24s",
+      "group": "motorcycle",
+      "source_keys": [
+        "sunbeam"
+      ],
+      "note": "Le BMCT conserve une Sunbeam B24 Sports de 1939, exposée au Grampian Transport Museum. Cette 350 à soupapes en tête appartient à la période Associated Motor Cycles, après la reprise de la marque en 1937. Elle ne se confond pas avec les anciennes Sunbeam de John Marston ni avec les S7 et S8 d’après-guerre.",
+      "reviewed_at": "2026-12-15"
+    },
+    {
+      "reference": "005",
+      "name": "DKW NZ 350 — série initiale",
+      "requested_year": "1939",
+      "region": "Allemagne",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1939-dkw-nz350",
+      "group": "motorcycle",
+      "source_keys": [
+        "dkw"
+      ],
+      "note": "Le musée de České Budějovice décrit la NZ350 produite à partir de 1938 et documente les améliorations de 1939. Ce monocylindre deux-temps dispose d’une boîte à quatre rapports en bloc avec le moteur. La série initiale est distinguée ici de la NZ350-1 militaire tardive, sans transposer les caractéristiques de cette dernière.",
+      "reviewed_at": "2026-12-15"
+    },
+    {
+      "reference": "006",
+      "name": "Vincent Rapide — Series A",
+      "requested_year": "1939",
+      "region": "Royaume-Uni",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1939-vincent-rapide-a",
+      "group": "motorcycle",
+      "source_keys": [
+        "vincent"
+      ],
+      "note": "Le catalogue Bonhams identifie une Vincent-HRD Rapide Series A de 1939 par ses numéros de cadre et de moteur. Son bicylindre en V de 998 cm³ reste distinct des Rapide B et C d’après-guerre et de la Black Shadow. L’année de cet exemplaire ne fixe ni le premier prototype ni le début exact de la série.",
+      "reviewed_at": "2026-12-15"
+    },
+    {
+      "reference": "007",
+      "name": "Harley-Davidson EL — Knucklehead",
+      "requested_year": "1939",
+      "region": "États-Unis",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1936-harley-el",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-el"
+      ],
+      "note": "Le musée documente physiquement une EL de1939. La famille EL existante est réutilisée ; les accessoires et caractéristiques de cet exemplaire ne remplacent pas les données de1936.",
+      "reviewed_at": "2026-12-15"
+    },
+    {
+      "reference": "008",
+      "name": "Triumph Speed Twin 5T — série d’avant-guerre",
+      "requested_year": "1939",
+      "region": "Royaume-Uni",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1938-triumph-speed-twin",
+      "group": "motorcycle",
+      "source_keys": [
+        "tiger100"
+      ],
+      "note": "La notice du musée documente la participation d’une Speed Twin à la démonstration routière et à Brooklands avec la nouvelle Tiger100 en1939. Attestation annuelle distincte, sans nouvelle fiche ni recopie de caractéristiques.",
+      "reviewed_at": "2026-12-15"
+    },
+    {
+      "reference": "009",
+      "name": "Veloce Ltd GTP",
+      "requested_year": "1939",
+      "region": "Royaume-Uni",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1931-velocette-gtp",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-4a5c6535"
+      ],
+      "note": "La période de fabrication déjà documentée 1930–1940 comprend1939. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-15"
+    },
+    {
+      "reference": "010",
+      "name": "Indian Sport Scout",
+      "requested_year": "1939",
+      "region": "États-Unis",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1934-indian-sport-scout",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-af22ea74"
+      ],
+      "note": "La période de fabrication déjà documentée 1934–1942 comprend1939. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-15"
+    },
+    {
+      "reference": "011",
+      "name": "BMW R 12",
+      "requested_year": "1939",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1935-bmw-r12",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-dc01f658"
+      ],
+      "note": "La période de fabrication déjà documentée 1935–1942 comprend1939. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-15"
+    },
+    {
+      "reference": "012",
+      "name": "JAWA 350 OHV",
+      "requested_year": "1939",
+      "region": "Tchécoslovaquie",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1935-jawa-350ohv",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-27a83515"
+      ],
+      "note": "La période de fabrication déjà documentée 1935–1946 comprend1939. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-15"
+    },
+    {
+      "reference": "013",
+      "name": "Gnome & Rhône X 750",
+      "requested_year": "1939",
+      "region": "France",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1935-gnome-rhone-x",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-79ad1bf5"
+      ],
+      "note": "La période de fabrication déjà documentée 1935–1939 comprend1939. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-15"
+    },
+    {
+      "reference": "014",
+      "name": "BMW R 35 — série d’avant-guerre",
+      "requested_year": "1939",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1937-bmw-r35",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-febbf5ef"
+      ],
+      "note": "La période de fabrication déjà documentée 1937–1940 comprend1939. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-15"
+    },
+    {
+      "reference": "015",
+      "name": "Gnome & Rhône Junior 250",
+      "requested_year": "1939",
+      "region": "France",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1937-gnome-rhone-junior",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-95994170"
+      ],
+      "note": "La période de fabrication déjà documentée 1934–1939 comprend1939. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-15"
+    },
+    {
+      "reference": "016",
+      "name": "BMW R 23",
+      "requested_year": "1939",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1938-bmw-r23",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-b9c24355"
+      ],
+      "note": "La période de fabrication déjà documentée 1938–1940 comprend1939. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-15"
+    },
+    {
+      "reference": "017",
+      "name": "BMW R 51",
+      "requested_year": "1939",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1938-bmw-r51",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-77e6c2d0"
+      ],
+      "note": "La période de fabrication déjà documentée 1938–1940 comprend1939. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-15"
+    },
+    {
+      "reference": "018",
+      "name": "BMW R 61",
+      "requested_year": "1939",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1938-bmw-r61",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-8c0b78d2"
+      ],
+      "note": "La période de fabrication déjà documentée 1938–1941 comprend1939. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-15"
+    },
+    {
+      "reference": "019",
+      "name": "BMW R 66",
+      "requested_year": "1939",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1938-bmw-r66",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-d8a16778"
+      ],
+      "note": "La période de fabrication déjà documentée 1938–1941 comprend1939. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-15"
+    },
+    {
+      "reference": "020",
+      "name": "BMW R 71",
+      "requested_year": "1939",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1938-bmw-r71",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-94c3d82f"
+      ],
+      "note": "La période de fabrication déjà documentée 1938–1941 comprend1939. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-15"
+    }
+  ]
+}

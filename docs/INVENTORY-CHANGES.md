@@ -95,3 +95,9 @@ Six fiches, 14 attestations de continuité et six photos Commons attribuées ajo
 ## Lot 1936 — 14 décembre 2026
 
 Six familles, 13 attestations annuelles, cinq photos Commons et un visuel de secours. Total 213 fiches, schéma inchangé. [Rapport du lot](inventories/1936.md). Import idempotent et tests dédiés inclus dans `npm test`.
+
+Lot 1937 : cinq nouvelles fiches, 16 continuités et quatre photos Commons. Voir [rapport 1937](inventories/1937.md).
+
+Lot1938 : six fiches et 12 continuités ; six photos Commons. Voir [rapport1938](inventories/1938.md).
+
+Lot 1939 : six fiches, 14 continuités et cinq photos Commons. Voir [rapport1939](inventories/1939.md).

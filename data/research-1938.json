@@ -1,0 +1,279 @@
+{
+  "id": "historical-1938-v1",
+  "title": "Inventaire annuel 1938",
+  "start": 1938,
+  "end": 1938,
+  "consulted_at": "2026-12-15",
+  "references": [
+    {
+      "reference": "001",
+      "name": "BMW R 23",
+      "requested_year": "1938",
+      "region": "Allemagne",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1938-bmw-r23",
+      "group": "motorcycle",
+      "source_keys": [
+        "r23"
+      ],
+      "note": "La R23 monocylindre succède à la R20 et sa fabrication est documentée de 1938 à 1940. Elle reprend un cadre rigide de petite cylindrée. Elle reste distincte de la R24 apparue après la guerre.",
+      "reviewed_at": "2026-12-15"
+    },
+    {
+      "reference": "002",
+      "name": "BMW R 51",
+      "requested_year": "1938",
+      "region": "Allemagne",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1938-bmw-r51",
+      "group": "motorcycle",
+      "source_keys": [
+        "r51"
+      ],
+      "note": "BMW documente la R51 de 1938 à 1940. Ce boxer sportif de 494 cm³ reprend le moteur à deux arbres à cames de la R5 et adopte une suspension arrière coulissante. La R51/2 d’après-guerre reste une famille distincte.",
+      "reviewed_at": "2026-12-15"
+    },
+    {
+      "reference": "003",
+      "name": "BMW R 61",
+      "requested_year": "1938",
+      "region": "Allemagne",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1938-bmw-r61",
+      "group": "motorcycle",
+      "source_keys": [
+        "r61"
+      ],
+      "note": "La R61 remplace la R6 dans la gamme BMW de 1938 à 1941. Ce boxer à soupapes latérales associe une vocation routière à la nouvelle suspension arrière coulissante. La valeur nominale 600 cm³ ne fixe pas ici une cylindrée précise vérifiée.",
+      "reviewed_at": "2026-12-15"
+    },
+    {
+      "reference": "004",
+      "name": "BMW R 66",
+      "requested_year": "1938",
+      "region": "Allemagne",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1938-bmw-r66",
+      "group": "motorcycle",
+      "source_keys": [
+        "r66"
+      ],
+      "note": "BMW documente la fabrication de la R66 de 1938 à 1941. Ce boxer de 597 cm³ occupe le sommet sportif de la gamme d’avant-guerre et reçoit la suspension arrière coulissante. Elle ne se confond pas avec la R61 à soupapes latérales.",
+      "reviewed_at": "2026-12-15"
+    },
+    {
+      "reference": "005",
+      "name": "BMW R 71",
+      "requested_year": "1938",
+      "region": "Allemagne",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1938-bmw-r71",
+      "group": "motorcycle",
+      "source_keys": [
+        "r71"
+      ],
+      "note": "La R71 est produite par BMW de 1938 à 1941. Son boxer à soupapes latérales de 746 cm³ et sa suspension arrière coulissante répondent à un usage routier, avec attelage possible. Les dérivés soviétiques et les répliques ultérieures ne sont pas assimilés à une BMW originale.",
+      "reviewed_at": "2026-12-15"
+    },
+    {
+      "reference": "006",
+      "name": "Triumph Speed Twin 5T — série d’avant-guerre",
+      "requested_year": "1938",
+      "region": "Royaume-Uni",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1938-triumph-speed-twin",
+      "group": "motorcycle",
+      "source_keys": [
+        "speedtwin"
+      ],
+      "note": "Le National Motorcycle Museum documente une Speed Twin de 1938, conçue sous la direction d’Edward Turner. Son bicylindre parallèle à quatre temps inaugure une famille majeure de Triumph. La présentation en 1937 et les évolutions d’après-guerre restent distinctes de cet exemplaire, qui conserve une fourche à parallélogramme.",
+      "reviewed_at": "2026-12-15"
+    },
+    {
+      "reference": "007",
+      "name": "Veloce Ltd GTP",
+      "requested_year": "1938",
+      "region": "Royaume-Uni",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1931-velocette-gtp",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-4a5c6535"
+      ],
+      "note": "La période de fabrication déjà documentée 1930–1940 comprend1938. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-15"
+    },
+    {
+      "reference": "008",
+      "name": "Terrot OSSE",
+      "requested_year": "1938",
+      "region": "France",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1931-terrot-osse",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-4acefde3"
+      ],
+      "note": "La période de fabrication déjà documentée 1929–1938 comprend1938. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-15"
+    },
+    {
+      "reference": "009",
+      "name": "Simplex (Italie) 500 Ala d’Oro",
+      "requested_year": "1938",
+      "region": "Italie",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1931-simplex-500-ala-doro",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-69c2f827"
+      ],
+      "note": "La période de fabrication déjà documentée 1931–1938 comprend1938. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-15"
+    },
+    {
+      "reference": "010",
+      "name": "Gnome & Rhône CV2",
+      "requested_year": "1938",
+      "region": "France",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1932-gnome-rhone-cv2",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-e13e63fd"
+      ],
+      "note": "La période de fabrication déjà documentée 1932–1938 comprend1938. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-15"
+    },
+    {
+      "reference": "011",
+      "name": "Indian Sport Scout",
+      "requested_year": "1938",
+      "region": "États-Unis",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1934-indian-sport-scout",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-af22ea74"
+      ],
+      "note": "La période de fabrication déjà documentée 1934–1942 comprend1938. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-15"
+    },
+    {
+      "reference": "012",
+      "name": "BMW R 12",
+      "requested_year": "1938",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1935-bmw-r12",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-dc01f658"
+      ],
+      "note": "La période de fabrication déjà documentée 1935–1942 comprend1938. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-15"
+    },
+    {
+      "reference": "013",
+      "name": "JAWA 350 OHV",
+      "requested_year": "1938",
+      "region": "Tchécoslovaquie",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1935-jawa-350ohv",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-27a83515"
+      ],
+      "note": "La période de fabrication déjà documentée 1935–1946 comprend1938. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-15"
+    },
+    {
+      "reference": "014",
+      "name": "Gnome & Rhône X 750",
+      "requested_year": "1938",
+      "region": "France",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1935-gnome-rhone-x",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-79ad1bf5"
+      ],
+      "note": "La période de fabrication déjà documentée 1935–1939 comprend1938. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-15"
+    },
+    {
+      "reference": "015",
+      "name": "Birmingham Small Arms Company Y13",
+      "requested_year": "1938",
+      "region": "Royaume-Uni",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1936-bsa-y13",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-193e12fa"
+      ],
+      "note": "La période de fabrication déjà documentée 1936–1938 comprend1938. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-15"
+    },
+    {
+      "reference": "016",
+      "name": "BMW R 20",
+      "requested_year": "1938",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1937-bmw-r20",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-748c624c"
+      ],
+      "note": "La période de fabrication déjà documentée 1937–1938 comprend1938. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-15"
+    },
+    {
+      "reference": "017",
+      "name": "BMW R 35 — série d’avant-guerre",
+      "requested_year": "1938",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1937-bmw-r35",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-febbf5ef"
+      ],
+      "note": "La période de fabrication déjà documentée 1937–1940 comprend1938. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-15"
+    },
+    {
+      "reference": "018",
+      "name": "Gnome & Rhône Junior 250",
+      "requested_year": "1938",
+      "region": "France",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1937-gnome-rhone-junior",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-95994170"
+      ],
+      "note": "La période de fabrication déjà documentée 1934–1939 comprend1938. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-15"
+    }
+  ]
+}
