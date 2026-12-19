@@ -12,7 +12,7 @@ export const HISTORICAL_ERAS=[
  {id:'1911-1920',room:'Salle III',label:'Maturation mécanique',years:'1911–1920',start:1911,end:1920,summary:'Boîtes de vitesses, transmissions par chaîne, quatre cylindres et machines militaires.',preferredId:'1914-enfield-tt'},
  {id:'1921-1930',room:'Salle IV',label:'Âge classique',years:'1921–1930',start:1921,end:1930,summary:'Architecture boxer, arbres de transmission, soupapes en tête et standardisation.',preferredId:'1921-guzzi-normale'},
  {id:'1931-1936',room:'Salle V',label:'Diversification technique',years:'1931–1936',start:1931,end:1936,summary:'Quatre-cylindres en carré, moteurs transversaux, suspensions modernes et sportives.',preferredId:'1936-bmw-r5'},
- {id:'1937-present',room:'Salle VI',label:'Machines ultérieures & repères initiaux',years:'1937–aujourd’hui',start:1937,end:9999,summary:'Icônes modernes et repères conservés du catalogue initial en attente de vérification.',preferredId:'2'}
+ {id:'1937-1941',room:'Salle VI',label:'Veille & temps de guerre',years:'1937–1941',start:1937,end:1941,summary:'Bicylindres parallèles britanniques, fourches télescopiques, side-cars moteurs et productions militaires.',preferredId:'1938-triumph-speed-twin'}
 ];
 
 export function HomeView({
@@ -84,19 +84,25 @@ export function HomeView({
  },[data,heroBike?.id]);
 
  // Real period counts & verified representative thumbnail per chamber
- const eraRooms=useMemo(()=>{
-  return HISTORICAL_ERAS.map(era=>{
+ const {eraRooms,undatedCount}=useMemo(()=>{
+  const rooms=HISTORICAL_ERAS.map(era=>{
    const matching=data.filter(m=>{
     const hv=m.historyVehicle;
     const b=hv?constructionBounds(hv):null;
     const y=b?.start??m.year;
-    if(era.id==='1937-present')return y===null||y>=1937;
     return y!==null&&y>=era.start&&y<=era.end;
    });
    const preferred=matching.find(m=>m.id===era.preferredId&&isApproved(m.photo));
    const fallbackPhoto=matching.find(m=>isApproved(m.photo)&&m.photo.match==='exact')||matching.find(m=>isApproved(m.photo))||matching[0];
    return {...era,count:matching.length,coverBike:preferred||fallbackPhoto};
   });
+  const undated=data.filter(m=>{
+   const hv=m.historyVehicle;
+   const b=hv?constructionBounds(hv):null;
+   const y=b?.start??m.year;
+   return y===null||y>=1942;
+  }).length;
+  return {eraRooms:rooms,undatedCount:undated};
  },[data]);
 
  // Recently viewed vehicles from IndexedDB
@@ -318,7 +324,7 @@ export function HomeView({
      eyebrow="Galeries chronologiques"
      title="Six chapitres de l’histoire mécanique"
      count={eraRooms.length}
-     subtitle="Répartition réelle des 213 fiches selon leurs dates de construction documentées."
+     subtitle={`Répartition réelle des ${stats.total} fiches selon leurs dates de construction documentées.`}
      right={
       <button className="btn-secondary" type="button" onClick={onOpenChronology}>
        <Clock size={15}/> Explorer la chronologie
@@ -351,6 +357,22 @@ export function HomeView({
       </button>
      ))}
     </div>
+    {undatedCount>0&&(
+     <button
+      type="button"
+      className="room-legacy-strip"
+      onClick={()=>onSelectPeriod('unknown')}
+     >
+      <div className="room-legacy-copy">
+       <span className="room-legacy-kicker">Hors chronologie documentée</span>
+       <strong>Repères initiaux &amp; fiches sans date de construction</strong>
+       <small>Machines modernes et références historiques conservées du catalogue initial en attente de vérification.</small>
+      </div>
+      <span className="room-legacy-count">
+       {undatedCount} {undatedCount>1?'fiches':'fiche'} <ArrowUpRight size={15} aria-hidden="true"/>
+      </span>
+     </button>
+    )}
    </section>
 
    {recentBikes.length>0&&(

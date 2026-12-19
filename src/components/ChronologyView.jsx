@@ -12,7 +12,7 @@ const PERIODS=[
  {id:'1911-1920',label:'1911–1920',start:1911,end:1920},
  {id:'1921-1930',label:'1921–1930',start:1921,end:1930},
  {id:'1931-1936',label:'1931–1936',start:1931,end:1936},
- {id:'1937-present',label:'1937–aujourd’hui',start:1937,end:9999},
+ {id:'1937-1941',label:'1937–1941',start:1937,end:1941},
  {id:'unknown',label:'Construction non datée',start:null,end:null}
 ];
 

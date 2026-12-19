@@ -30,6 +30,8 @@ const ERA_OPTIONS=[
  {value:'1911-1920',label:'1911–1920 · Maturation'},
  {value:'1921-1930',label:'1921–1930 · Âge classique'},
  {value:'1931-1936',label:'1931–1936 · Diversification'},
+ {value:'1937-1941',label:'1937–1941 · Veille & temps de guerre'},
+ {value:'1942-present',label:'Depuis 1942 / non datées'},
  {value:'Avant 1980',label:'Avant 1980 (toutes)'},
  {value:'1980–1999',label:'1980–1999'},
  {value:'Depuis 2000',label:'Depuis 2000'}
@@ -46,12 +48,14 @@ const STATUS_OPTIONS=[
 function matchesEra(year,era){
  if(!era)return true;
  if(era==='1937-present')return year===null||year>=1937;
+ if(era==='1942-present'||era==='unknown')return year===null||year>=1942;
  if(year===null)return false;
  if(era==='1867-1900')return year>=1867&&year<=1900;
  if(era==='1901-1910')return year>=1901&&year<=1910;
  if(era==='1911-1920')return year>=1911&&year<=1920;
  if(era==='1921-1930')return year>=1921&&year<=1930;
  if(era==='1931-1936')return year>=1931&&year<=1936;
+ if(era==='1937-1941')return year>=1937&&year<=1941;
  if(era==='Avant 1980')return year<1980;
  if(era==='1980–1999')return year>=1980&&year<2000;
  if(era==='Depuis 2000')return year>=2000;
