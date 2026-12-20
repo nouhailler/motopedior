@@ -1,0 +1,271 @@
+{
+  "sources": {
+    "flea-production": {
+      "url": "https://www.military-history.org/back-to-the-drawing-board/back-to-the-drawing-board-the-royal-enfield-flying-flea.htm",
+      "title": "Flying Flea — début de production WD/RE en 1943",
+      "organization": "Military History Matters",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-19",
+      "reliability": "B",
+      "type": "archive"
+    },
+    "flea-museum": {
+      "url": "https://paradata.org.uk/content/4663916",
+      "title": "Royal Enfield WD/RE — essais de 1942 et commandes du début 1943",
+      "organization": "Airborne Assault Museum / ParaData",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-19",
+      "reliability": "B",
+      "type": "museum"
+    },
+    "haas1943": {
+      "url": "https://haasmotomuseum.com/list-of-bikes/",
+      "title": "Inventaire Haas — Norton 16H et Zündapp KS750 de 1943",
+      "organization": "Haas Moto Museum",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-19",
+      "reliability": "B",
+      "type": "museum"
+    },
+    "norton-army": {
+      "url": "https://collection.nam.ac.uk/detail.php?acc=2001-07-1160-1",
+      "title": "Norton 16H militaire — commandes du War Office de 1936 à 1945",
+      "organization": "National Army Museum",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-19",
+      "reliability": "B",
+      "type": "museum"
+    },
+    "rt125-1": {
+      "url": "https://www.zschopau.de/sites/default/files/downloads/2022-04/Zschopau_April_2022%20internet.pdf",
+      "title": "Objet du mois : DKW RT125-1 WH, fabriquée en 1943 et 1944 — Stadtkurier avril 2022",
+      "organization": "Museum Schloss Wildeck / Ville de Zschopau",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-19",
+      "reliability": "B",
+      "type": "archive"
+    },
+    "rovereto": {
+      "url": "https://www.raci-club.it/Pubblicazioni/Sfogliabili/RdM_3_2020.pdf",
+      "title": "Les motos militaires du musée de Rovereto — Gilera Marte 1941–1943, revue ASI août 2020",
+      "organization": "Davide Zendri / Automotoclub Storico Italiano",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-19",
+      "reliability": "B",
+      "type": "archive"
+    },
+    "marte-annali": {
+      "url": "https://museodellaguerra.it/wp-content/uploads/2022/02/11.-Davide-Zendri_La-collezione-di-motocicli-militari-del-Museo-Storico-Italiano_MSIG.pdf",
+      "title": "Gilera Marte — début de production en 1941 et versions civiles après-guerre, Annali 27/2019 p. 309–310",
+      "organization": "Museo Storico Italiano della Guerra / Davide Zendri",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-19",
+      "reliability": "B",
+      "type": "museum"
+    },
+    "continued-source-27a83515": {
+      "url": "https://www.mladejov.cz/jawa-350-ohv",
+      "title": "JAWA 350 OHV — fabrication 1935–1946",
+      "organization": "Průmyslové muzeum Mladějov",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-09",
+      "reliability": "B",
+      "type": "museum",
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    "continued-source-15445d70": {
+      "url": "https://nationalmotormuseum.org.uk/collections/vehicles/welbike/",
+      "title": "Welbike — production par Excelsior en 1942 et 1943",
+      "organization": "National Motor Museum, Beaulieu",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-19",
+      "reliability": "B",
+      "type": "museum",
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    }
+  },
+  "models": [
+    {
+      "id": "1943-enfield-wdre",
+      "manufacturer": "Royal Enfield",
+      "brand": "Royal Enfield",
+      "name": "WD/RE — Flying Flea",
+      "origin_country": "Royaume-Uni",
+      "status": "production",
+      "description": "La revue Military History Matters situe le début de production de la WD/RE en 1943, après les essais militaires de 1942. Cette légère machine aéroportée se distingue de la Royal Baby civile et du Welbike d’Excelsior. Les essais antérieurs ne sont pas présentés comme la première livraison de série ; les modèles électriques contemporains ne sont pas associés à cette fiche.",
+      "construction": {
+        "year": 1943,
+        "precision": "exact",
+        "note": "La revue Military History Matters situe le début de production de la WD/RE en 1943, après les essais militaires de 1942. Cette légère machine aéroportée se distingue de la Royal Baby civile et du Welbike d’Excelsior. Les essais antérieurs ne sont pas présentés comme la première livraison de série ; les modèles électriques contemporains ne sont pas associés à cette fiche."
+      },
+      "sources": [
+        "flea-production",
+        "flea-museum"
+      ],
+      "technical": {},
+      "dates": {
+        "production_start_year": 1943
+      },
+      "specializations": [
+        "military"
+      ]
+    },
+    {
+      "id": "1943-norton-16h-wd",
+      "manufacturer": "Norton",
+      "brand": "Norton",
+      "name": "16H — version militaire",
+      "origin_country": "Royaume-Uni",
+      "status": "production",
+      "description": "L’inventaire du Haas Moto Museum recense une Norton 16H de 1943, de 500 cm³. Cette fiche représente la version militaire routière, distincte de la 16H Works Race de Jimmy Shaw au TT 1921. Les commandes annuelles du War Office sont documentées par le National Army Museum, dont l’exemplaire de 1938 n’est pas redaté en 1943.",
+      "construction": {
+        "year": 1943,
+        "precision": "exact",
+        "note": "L’inventaire du Haas Moto Museum recense une Norton 16H de 1943, de 500 cm³. Cette fiche représente la version militaire routière, distincte de la 16H Works Race de Jimmy Shaw au TT 1921. Les commandes annuelles du War Office sont documentées par le National Army Museum, dont l’exemplaire de 1938 n’est pas redaté en 1943."
+      },
+      "sources": [
+        "haas1943",
+        "norton-army"
+      ],
+      "technical": {
+        "displacement_cc": 500,
+        "cylinders": 1
+      },
+      "technical_sources": {
+        "cylinders": "norton-army"
+      },
+      "specializations": [
+        "military"
+      ]
+    },
+    {
+      "id": "1943-dkw-rt125-1",
+      "manufacturer": "DKW",
+      "brand": "DKW",
+      "name": "RT 125-1 WH — série militaire",
+      "origin_country": "Allemagne",
+      "status": "production",
+      "description": "Le musée Schloss Wildeck documente la fabrication de la RT125-1 WH en 1943 et 1944 pour les forces armées allemandes. Il relève notamment son carter en fonte et sa béquille latérale. Cette version militaire reste distincte de la RT125 civile de 1940–1941 et des RT125/1 d’après-guerre ; les caractéristiques de ces dernières ne sont pas transposées.",
+      "construction": {
+        "year": 1943,
+        "precision": "exact",
+        "note": "Le musée Schloss Wildeck documente la fabrication de la RT125-1 WH en 1943 et 1944 pour les forces armées allemandes. Il relève notamment son carter en fonte et sa béquille latérale. Cette version militaire reste distincte de la RT125 civile de 1940–1941 et des RT125/1 d’après-guerre ; les caractéristiques de ces dernières ne sont pas transposées."
+      },
+      "sources": [
+        "rt125-1"
+      ],
+      "technical": {},
+      "dates": {
+        "production_start_year": 1943,
+        "production_end_year": 1944
+      },
+      "specializations": [
+        "military"
+      ]
+    },
+    {
+      "id": "1943-gilera-marte",
+      "manufacturer": "Gilera",
+      "brand": "Gilera",
+      "name": "Marte — attelage militaire",
+      "origin_country": "Italie",
+      "status": "production",
+      "description": "L’article consacré à la collection du musée de la Guerre de Rovereto donne la période 1941–1943 pour la Gilera Marte. Cet attelage militaire est ajouté au millésime 1943 sur la base de cette période, sans prétendre dater le premier exemplaire. Les versions solo ultérieures et les accessoires d’un autre exemplaire ne définissent pas toute la configuration militaire d’origine.",
+      "construction": {
+        "year": 1943,
+        "precision": "exact",
+        "note": "L’article consacré à la collection du musée de la Guerre de Rovereto donne la période 1941–1943 pour la Gilera Marte. Cet attelage militaire est ajouté au millésime 1943 sur la base de cette période, sans prétendre dater le premier exemplaire. Les versions solo ultérieures et les accessoires d’un autre exemplaire ne définissent pas toute la configuration militaire d’origine."
+      },
+      "sources": [
+        "rovereto",
+        "marte-annali"
+      ],
+      "technical": {},
+      "dates": {
+        "production_start_year": 1941,
+        "production_end_year": 1943
+      },
+      "date_sources": {
+        "production_start_year": "marte-annali"
+      },
+      "technical_notes": "La période 1941–1943 borne ici la version militaire décrite par le tableau ASI ; elle ne borne pas les assemblages civils d’après-guerre. La notice Annali décrit un exemplaire privé de son side-car : ses accessoires ne définissent pas toute la série.",
+      "specializations": [
+        "military"
+      ]
+    }
+  ],
+  "attestations": [
+    {
+      "id": "construction-1943-1941-zundapp-ks750",
+      "vehicle_id": "1941-zundapp-ks750",
+      "year": 1943,
+      "sources": [
+        "haas1943"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "military"
+      ],
+      "note": "Le Haas Moto Museum inventorie une KS750 de 1943 avec un side-car Steib BW43. Continuité de la famille existante ; les accessoires ne sont pas attribués aux premières séries de 1941."
+    },
+    {
+      "id": "construction-1943-1942-triumph-3hw",
+      "vehicle_id": "1942-triumph-3hw",
+      "year": 1943,
+      "sources": [
+        "rovereto"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "military"
+      ],
+      "note": "La collection de Rovereto situe la famille 3HW en 1942–1945, période comprenant 1943. Aucun exemplaire supplémentaire ni équipement de 1944 n’est inventé."
+    },
+    {
+      "id": "construction-1943-1940-bsa-wm20",
+      "vehicle_id": "1940-bsa-wm20",
+      "year": 1943,
+      "sources": [
+        "rovereto"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "military"
+      ],
+      "note": "L’article sur la collection de Rovereto documente la période 1939–1945 pour la M20 militaire. Attestation de continuité en 1943, sans redater la fiche antérieure."
+    },
+    {
+      "id": "construction-1943-1935-jawa-350ohv",
+      "vehicle_id": "1935-jawa-350ohv",
+      "year": 1943,
+      "sources": [
+        "continued-source-27a83515"
+      ],
+      "historical_status": "production",
+      "specializations": [],
+      "note": "La période de fabrication déjà documentée 1935–1946 comprend 1943. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire."
+    },
+    {
+      "id": "construction-1943-1942-excelsior-welbike",
+      "vehicle_id": "1942-excelsior-welbike",
+      "year": 1943,
+      "sources": [
+        "continued-source-15445d70"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "military"
+      ],
+      "note": "La période de fabrication déjà documentée 1942–1943 comprend 1943. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire."
+    }
+  ]
+}

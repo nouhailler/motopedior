@@ -1,0 +1,258 @@
+{
+  "sources": {
+    "cushman53": {
+      "url": "https://stfrancismotorcyclemuseum.org/1944-military-airborne-53",
+      "title": "Cushman Military Airborne 53 — exemplaire de 1944 et début de fabrication",
+      "organization": "St. Francis Motorcycle Museum",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-19",
+      "reliability": "B",
+      "type": "museum"
+    },
+    "nz350-1": {
+      "url": "https://dkw-nz.net/en/dkw-history",
+      "title": "DKW NZ350-1 — modifications de production au début de 1944",
+      "organization": "DKW NZ — archives techniques spécialisées",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-19",
+      "reliability": "B",
+      "type": "archive"
+    },
+    "nz-identification": {
+      "url": "https://dkw-nz.net/sites/default/files/10.how_to_identify_your_dkw_nz.pdf",
+      "title": "Identifier une DKW NZ — numéros de cadre NZ350-1 pour 1944 et référence à la notice usine 328",
+      "organization": "DKW NZ — guide d’identification",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-19",
+      "reliability": "B",
+      "type": "archive"
+    },
+    "chief1944": {
+      "url": "https://www.americanswedish.org/sites/default/files/PR/2015_Indian_Motorcycles_PR.pdf",
+      "title": "Exposition Indian Motorcycles — Chief militaire de 1944 avec side-car",
+      "organization": "American Swedish Historical Museum",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-19",
+      "reliability": "B",
+      "type": "museum"
+    },
+    "m20-1944": {
+      "url": "https://en.rcamuseum.com/wp-content/uploads/2019/04/Barrage-Apr-2019.pdf",
+      "title": "Barrage avril 2019 — BSA M20 de 1944 dans la collection",
+      "organization": "Royal Canadian Artillery Museum",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-19",
+      "reliability": "B",
+      "type": "museum"
+    },
+    "3hw-1944": {
+      "url": "https://www.nationalmotorcyclemuseum.co.uk/bike-of-the-month-the-1944-triumph-3hw/",
+      "title": "Triumph 3HW — exemplaire livré entre juin et décembre 1944",
+      "organization": "National Motorcycle Museum, Royaume-Uni",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-19",
+      "reliability": "B",
+      "type": "museum"
+    },
+    "g3l-1944": {
+      "url": "https://media.goodwood.com/globalassets/pdfs/motorsport/revival/entry-list-31.8.23.pdf",
+      "title": "Goodwood Revival 2023 — liste officielle, Matchless G3L de 1944, Colin Ellis, p.37",
+      "organization": "Goodwood",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-19",
+      "reliability": "B",
+      "type": "archive"
+    },
+    "wla1944": {
+      "url": "https://smworld.us/motorcycles/",
+      "title": "Collection Motorworld — Harley-Davidson WLA de 1944",
+      "organization": "Sheianov’s Motorworld",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-19",
+      "reliability": "B",
+      "type": "museum"
+    },
+    "continued-source-27a83515": {
+      "url": "https://www.mladejov.cz/jawa-350-ohv",
+      "title": "JAWA 350 OHV — fabrication 1935–1946",
+      "organization": "Průmyslové muzeum Mladějov",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-09",
+      "reliability": "B",
+      "type": "museum",
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    "continued-source-27394dd6": {
+      "url": "https://www.zschopau.de/sites/default/files/downloads/2022-04/Zschopau_April_2022%20internet.pdf",
+      "title": "Objet du mois : DKW RT125-1 WH, fabriquée en 1943 et 1944 — Stadtkurier avril 2022",
+      "organization": "Museum Schloss Wildeck / Ville de Zschopau",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-19",
+      "reliability": "B",
+      "type": "archive",
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    }
+  },
+  "models": [
+    {
+      "id": "1944-cushman-53",
+      "manufacturer": "Cushman Motor Works",
+      "brand": "Cushman",
+      "name": "Model 53 Airborne",
+      "origin_country": "États-Unis",
+      "status": "production",
+      "description": "Le musée de St. Francis conserve un Cushman Airborne 53 de 1944 et situe le début de fabrication militaire cette même année. Ce scooter était conçu pour le transport par planeur ou le largage sous parachute. L’attelage à une remorque ne le transforme pas en tricycle ; les équipements d’un exemplaire restauré ne définissent pas toutes les livraisons.",
+      "construction": {
+        "year": 1944,
+        "precision": "exact",
+        "note": "Le musée de St. Francis conserve un Cushman Airborne 53 de 1944 et situe le début de fabrication militaire cette même année. Ce scooter était conçu pour le transport par planeur ou le largage sous parachute. L’attelage à une remorque ne le transforme pas en tricycle ; les équipements d’un exemplaire restauré ne définissent pas toutes les livraisons."
+      },
+      "sources": [
+        "cushman53"
+      ],
+      "technical": {
+        "cylinders": 1
+      },
+      "dates": {
+        "production_start_year": 1944
+      },
+      "specializations": [
+        "military"
+      ]
+    },
+    {
+      "id": "1944-dkw-nz350-1",
+      "manufacturer": "DKW",
+      "brand": "DKW",
+      "name": "NZ 350-1 — série militaire",
+      "origin_country": "Allemagne",
+      "status": "production",
+      "description": "Les archives techniques DKW NZ situent au début de 1944 la transformation de la NZ350/1943 en NZ350-1, avec carter en fonte et d’autres modifications. Cette version reste distincte de la NZ350 initiale de 1939 déjà inventoriée et de la RT125-1 militaire. Les légendes photographiques donnant une période plus large ne remplacent pas la chronologie technique.",
+      "construction": {
+        "year": 1944,
+        "precision": "exact",
+        "note": "Les archives techniques DKW NZ situent au début de 1944 la transformation de la NZ350/1943 en NZ350-1, avec carter en fonte et d’autres modifications. Cette version reste distincte de la NZ350 initiale de 1939 déjà inventoriée et de la RT125-1 militaire. Les légendes photographiques donnant une période plus large ne remplacent pas la chronologie technique."
+      },
+      "sources": [
+        "nz350-1",
+        "nz-identification"
+      ],
+      "technical": {},
+      "dates": {
+        "production_start_year": 1944
+      },
+      "specializations": [
+        "military"
+      ]
+    },
+    {
+      "id": "1944-indian-chief",
+      "manufacturer": "Indian",
+      "brand": "Indian",
+      "name": "Chief — famille de 1944",
+      "origin_country": "États-Unis",
+      "status": "production",
+      "description": "L’American Swedish Historical Museum documente une Indian Military Chief de 1944 avec side-car dans son exposition de 2015. La fiche représente la famille Chief pour cette année, distincte des Scout, 741 et Four déjà présentes. La photo d’une Chief en configuration civile illustre une autre configuration de la famille et ne certifie pas les équipements de la machine militaire du musée.",
+      "construction": {
+        "year": 1944,
+        "precision": "exact",
+        "note": "L’American Swedish Historical Museum documente une Indian Military Chief de 1944 avec side-car dans son exposition de 2015. La fiche représente la famille Chief pour cette année, distincte des Scout, 741 et Four déjà présentes. La photo d’une Chief en configuration civile illustre une autre configuration de la famille et ne certifie pas les équipements de la machine militaire du musée."
+      },
+      "sources": [
+        "chief1944"
+      ],
+      "technical": {},
+      "specializations": [
+        "military"
+      ]
+    }
+  ],
+  "attestations": [
+    {
+      "id": "construction-1944-1940-bsa-wm20",
+      "vehicle_id": "1940-bsa-wm20",
+      "year": 1944,
+      "sources": [
+        "m20-1944"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "military"
+      ],
+      "note": "Le musée de l’Artillerie canadienne identifie une BSA M20 de 1944 dans sa collection. La famille militaire existante est réutilisée sans remplacer ses caractéristiques."
+    },
+    {
+      "id": "construction-1944-1942-triumph-3hw",
+      "vehicle_id": "1942-triumph-3hw",
+      "year": 1944,
+      "sources": [
+        "3hw-1944"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "military"
+      ],
+      "note": "Le musée décrit une 3HW du contrat S5340, livré entre juin et décembre 1944. Les équipements de ce survivant ne sont pas transposés aux premières séries de 1942."
+    },
+    {
+      "id": "construction-1944-1941-matchless-g3l",
+      "vehicle_id": "1941-matchless-g3l",
+      "year": 1944,
+      "sources": [
+        "g3l-1944"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "military"
+      ],
+      "note": "La liste officielle Goodwood attribue 1944 à la G3L de Colin Ellis. Attestation limitée à cette datation publiée ; elle ne définit ni le premier prototype ni les équipements des G3L de 1941."
+    },
+    {
+      "id": "construction-1944-1940-harley-wla",
+      "vehicle_id": "1940-harley-wla",
+      "year": 1944,
+      "sources": [
+        "wla1944"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "military"
+      ],
+      "note": "L’inventaire du musée Motorworld présente une WLA de 1944. Attestation annuelle de la famille existante ; le préfixe 42WLA ne constitue pas à lui seul une preuve de fabrication en 1942."
+    },
+    {
+      "id": "construction-1944-1935-jawa-350ohv",
+      "vehicle_id": "1935-jawa-350ohv",
+      "year": 1944,
+      "sources": [
+        "continued-source-27a83515"
+      ],
+      "historical_status": "production",
+      "specializations": [],
+      "note": "La période de fabrication déjà documentée 1935–1946 comprend 1944. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire."
+    },
+    {
+      "id": "construction-1944-1943-dkw-rt125-1",
+      "vehicle_id": "1943-dkw-rt125-1",
+      "year": 1944,
+      "sources": [
+        "continued-source-27394dd6"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "military"
+      ],
+      "note": "La période de fabrication déjà documentée 1943–1944 comprend 1944. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire."
+    }
+  ]
+}

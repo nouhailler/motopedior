@@ -23,7 +23,7 @@ L’interface suit une présentation muséale double thème (**Noir Musée** par
 
 ## Données et extension
 
-`public/inventory.json` contient 242 fiches normalisées (dont 208 vérifiées, 101 constructeurs, 585 sources, 22 lots de recherche et 164 attestations annuelles), ainsi que les anciennes fiches non validées conservées pour compatibilité. Les 54 nouvelles candidates du lot 1901–1910 sont séparées dans `research_batches`, hors de la liste des véhicules. C’est la source historique chargée par `HistoryProvider`, puis conservée dans IndexedDB. `data/models.json` et le catalogue généré `public/motos.json` alimentent le pipeline iconographique ; ils ne remplacent pas les assertions documentaires de l’inventaire. Pour plusieurs milliers d’entrées, prévoir une API paginée, déplacer les filtres et la recherche côté API et charger les pages avec le même IntersectionObserver. Les collections référencent les identifiants techniques stables.
+`public/inventory.json` contient 257 fiches normalisées (dont 223 vérifiées, 103 constructeurs, 623 sources, 26 lots de recherche et 182 attestations annuelles), ainsi que les anciennes fiches non validées conservées pour compatibilité. Les 54 nouvelles candidates du lot 1901–1910 sont séparées dans `research_batches`, hors de la liste des véhicules. C’est la source historique chargée par `HistoryProvider`, puis conservée dans IndexedDB. `data/models.json` et le catalogue généré `public/motos.json` alimentent le pipeline iconographique ; ils ne remplacent pas les assertions documentaires de l’inventaire. Pour plusieurs milliers d’entrées, prévoir une API paginée, déplacer les filtres et la recherche côté API et charger les pages avec le même IntersectionObserver. Les collections référencent les identifiants techniques stables.
 
 IndexedDB conserve les collections et les 20 dernières consultations. Workbox précache l’interface et le catalogue ; les images locales optimisées sont distribuées en trois tailles et mises en cache à la consultation. Un visuel de secours local remplace les photos absentes ou non validées. Les favoris restent propres à l’appareil ; pas de synchronisation serveur.
 
@@ -156,3 +156,19 @@ Six nouvelles familles militaires et onze continuités de modèles existants, so
 ## Lot 1941
 
 Six nouvelles fiches et neuf continuités, soit 242 fiches au catalogue. Six photos Commons créditées, avec les variantes et autres millésimes signalés. La WD/CO reste reportée en raison de sa datation contradictoire. [Sources et limites](docs/inventories/1941.md).
+
+## Lot 1942
+
+Quatre nouvelles fiches : Harley-Davidson 42 WLC et XA, Excelsior Welbike, Triumph 3HW. Trois continuités documentées, soit 246 véhicules au catalogue. Quatre photos Commons créditées avec variantes et millésimes incertains signalés. [Sources et limites](docs/inventories/1942.md).
+
+## Lot 1943
+
+Quatre nouvelles fiches : Royal Enfield WD/RE Flying Flea, Norton 16H militaire, DKW RT125-1 WH et Gilera Marte. Cinq continuités documentées, soit 250 véhicules au catalogue. Trois photos Commons créditées ; la Marte conserve un visuel de secours faute de photo identifiée et réutilisable validée. [Sources et limites](docs/inventories/1943.md).
+
+## Lot 1944
+
+Trois nouvelles fiches : Cushman Model 53 Airborne, DKW NZ350-1 et Indian Chief. Six continuités sans doublons, soit 253 véhicules. Trois photos Wikimedia créditées ; autres exemplaires et configurations clairement signalés. [Sources et limites](docs/inventories/1944.md).
+
+## Lot 1945
+
+Quatre nouvelles fiches : Piaggio MP6 (prototype construit), AJS 16M, BSA B31 et Harley-Davidson U. Quatre continuités documentées, soit 257 véhicules au catalogue. Trois photos Commons créditées d’autres millésimes ; le MP6 conserve le visuel de secours faute d’image identifiée et réutilisable validée. [Sources et limites](docs/inventories/1945.md).

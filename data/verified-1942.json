@@ -1,0 +1,226 @@
+{
+  "sources": {
+    "wlc": {
+      "url": "https://nationalmotormuseum.org.uk/collections/vehicles/1942-harley-davidson-model-42-wlc/",
+      "title": "Harley-Davidson Model 42 WLC — exemplaire de 1942",
+      "organization": "National Motor Museum, Beaulieu",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-19",
+      "reliability": "B",
+      "type": "museum"
+    },
+    "welbike": {
+      "url": "https://nationalmotormuseum.org.uk/collections/vehicles/welbike/",
+      "title": "Welbike — production par Excelsior en 1942 et 1943",
+      "organization": "National Motor Museum, Beaulieu",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-19",
+      "reliability": "B",
+      "type": "museum"
+    },
+    "xa": {
+      "url": "https://www.youtube.com/watch?v=BypmwMEx3bs",
+      "title": "The Horizontal Harley — XA de 1942, présentation du musée",
+      "organization": "Dale’s Wheels Through Time Museum",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-19",
+      "reliability": "B",
+      "type": "museum"
+    },
+    "3hw": {
+      "url": "https://www.esercito.difesa.it/comunicazione/editoria/Rivista-Militare/Documents/2024/RM1-2024-%20interattivo.pdf",
+      "title": "Rivista Militare 1/2024 — Triumph 3HW en production depuis 1942",
+      "organization": "Esercito Italiano",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-19",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "3hw-museum": {
+      "url": "https://www.nationalmotorcyclemuseum.co.uk/bike-of-the-month-the-1944-triumph-3hw/",
+      "title": "Triumph 3HW — développement et exemplaire livré en 1944",
+      "organization": "National Motorcycle Museum, Royaume-Uni",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-19",
+      "reliability": "B",
+      "type": "museum"
+    },
+    "continued-source-af22ea74": {
+      "url": "https://nationalmcmuseum.org/2022/09/02/1940-indian-sport-scout-racer/",
+      "title": "Indian Sport Scout — production de 1934 à 1942",
+      "organization": "National Motorcycle Museum",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-09",
+      "reliability": "B",
+      "type": "museum",
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    "continued-source-dc01f658": {
+      "url": "https://www.press.bmwgroup.com/deutschland/tv-footage/detail/PF0004252/bmw-motorrad-classic/2?forceSitePreference=DESKTOP",
+      "title": "BMW Motorrad Classic — R12, fabrication 1935–1942",
+      "organization": "BMW Group PressClub",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-09",
+      "reliability": "A",
+      "type": "archive",
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    "continued-source-27a83515": {
+      "url": "https://www.mladejov.cz/jawa-350-ohv",
+      "title": "JAWA 350 OHV — fabrication 1935–1946",
+      "organization": "Průmyslové muzeum Mladějov",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-09",
+      "reliability": "B",
+      "type": "museum",
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    }
+  },
+  "models": [
+    {
+      "id": "1942-harley-wlc",
+      "manufacturer": "Harley-Davidson",
+      "brand": "Harley-Davidson",
+      "name": "42 WLC — version canadienne",
+      "origin_country": "États-Unis",
+      "status": "production",
+      "description": "Le National Motor Museum conserve une 42 WLC datée de 1942, portant des marquages canadiens. Conçue pour l’armée canadienne, cette version fut aussi fournie aux forces du Commonwealth. Elle reste distincte de la WLA américaine déjà inventoriée ; 1942 documente cet exemplaire, sans affirmer la date du premier prototype.",
+      "construction": {
+        "year": 1942,
+        "precision": "exact",
+        "note": "Le National Motor Museum conserve une 42 WLC datée de 1942, portant des marquages canadiens. Conçue pour l’armée canadienne, cette version fut aussi fournie aux forces du Commonwealth. Elle reste distincte de la WLA américaine déjà inventoriée ; 1942 documente cet exemplaire, sans affirmer la date du premier prototype."
+      },
+      "sources": [
+        "wlc"
+      ],
+      "technical": {
+        "displacement_cc": 750,
+        "cylinders": 2
+      },
+      "specializations": [
+        "military"
+      ]
+    },
+    {
+      "id": "1942-excelsior-welbike",
+      "manufacturer": "Excelsior (Royaume-Uni)",
+      "brand": "Excelsior (Royaume-Uni)",
+      "name": "Welbike",
+      "origin_country": "Royaume-Uni",
+      "status": "production",
+      "description": "Le musée de Beaulieu documente la fabrication du Welbike par Excelsior à Birmingham en 1942 et 1943. Ce petit scooter militaire à guidon et selle repliables était conçu pour être parachuté dans un conteneur. Il est associé à la marque britannique Excelsior, sans confusion avec le constructeur américain homonyme.",
+      "construction": {
+        "year": 1942,
+        "precision": "exact",
+        "note": "Le musée de Beaulieu documente la fabrication du Welbike par Excelsior à Birmingham en 1942 et 1943. Ce petit scooter militaire à guidon et selle repliables était conçu pour être parachuté dans un conteneur. Il est associé à la marque britannique Excelsior, sans confusion avec le constructeur américain homonyme."
+      },
+      "sources": [
+        "welbike"
+      ],
+      "technical": {},
+      "dates": {
+        "production_start_year": 1942,
+        "production_end_year": 1943
+      },
+      "specializations": [
+        "military"
+      ]
+    },
+    {
+      "id": "1942-harley-xa",
+      "manufacturer": "Harley-Davidson",
+      "brand": "Harley-Davidson",
+      "name": "XA — Experimental Army",
+      "origin_country": "États-Unis",
+      "status": "limited_production",
+      "description": "Le musée Wheels Through Time présente la XA comme une machine militaire construite en 1942. Son bicylindre à cylindres opposés et sa transmission par arbre la distinguent des WLA et WLC à moteur en V. La série expérimentale ne devient pas une production militaire généralisée ; les accessoires des exemplaires restaurés ne définissent pas toute la série.",
+      "construction": {
+        "year": 1942,
+        "precision": "exact",
+        "note": "Le musée Wheels Through Time présente la XA comme une machine militaire construite en 1942. Son bicylindre à cylindres opposés et sa transmission par arbre la distinguent des WLA et WLC à moteur en V. La série expérimentale ne devient pas une production militaire généralisée ; les accessoires des exemplaires restaurés ne définissent pas toute la série."
+      },
+      "sources": [
+        "xa"
+      ],
+      "technical": {
+        "cylinders": 2,
+        "engine_type": "Bicylindre boxer quatre-temps"
+      },
+      "specializations": [
+        "military"
+      ]
+    },
+    {
+      "id": "1942-triumph-3hw",
+      "manufacturer": "Triumph",
+      "brand": "Triumph",
+      "name": "3HW — militaire",
+      "origin_country": "Royaume-Uni",
+      "status": "production",
+      "description": "La revue historique de l’armée italienne situe la mise en production de la Triumph 3HW en 1942. Cette 350 cm³ militaire dérive de la 3H civile. Les machines livrées en 1944 et leurs équipements tardifs ne sont pas redatés en 1942.",
+      "construction": {
+        "year": 1942,
+        "precision": "exact",
+        "note": "La revue historique de l’armée italienne situe la mise en production de la Triumph 3HW en 1942. Cette 350 cm³ militaire dérive de la 3H civile. Les machines livrées en 1944 et leurs équipements tardifs ne sont pas redatés en 1942."
+      },
+      "sources": [
+        "3hw",
+        "3hw-museum"
+      ],
+      "technical": {
+        "displacement_cc": 350,
+        "cylinders": 1,
+        "engine_type": "Monocylindre quatre-temps à soupapes en tête"
+      },
+      "dates": {
+        "production_start_year": 1942
+      },
+      "specializations": [
+        "military"
+      ]
+    }
+  ],
+  "attestations": [
+    {
+      "id": "construction-1942-1934-indian-sport-scout",
+      "vehicle_id": "1934-indian-sport-scout",
+      "year": 1942,
+      "sources": [
+        "continued-source-af22ea74"
+      ],
+      "historical_status": "production",
+      "specializations": [],
+      "note": "La période de fabrication déjà documentée 1934–1942 comprend 1942. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire."
+    },
+    {
+      "id": "construction-1942-1935-bmw-r12",
+      "vehicle_id": "1935-bmw-r12",
+      "year": 1942,
+      "sources": [
+        "continued-source-dc01f658"
+      ],
+      "historical_status": "production",
+      "specializations": [],
+      "note": "La période de fabrication déjà documentée 1935–1942 comprend 1942. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire."
+    },
+    {
+      "id": "construction-1942-1935-jawa-350ohv",
+      "vehicle_id": "1935-jawa-350ohv",
+      "year": 1942,
+      "sources": [
+        "continued-source-27a83515"
+      ],
+      "historical_status": "production",
+      "specializations": [],
+      "note": "La période de fabrication déjà documentée 1935–1946 comprend 1942. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire."
+    }
+  ]
+}

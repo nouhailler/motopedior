@@ -1,0 +1,2168 @@
+{
+  "provider": "Wikimedia Commons",
+  "generatedAt": "2026-12-19T13:43:13.231405+00:00",
+  "models": [
+    {
+      "modelId": "1942-harley-wlc",
+      "queries": [
+        "Harley Davidson WLC"
+      ],
+      "queryMethod": "categorymembers",
+      "candidates": []
+    },
+    {
+      "modelId": "1942-excelsior-welbike",
+      "queries": [
+        "Excelsior Welbike"
+      ],
+      "queryMethod": "categorymembers",
+      "candidates": []
+    },
+    {
+      "modelId": "1942-harley-xa",
+      "queries": [
+        "Harley-Davidson XA"
+      ],
+      "queryMethod": "categorymembers",
+      "candidates": [
+        {
+          "fileTitle": "File:Xa-600.jpg",
+          "pageId": 1126574,
+          "query": "Harley-Davidson XA",
+          "sourceSha1": "36cd57dad891005ec1ca836ff37587ee713492cd",
+          "thumbnailUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Xa-600.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Xa-600.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Xa-600.jpg",
+          "author": "User Jeff dean on en.wikipedia",
+          "attribution": "",
+          "creditLine": "Photo © Jeff Dean.",
+          "description": "Harley-Davidson's BMW copy, the XA.",
+          "width": 600,
+          "height": 506,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "excluded",
+            "reason": "Licence absente ou non prise en charge : Attribution"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2006-09-01 15:31:44",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Xa-600",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Taken with Nikon D200|Harley-Davidson XA|Attribution only license",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Harley-Davidson's BMW copy, the XA.",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "Photo © Jeff Dean.",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "User <a href=\"https://en.wikipedia.org/wiki/User:Jeff_dean\" class=\"extiw\" title=\"en:User:Jeff dean\">Jeff dean</a> on <a class=\"external text\" data-mw-original-href=\"http://en.wikipedia.org\" href=\"https://en.wikipedia.org\">en.wikipedia</a>",
+              "source": "commons-desc-page"
+            },
+            "Permission": {
+              "value": "<table class=\"layouttemplate licensetpl\" lang=\"en\" dir=\"ltr\" cellpadding=\"0\" style=\"width: 100%; clear: both; margin: 0.5em auto; background-color: var(--background-color-success-subtle, #dff2eb); color: var(--color-base, #202122); border-width: var(--border-width-thick, 2px); border-style: solid; border-color: var(--border-color-success, #099979); border-spacing: 8px; box-sizing: border-box;\">\n<tbody><tr>\n<td style=\"width:90px;\" rowspan=\"3\"><span typeof=\"mw:File\"><span title=\"©\"><img alt=\"©\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Green_copyright.svg/120px-Green_copyright.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"64\" height=\"64\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Green_copyright.svg/250px-Green_copyright.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"197\" data-file-height=\"197\"></span></span>\n</td>\n<td>The copyright holder of this file allows anyone to use it <b>for any purpose, provided that</b> the copyright holder is properly attributed. Redistribution, derivative work, commercial use, and all other use is permitted.\n</td></tr>\n<tr style=\"text-align:center;\">\n<td>\n<p><span class=\"licensetpl_short\" style=\"display:none;\">Attribution</span>\n</p>\n</td></tr></tbody></table>",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseShortName": {
+              "value": "Attribution",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2026-12-19T13:43:13.231405+00:00"
+        },
+        {
+          "fileTitle": "File:Xa-engine.jpg",
+          "pageId": 11668183,
+          "query": "Harley-Davidson XA",
+          "sourceSha1": "23b6710e48da2da0b09d6ca8e6b7c72d81dda710",
+          "thumbnailUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Xa-engine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Xa-engine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Xa-engine.jpg",
+          "author": "Motorrad-67 ( talk )",
+          "attribution": "",
+          "creditLine": "Own work ( Original text: I created this work entirely by myself. )",
+          "description": "Engine of Harley-Davidson XA",
+          "width": 400,
+          "height": 308,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "excluded",
+            "reason": "Licence absente ou non prise en charge : Attribution"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2010-10-03 10:37:40",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Xa-engine",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Harley-Davidson XA|Attribution only license|Harley-Davidson flat-twin motorcycle engines",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Engine of Harley-Davidson XA",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2004",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span> (<span lang=\"en\" dir=\"ltr\">Original text: <i><bdi lang=\"\">I created this work entirely by myself.</bdi></i></span>)",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"https://en.wikipedia.org/wiki/User:Motorrad-67\" class=\"extiw\" title=\"en:User:Motorrad-67\">Motorrad-67</a> (<a href=\"https://en.wikipedia.org/wiki/User_talk:Motorrad-67\" class=\"extiw\" title=\"en:User talk:Motorrad-67\">talk</a>)",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "Attribution",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2026-12-19T13:43:13.231405+00:00"
+        },
+        {
+          "fileTitle": "File:Harley Davidson XA from Wo-II.jpg",
+          "pageId": 16208110,
+          "query": "Harley-Davidson XA",
+          "sourceSha1": "f7aefedb3901cb6a4df600a93f9d114cdc71d30c",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Harley_Davidson_XA_from_Wo-II.jpg/960px-Harley_Davidson_XA_from_Wo-II.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/91/Harley_Davidson_XA_from_Wo-II.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Harley_Davidson_XA_from_Wo-II.jpg",
+          "author": "Joost J. Bakker from IJmuiden",
+          "attribution": "",
+          "creditLine": "Harley Davidson XA from Wo-II Uploaded by Oxyman",
+          "description": "Harley Davidson XA from Wo-II",
+          "width": 3124,
+          "height": 2772,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY 2.0",
+            "url": "https://creativecommons.org/licenses/by/2.0/",
+            "shareAlike": false,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2011-08-24 12:08:59",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Harley Davidson XA from Wo-II",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Taken with Nikon Coolpix P90|Harley-Davidson XA|Flickr images reviewed by File Upload Bot (Magnus Manske)|Photographs by Joost J. Bakker|Flickr images missing SDC creator|Flickr images missing SDC source of file|Uploads by Oxyman|Files with coordinates missing SDC location of creation (51° N, 5° E)|Military motorcycles in the Overloon War Museum",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "GPSLatitude": {
+              "value": "51.570161",
+              "source": "commons-desc-page"
+            },
+            "GPSLongitude": {
+              "value": "5.953645",
+              "source": "commons-desc-page"
+            },
+            "GPSMapDatum": {
+              "value": "WGS-84",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Harley  Davidson XA from Wo-II",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2009-07-16 11:45",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<p><a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/joost-ijmuiden/3729908391/\">Harley  Davidson XA from Wo-II</a>\n</p>\n<ul><li>Uploaded by <a href=\"//commons.wikimedia.org/wiki/User:Oxyman\" title=\"User:Oxyman\">Oxyman</a></li></ul>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/38605191@N05\">Joost J. Bakker</a> from IJmuiden",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY 2.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution 2.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by/2.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-2.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2026-12-19T13:43:13.231405+00:00"
+        },
+        {
+          "fileTitle": "File:G-585 Harley Davidson XA, 751cc, 23hp.JPG",
+          "pageId": 16534898,
+          "query": "Harley-Davidson XA",
+          "sourceSha1": "f852db7233c2308dd4faa483f15047c7ceb88f5f",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/G-585_Harley_Davidson_XA%2C_751cc%2C_23hp.JPG/960px-G-585_Harley_Davidson_XA%2C_751cc%2C_23hp.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/39/G-585_Harley_Davidson_XA%2C_751cc%2C_23hp.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:G-585_Harley_Davidson_XA,_751cc,_23hp.JPG",
+          "author": "AlfvanBeem",
+          "attribution": "",
+          "creditLine": "Own work",
+          "description": "Photographed at the Marshallmuseum - Liberty Park - Oorlogsmuseum Overloon, The Netherlands. OLYMPUS DIGITAL CAMERA",
+          "width": 3252,
+          "height": 2439,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC0",
+            "url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "shareAlike": false,
+            "attributionRequired": false,
+            "reason": "Domaine public ou CC0 identifié dans extmetadata"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2011-09-17 19:15:36",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "G-585 Harley Davidson XA, 751cc, 23hp",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Taken with Olympus E-520|CC-Zero|Harley-Davidson XA|Military related photographs by Alf van Beem|Military motorcycles in the Overloon War Museum",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "<p>Photographed at the Marshallmuseum - Liberty Park - Oorlogsmuseum Overloon, The Netherlands.\n</p>\nOLYMPUS DIGITAL CAMERA",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2010-04-30 15:31:35",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "AlfvanBeem",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Zero, Public Domain Dedication",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "false",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2026-12-19T13:43:13.231405+00:00"
+        },
+        {
+          "fileTitle": "File:HarleyDavidson XA at Barber Vintage Motorsports Museum from front right.jpg",
+          "pageId": 26108641,
+          "query": "Harley-Davidson XA",
+          "sourceSha1": "d4c1f0a5fc62b31b5abb0ec04a70bb5a8e8f20c2",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/HarleyDavidson_XA_at_Barber_Vintage_Motorsports_Museum_from_front_right.jpg/960px-HarleyDavidson_XA_at_Barber_Vintage_Motorsports_Museum_from_front_right.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8e/HarleyDavidson_XA_at_Barber_Vintage_Motorsports_Museum_from_front_right.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:HarleyDavidson_XA_at_Barber_Vintage_Motorsports_Museum_from_front_right.jpg",
+          "author": "Chuck Schultz",
+          "attribution": "",
+          "creditLine": "https://www.flickr.com/photos/k4cay/392824512/in/photostream/",
+          "description": "Harley-Davidson XA military motorcycle at Barber Vintage Motorsports Museum",
+          "width": 2832,
+          "height": 2128,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 2.0",
+            "url": "https://creativecommons.org/licenses/by-sa/2.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2013-05-16 02:03:16",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "HarleyDavidson XA at Barber Vintage Motorsports Museum from front right",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Taken with Kodak EasyShare Z650|Harley-Davidson XA|Flickr images reviewed by FlickreviewR|1940s motorcycles in the Barber Vintage Motorsports Museum|Flickr images missing SDC published in",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Harley-Davidson XA military motorcycle at Barber Vintage Motorsports Museum",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2007-01-06 15:25:33",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.flickr.com/photos/k4cay/392824512/in/photostream/\">https://www.flickr.com/photos/k4cay/392824512/in/photostream/</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "Chuck Schultz",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 2.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 2.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/2.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-2.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2026-12-19T13:43:13.231405+00:00"
+        },
+        {
+          "fileTitle": "File:HarleyDavidson XA at Barber Vintage Motorsports Museum from left.jpg",
+          "pageId": 26108642,
+          "query": "Harley-Davidson XA",
+          "sourceSha1": "624cf9d4ea82bf20a32e666c1d2efe4ffe861a5e",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/HarleyDavidson_XA_at_Barber_Vintage_Motorsports_Museum_from_left.jpg/960px-HarleyDavidson_XA_at_Barber_Vintage_Motorsports_Museum_from_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4c/HarleyDavidson_XA_at_Barber_Vintage_Motorsports_Museum_from_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:HarleyDavidson_XA_at_Barber_Vintage_Motorsports_Museum_from_left.jpg",
+          "author": "Chuck Schultz",
+          "attribution": "",
+          "creditLine": "https://www.flickr.com/photos/k4cay/392825044/in/photostream/",
+          "description": "Harley-Davidson XA military motorcycle at Barber Vintage Motorsports Museum",
+          "width": 2832,
+          "height": 2128,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 2.0",
+            "url": "https://creativecommons.org/licenses/by-sa/2.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2013-05-16 02:03:16",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "HarleyDavidson XA at Barber Vintage Motorsports Museum from left",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Taken with Kodak EasyShare Z650|Harley-Davidson XA|Flickr images reviewed by FlickreviewR|1940s motorcycles in the Barber Vintage Motorsports Museum|Flickr images missing SDC published in",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Harley-Davidson XA military motorcycle at Barber Vintage Motorsports Museum",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2007-01-06 15:25:52",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.flickr.com/photos/k4cay/392825044/in/photostream/\">https://www.flickr.com/photos/k4cay/392825044/in/photostream/</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "Chuck Schultz",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 2.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 2.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/2.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-2.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2026-12-19T13:43:13.231405+00:00"
+        },
+        {
+          "fileTitle": "File:1942 Harley-Davidson XA.jpg",
+          "pageId": 51733865,
+          "query": "Harley-Davidson XA",
+          "sourceSha1": "960afd207d06842ba3cbd537ec65b859ddb3c551",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/1942_Harley-Davidson_XA.jpg/960px-1942_Harley-Davidson_XA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1f/1942_Harley-Davidson_XA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:1942_Harley-Davidson_XA.jpg",
+          "author": "Cullen328",
+          "attribution": "",
+          "creditLine": "Own work",
+          "description": "On display at the California Automobile Museum. Photo by Jim Heaphy.",
+          "width": 3771,
+          "height": 2299,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2016-09-25 16:46:48",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "1942 Harley-Davidson XA",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Taken with HTC 10|California Automobile Museum|Harley-Davidson XA|Self-published work|Uploaded with Mobile/Android|Uploaded with Mobile/Android (Jul 2016 - Jun 2017)|Photographs taken on 2016-09-24|Pyrene fire extinguishers",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "On display at the California Automobile Museum. Photo by Jim Heaphy.",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "24 September 2016 (according to <span lang=\"en\" dir=\"ltr\"><a href=\"https://en.wikipedia.org/wiki/Exif\" class=\"extiw\" title=\"en:Exif\">Exif</a></span> data)",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:Cullen328\" title=\"User:Cullen328\">Cullen328</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 3.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 3.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/3.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-3.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2026-12-19T13:43:13.231405+00:00"
+        },
+        {
+          "fileTitle": "File:Harley-Davidson XA engine.jpg",
+          "pageId": 51740113,
+          "query": "Harley-Davidson XA",
+          "sourceSha1": "b55b378abafbe31bdfd8b71e49fea59dcee4b742",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Harley-Davidson_XA_engine.jpg/960px-Harley-Davidson_XA_engine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Harley-Davidson_XA_engine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Harley-Davidson_XA_engine.jpg",
+          "author": "Cullen328",
+          "attribution": "",
+          "creditLine": "Own work",
+          "description": "Boxter design 2 cylinder engine. On display at the California Automobile Museum. Photo by Jim Heaphy.",
+          "width": 3000,
+          "height": 4000,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2016-09-25 20:09:51",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Harley-Davidson XA engine",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Taken with HTC 10|California Automobile Museum|Harley-Davidson XA|Self-published work|Uploaded with Mobile/Android|Uploaded with Mobile/Android (Jul 2016 - Jun 2017)|Photographs taken on 2016-09-24|Pyrene fire extinguishers",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Boxter design 2 cylinder engine. On display at the California Automobile Museum. Photo by Jim Heaphy.",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "24 September 2016 (according to <span lang=\"en\" dir=\"ltr\"><a href=\"https://en.wikipedia.org/wiki/Exif\" class=\"extiw\" title=\"en:Exif\">Exif</a></span> data)",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:Cullen328\" title=\"User:Cullen328\">Cullen328</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 3.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 3.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/3.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-3.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2026-12-19T13:43:13.231405+00:00"
+        },
+        {
+          "fileTitle": "File:Harley-Davidson XA side-car (1942).jpg",
+          "pageId": 124221137,
+          "query": "Harley-Davidson XA",
+          "sourceSha1": "69666fd66a432d42964b1c75f8f349ba06210830",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Harley-Davidson_XA_side-car_%281942%29.jpg/960px-Harley-Davidson_XA_side-car_%281942%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Harley-Davidson_XA_side-car_%281942%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Harley-Davidson_XA_side-car_(1942).jpg",
+          "author": "Ed Bierman",
+          "attribution": "",
+          "creditLine": "https://www.flickr.com/photos/edbierman/6088953219/",
+          "description": "Harley-Davidson XA with sidecar in the Harley museum, Milwaukee",
+          "width": 3648,
+          "height": 2736,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY 2.0",
+            "url": "https://creativecommons.org/licenses/by/2.0/",
+            "shareAlike": false,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2022-10-15 13:05:40",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Harley-Davidson XA side-car (1942)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Harley-Davidson Museum|Harley-Davidson XA|Files with coordinates missing SDC location of creation|Flickr images reviewed by FlickreviewR 2|Military sidecars",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "GPSLatitude": {
+              "value": "43.031349",
+              "source": "commons-desc-page"
+            },
+            "GPSLongitude": {
+              "value": "-87.916900",
+              "source": "commons-desc-page"
+            },
+            "GPSMapDatum": {
+              "value": "WGS-84",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Harley-Davidson XA with sidecar in the Harley museum, Milwaukee",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2011-08-25 07:34:13",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.flickr.com/photos/edbierman/6088953219/\">https://www.flickr.com/photos/edbierman/6088953219/</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "Ed Bierman",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY 2.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution 2.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by/2.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-2.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2026-12-19T13:43:13.231405+00:00"
+        },
+        {
+          "fileTitle": "File:Harley-Davidson Museum December 2023 32 (1942 XA--Opposed Twin).jpg",
+          "pageId": 147253033,
+          "query": "Harley-Davidson XA",
+          "sourceSha1": "c046ae614848dad90b77674984daf9ce1556dd5d",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Harley-Davidson_Museum_December_2023_32_%281942_XA--Opposed_Twin%29.jpg/960px-Harley-Davidson_Museum_December_2023_32_%281942_XA--Opposed_Twin%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/12/Harley-Davidson_Museum_December_2023_32_%281942_XA--Opposed_Twin%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Harley-Davidson_Museum_December_2023_32_(1942_XA--Opposed_Twin).jpg",
+          "author": "Michael Barera",
+          "attribution": "Michael Barera",
+          "creditLine": "Own work",
+          "description": "A 1942 Harley-Davidson XA (with an Opposed Twin engine) at the Harley-Davidson Museum in Milwaukee , Wisconsin ( United States ).",
+          "width": 6000,
+          "height": 4000,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2024-04-12 05:40:05",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Harley-Davidson Museum December 2023 32 (1942 XA--Opposed Twin)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "GFDL|Taken with Sony ILCE-5100|License migration redundant|Harley-Davidson XA|Self-published work|Photographs by Michael Barera|Green motorcycles|United States photographs taken on 2023-12-11|December 2023 in Milwaukee, Wisconsin|1942 motorcycles|Files with coordinates missing SDC location of creation|Motorcycles in the Harley-Davidson Museum",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "GPSLatitude": {
+              "value": "43.031836",
+              "source": "commons-desc-page"
+            },
+            "GPSLongitude": {
+              "value": "-87.916411",
+              "source": "commons-desc-page"
+            },
+            "GPSMapDatum": {
+              "value": "WGS-84",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "A 1942 <a href=\"https://en.wikipedia.org/wiki/Harley-Davidson_XA\" class=\"extiw\" title=\"en:Harley-Davidson XA\">Harley-Davidson XA</a> (with an Opposed Twin engine) at the <a href=\"https://en.wikipedia.org/wiki/Harley-Davidson_Museum\" class=\"extiw\" title=\"en:Harley-Davidson Museum\">Harley-Davidson Museum</a> in <a href=\"https://en.wikipedia.org/wiki/Milwaukee\" class=\"extiw\" title=\"en:Milwaukee\">Milwaukee</a>, <a href=\"https://en.wikipedia.org/wiki/Wisconsin\" class=\"extiw\" title=\"en:Wisconsin\">Wisconsin</a> (<a href=\"https://en.wikipedia.org/wiki/United_States\" class=\"extiw\" title=\"en:United States\">United States</a>).",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "Taken on 11 December 2023",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:Michael_Barera\" title=\"User:Michael Barera\">Michael Barera</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Attribution": {
+              "value": "Michael Barera",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2026-12-19T13:43:13.231405+00:00"
+        },
+        {
+          "fileTitle": "File:Harley-Davidson Museum February 2024 02 (Engine Room--XA, 1942).jpg",
+          "pageId": 147849144,
+          "query": "Harley-Davidson XA",
+          "sourceSha1": "4c9465126d66a6c8b07b4f112996c90858858583",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Harley-Davidson_Museum_February_2024_02_%28Engine_Room--XA%2C_1942%29.jpg/960px-Harley-Davidson_Museum_February_2024_02_%28Engine_Room--XA%2C_1942%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/63/Harley-Davidson_Museum_February_2024_02_%28Engine_Room--XA%2C_1942%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Harley-Davidson_Museum_February_2024_02_(Engine_Room--XA,_1942).jpg",
+          "author": "Michael Barera",
+          "attribution": "Michael Barera",
+          "creditLine": "Own work",
+          "description": "A Harley-Davidson XA engine, produced in 1942, in the Engine Room exhibit at the Harley-Davidson Museum in Milwaukee , Wisconsin ( United States ).",
+          "width": 4000,
+          "height": 6000,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2024-04-30 02:41:43",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Harley-Davidson Museum February 2024 02 (Engine Room--XA, 1942)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "GFDL|Taken with Sony ILCE-5100|License migration redundant|Harley-Davidson XA|Self-published work|Photographs by Michael Barera|Files with coordinates missing SDC location of creation|United States photographs taken on 2024-02-26|February 2024 in Milwaukee, Wisconsin|Harley-Davidson flat-twin motorcycle engines|Motorcycle engines in the Harley-Davidson Museum",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "GPSLatitude": {
+              "value": "43.031836",
+              "source": "commons-desc-page"
+            },
+            "GPSLongitude": {
+              "value": "-87.916411",
+              "source": "commons-desc-page"
+            },
+            "GPSMapDatum": {
+              "value": "WGS-84",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "A <a href=\"https://en.wikipedia.org/wiki/Harley-Davidson_XA\" class=\"extiw\" title=\"en:Harley-Davidson XA\">Harley-Davidson XA</a> engine, produced in 1942, in the <i>Engine Room</i> exhibit at the <a href=\"https://en.wikipedia.org/wiki/Harley-Davidson_Museum\" class=\"extiw\" title=\"en:Harley-Davidson Museum\">Harley-Davidson Museum</a> in <a href=\"https://en.wikipedia.org/wiki/Milwaukee\" class=\"extiw\" title=\"en:Milwaukee\">Milwaukee</a>, <a href=\"https://en.wikipedia.org/wiki/Wisconsin\" class=\"extiw\" title=\"en:Wisconsin\">Wisconsin</a> (<a href=\"https://en.wikipedia.org/wiki/United_States\" class=\"extiw\" title=\"en:United States\">United States</a>).",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "Taken on 26 February 2024",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:Michael_Barera\" title=\"User:Michael Barera\">Michael Barera</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Attribution": {
+              "value": "Michael Barera",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2026-12-19T13:43:13.231405+00:00"
+        },
+        {
+          "fileTitle": "File:Harley Davidson XA 751cc 23hp links noBG.jpg",
+          "pageId": 169849665,
+          "query": "Harley-Davidson XA",
+          "sourceSha1": "b97fb66ed07511103259a14eeeb69efbfe2ddf50",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Harley_Davidson_XA_751cc_23hp_links_noBG.jpg/960px-Harley_Davidson_XA_751cc_23hp_links_noBG.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Harley_Davidson_XA_751cc_23hp_links_noBG.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Harley_Davidson_XA_751cc_23hp_links_noBG.jpg",
+          "author": "Quelle: Joost J. Bakker (Flickr) / Freisteller, Bildbearbeitung & Retusche von Auge=mit",
+          "attribution": "",
+          "creditLine": "Own work",
+          "description": "Militärmmotorrad: Harley Davidson XA / 751ccm / 23 PS / Ansicht von links",
+          "width": 3400,
+          "height": 2800,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2025-07-13 08:15:20",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Harley Davidson XA 751cc 23hp links noBG",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Retouched pictures|Harley-Davidson XA|Self-published work|Motorcycles on white background|Military motorcycles in the Overloon War Museum",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Militärmmotorrad: Harley Davidson XA / 751ccm / 23 PS / Ansicht von links",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2025-07-13",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "Quelle: \tJoost J. Bakker (Flickr)       /   Freisteller, Bildbearbeitung &amp; Retusche von <a href=\"//commons.wikimedia.org/wiki/User:Auge%3Dmit\" title=\"User:Auge=mit\">Auge=mit</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2026-12-19T13:43:13.231405+00:00"
+        },
+        {
+          "fileTitle": "File:Harley Davidson XA 751cc 23hp rechts noBG.jpg",
+          "pageId": 169849667,
+          "query": "Harley-Davidson XA",
+          "sourceSha1": "6b8a371df18134d07c55783f74867d52ad8b4ffa",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Harley_Davidson_XA_751cc_23hp_rechts_noBG.jpg/960px-Harley_Davidson_XA_751cc_23hp_rechts_noBG.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Harley_Davidson_XA_751cc_23hp_rechts_noBG.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Harley_Davidson_XA_751cc_23hp_rechts_noBG.jpg",
+          "author": "Quelle: User:Alfvanbeem / Freisteller, Bildbearbeitung & Retusche von Auge=mit",
+          "attribution": "",
+          "creditLine": "Own work",
+          "description": "Militärmmotorrad: Harley Davidson XA / 751ccm / 23 PS / Ansicht von rechts",
+          "width": 3400,
+          "height": 2600,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2025-07-13 08:15:20",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Harley Davidson XA 751cc 23hp rechts noBG",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Retouched pictures|Harley-Davidson XA|Self-published work|Motorcycles on white background|Military motorcycles in the Overloon War Museum",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Militärmmotorrad: Harley Davidson XA / 751ccm / 23 PS / Ansicht von rechts",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2025-07-13",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "Quelle: \t<a href=\"//commons.wikimedia.org/wiki/User:Alfvanbeem\" title=\"User:Alfvanbeem\">User:Alfvanbeem</a>       /   Freisteller, Bildbearbeitung &amp; Retusche von <a href=\"//commons.wikimedia.org/wiki/User:Auge%3Dmit\" title=\"User:Auge=mit\">Auge=mit</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2026-12-19T13:43:13.231405+00:00"
+        }
+      ]
+    },
+    {
+      "modelId": "1942-triumph-3hw",
+      "queries": [
+        "Triumph 3HW"
+      ],
+      "queryMethod": "categorymembers",
+      "candidates": []
+    },
+    {
+      "modelId": "reviewed-finalists",
+      "queryMethod": "imageinfo-by-title",
+      "candidates": [
+        {
+          "fileTitle": "File:Harley-Davidson 42 WLC.JPG",
+          "pageId": 4304048,
+          "query": null,
+          "sourceSha1": "c88e59e77c8c4c3806904966aa4f6545f81d00d9",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Harley-Davidson_42_WLC.JPG/960px-Harley-Davidson_42_WLC.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Harley-Davidson_42_WLC.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Harley-Davidson_42_WLC.JPG",
+          "author": "This photo was taken by Przemysław Jahr Autorem zdjęcia jest Przemysław Jahr Wykorzystując zdjęcie proszę podać jako autora: Przemysław Jahr / Wikimedia Commons",
+          "attribution": "",
+          "creditLine": "Own work",
+          "description": "1942 Harley-Davidson 42 WLC, National Motor Museum in Beaulieu .",
+          "width": 2048,
+          "height": 1536,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "Public domain",
+            "url": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "shareAlike": false,
+            "attributionRequired": false,
+            "reason": "Domaine public ou CC0 identifié dans extmetadata"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2008-06-30 21:46:13",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Harley-Davidson 42 WLC",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Taken with Panasonic Lumix DMC-TZ3|Self-published work|PD-self|Photographs by pjahr/vehicles|1940s motorcycles in the National Motor Museum, Beaulieu|Military Harley-Davidson motorcycles",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "1942 Harley-Davidson 42 WLC, <a href=\"https://en.wikipedia.org/wiki/National_Motor_Museum,_Beaulieu\" class=\"extiw\" title=\"en:National Motor Museum, Beaulieu\">National Motor Museum</a> in <a href=\"https://en.wikipedia.org/wiki/Beaulieu,_Hampshire\" class=\"extiw\" title=\"en:Beaulieu, Hampshire\">Beaulieu</a>.",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2008-06-29",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<table cellspacing=\"5\" style=\"width:400px; text-align:center; color:#000; background:#EEEEEE; border:2px solid #bbb; margin:1px; direction:ltr;\" class=\"layouttemplate\">\n<tbody><tr>\n<td style=\"width:25px; height:25px;\"><span typeof=\"mw:File\"><a href=\"//commons.wikimedia.org/wiki/File:Camera2_mgx.svg\" class=\"mw-file-description\"><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Camera2_mgx.svg/60px-Camera2_mgx.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"60\" height=\"52\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Camera2_mgx.svg/120px-Camera2_mgx.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"512\" data-file-height=\"444\"></a></span>\n</td>\n<td style=\"font-size:9pt; padding:1pt; line-height:1.1em;\">\n<p>This photo was taken by <a href=\"//commons.wikimedia.org/wiki/User:Przemek_Jahr\" class=\"mw-redirect\" title=\"User:Przemek Jahr\">Przemysław Jahr</a><br>Autorem zdjęcia jest <a href=\"//commons.wikimedia.org/wiki/User:Przemek_Jahr\" class=\"mw-redirect\" title=\"User:Przemek Jahr\">Przemysław Jahr</a><br><br>Wykorzystując zdjęcie proszę podać jako autora:<br><b>Przemysław Jahr / Wikimedia Commons</b>\n</p>\n</td></tr></tbody></table>",
+              "source": "commons-desc-page"
+            },
+            "Permission": {
+              "value": "<table class=\"licensetpl\" style=\"display:none\">\n<tbody><tr>\n<td><span class=\"licensetpl_short\">Public domain</span><span class=\"licensetpl_long\">Public domain</span><span class=\"licensetpl_link_req\">false</span><span class=\"licensetpl_attr_req\">false</span>\n</td></tr></tbody></table>\n<table style=\"width: 100%; clear: both; margin: 0.5em auto; background-color: var(--background-color-progressive-subtle, #f7f8ff); color: var(--color-base, #202122); border: var(--border-subtle, 2px solid #8888aa); border-spacing: 8px; padding: 0px;\" dir=\"ltr\" class=\"layouttemplate\" lang=\"en\">\n<tbody><tr>\n<td><span typeof=\"mw:File\"><span title=\"Public domain\"><img alt=\"Public domain\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/PD-icon.svg/120px-PD-icon.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"64\" height=\"64\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/PD-icon.svg/250px-PD-icon.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"196\" data-file-height=\"196\"></span></span>\n</td>\n<td>I, the copyright holder of this work, release this work into the <b><a href=\"https://en.wikipedia.org/wiki/en:public_domain\" class=\"extiw\" title=\"w:en:public domain\">public domain</a></b>. This applies worldwide.<br><small>In some countries this may not be legally possible; if so:</small><br><i>I grant anyone the right to use this work <b>for any purpose</b>, without any conditions, unless such conditions are required by law.</i>\n</td></tr></tbody></table>",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseShortName": {
+              "value": "Public domain",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Public domain",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "false",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Copyrighted": {
+              "value": "False",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "pd",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2026-12-19T13:43:52.532715+00:00"
+        },
+        {
+          "fileTitle": "File:Triumph 3HW 350cc motorcycle.jpg",
+          "pageId": 18390612,
+          "query": null,
+          "sourceSha1": "2a44a7d425dfaffb30859d5e653368d6c9108d9d",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Triumph_3HW_350cc_motorcycle.jpg/960px-Triumph_3HW_350cc_motorcycle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Triumph_3HW_350cc_motorcycle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Triumph_3HW_350cc_motorcycle.jpg",
+          "author": "{{{1}}}",
+          "attribution": "",
+          "creditLine": "Flickr : Triumph 3HW 350cc motorcycle",
+          "description": "same model as used by character Kip in both the book and film of Michael Ondaatje's 'The English Patient'",
+          "width": 2021,
+          "height": 1379,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY 2.0",
+            "url": "https://creativecommons.org/licenses/by/2.0/",
+            "shareAlike": false,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2017-10-20 05:40:08",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Triumph 3HW 350cc motorcycle",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Triumph motorcycles|Military motorcycles|Flickr images uploaded by Flickr upload bot",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "same model as used by character Kip in both the book and film of Michael Ondaatje's 'The English Patient'",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2012-02-15 05:10:52",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/Flickr\" class=\"mw-redirect\" title=\"Flickr\">Flickr</a>: <a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/29549002@N07/6880716079\">Triumph 3HW 350cc motorcycle</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/29549002@N07\">{{{1}}}</a>",
+              "source": "commons-desc-page"
+            },
+            "Permission": {
+              "value": "<table id=\"FlickrReview\" style=\"width:100%; margin:0.3em auto; text-align:start; background-color:var(--background-color-success-subtle,#d5fdf4); padding: 3px; border:1px solid var(--border-color-base,#a2a9b1); color:inherit;\" dir=\"ltr\" lang=\"en\">\n\n<tbody><tr>\n<td><span typeof=\"mw:File\"><span><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Checked_copyright_icon.svg/60px-Checked_copyright_icon.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"50\" height=\"48\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Checked_copyright_icon.svg/120px-Checked_copyright_icon.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"160\" data-file-height=\"153\"></span></span>\n</td>\n<td>This image, which was originally posted to <b><a href=\"https://en.wikipedia.org/wiki/Flickr\" class=\"extiw\" title=\"en:Flickr\">Flickr</a></b>, was uploaded to Commons using <b><a href=\"//commons.wikimedia.org/wiki/User:Flickr_upload_bot\" title=\"User:Flickr upload bot\">Flickr upload bot</a></b> on 15 February 2012, 16:12 by <span id=\"flickr_upload_bot_reviewer\"><b><a href=\"//commons.wikimedia.org/w/index.php?title=User:Meriden.triumph&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Meriden.triumph (page does not exist)\">Meriden.triumph</a></b></span>. On that date, it was confirmed to be licensed under the terms of the license indicated.\n</td>\n<td><span typeof=\"mw:File\"><span><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Flickr_dots.svg/60px-Flickr_dots.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"50\" height=\"50\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Flickr_dots.svg/120px-Flickr_dots.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"512\" data-file-height=\"512\"></span></span>\n</td></tr></tbody></table>\n<div class=\"responsive-license-cc layouttemplate licensetpl\" dir=\"ltr\" lang=\"en\"><div class=\"rlicense-icons\"><span class=\"skin-invert\" typeof=\"mw:File\"><span title=\"w:en:Creative Commons\"><img alt=\"w:en:Creative Commons\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/CC_some_rights_reserved.svg/120px-CC_some_rights_reserved.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"90\" height=\"36\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/CC_some_rights_reserved.svg/250px-CC_some_rights_reserved.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"744\" data-file-height=\"300\"></span></span><br>\n<span class=\"skin-invert\" typeof=\"mw:File\"><span title=\"attribution\"><img alt=\"attribution\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Cc-by_new_white.svg/40px-Cc-by_new_white.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"24\" height=\"24\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Cc-by_new_white.svg/60px-Cc-by_new_white.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"64\" data-file-height=\"64\"></span></span></div><div class=\"rlicense-text\"><div class=\"rlicense-declaration\">This file is licensed under the <a href=\"https://en.wikipedia.org/wiki/en:Creative_Commons\" class=\"extiw\" title=\"w:en:Creative Commons\">Creative Commons</a> <a href=\"//creativecommons.org/licenses/by/2.0/deed.en\" class=\"extiw\" title=\"creativecommons:by/2.0/deed.en\">Attribution 2.0 Generic</a> license.</div><div class=\"rlicense-desc\" style=\"text-align:start;\" dir=\"ltr\" lang=\"en\">\n<dl><dd>You are free:\n<ul><li><b>to share</b> – to copy, distribute and transmit the work</li>\n<li><b>to remix</b> – to adapt the work</li></ul></dd>\n<dd>Under the following conditions:\n<ul><li><b>attribution</b> – You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use.</li></ul></dd></dl>\n</div><span class=\"licensetpl_link\" style=\"display:none;\">https://creativecommons.org/licenses/by/2.0</span><span class=\"licensetpl_short\" style=\"display:none;\">CC BY 2.0 </span><span class=\"licensetpl_long\" style=\"display:none;\">Creative Commons Attribution 2.0 </span><span class=\"licensetpl_link_req\" style=\"display:none;\">true</span><span class=\"licensetpl_attr_req\" style=\"display:none;\">true</span></div></div>",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseShortName": {
+              "value": "CC BY 2.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution 2.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by/2.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-2.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2026-12-19T13:43:52.532715+00:00"
+        },
+        {
+          "fileTitle": "File:Welbike at the Treloar Technology Centry September 2012.JPG",
+          "pageId": 21372557,
+          "query": null,
+          "sourceSha1": "ed7dd468db8158576cd8e3a0262522d9de6923d8",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Welbike_at_the_Treloar_Technology_Centry_September_2012.JPG/960px-Welbike_at_the_Treloar_Technology_Centry_September_2012.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Welbike_at_the_Treloar_Technology_Centry_September_2012.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Welbike_at_the_Treloar_Technology_Centry_September_2012.JPG",
+          "author": "Nick-D",
+          "attribution": "",
+          "creditLine": "Own work Olympus E-PL3",
+          "description": "A Welbike at the Australian War Memorial's Treloar Technology Centre",
+          "width": 4032,
+          "height": 3024,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2012-09-16 08:57:43",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Welbike at the Treloar Technology Centry September 2012",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Taken with Olympus E-PL3|Welbike motorcycles|Self-published work|September 2012 in Canberra|Photographs by Nick-D|Military equipment at the Treloar Technology Centre",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "A Welbike at the Australian War Memorial's Treloar Technology Centre",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2012-09-16 12:25:27",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<p><span class=\"int-own-work\" lang=\"en\">Own work</span>\n</p>\n<div style=\"display:table;width:auto;vertical-align:middle;direction:ltr;float:left;line-height:22px;height:24px;font-size:.96em;margin:0px;padding:2px 4px 2px 6px;color:inherit;background:var(--background-color-neutral-subtle,#f8f9fa);border:1px solid var(--border-color-base,#a2a9b1);border-collapse:separate;border-spacing:0px;\"><span typeof=\"mw:File\"><a href=\"//commons.wikimedia.org/wiki/File:Applets-screenshooter.svg\" class=\"mw-file-description\"><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Applets-screenshooter.svg/40px-Applets-screenshooter.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"22\" height=\"22\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Applets-screenshooter.svg/60px-Applets-screenshooter.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"64\" data-file-height=\"64\"></a></span> <a href=\"//commons.wikimedia.org/wiki/Category:Olympus_E-PL3\" title=\"Category:Olympus E-PL3\">Olympus E-PL3</a></div>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:Nick-D\" title=\"User:Nick-D\">Nick-D</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 3.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 3.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/3.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-3.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2026-12-19T13:43:52.532715+00:00"
+        },
+        {
+          "fileTitle": "File:1942 Harley-Davidson XA.jpg",
+          "pageId": 51733865,
+          "query": null,
+          "sourceSha1": "960afd207d06842ba3cbd537ec65b859ddb3c551",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/1942_Harley-Davidson_XA.jpg/960px-1942_Harley-Davidson_XA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1f/1942_Harley-Davidson_XA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:1942_Harley-Davidson_XA.jpg",
+          "author": "Cullen328",
+          "attribution": "",
+          "creditLine": "Own work",
+          "description": "On display at the California Automobile Museum. Photo by Jim Heaphy.",
+          "width": 3771,
+          "height": 2299,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2016-09-25 16:46:48",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "1942 Harley-Davidson XA",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Taken with HTC 10|California Automobile Museum|Harley-Davidson XA|Self-published work|Uploaded with Mobile/Android|Uploaded with Mobile/Android (Jul 2016 - Jun 2017)|Photographs taken on 2016-09-24|Pyrene fire extinguishers",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "On display at the California Automobile Museum. Photo by Jim Heaphy.",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "24 September 2016 (according to <span lang=\"en\" dir=\"ltr\"><a href=\"https://en.wikipedia.org/wiki/Exif\" class=\"extiw\" title=\"en:Exif\">Exif</a></span> data)",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:Cullen328\" title=\"User:Cullen328\">Cullen328</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 3.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 3.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/3.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-3.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2026-12-19T13:43:52.532715+00:00"
+        }
+      ]
+    },
+    {
+      "modelId": "reviewed-finalists",
+      "queryMethod": "imageinfo-by-title",
+      "candidates": [
+        {
+          "fileTitle": "File:Harley-Davidson 42 WLC.JPG",
+          "pageId": 4304048,
+          "query": null,
+          "sourceSha1": "c88e59e77c8c4c3806904966aa4f6545f81d00d9",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Harley-Davidson_42_WLC.JPG/960px-Harley-Davidson_42_WLC.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Harley-Davidson_42_WLC.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Harley-Davidson_42_WLC.JPG",
+          "author": "This photo was taken by Przemysław Jahr Autorem zdjęcia jest Przemysław Jahr Wykorzystując zdjęcie proszę podać jako autora: Przemysław Jahr / Wikimedia Commons",
+          "attribution": "",
+          "creditLine": "Own work",
+          "description": "1942 Harley-Davidson 42 WLC, National Motor Museum in Beaulieu .",
+          "width": 2048,
+          "height": 1536,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "Public domain",
+            "url": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "shareAlike": false,
+            "attributionRequired": false,
+            "reason": "Domaine public ou CC0 identifié dans extmetadata"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2008-06-30 21:46:13",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Harley-Davidson 42 WLC",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Taken with Panasonic Lumix DMC-TZ3|Self-published work|PD-self|Photographs by pjahr/vehicles|1940s motorcycles in the National Motor Museum, Beaulieu|Military Harley-Davidson motorcycles",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "1942 Harley-Davidson 42 WLC, <a href=\"https://en.wikipedia.org/wiki/National_Motor_Museum,_Beaulieu\" class=\"extiw\" title=\"en:National Motor Museum, Beaulieu\">National Motor Museum</a> in <a href=\"https://en.wikipedia.org/wiki/Beaulieu,_Hampshire\" class=\"extiw\" title=\"en:Beaulieu, Hampshire\">Beaulieu</a>.",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2008-06-29",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<table cellspacing=\"5\" style=\"width:400px; text-align:center; color:#000; background:#EEEEEE; border:2px solid #bbb; margin:1px; direction:ltr;\" class=\"layouttemplate\">\n<tbody><tr>\n<td style=\"width:25px; height:25px;\"><span typeof=\"mw:File\"><a href=\"//commons.wikimedia.org/wiki/File:Camera2_mgx.svg\" class=\"mw-file-description\"><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Camera2_mgx.svg/60px-Camera2_mgx.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"60\" height=\"52\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Camera2_mgx.svg/120px-Camera2_mgx.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"512\" data-file-height=\"444\"></a></span>\n</td>\n<td style=\"font-size:9pt; padding:1pt; line-height:1.1em;\">\n<p>This photo was taken by <a href=\"//commons.wikimedia.org/wiki/User:Przemek_Jahr\" class=\"mw-redirect\" title=\"User:Przemek Jahr\">Przemysław Jahr</a><br>Autorem zdjęcia jest <a href=\"//commons.wikimedia.org/wiki/User:Przemek_Jahr\" class=\"mw-redirect\" title=\"User:Przemek Jahr\">Przemysław Jahr</a><br><br>Wykorzystując zdjęcie proszę podać jako autora:<br><b>Przemysław Jahr / Wikimedia Commons</b>\n</p>\n</td></tr></tbody></table>",
+              "source": "commons-desc-page"
+            },
+            "Permission": {
+              "value": "<table class=\"licensetpl\" style=\"display:none\">\n<tbody><tr>\n<td><span class=\"licensetpl_short\">Public domain</span><span class=\"licensetpl_long\">Public domain</span><span class=\"licensetpl_link_req\">false</span><span class=\"licensetpl_attr_req\">false</span>\n</td></tr></tbody></table>\n<table style=\"width: 100%; clear: both; margin: 0.5em auto; background-color: var(--background-color-progressive-subtle, #f7f8ff); color: var(--color-base, #202122); border: var(--border-subtle, 2px solid #8888aa); border-spacing: 8px; padding: 0px;\" dir=\"ltr\" class=\"layouttemplate\" lang=\"en\">\n<tbody><tr>\n<td><span typeof=\"mw:File\"><span title=\"Public domain\"><img alt=\"Public domain\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/PD-icon.svg/120px-PD-icon.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"64\" height=\"64\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/PD-icon.svg/250px-PD-icon.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"196\" data-file-height=\"196\"></span></span>\n</td>\n<td>I, the copyright holder of this work, release this work into the <b><a href=\"https://en.wikipedia.org/wiki/en:public_domain\" class=\"extiw\" title=\"w:en:public domain\">public domain</a></b>. This applies worldwide.<br><small>In some countries this may not be legally possible; if so:</small><br><i>I grant anyone the right to use this work <b>for any purpose</b>, without any conditions, unless such conditions are required by law.</i>\n</td></tr></tbody></table>",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseShortName": {
+              "value": "Public domain",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Public domain",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "false",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Copyrighted": {
+              "value": "False",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "pd",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2026-12-19T13:44:41.608225+00:00"
+        },
+        {
+          "fileTitle": "File:Welbike at the Treloar Technology Centry September 2012.JPG",
+          "pageId": 21372557,
+          "query": null,
+          "sourceSha1": "ed7dd468db8158576cd8e3a0262522d9de6923d8",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Welbike_at_the_Treloar_Technology_Centry_September_2012.JPG/960px-Welbike_at_the_Treloar_Technology_Centry_September_2012.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Welbike_at_the_Treloar_Technology_Centry_September_2012.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Welbike_at_the_Treloar_Technology_Centry_September_2012.JPG",
+          "author": "Nick-D",
+          "attribution": "",
+          "creditLine": "Own work Olympus E-PL3",
+          "description": "A Welbike at the Australian War Memorial's Treloar Technology Centre",
+          "width": 4032,
+          "height": 3024,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2012-09-16 08:57:43",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Welbike at the Treloar Technology Centry September 2012",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Taken with Olympus E-PL3|Welbike motorcycles|Self-published work|September 2012 in Canberra|Photographs by Nick-D|Military equipment at the Treloar Technology Centre",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "A Welbike at the Australian War Memorial's Treloar Technology Centre",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2012-09-16 12:25:27",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<p><span class=\"int-own-work\" lang=\"en\">Own work</span>\n</p>\n<div style=\"display:table;width:auto;vertical-align:middle;direction:ltr;float:left;line-height:22px;height:24px;font-size:.96em;margin:0px;padding:2px 4px 2px 6px;color:inherit;background:var(--background-color-neutral-subtle,#f8f9fa);border:1px solid var(--border-color-base,#a2a9b1);border-collapse:separate;border-spacing:0px;\"><span typeof=\"mw:File\"><a href=\"//commons.wikimedia.org/wiki/File:Applets-screenshooter.svg\" class=\"mw-file-description\"><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Applets-screenshooter.svg/40px-Applets-screenshooter.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"22\" height=\"22\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Applets-screenshooter.svg/60px-Applets-screenshooter.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"64\" data-file-height=\"64\"></a></span> <a href=\"//commons.wikimedia.org/wiki/Category:Olympus_E-PL3\" title=\"Category:Olympus E-PL3\">Olympus E-PL3</a></div>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:Nick-D\" title=\"User:Nick-D\">Nick-D</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 3.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 3.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/3.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-3.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2026-12-19T13:44:41.608225+00:00"
+        },
+        {
+          "fileTitle": "File:Military Motorcycles of the Second World War KID5397.jpg",
+          "pageId": 39967357,
+          "query": null,
+          "sourceSha1": "24d1140578ff1a3674028f38fbaa422e50c40f9c",
+          "thumbnailUrl": "https://upload.wikimedia.org/wikipedia/commons/7/76/Military_Motorcycles_of_the_Second_World_War_KID5397.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/76/Military_Motorcycles_of_the_Second_World_War_KID5397.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Military_Motorcycles_of_the_Second_World_War_KID5397.jpg",
+          "author": "Official photographer",
+          "attribution": "",
+          "creditLine": "http://media.iwm.org.uk/iwm/mediaLib//225/media-225383/large.jpg This photograph KID 5397 comes from the collections of the Imperial War Museums .",
+          "description": "Military Motorcycles of the Second World War TRIUMPH 349cc OHV 3HW.",
+          "width": 800,
+          "height": 548,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "Public domain",
+            "url": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "shareAlike": false,
+            "attributionRequired": false,
+            "reason": "Domaine public ou CC0 identifié dans extmetadata"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2015-05-04 11:24:51",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Military Motorcycles of the Second World War KID5397",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Images uploaded by Fæ|Artworks without Wikidata item|UK Government artistic works|PD-scan (PD-UKGov)|World War II military motorcycles of the United Kingdom",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Artist": {
+              "value": "<div class=\"fn value\">\nOfficial photographer</div>",
+              "source": "commons-desc-page"
+            },
+            "ImageDescription": {
+              "value": "<i>Military Motorcycles of the Second World War</i><br>\nTRIUMPH 349cc OHV 3HW.",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "(Interwar, Second World War)",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external free\" href=\"http://media.iwm.org.uk/iwm/mediaLib//225/media-225383/large.jpg\">http://media.iwm.org.uk/iwm/mediaLib//225/media-225383/large.jpg</a><div style=\"margin:0.5em\"></div>\n<div class=\"center centered\" style=\"width:auto\">\n<table style=\"width:100%; border:1px solid var(--border-color-notice,black); background:var(--background-color-neutral,#E0E0E0); padding:0; text-align:center; color:inherit\">\n<tbody><tr>\n<td align=\"left\"><span typeof=\"mw:File\"><a href=\"//commons.wikimedia.org/wiki/File:IWMLondonThumbnail.jpg\" class=\"mw-file-description\" title=\"Image of the exterior main entrance to the Imperial War Museum in London.\"><img alt=\"\" src=\"https://upload.wikimedia.org/wikipedia/commons/c/c3/IWMLondonThumbnail.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail_unscaled\" decoding=\"async\" loading=\"lazy\" width=\"80\" height=\"54\" class=\"mw-file-element\" data-file-width=\"80\" data-file-height=\"54\"></a></span>\n</td>\n<td>This photograph <a rel=\"nofollow\" class=\"external text\" href=\"https://www.iwm.org.uk/collections/item/object/205226564\">KID 5397</a> comes from the collections of the <a rel=\"nofollow\" class=\"external text\" href=\"https://www.iwm.org.uk\">Imperial War Museums</a>.\n</td>\n<td align=\"right\"><span typeof=\"mw:File\"><a href=\"//commons.wikimedia.org/wiki/File:Flag_of_the_United_Kingdom_(3-5).svg\" class=\"mw-file-description\" title=\"Flag of the United Kingdom.\"><img alt=\"\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Flag_of_the_United_Kingdom_%283-5%29.svg/120px-Flag_of_the_United_Kingdom_%283-5%29.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"80\" height=\"48\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Flag_of_the_United_Kingdom_%283-5%29.svg/250px-Flag_of_the_United_Kingdom_%283-5%29.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"1000\" data-file-height=\"600\"></a></span>\n</td></tr></tbody></table></div>",
+              "source": "commons-desc-page"
+            },
+            "Permission": {
+              "value": "This image was created and released by the Imperial War Museum on the <a rel=\"nofollow\" class=\"external text\" href=\"http://www.iwm.org.uk/corporate/privacy-copyright/licence\">IWM Non Commercial Licence</a>. Photographs taken, or artworks created, by a member of the forces during their active service duties are covered by Crown Copyright provisions. Faithful reproductions may be reused under that licence, which is considered expired 50 years after their creation.",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseShortName": {
+              "value": "Public domain",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Public domain",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "false",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Copyrighted": {
+              "value": "False",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "pd",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2026-12-19T13:44:41.608225+00:00"
+        },
+        {
+          "fileTitle": "File:1942 Harley-Davidson XA.jpg",
+          "pageId": 51733865,
+          "query": null,
+          "sourceSha1": "960afd207d06842ba3cbd537ec65b859ddb3c551",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/1942_Harley-Davidson_XA.jpg/960px-1942_Harley-Davidson_XA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1f/1942_Harley-Davidson_XA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:1942_Harley-Davidson_XA.jpg",
+          "author": "Cullen328",
+          "attribution": "",
+          "creditLine": "Own work",
+          "description": "On display at the California Automobile Museum. Photo by Jim Heaphy.",
+          "width": 3771,
+          "height": 2299,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2016-09-25 16:46:48",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "1942 Harley-Davidson XA",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Taken with HTC 10|California Automobile Museum|Harley-Davidson XA|Self-published work|Uploaded with Mobile/Android|Uploaded with Mobile/Android (Jul 2016 - Jun 2017)|Photographs taken on 2016-09-24|Pyrene fire extinguishers",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "On display at the California Automobile Museum. Photo by Jim Heaphy.",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "24 September 2016 (according to <span lang=\"en\" dir=\"ltr\"><a href=\"https://en.wikipedia.org/wiki/Exif\" class=\"extiw\" title=\"en:Exif\">Exif</a></span> data)",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:Cullen328\" title=\"User:Cullen328\">Cullen328</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 3.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 3.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/3.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-3.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2026-12-19T13:44:41.608225+00:00"
+        }
+      ]
+    }
+  ]
+}

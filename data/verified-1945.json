@@ -1,0 +1,250 @@
+{
+  "sources": {
+    "mp6": {
+      "url": "https://www.museopiaggio.it/en/models/1-vespa/2-vespa-sperimentale-mp6",
+      "title": "MP6 — prototype construit présenté en septembre 1945",
+      "organization": "Museo Piaggio",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-20",
+      "reliability": "A",
+      "type": "museum"
+    },
+    "16m": {
+      "url": "https://www.jampot.com/h_hsingles.asp",
+      "title": "AJS 16M — monocylindre de la reprise de production de 1945",
+      "organization": "AJS & Matchless Owners Club",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-20",
+      "reliability": "B",
+      "type": "archive"
+    },
+    "16m-museum": {
+      "url": "https://nationalmotormuseum.org.uk/collections/vehicles/ajs-model-16m/",
+      "title": "AJS 16M — introduction en 1945, exemplaire muséal de 1946",
+      "organization": "National Motor Museum, Beaulieu",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-20",
+      "reliability": "B",
+      "type": "museum"
+    },
+    "b31": {
+      "url": "https://bsamuseum.wordpress.com/1946-bsa-b31/",
+      "title": "1945 BSA B31 — modèle ancien à cadre rigide",
+      "organization": "The BSA & Military Bicycle Museum",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-20",
+      "reliability": "B",
+      "type": "documented_private_collection"
+    },
+    "b31-history": {
+      "url": "https://www.moto-collection.org/moto-collection/fmd-moto-BSA-7102.htm",
+      "title": "BSA B31 — présentation en août 1945, cadre rigide initial",
+      "organization": "François-Marie Dumas / Moto Collection",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-20",
+      "reliability": "B",
+      "type": "archive"
+    },
+    "u1945": {
+      "url": "https://smworld.us/motorcycles/harley-davidson-u/",
+      "title": "Harley-Davidson U — exemplaire civil de 1945",
+      "organization": "Sheianov’s Motorworld",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-20",
+      "reliability": "B",
+      "type": "museum"
+    },
+    "rovereto1945": {
+      "url": "https://www.raci-club.it/Pubblicazioni/Sfogliabili/RdM_3_2020.pdf",
+      "title": "Motos militaires du musée de Rovereto — périodes M20 et 3HW jusqu’en 1945",
+      "organization": "Davide Zendri / Automotoclub Storico Italiano",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-20",
+      "reliability": "B",
+      "type": "archive"
+    },
+    "wdre1945": {
+      "url": "https://remingtonreynolds.emuseum.com/objects/147014/1945-royal-enfield-wdre-flying-flea-motorcycle",
+      "title": "Royal Enfield WD/RE — exemplaire de 1945",
+      "organization": "Reynolds-Alberta Museum",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-20",
+      "reliability": "B",
+      "type": "museum"
+    },
+    "continued-source-27a83515": {
+      "url": "https://www.mladejov.cz/jawa-350-ohv",
+      "title": "JAWA 350 OHV — fabrication 1935–1946",
+      "organization": "Průmyslové muzeum Mladějov",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-09",
+      "reliability": "B",
+      "type": "museum",
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    }
+  },
+  "models": [
+    {
+      "id": "1945-piaggio-mp6",
+      "manufacturer": "Piaggio",
+      "brand": "Piaggio",
+      "name": "MP6 — prototype de la Vespa",
+      "origin_country": "Italie",
+      "status": "prototype",
+      "description": "Le musée Piaggio décrit le MP6 conçu par Corradino d’Ascanio et présenté à Enrico Piaggio en septembre 1945. Ce scooter expérimental construit précède la Vespa de série. La fiche ne transforme ni le brevet ni le lancement commercial de 1946 en date de fabrication du prototype.",
+      "construction": {
+        "year": 1945,
+        "precision": "exact",
+        "note": "Le musée Piaggio décrit le MP6 conçu par Corradino d’Ascanio et présenté à Enrico Piaggio en septembre 1945. Ce scooter expérimental construit précède la Vespa de série. La fiche ne transforme ni le brevet ni le lancement commercial de 1946 en date de fabrication du prototype."
+      },
+      "sources": [
+        "mp6"
+      ],
+      "technical": {},
+      "dates": {
+        "prototype_year": 1945
+      },
+      "specializations": [
+        "experimental"
+      ]
+    },
+    {
+      "id": "1945-ajs-16m",
+      "manufacturer": "Associated Motor Cycles Ltd",
+      "brand": "AJS",
+      "name": "16M — cadre rigide",
+      "origin_country": "Royaume-Uni",
+      "status": "production",
+      "description": "Le club AJS et Matchless documente les monocylindres de la reprise de 1945, dont la 16M à cadre rigide. La 16M est une routière civile de l’ensemble AMC, apparentée à la Matchless G3L militaire. Les versions 16MS à suspension arrière et les variantes de compétition ne sont pas confondues avec cette première configuration.",
+      "construction": {
+        "year": 1945,
+        "precision": "exact",
+        "note": "Le club AJS et Matchless documente les monocylindres de la reprise de 1945, dont la 16M à cadre rigide. La 16M est une routière civile de l’ensemble AMC, apparentée à la Matchless G3L militaire. Les versions 16MS à suspension arrière et les variantes de compétition ne sont pas confondues avec cette première configuration."
+      },
+      "sources": [
+        "16m",
+        "16m-museum"
+      ],
+      "technical": {
+        "cylinders": 1,
+        "engine_type": "Monocylindre quatre-temps à soupapes en tête"
+      },
+      "dates": {
+        "production_start_year": 1945
+      },
+      "specializations": [
+        "road"
+      ]
+    },
+    {
+      "id": "1945-bsa-b31",
+      "manufacturer": "Birmingham Small Arms Company",
+      "brand": "BSA",
+      "name": "B31 — première série à cadre rigide",
+      "origin_country": "Royaume-Uni",
+      "status": "production",
+      "description": "La collection BSA & Military Bicycle Museum documente la fabrication en 1945 de la B31 XB31.1221, livrée et immatriculée en 1946. Cette routière de la reprise civile conserve un cadre arrière rigide et reçoit une fourche télescopique. Elle reste distincte des M20 militaires et des B31 à suspension arrière apparues ultérieurement ; les caractéristiques de ces dernières ne sont pas recopiées.",
+      "construction": {
+        "year": 1945,
+        "precision": "exact",
+        "note": "La collection BSA & Military Bicycle Museum documente la fabrication en 1945 de la B31 XB31.1221, livrée et immatriculée en 1946. Cette routière de la reprise civile conserve un cadre arrière rigide et reçoit une fourche télescopique. Elle reste distincte des M20 militaires et des B31 à suspension arrière apparues ultérieurement ; les caractéristiques de ces dernières ne sont pas recopiées."
+      },
+      "sources": [
+        "b31",
+        "b31-history"
+      ],
+      "technical": {},
+      "dates": {
+        "production_start_year": 1945
+      },
+      "date_sources": {
+        "production_start_year": "b31-history"
+      },
+      "specializations": [
+        "road"
+      ]
+    },
+    {
+      "id": "1945-harley-u",
+      "manufacturer": "Harley-Davidson",
+      "brand": "Harley-Davidson",
+      "name": "U — exemplaire civil de 1945",
+      "origin_country": "États-Unis",
+      "status": "production",
+      "description": "Le musée Motorworld conserve une Harley-Davidson U civile de 1945, proposée cette année dans la teinte grise de la production civile autorisée. Cette famille est distincte des EL à soupapes en tête, des WLA/WLC et de la XA expérimentale. L’année documente l’exemplaire, sans fixer la première fabrication de la famille U ni transposer les équipements d’un autre modèle.",
+      "construction": {
+        "year": 1945,
+        "precision": "exact",
+        "note": "Le musée Motorworld conserve une Harley-Davidson U civile de 1945, proposée cette année dans la teinte grise de la production civile autorisée. Cette famille est distincte des EL à soupapes en tête, des WLA/WLC et de la XA expérimentale. L’année documente l’exemplaire, sans fixer la première fabrication de la famille U ni transposer les équipements d’un autre modèle."
+      },
+      "sources": [
+        "u1945"
+      ],
+      "technical": {},
+      "specializations": [
+        "road"
+      ]
+    }
+  ],
+  "attestations": [
+    {
+      "id": "construction-1945-1940-bsa-wm20",
+      "vehicle_id": "1940-bsa-wm20",
+      "year": 1945,
+      "sources": [
+        "rovereto1945"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "military"
+      ],
+      "note": "Le dossier de la collection de Rovereto documente la période 1939–1945, comprenant 1945. Attestation de continuité de famille, sans création d’un nouveau véhicule ni changement des caractéristiques antérieures."
+    },
+    {
+      "id": "construction-1945-1942-triumph-3hw",
+      "vehicle_id": "1942-triumph-3hw",
+      "year": 1945,
+      "sources": [
+        "rovereto1945"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "military"
+      ],
+      "note": "Le dossier de la collection de Rovereto documente la période 1942–1945, comprenant 1945. Attestation de continuité de famille, sans création d’un nouveau véhicule ni changement des caractéristiques antérieures."
+    },
+    {
+      "id": "construction-1945-1943-enfield-wdre",
+      "vehicle_id": "1943-enfield-wdre",
+      "year": 1945,
+      "sources": [
+        "wdre1945"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "military"
+      ],
+      "note": "Le musée Reynolds-Alberta inventorie une WD/RE Flying Flea de 1945. La famille déjà présente est réutilisée ; l’exemplaire de musée ne modifie pas les dates des essais de 1942 ou du début de production de 1943."
+    },
+    {
+      "id": "construction-1945-1935-jawa-350ohv",
+      "vehicle_id": "1935-jawa-350ohv",
+      "year": 1945,
+      "sources": [
+        "continued-source-27a83515"
+      ],
+      "historical_status": "production",
+      "specializations": [],
+      "note": "La période de fabrication déjà documentée 1935–1946 comprend 1945. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire."
+    }
+  ]
+}

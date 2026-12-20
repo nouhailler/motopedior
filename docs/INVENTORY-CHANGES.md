@@ -105,3 +105,19 @@ Lot 1939 : six fiches, 14 continuités et cinq photos Commons. Voir [rapport1939
 Lot1940 : six fiches, onze continuités et une attestation de production WLA ; six photos Commons. Voir [rapport1940](inventories/1940.md).
 
 Lot1941 : six nouvelles fiches, neuf continuités et six photos Commons. [Rapport1941](inventories/1941.md).
+
+## 1942
+
+Quatre nouvelles fiches et trois continuités sans doublons, quatre photos sous droits identifiés ; 246 véhicules. [Dossier et sources](inventories/1942.md).
+
+## 1943
+
+Quatre nouvelles fiches et cinq continuités sans doublons, trois photos Commons sous licences identifiées ; 250 véhicules. Gilera Marte sans photo validée. [Dossier et sources](inventories/1943.md).
+
+## 1944
+
+Trois nouvelles fiches, six continuités et trois photos Commons : 253 véhicules. [Dossier, sources et limites](inventories/1944.md).
+
+## 1945
+
+Quatre nouvelles fiches dont le prototype MP6, quatre continuités sans doublons et trois photos Commons créditées ; 257 véhicules. [Dossier et sources](inventories/1945.md).

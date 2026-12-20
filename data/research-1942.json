@@ -1,0 +1,114 @@
+{
+  "id": "historical-1942-v1",
+  "title": "Inventaire annuel 1942",
+  "start": 1942,
+  "end": 1942,
+  "consulted_at": "2026-12-19",
+  "references": [
+    {
+      "reference": "001",
+      "name": "Harley-Davidson 42 WLC — version canadienne",
+      "requested_year": "1942",
+      "region": "États-Unis",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1942-harley-wlc",
+      "group": "motorcycle",
+      "source_keys": [
+        "wlc"
+      ],
+      "note": "Le National Motor Museum conserve une 42 WLC datée de 1942, portant des marquages canadiens. Conçue pour l’armée canadienne, cette version fut aussi fournie aux forces du Commonwealth. Elle reste distincte de la WLA américaine déjà inventoriée ; 1942 documente cet exemplaire, sans affirmer la date du premier prototype.",
+      "reviewed_at": "2026-12-19"
+    },
+    {
+      "reference": "002",
+      "name": "Excelsior (Royaume-Uni) Welbike",
+      "requested_year": "1942",
+      "region": "Royaume-Uni",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1942-excelsior-welbike",
+      "group": "motorcycle",
+      "source_keys": [
+        "welbike"
+      ],
+      "note": "Le musée de Beaulieu documente la fabrication du Welbike par Excelsior à Birmingham en 1942 et 1943. Ce petit scooter militaire à guidon et selle repliables était conçu pour être parachuté dans un conteneur. Il est associé à la marque britannique Excelsior, sans confusion avec le constructeur américain homonyme.",
+      "reviewed_at": "2026-12-19"
+    },
+    {
+      "reference": "003",
+      "name": "Harley-Davidson XA — Experimental Army",
+      "requested_year": "1942",
+      "region": "États-Unis",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1942-harley-xa",
+      "group": "motorcycle",
+      "source_keys": [
+        "xa"
+      ],
+      "note": "Le musée Wheels Through Time présente la XA comme une machine militaire construite en 1942. Son bicylindre à cylindres opposés et sa transmission par arbre la distinguent des WLA et WLC à moteur en V. La série expérimentale ne devient pas une production militaire généralisée ; les accessoires des exemplaires restaurés ne définissent pas toute la série.",
+      "reviewed_at": "2026-12-19"
+    },
+    {
+      "reference": "004",
+      "name": "Triumph 3HW — militaire",
+      "requested_year": "1942",
+      "region": "Royaume-Uni",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1942-triumph-3hw",
+      "group": "motorcycle",
+      "source_keys": [
+        "3hw"
+      ],
+      "note": "La revue historique de l’armée italienne situe la mise en production de la Triumph 3HW en 1942. Cette 350 cm³ militaire dérive de la 3H civile. Les machines livrées en 1944 et leurs équipements tardifs ne sont pas redatés en 1942.",
+      "reviewed_at": "2026-12-19"
+    },
+    {
+      "reference": "005",
+      "name": "Indian Sport Scout",
+      "requested_year": "1942",
+      "region": "États-Unis",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1934-indian-sport-scout",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-af22ea74"
+      ],
+      "note": "La période de fabrication déjà documentée 1934–1942 comprend 1942. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-19"
+    },
+    {
+      "reference": "006",
+      "name": "BMW R 12",
+      "requested_year": "1942",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1935-bmw-r12",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-dc01f658"
+      ],
+      "note": "La période de fabrication déjà documentée 1935–1942 comprend 1942. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-19"
+    },
+    {
+      "reference": "007",
+      "name": "JAWA 350 OHV",
+      "requested_year": "1942",
+      "region": "Tchécoslovaquie",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1935-jawa-350ohv",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-27a83515"
+      ],
+      "note": "La période de fabrication déjà documentée 1935–1946 comprend 1942. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-19"
+    }
+  ]
+}
