@@ -1,0 +1,114 @@
+{
+  "id": "historical-1948-v1",
+  "title": "Inventaire annuel 1948",
+  "start": 1948,
+  "end": 1948,
+  "consulted_at": "2026-12-21",
+  "references": [
+    {
+      "reference": "001",
+      "name": "BMW R 24",
+      "requested_year": "1948",
+      "region": "Allemagne",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1948-bmw-r24",
+      "group": "motorcycle",
+      "source_keys": [
+        "r24"
+      ],
+      "note": "BMW situe la reprise de sa production de motocyclettes avec la R 24 en décembre 1948. Sa présentation de mars précède donc la fabrication de série. Ce monocylindre reste distinct de la R 23 d’avant-guerre et des R 25 ultérieures.",
+      "reviewed_at": "2026-12-21"
+    },
+    {
+      "reference": "002",
+      "name": "Piaggio Vespa 125 — première série",
+      "requested_year": "1948",
+      "region": "Italie",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1948-piaggio-vespa125",
+      "group": "motorcycle",
+      "source_keys": [
+        "vespa125"
+      ],
+      "note": "Le musée Piaggio documente la nouvelle Vespa 125 de 1948, distincte de la 98 et du prototype MP6. Les suspensions évoluent pour améliorer le confort. Le véhicule conservé au musée est une version 1949 modifiée : ses détails de refroidissement et de commande ne sont pas attribués à 1948.",
+      "reviewed_at": "2026-12-21"
+    },
+    {
+      "reference": "003",
+      "name": "Lambretta 125 B",
+      "requested_year": "1948",
+      "region": "Italie",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1948-lambretta125b",
+      "group": "motorcycle",
+      "source_keys": [
+        "lambretta-b"
+      ],
+      "note": "Le musée de Beaulieu conserve une Lambretta B de 1948, parmi les deux premières importées en Grande-Bretagne. Ce scooter Innocenti succède au modèle A sans se confondre avec lui. La date d’importation de cet exemplaire ne définit pas à elle seule le début de toute la production.",
+      "reviewed_at": "2026-12-21"
+    },
+    {
+      "reference": "004",
+      "name": "BSA Bantam D1 — première série à cadre rigide",
+      "requested_year": "1948",
+      "region": "Royaume-Uni",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1948-bsa-bantam-d1",
+      "group": "motorcycle",
+      "source_keys": [
+        "bantam"
+      ],
+      "note": "L’historique conservé par le Coach House Museum décrit la D1 de 1948, à cadre rigide et moteur deux-temps de 123 cm³ associé à trois rapports. Elle reste distincte des D1 à suspension arrière ultérieures et des Bantam de cylindrée supérieure. Sa filiation technique avec DKW ne fusionne pas les constructeurs.",
+      "reviewed_at": "2026-12-21"
+    },
+    {
+      "reference": "005",
+      "name": "Birmingham Small Arms Company B31 — première série à cadre rigide",
+      "requested_year": "1948",
+      "region": "Royaume-Uni",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1945-bsa-b31",
+      "group": "motorcycle",
+      "source_keys": [
+        "b31-1948"
+      ],
+      "note": "La période de fabrication publiée pour la B31 comprend1948. Continuité de famille sans nouvelle fiche et sans redater l’exemplaire de1945.",
+      "reviewed_at": "2026-12-21"
+    },
+    {
+      "reference": "006",
+      "name": "Innocenti 125 A — première série",
+      "requested_year": "1948",
+      "region": "Italie",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1947-lambretta125a",
+      "group": "motorcycle",
+      "source_keys": [
+        "lambretta-a-1948"
+      ],
+      "note": "Le musée Nicolis conserve une Lambretta A de 1948. La fiche de famille de 1947 est réutilisée, distinctement de la nouvelle B.",
+      "reviewed_at": "2026-12-21"
+    },
+    {
+      "reference": "007",
+      "name": "Usine mécanique d’Ijevsk (Izhmash) 350 — première série d’après-guerre",
+      "requested_year": "1948",
+      "region": "URSS",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1946-izh350",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-fddcdbcc"
+      ],
+      "note": "La période de fabrication déjà documentée 1946–1951 comprend 1948. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-21"
+    }
+  ]
+}

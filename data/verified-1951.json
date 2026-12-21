@@ -1,0 +1,310 @@
+{
+  "sources": {
+    "dream-e": {
+      "url": "https://global.honda/en/about/history-digest/75years-history/chapter1/section1/",
+      "title": "Honda Dream E-Type — lancement en octobre 1951",
+      "organization": "Honda",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-21",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "dream-e-hakone": {
+      "url": "https://global.honda/en/heritage/episodes/1951dreametype.html",
+      "title": "Dream E-Type — essai de Hakone en juillet 1951",
+      "organization": "Honda",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-21",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "r252": {
+      "url": "https://www.bmbikes.bmw-club.org.uk/specpages/R25-2.htm",
+      "title": "BMW R25/2 — fabrication 1951–1953",
+      "organization": "Phil Hawksley / BMW Club UK",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-21",
+      "reliability": "B",
+      "type": "archive"
+    },
+    "r513": {
+      "url": "https://www.bmbikes.bmw-club.org.uk/specpages/R51-3.htm",
+      "title": "BMW R51/3 — fabrication 1951–1954, évolutions annuelles distinguées",
+      "organization": "Phil Hawksley / BMW Club UK",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-21",
+      "reliability": "B",
+      "type": "archive"
+    },
+    "izh49": {
+      "url": "https://motomuseum.su/exposition",
+      "title": "IZH-49 — exemplaire de 1951 dans l’exposition",
+      "organization": "Musée des motocyclettes d’Ijevsk, collection Kojouchkov",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-21",
+      "reliability": "B",
+      "type": "museum"
+    },
+    "izh49-history": {
+      "url": "https://motomuseum.su/page24296573.html",
+      "title": "Histoire des motocyclettes d’Ijevsk — remplacement de l’IZH-350 en 1951",
+      "organization": "Musée des motocyclettes d’Ijevsk",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-21",
+      "reliability": "B",
+      "type": "museum"
+    },
+    "bsa1951": {
+      "url": "https://www.bsaownersclub.co.uk/bsa-1951-2",
+      "title": "Gamme BSA1951 — B31 et Bantam D1 standard et Spring Frame",
+      "organization": "BSA Owners Club",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-21",
+      "reliability": "B",
+      "type": "archive"
+    },
+    "continued-source-fddcdbcc": {
+      "url": "https://motomuseum.su/izh-350",
+      "title": "IZH-350 — fabrication à l’usine d’Ijevsk de 1946 à 1951",
+      "organization": "Musée des motocyclettes d’Ijevsk",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-20",
+      "reliability": "B",
+      "type": "museum",
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    "continued-source-973ddb0c": {
+      "url": "https://sunbeam-fellowship.org/technical/",
+      "title": "Sunbeam S8 — fabrication à partir du printemps 1949",
+      "organization": "Sunbeam Owners Fellowship",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-21",
+      "reliability": "B",
+      "type": "archive",
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    "continued-source-e42d4d23": {
+      "url": "https://bmbikes.bmw-club.org.uk/specpages/R25.htm",
+      "title": "BMW R25 — fabrication 1950–1951",
+      "organization": "Phil Hawksley / BMW Club UK",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-21",
+      "reliability": "B",
+      "type": "archive",
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    "continued-source-ceb5cce3": {
+      "url": "https://bmbikes.bmw-club.org.uk/specpages/R51-2.htm",
+      "title": "BMW R51/2 — fabrication 1950–1951",
+      "organization": "Phil Hawksley / BMW Club UK",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-21",
+      "reliability": "B",
+      "type": "archive",
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    }
+  },
+  "models": [
+    {
+      "id": "1951-honda-dream-e",
+      "manufacturer": "Honda",
+      "brand": "Honda",
+      "name": "Dream E-Type — première série",
+      "origin_country": "Japon",
+      "status": "production",
+      "description": "Honda documente le lancement de la Dream E-Type en octobre 1951 avec un moteur quatre-temps de 146 cm³. Elle succède à la Dream D deux-temps, sans se confondre avec les Dream E ultérieures de cylindrée supérieure. L’essai du col de Hakone en juillet précède la commercialisation et ne fixe pas à lui seul la date du tout premier prototype.",
+      "construction": {
+        "year": 1951,
+        "precision": "exact",
+        "note": "Honda documente le lancement de la Dream E-Type en octobre 1951 avec un moteur quatre-temps de 146 cm³. Elle succède à la Dream D deux-temps, sans se confondre avec les Dream E ultérieures de cylindrée supérieure. L’essai du col de Hakone en juillet précède la commercialisation et ne fixe pas à lui seul la date du tout premier prototype."
+      },
+      "sources": [
+        "dream-e",
+        "dream-e-hakone"
+      ],
+      "technical": {
+        "displacement_cc": 146,
+        "engine_type": "Moteur quatre-temps"
+      },
+      "dates": {
+        "production_start_year": 1951
+      },
+      "specializations": [
+        "road"
+      ]
+    },
+    {
+      "id": "1951-bmw-r25-2",
+      "manufacturer": "BMW",
+      "brand": "BMW",
+      "name": "R 25/2",
+      "origin_country": "Allemagne",
+      "status": "production",
+      "description": "Le BMW Club UK situe la fabrication de la R25/2 de 1951 à 1953. Son monocylindre de 247 cm³ est associé à quatre rapports. Cette évolution demeure distincte de la première R25 et de la R25/3, dont les équipements et les performances ne sont pas reportés sur cette fiche.",
+      "construction": {
+        "year": 1951,
+        "precision": "exact",
+        "note": "Le BMW Club UK situe la fabrication de la R25/2 de 1951 à 1953. Son monocylindre de 247 cm³ est associé à quatre rapports. Cette évolution demeure distincte de la première R25 et de la R25/3, dont les équipements et les performances ne sont pas reportés sur cette fiche."
+      },
+      "sources": [
+        "r252"
+      ],
+      "technical": {
+        "displacement_cc": 247,
+        "cylinders": 1,
+        "engine_type": "Monocylindre quatre-temps",
+        "gears": 4
+      },
+      "dates": {
+        "production_start_year": 1951,
+        "production_end_year": 1953
+      },
+      "specializations": [
+        "road"
+      ]
+    },
+    {
+      "id": "1951-bmw-r51-3",
+      "manufacturer": "BMW",
+      "brand": "BMW",
+      "name": "R 51/3 — premières séries",
+      "origin_country": "Allemagne",
+      "status": "production",
+      "description": "La fiche technique du BMW Club UK documente la R51/3 produite à partir de 1951, à moteur boxer de 494 cm³ et quatre rapports. Les freins et plusieurs équipements évoluent pendant la fabrication : les versions de 1952 à 1954 ne définissent pas la configuration initiale. La R51/2 précédente reste une famille distincte.",
+      "construction": {
+        "year": 1951,
+        "precision": "exact",
+        "note": "La fiche technique du BMW Club UK documente la R51/3 produite à partir de 1951, à moteur boxer de 494 cm³ et quatre rapports. Les freins et plusieurs équipements évoluent pendant la fabrication : les versions de 1952 à 1954 ne définissent pas la configuration initiale. La R51/2 précédente reste une famille distincte."
+      },
+      "sources": [
+        "r513"
+      ],
+      "technical": {
+        "displacement_cc": 494,
+        "cylinders": 2,
+        "engine_type": "Bicylindre boxer quatre-temps",
+        "gears": 4
+      },
+      "dates": {
+        "production_start_year": 1951,
+        "production_end_year": 1954
+      },
+      "specializations": [
+        "road"
+      ]
+    },
+    {
+      "id": "1951-izh49",
+      "manufacturer": "Usine mécanique d’Ijevsk (Izhmash)",
+      "brand": "IZH",
+      "name": "49 — première série",
+      "origin_country": "URSS",
+      "status": "production",
+      "description": "Le musée d’Ijevsk présente une IZH-49 de 1951. Son historique situe cette même année la relève de l’IZH-350 par l’IZH-49. Les deux familles restent distinctes ; les caractéristiques non établies par les notices retenues restent inconnues.",
+      "construction": {
+        "year": 1951,
+        "precision": "exact",
+        "note": "Le musée d’Ijevsk présente une IZH-49 de 1951. Son historique situe cette même année la relève de l’IZH-350 par l’IZH-49. Les deux familles restent distinctes ; les caractéristiques non établies par les notices retenues restent inconnues."
+      },
+      "sources": [
+        "izh49",
+        "izh49-history"
+      ],
+      "technical": {},
+      "specializations": [
+        "road"
+      ]
+    }
+  ],
+  "attestations": [
+    {
+      "id": "construction-1951-1945-bsa-b31",
+      "vehicle_id": "1945-bsa-b31",
+      "year": 1951,
+      "sources": [
+        "bsa1951"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "La gamme BSA1951 documente la B31, sans création d’une nouvelle fiche de millésime."
+    },
+    {
+      "id": "construction-1951-1948-bsa-bantam-d1",
+      "vehicle_id": "1948-bsa-bantam-d1",
+      "year": 1951,
+      "sources": [
+        "bsa1951"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "La gamme BSA1951 comporte la D1 standard et la variante à suspension arrière. La famille existante est réutilisée sans recopier les équipements de cette variante."
+    },
+    {
+      "id": "construction-1951-1946-izh350",
+      "vehicle_id": "1946-izh350",
+      "year": 1951,
+      "sources": [
+        "continued-source-fddcdbcc"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "La période de fabrication déjà documentée 1946–1951 comprend 1951. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire."
+    },
+    {
+      "id": "construction-1951-1949-sunbeam-s8",
+      "vehicle_id": "1949-sunbeam-s8",
+      "year": 1951,
+      "sources": [
+        "continued-source-973ddb0c"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "La période de fabrication déjà documentée 1949–1956 comprend 1951. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire."
+    },
+    {
+      "id": "construction-1951-1950-bmw-r25",
+      "vehicle_id": "1950-bmw-r25",
+      "year": 1951,
+      "sources": [
+        "continued-source-e42d4d23"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "La période de fabrication déjà documentée 1950–1951 comprend 1951. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire."
+    },
+    {
+      "id": "construction-1951-1950-bmw-r51-2",
+      "vehicle_id": "1950-bmw-r51-2",
+      "year": 1951,
+      "sources": [
+        "continued-source-ceb5cce3"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "La période de fabrication déjà documentée 1950–1951 comprend 1951. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire."
+    }
+  ]
+}

@@ -23,7 +23,7 @@ L’interface suit une présentation muséale double thème (**Noir Musée** par
 
 ## Données et extension
 
-`public/inventory.json` contient 261 fiches normalisées (dont 227 vérifiées, 104 constructeurs, 633 sources, 27 lots de recherche et 185 attestations annuelles), ainsi que les anciennes fiches non validées conservées pour compatibilité. Les 54 nouvelles candidates du lot 1901–1910 sont séparées dans `research_batches`, hors de la liste des véhicules. C’est la source historique chargée par `HistoryProvider`, puis conservée dans IndexedDB. `data/models.json` et le catalogue généré `public/motos.json` alimentent le pipeline iconographique ; ils ne remplacent pas les assertions documentaires de l’inventaire. Pour plusieurs milliers d’entrées, prévoir une API paginée, déplacer les filtres et la recherche côté API et charger les pages avec le même IntersectionObserver. Les collections référencent les identifiants techniques stables.
+`public/inventory.json` contient 289 fiches normalisées (dont 255 vérifiées, 106 constructeurs, 700 sources, 34 lots de recherche et 218 attestations annuelles), ainsi que les anciennes fiches non validées conservées pour compatibilité. Les 54 nouvelles candidates du lot 1901–1910 sont séparées dans `research_batches`, hors de la liste des véhicules. C’est la source historique chargée par `HistoryProvider`, puis conservée dans IndexedDB. `data/models.json` et le catalogue généré `public/motos.json` alimentent le pipeline iconographique ; ils ne remplacent pas les assertions documentaires de l’inventaire. Pour plusieurs milliers d’entrées, prévoir une API paginée, déplacer les filtres et la recherche côté API et charger les pages avec le même IntersectionObserver. Les collections référencent les identifiants techniques stables.
 
 IndexedDB conserve les collections et les 20 dernières consultations. Workbox précache l’interface et le catalogue ; les images locales optimisées sont distribuées en trois tailles et mises en cache à la consultation. Un visuel de secours local remplace les photos absentes ou non validées. Les favoris restent propres à l’appareil ; pas de synchronisation serveur.
 
@@ -176,3 +176,31 @@ Quatre nouvelles fiches : Piaggio MP6 (prototype construit), AJS 16M, BSA B31 et
 ## Lot 1946
 
 Quatre nouvelles fiches : Vespa 98, Vincent Rapide Series B, Jawa 250 Pérák et IZH-350. Trois continuités sans doublons, soit 261 véhicules. Quatre photos Commons créditées avec les autres millésimes et variantes signalés. [Sources et limites](docs/inventories/1946.md).
+
+## Lot 1947
+
+Quatre nouvelles fiches : Lambretta125 A, BSA A7 longue course, Gilera500 Saturno Sport et Moto Guzzi Motoleggera65 Guzzino. Deux continuités sans doublons (BSA B31 et IZH-350), soit265 véhicules. Quatre photos Commons locales avec crédits et limites de correspondance. [Sources et limites](docs/inventories/1947.md).
+
+## Lot 1948
+
+Quatre nouvelles fiches : BMW R 24, Vespa 125, Lambretta B et BSA Bantam D1. Trois continuités sans doublons, soit 269 véhicules. Quatre photos Commons locales, créditées et accompagnées de leurs limites de correspondance. [Sources et limites](docs/inventories/1948.md).
+
+## Lot 1949
+
+Quatre nouvelles fiches : Honda Dream D, Triumph Thunderbird6T, Norton Dominator Model7 et Sunbeam S8. Quatre continuités sans doublons, soit 273 véhicules. Quatre photos Commons locales créditées avec les limites de correspondance affichées. [Sources et limites](docs/inventories/1949.md).
+
+## Lot 1950
+
+Quatre nouvelles fiches : BMW R25, BMW R51/2, Moto Guzzi Falcone et BSA A10 Golden Flash. Quatre continuités sans doublons, soit 277 véhicules. Quatre photos Commons locales créditées. Le budget de précache documentaire passe de 5 à 6 Mio pour conserver le catalogue complet hors ligne ; une constante commune à Workbox et au contrôle du build empêche leur divergence. [Sources et limites](docs/inventories/1950.md).
+
+## Lot 1951
+
+Quatre nouvelles fiches : Honda Dream E, BMW R25/2, BMW R51/3 et IZH-49. Six continuités sans doublons, soit 281 véhicules. Quatre photos Commons locales créditées avec leurs limites de correspondance. [Sources et limites](docs/inventories/1951.md).
+
+## Lot 1952
+
+Quatre nouvelles fiches : BMW R68, Norton Dominator88, Ducati Cruiser175 et NSU Max en présérie. Six continuités sans doublons, soit 285 véhicules. Quatre photos Commons locales créditées avec les écarts de millésime et de configuration signalés. [Sources et limites](docs/inventories/1952.md).
+
+## Lot 1953
+
+Quatre nouvelles fiches : BMW R25/3, Vespa125 U, Ducati98 Sport et DKW RT175. Huit continuités sans doublons, soit 289 véhicules. Trois photos Commons locales créditées ; aucune correspondance réutilisable de la Vespa U n’a pu être validée. La NSU Max conserve sa présérie1952 et reçoit une attestation de série1953. [Sources et limites](docs/inventories/1953.md).

@@ -125,3 +125,31 @@ Quatre nouvelles fiches dont le prototype MP6, quatre continuités sans doublons
 ## 1946
 
 Quatre nouvelles fiches, trois continuités et quatre photos Wikimedia : 261 véhicules. [Dossier, sources et limites](inventories/1946.md).
+
+## 1947 — 21 décembre2026
+
+Quatre fiches et deux continuités annuelles, sans modifier les anciens véhicules. Quatre photos Commons revues et archivées localement. [Compte rendu](inventories/1947.md).
+
+## 1948 — 21 décembre 2026
+
+Quatre fiches, trois continuités annuelles sans doublons et quatre photos Commons locales. [Sources, crédits et limites](inventories/1948.md).
+
+## 1949 — 21 décembre 2026
+
+Quatre fiches, quatre continuités annuelles sans doublons et quatre photos Commons locales. [Sources, crédits et limites](inventories/1949.md).
+
+## 1950 — 21 décembre 2026
+
+Quatre fiches et quatre continuités sans doublons ; quatre photos Commons locales. Budget de précache documentaire porté à 6 Mio avec contrôle partagé, catalogue intégral conservé. [Sources, crédits et limites](inventories/1950.md).
+
+## 1951 — 21 décembre 2026
+
+Quatre fiches et six continuités sans doublons ; quatre photos Commons locales. [Sources, crédits et limites](inventories/1951.md).
+
+## 1952 — 21 décembre 2026
+
+Quatre fiches, dont la présérie NSU Max, et six continuités sans doublons ; quatre photos Commons locales. [Sources, crédits et limites](inventories/1952.md).
+
+## 1953 — 21 décembre 2026
+
+Quatre fiches et huit continuités sans doublons ; trois photos Commons locales, Vespa U sans photo validée. Passage de la NSU Max à la production commerciale attesté sans modifier la fiche1952. [Sources, crédits et limites](inventories/1953.md).

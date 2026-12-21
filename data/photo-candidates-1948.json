@@ -1,0 +1,2163 @@
+{
+  "provider": "Wikimedia Commons",
+  "generatedAt": "2026-12-21T10:22:47.376019+00:00",
+  "models": [
+    {
+      "modelId": "1948-bmw-r24",
+      "queries": [
+        "BMW R24"
+      ],
+      "queryMethod": "categorymembers",
+      "candidates": [
+        {
+          "fileTitle": "File:R24.jpg",
+          "pageId": 1126564,
+          "query": "BMW R24",
+          "sourceSha1": "27c4d4dc7d4017c32fcc2ef5eed4fb2d697ca286",
+          "thumbnailUrl": "https://upload.wikimedia.org/wikipedia/commons/6/60/R24.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/60/R24.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:R24.jpg",
+          "author": "User Jeff dean on en.wikipedia",
+          "attribution": "",
+          "creditLine": "Photo © by Jeff Dean.",
+          "description": "The first postwar BMW, a 1948 BMW R24 - in need of restoration.",
+          "width": 300,
+          "height": 214,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "excluded",
+            "reason": "Licence absente ou non prise en charge : Attribution"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2006-09-01 15:29:14",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "R24",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "BMW R24|Attribution only license",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "The first postwar BMW, a 1948 BMW R24 - in need of restoration.",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "Photo © by Jeff Dean.",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "User <a href=\"https://en.wikipedia.org/wiki/User:Jeff_dean\" class=\"extiw\" title=\"en:User:Jeff dean\">Jeff dean</a> on <a class=\"external text\" data-mw-original-href=\"http://en.wikipedia.org\" href=\"https://en.wikipedia.org\">en.wikipedia</a>",
+              "source": "commons-desc-page"
+            },
+            "Permission": {
+              "value": "<table class=\"layouttemplate licensetpl\" lang=\"en\" dir=\"ltr\" cellpadding=\"0\" style=\"width: 100%; clear: both; margin: 0.5em auto; background-color: var(--background-color-success-subtle, #dff2eb); color: var(--color-base, #202122); border-width: var(--border-width-thick, 2px); border-style: solid; border-color: var(--border-color-success, #099979); border-spacing: 8px; box-sizing: border-box;\">\n<tbody><tr>\n<td style=\"width:90px;\" rowspan=\"3\"><span typeof=\"mw:File\"><span title=\"©\"><img alt=\"©\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Green_copyright.svg/120px-Green_copyright.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"64\" height=\"64\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Green_copyright.svg/250px-Green_copyright.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"197\" data-file-height=\"197\"></span></span>\n</td>\n<td>The copyright holder of this file allows anyone to use it <b>for any purpose, provided that</b> the copyright holder is properly attributed. Redistribution, derivative work, commercial use, and all other use is permitted.\n</td></tr>\n<tr style=\"text-align:center;\">\n<td>\n<p><span class=\"licensetpl_short\" style=\"display:none;\">Attribution</span>\n</p>\n</td></tr></tbody></table>",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseShortName": {
+              "value": "Attribution",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2026-12-21T10:22:47.376019+00:00"
+        },
+        {
+          "fileTitle": "File:Bundesarchiv Bild 183-2005-0722-511, Motorräder BMW Typ 24.jpg",
+          "pageId": 5426262,
+          "query": "BMW R24",
+          "sourceSha1": "96e28e8a78037380c724975a9f82a6d359eccb1d",
+          "thumbnailUrl": "https://upload.wikimedia.org/wikipedia/commons/1/11/Bundesarchiv_Bild_183-2005-0722-511%2C_Motorr%C3%A4der_BMW_Typ_24.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/11/Bundesarchiv_Bild_183-2005-0722-511%2C_Motorr%C3%A4der_BMW_Typ_24.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-2005-0722-511,_Motorr%C3%A4der_BMW_Typ_24.jpg",
+          "author": "Unknown author Unknown author",
+          "attribution": "Bundesarchiv, Bild 183-2005-0722-511 / CC-BY-SA 3.0",
+          "creditLine": "This image was provided to Wikimedia Commons by the German Federal Archive (Deutsches Bundesarchiv) as part of a cooperation project . The German Federal Archive guarantees an authentic representation only using the originals (negative and/or positive), resp. the digitalization of the originals as provided by the Digital Image Archive .",
+          "description": "For documentary purposes the German Federal Archive often retained the original image captions , which may be erroneous, biased, obsolete or politically extreme . ADN-ZB/Illus-dpd EINE NEUE 250ccm FÜR DM 1.760,-- Das erste BMW-Motorrad vom Typ 24 wurde am 18-12-48 der Öffentlichkeit übergeben und unter den Betriebsangehörigen des Werkes verlost. Das Rad besitzt einen 250ccm-Viertakt-Motor von 12 PS Leistung, Vierganggetriebe, Teleskopgabel und Kardanantrieb. In der jetzt anlaufenden Serienherstellung beträgt der Preis DM 1.760,--. Unser Bild zeigt die ersten BMW-Motorräder vom Typ 24 fertig zum Verkauf. Herausgabe: 20.12.48, 2611-48",
+          "width": 797,
+          "height": 558,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 3.0 DE",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0/de/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2024-09-05 11:30:47",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "<div class=\"fn\">\n<div class=\"language de\" style=\"display:inline;font-weight:bold;\">Motorräder BMW Typ 24</div> <abbr class=\"BArchtooltips\" title=\"Short title assigned by the archive\"><span typeof=\"mw:File\"><span><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Info_non-talk.svg/20px-Info_non-talk.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"15\" height=\"15\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Info_non-talk.svg/40px-Info_non-talk.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"62\" data-file-height=\"62\"></span></span></abbr></div>",
+              "source": "commons-desc-page"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Images from the German Federal Archive|BMW R24|Template Unknown (author)",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Artist": {
+              "value": "<div class=\"fn value\">\nUnknown author<span style=\"display: none;\">Unknown author</span></div>",
+              "source": "commons-desc-page"
+            },
+            "ImageDescription": {
+              "value": "<div class=\"description\">\n<div style=\"background:var(--background-color-neutral, #eaecf0); color:inherit; font-size:86%; direction:ltr;\">For documentary purposes the German Federal Archive often retained the <b>original image captions</b>, which may be <b>erroneous, biased, obsolete or politically extreme</b>. <abbr class=\"BArchtooltips\" title=\"Files from the inventories “Bild 101 Propagandakompanien der Wehrmacht” and “Bild 183 ADN” may have particularly biased or politically extreme descriptions.\"><span typeof=\"mw:File\"><span><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Info_non-talk.svg/20px-Info_non-talk.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"15\" height=\"15\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Info_non-talk.svg/40px-Info_non-talk.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"62\" data-file-height=\"62\"></span></span></abbr></div><div class=\"language de\">ADN-ZB/Illus-dpd<br>\n<p>EINE NEUE 250ccm FÜR DM 1.760,--<br>\nDas erste BMW-Motorrad vom Typ 24 wurde am 18-12-48 der Öffentlichkeit übergeben und unter den Betriebsangehörigen des Werkes verlost. Das Rad besitzt einen 250ccm-Viertakt-Motor von 12 PS Leistung, Vierganggetriebe, Teleskopgabel und Kardanantrieb. In der jetzt anlaufenden Serienherstellung beträgt der Preis DM 1.760,--.<br>\nUnser Bild zeigt die ersten BMW-Motorräder vom Typ 24 fertig zum Verkauf.<br>\nHerausgabe: 20.12.48,<br>\n</p>\n2611-48</div></div>",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "December 1948<div style=\"display: none;\">date QS:P571,+1948-12-00T00:00:00Z/10</div>",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<table style=\"width:100%; clear: both; text-align: center; margin: 0.5em auto; background-color: var(--background-color-interactive-subtle, #f9f9f9); color: inherit; border: 2px solid var(--border-color-muted, #e0e0e0);\" dir=\"ltr\" lang=\"en\" class=\"layouttemplate partnershiptemplate\" role=\"presentation\">\n<tbody><tr>\n<td style=\"width:100px;\"><span typeof=\"mw:File\"><a href=\"//commons.wikimedia.org/wiki/Commons:Bundesarchiv/en\" title=\"Logo Bundesarchiv\"><img alt=\"Logo Bundesarchiv\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Bundesarchiv-Logo-ohne-Wappen.svg/120px-Bundesarchiv-Logo-ohne-Wappen.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"100\" height=\"83\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Bundesarchiv-Logo-ohne-Wappen.svg/250px-Bundesarchiv-Logo-ohne-Wappen.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"240\" data-file-height=\"200\"></a></span>\n</td>\n<td>This image was provided to Wikimedia Commons by the <a rel=\"nofollow\" class=\"external text\" href=\"http://www.bundesarchiv.de/\">German Federal Archive</a> (Deutsches Bundesarchiv) as part of a <a href=\"//commons.wikimedia.org/wiki/Commons:Bundesarchiv\" title=\"Commons:Bundesarchiv\">cooperation project</a>. The German Federal Archive guarantees an authentic representation only using the originals (negative and/or positive), resp. the digitalization of the originals as provided by the <a rel=\"nofollow\" class=\"external text\" href=\"http://www.bild.bundesarchiv.de\">Digital Image Archive</a>.\n</td></tr></tbody></table>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 3.0 de",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 3.0 de",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Attribution": {
+              "value": "Bundesarchiv, Bild 183-2005-0722-511 / CC-BY-SA 3.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-3.0-de",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2026-12-21T10:22:47.376019+00:00"
+        },
+        {
+          "fileTitle": "File:BMW Museum IMG 20141113 102143 (15674401908).jpg",
+          "pageId": 40509324,
+          "query": "BMW R24",
+          "sourceSha1": "0c06b57b2933fdd99675017e467112417b379fa4",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/BMW_Museum_IMG_20141113_102143_%2815674401908%29.jpg/960px-BMW_Museum_IMG_20141113_102143_%2815674401908%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6e/BMW_Museum_IMG_20141113_102143_%2815674401908%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:BMW_Museum_IMG_20141113_102143_(15674401908).jpg",
+          "author": "Nathanael Burton",
+          "attribution": "",
+          "creditLine": "IMG_20141113_102143",
+          "description": "IMG_20141113_102143",
+          "width": 4160,
+          "height": 2340,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 2.0",
+            "url": "https://creativecommons.org/licenses/by-sa/2.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2015-05-27 19:08:13",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "BMW Museum IMG 20141113 102143 (15674401908)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "BMW R24|Flickr images reviewed by FlickreviewR|Motorcycles in the BMW-Museum|Files with coordinates missing SDC location of creation (48° N, 11° E)",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "GPSLatitude": {
+              "value": "48.176914",
+              "source": "commons-desc-page"
+            },
+            "GPSLongitude": {
+              "value": "11.557407",
+              "source": "commons-desc-page"
+            },
+            "GPSMapDatum": {
+              "value": "WGS-84",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "IMG_20141113_102143",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2014-11-13 10:21",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/mathrock/15674401908/\">IMG_20141113_102143</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/61504137@N00\">Nathanael Burton</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 2.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 2.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/2.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-2.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2026-12-21T10:22:47.376019+00:00"
+        },
+        {
+          "fileTitle": "File:BMW R24 motorcycle.jpg",
+          "pageId": 45217333,
+          "query": "BMW R24",
+          "sourceSha1": "18c60c1c3040412c7809245d2eaf2cb17f24bd4f",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/BMW_R24_motorcycle.jpg/960px-BMW_R24_motorcycle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/28/BMW_R24_motorcycle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:BMW_R24_motorcycle.jpg",
+          "author": "Jeffrey M Dean",
+          "attribution": "User:Jeffrey M Dean",
+          "creditLine": "own work by the original uploader",
+          "description": "BMW R24",
+          "width": 1000,
+          "height": 677,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2015-11-24 14:44:02",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "BMW R24 motorcycle",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "GFDL|License migration redundant|BMW R24|Self-published work|Photographs taken on 2014-06-22|Files uploaded with For the Common Good",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "BMW R24",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "22 June 2014 (according to <span lang=\"en\" dir=\"ltr\"><a href=\"https://en.wikipedia.org/wiki/Exif\" class=\"extiw\" title=\"en:Exif\">Exif</a></span> data)",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"\">own work by the original uploader</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"https://en.wikipedia.org/wiki/User:Jeffrey_M_Dean\" class=\"extiw\" title=\"en:User:Jeffrey M Dean\">Jeffrey M Dean</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 3.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 3.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Attribution": {
+              "value": "<a href=\"https://en.wikipedia.org/wiki/User:Jeffrey_M_Dean\" class=\"extiw\" title=\"en:User:Jeffrey M Dean\">User:Jeffrey M Dean</a>",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/3.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-3.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2026-12-21T10:22:47.376019+00:00"
+        },
+        {
+          "fileTitle": "File:BMW R24 motorcycle 2.jpg",
+          "pageId": 45217398,
+          "query": "BMW R24",
+          "sourceSha1": "ea1f7b61b1495cfc069919465ca5381d609463e9",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/BMW_R24_motorcycle_2.jpg/960px-BMW_R24_motorcycle_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/36/BMW_R24_motorcycle_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:BMW_R24_motorcycle_2.jpg",
+          "author": "Jeffrey M Dean",
+          "attribution": "User:Jeffrey M Dean",
+          "creditLine": "own work by the original uploader",
+          "description": "BMW R24",
+          "width": 2000,
+          "height": 1331,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2015-11-24 14:46:02",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "BMW R24 motorcycle 2",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "GFDL|License migration redundant|BMW R24|Self-published work|Photographs taken on 2014-05-18|Files uploaded with For the Common Good",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "BMW R24",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "18 May 2014 (according to <span lang=\"en\" dir=\"ltr\"><a href=\"https://en.wikipedia.org/wiki/Exif\" class=\"extiw\" title=\"en:Exif\">Exif</a></span> data)",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"\">own work by the original uploader</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"https://en.wikipedia.org/wiki/User:Jeffrey_M_Dean\" class=\"extiw\" title=\"en:User:Jeffrey M Dean\">Jeffrey M Dean</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 3.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 3.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Attribution": {
+              "value": "<a href=\"https://en.wikipedia.org/wiki/User:Jeffrey_M_Dean\" class=\"extiw\" title=\"en:User:Jeffrey M Dean\">User:Jeffrey M Dean</a>",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/3.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-3.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2026-12-21T10:22:47.376019+00:00"
+        },
+        {
+          "fileTitle": "File:BMW R24 motorcycle 2 noBG.jpg",
+          "pageId": 106845895,
+          "query": "BMW R24",
+          "sourceSha1": "758a421018d04b3404057cbfa89f680915924e9a",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/BMW_R24_motorcycle_2_noBG.jpg/960px-BMW_R24_motorcycle_2_noBG.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f0/BMW_R24_motorcycle_2_noBG.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:BMW_R24_motorcycle_2_noBG.jpg",
+          "author": "https://en.wikipedia.org/wiki/User:Jeffrey_M_Dean / Freisteller von Auge=mit",
+          "attribution": "",
+          "creditLine": "File:BMW_R24_motorcycle_2.jpg",
+          "description": "BMW R24",
+          "width": 2600,
+          "height": 1600,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2021-06-21 18:59:16",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "BMW R24 motorcycle 2 noBG",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "BMW R24|Motorcycles on white background",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "BMW R24",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2014-05-18 12:14:40",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/File:BMW_R24_motorcycle_2.jpg\" title=\"File:BMW R24 motorcycle 2.jpg\">File:BMW_R24_motorcycle_2.jpg</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a class=\"external free\" href=\"https://en.wikipedia.org/wiki/User:Jeffrey_M_Dean\">https://en.wikipedia.org/wiki/User:Jeffrey_M_Dean</a>  /  Freisteller von <a href=\"//commons.wikimedia.org/wiki/User:Auge%3Dmit\" title=\"User:Auge=mit\">Auge=mit</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2026-12-21T10:22:47.376019+00:00"
+        }
+      ]
+    },
+    {
+      "modelId": "1948-piaggio-vespa125",
+      "queries": [
+        "Piaggio Vespa 125 1948"
+      ],
+      "queryMethod": "search",
+      "candidates": [
+        {
+          "fileTitle": "File:Piaggio Ape MKI.jpg",
+          "pageId": 10529666,
+          "query": "Piaggio Vespa 125 1948",
+          "sourceSha1": "5201827a94016742035551b8d9ffffb12c36904f",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Piaggio_Ape_MKI.jpg/960px-Piaggio_Ape_MKI.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/01/Piaggio_Ape_MKI.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Piaggio_Ape_MKI.jpg",
+          "author": "M.Huwyler",
+          "attribution": "",
+          "creditLine": "Own work",
+          "description": "Piaggio Ape 125 , MKI (1948-1952)",
+          "width": 1632,
+          "height": 1232,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2010-06-02 20:12:03",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Piaggio Ape MKI",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "GFDL|Piaggio Ape|License migration completed",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "<a href=\"https://en.wikipedia.org/wiki/it:Piaggio_Ape\" class=\"extiw\" title=\"w:it:Piaggio Ape\">Piaggio Ape 125</a>, MKI (1948-1952)",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "18 September 2004 (original upload date)",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "M.Huwyler",
+              "source": "commons-desc-page"
+            },
+            "Permission": {
+              "value": "GNU FDL",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 3.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 3.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "http://creativecommons.org/licenses/by-sa/3.0/",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-3.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2026-12-21T10:22:47.376019+00:00"
+        },
+        {
+          "fileTitle": "File:Motocicletta tipo scooter - Museo scienza tecnologia Milano 06016 dia.jpg",
+          "pageId": 48926450,
+          "query": "Piaggio Vespa 125 1948",
+          "sourceSha1": "72f326fd30e7e48318715c34a7a1682d7ec09f28",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Motocicletta_tipo_scooter_-_Museo_scienza_tecnologia_Milano_06016_dia.jpg/960px-Motocicletta_tipo_scooter_-_Museo_scienza_tecnologia_Milano_06016_dia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Motocicletta_tipo_scooter_-_Museo_scienza_tecnologia_Milano_06016_dia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Motocicletta_tipo_scooter_-_Museo_scienza_tecnologia_Milano_06016_dia.jpg",
+          "author": "Innocenti (costruttore), Torre Pier Luigi (progettista)",
+          "attribution": "",
+          "creditLine": "Catalogo collezioni (Italian) . Museoscienza.org . Museo nazionale della scienza e della tecnologia Leonardo da Vinci, Milano.",
+          "description": "Motocicletta con telaio in lamiera stampata, parafanghi e serbatoio verniciati di colore grigio chiaro; il serbatoio, la sella e il bauletto portaoggetti sono sostenuti da una coppia di tubi cromati. Al di sotto della sella del conducente è sistemato il motore monocilindrico verticale a due tempi. Al di sopra del motore, incastonato tra i tubi cromati, è situato il serbatoio. La trasmissione avviene mediante albero. La motocicletta è dotata di cambio a tre velocità, comandato da un pedale a bilanciere posto nella parte destra della pedana poggiapiedi. La ruota posteriore è sprovvista di sospensioni, mentre la ruota anteriore ospita una sospensione a parallelogramma deformabile, con manicotto in gomma. L'impianto frenante è a tamburo, con comando sul manubrio per la ruota anteriore e a pedale per la ruota posteriore. La motocicletta è dotata di fanalino di coda e fanale anteriore, con commutatore per l'accensione posto sul manubrio. Il cavalletto reggimacchina è centrale. Notizie storico-critiche Si tratta del primo modello di Lambretta rimasto in produzione dall'ottobre 1947 all'ottobre 1948, quando venne sostituito dal modello successivo. Accolta inizialmente con una certa freddezza, la Lambretta segnò l'avvento della mobilità di massa in Italia, con l'ampissima diffusione di scooter e motociclette di piccola cilindrata e basso costo. In continua concorrenza virtuosa tra loro, la Lambretta della Innocenti e la Vespa della Piaggio si imposero come primo mezzo motorizzato per il pubblico italiano, accompagnando l'Italia durante le fasi della ricostruzione postbellica. Dal punto di vista tecnico, questi scooter si distaccano dalla tradizionale concesione motociclistica applicando delle soluzioni di avanguardia come la trasmissione ad albero. Una novità introdotta dalla Lambretta fu la possibilità di scegliere tra sei differenti colori della carrozzeria, in un periodo in cui era una consuetudine condivisa associare le marche motociclistiche a colori caratteristici.",
+          "width": 1280,
+          "height": 818,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2016-05-21 12:08:52",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "<div class=\"fn\">\nmotocicletta tipo scooter - Lambretta 125 A.</div>",
+              "source": "commons-desc-page"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Media from Museo Nazionale della Scienza e della Tecnologia (Milan)|Lambretta scooters|Artworks without Wikidata item|Pierluigi Torre|Artworks with known accession number|Ground transport collection in the Museo Nazionale della Scienza e della Tecnologia (Milan)",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Artist": {
+              "value": "<div class=\"fn value\">\nInnocenti (costruttore), Torre Pier Luigi (progettista)</div>",
+              "source": "commons-desc-page"
+            },
+            "ImageDescription": {
+              "value": "Motocicletta con telaio in lamiera stampata, parafanghi e serbatoio verniciati di colore grigio chiaro; il serbatoio, la sella e il bauletto portaoggetti sono sostenuti da una coppia di tubi cromati. Al di sotto della sella del conducente è sistemato il motore monocilindrico verticale a due tempi. Al di sopra del motore, incastonato tra i tubi cromati, è situato il serbatoio. La trasmissione avviene mediante albero. La motocicletta è dotata di cambio a tre velocità, comandato da un pedale a bilanciere posto nella parte destra della pedana poggiapiedi. La ruota posteriore è sprovvista di sospensioni, mentre la ruota anteriore ospita una sospensione a parallelogramma deformabile, con manicotto in gomma. L'impianto frenante è a tamburo, con comando sul manubrio per la ruota anteriore e a pedale per la ruota posteriore. La motocicletta è dotata di fanalino di coda e fanale anteriore, con commutatore per l'accensione posto sul manubrio. Il cavalletto reggimacchina è centrale.\n<p><br>\n</p>\n<dl><dt>Notizie storico-critiche</dt></dl>\nSi tratta del primo modello di Lambretta rimasto in produzione dall'ottobre 1947 all'ottobre 1948, quando venne sostituito dal modello successivo. Accolta inizialmente con una certa freddezza, la Lambretta segnò l'avvento della mobilità di massa in Italia, con l'ampissima diffusione di scooter e motociclette di piccola cilindrata e basso costo. In continua concorrenza virtuosa tra loro, la Lambretta della Innocenti e la Vespa della Piaggio si imposero come primo mezzo motorizzato per il pubblico italiano, accompagnando l'Italia durante le fasi della ricostruzione postbellica. Dal punto di vista tecnico, questi scooter si distaccano dalla tradizionale concesione motociclistica applicando delle soluzioni di avanguardia come la trasmissione ad albero. Una novità introdotta dalla Lambretta fu la possibilità di scegliere tra sei differenti colori della carrozzeria, in un periodo in cui era una consuetudine condivisa associare le marche motociclistiche a colori caratteristici.",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "between 1948 and 1948<div style=\"display: none;\">date QS:P571,+1948-00-00T00:00:00Z/10,P1319,+1948-00-00T00:00:00Z/9,P1326,+1948-00-00T00:00:00Z/9</div>",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"http://www.museoscienza.org/dipartimenti/catalogo_collezioni/scheda_oggetto.asp?idk_in=ST120-00257\">Catalogo collezioni</a> <span style=\"font-size: 0.95em; font-weight: bold; color:#555; position: relative;\">(Italian)</span>. <i>Museoscienza.org</i>. Museo nazionale della scienza e della tecnologia Leonardo da Vinci, Milano.",
+              "source": "commons-desc-page"
+            },
+            "Permission": {
+              "value": "<div class=\"responsive-license-cc layouttemplate licensetpl\" dir=\"ltr\" lang=\"en\"><div class=\"rlicense-icons\"><span class=\"skin-invert\" typeof=\"mw:File\"><span title=\"w:en:Creative Commons\"><img alt=\"w:en:Creative Commons\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/CC_some_rights_reserved.svg/120px-CC_some_rights_reserved.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"90\" height=\"36\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/CC_some_rights_reserved.svg/250px-CC_some_rights_reserved.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"744\" data-file-height=\"300\"></span></span><br>\n<span class=\"skin-invert\" typeof=\"mw:File\"><span title=\"attribution\"><img alt=\"attribution\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Cc-by_new_white.svg/40px-Cc-by_new_white.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"24\" height=\"24\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Cc-by_new_white.svg/60px-Cc-by_new_white.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"64\" data-file-height=\"64\"></span></span> <span class=\"skin-invert\" typeof=\"mw:File\"><span title=\"share alike\"><img alt=\"share alike\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Cc-sa_white.svg/40px-Cc-sa_white.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"24\" height=\"24\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Cc-sa_white.svg/60px-Cc-sa_white.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"64\" data-file-height=\"64\"></span></span></div><div class=\"rlicense-text\"><div class=\"rlicense-declaration\">This file is licensed under the <a href=\"https://en.wikipedia.org/wiki/en:Creative_Commons\" class=\"extiw\" title=\"w:en:Creative Commons\">Creative Commons</a> <a href=\"//creativecommons.org/licenses/by-sa/4.0/deed.en\" class=\"extiw\" title=\"creativecommons:by-sa/4.0/deed.en\">Attribution-Share Alike 4.0 International</a> license.</div><div class=\"rlicense-desc\" style=\"text-align:start;\" lang=\"en\">\n<dl><dd>You are free:\n<ul><li><b>to share</b> – to copy, distribute and transmit the work</li>\n<li><b>to remix</b> – to adapt the work</li></ul></dd>\n<dd>Under the following conditions:\n<ul><li><b>attribution</b> – You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use.</li>\n<li><b>share alike</b> – If you remix, transform, or build upon the material, you must distribute your contributions under the <a href=\"https://creativecommons.org/share-your-work/licensing-considerations/compatible-licenses\" class=\"extiw\" title=\"ccorg:share-your-work/licensing-considerations/compatible-licenses\">same or compatible license</a> as the original.</li></ul></dd></dl></div><span class=\"licensetpl_link\" style=\"display:none;\">https://creativecommons.org/licenses/by-sa/4.0</span><span class=\"licensetpl_short\" style=\"display:none;\">CC BY-SA 4.0 </span><span class=\"licensetpl_long\" style=\"display:none;\">Creative Commons Attribution-Share Alike 4.0 </span><span class=\"licensetpl_link_req\" style=\"display:none;\">true</span><span class=\"licensetpl_attr_req\" style=\"display:none;\">true</span></div></div>",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2026-12-21T10:22:47.376019+00:00"
+        }
+      ]
+    },
+    {
+      "modelId": "1948-lambretta125b",
+      "queries": [
+        "Innocenti Lambretta B 1948"
+      ],
+      "queryMethod": "categorymembers",
+      "candidates": []
+    },
+    {
+      "modelId": "1948-bsa-bantam-d1",
+      "queries": [
+        "BSA Bantam D1 1948"
+      ],
+      "queryMethod": "categorymembers",
+      "candidates": []
+    },
+    {
+      "modelId": "reviewed-finalists",
+      "queryMethod": "imageinfo-by-title",
+      "candidates": [
+        {
+          "fileTitle": "File:1948 Lambretta B scooter (5956730663).jpg",
+          "pageId": 38834511,
+          "query": null,
+          "sourceSha1": "b2edf36f4097b79ea796610fb0b7e3421d8289d9",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/1948_Lambretta_B_scooter_%285956730663%29.jpg/960px-1948_Lambretta_B_scooter_%285956730663%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bd/1948_Lambretta_B_scooter_%285956730663%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:1948_Lambretta_B_scooter_(5956730663).jpg",
+          "author": "sv1ambo",
+          "attribution": "",
+          "creditLine": "1948 Lambretta B scooter",
+          "description": "1948 Lambretta B scooter. Taken at the National Motor Museum in Beaulieu, Hampshire, England.",
+          "width": 3648,
+          "height": 2432,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY 2.0",
+            "url": "https://creativecommons.org/licenses/by/2.0/",
+            "shareAlike": false,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2015-03-10 10:30:25",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "1948 Lambretta B scooter (5956730663)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Flickr images reviewed by FlickreviewR|1940s motorcycles in the National Motor Museum, Beaulieu|Photographs by sv1ambo|Files with coordinates missing SDC location of creation (50° N, 2° W)",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "GPSLatitude": {
+              "value": "50.823064",
+              "source": "commons-desc-page"
+            },
+            "GPSLongitude": {
+              "value": "-1.453596",
+              "source": "commons-desc-page"
+            },
+            "GPSMapDatum": {
+              "value": "WGS-84",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "1948 Lambretta B scooter. Taken at the National Motor Museum in Beaulieu, Hampshire, England.",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2011-06-07 22:46",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/50415738@N04/5956730663/\">1948 Lambretta B scooter</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/50415738@N04\">sv1ambo</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY 2.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution 2.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by/2.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-2.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2026-12-21T10:23:20.983359+00:00"
+        },
+        {
+          "fileTitle": "File:1949 BSA Bantam D1 motorcycle (5956741177).jpg",
+          "pageId": 38834517,
+          "query": null,
+          "sourceSha1": "38d52a6a7d15033ea1a44617436d5655d865a03c",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/1949_BSA_Bantam_D1_motorcycle_%285956741177%29.jpg/960px-1949_BSA_Bantam_D1_motorcycle_%285956741177%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a3/1949_BSA_Bantam_D1_motorcycle_%285956741177%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:1949_BSA_Bantam_D1_motorcycle_(5956741177).jpg",
+          "author": "sv1ambo",
+          "attribution": "",
+          "creditLine": "1949 BSA Bantam D1 motorcycle",
+          "description": "1949 BSA Bantam D1 motorcycle at the National Motor Museum in Beaulieu, Hampshire, England.",
+          "width": 3648,
+          "height": 2432,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY 2.0",
+            "url": "https://creativecommons.org/licenses/by/2.0/",
+            "shareAlike": false,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2015-03-10 10:30:31",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "1949 BSA Bantam D1 motorcycle (5956741177)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Flickr images reviewed by FlickreviewR|1949 motorcycles|1940s motorcycles in the National Motor Museum, Beaulieu|Photographs by sv1ambo|Files with coordinates missing SDC location of creation (50° N, 2° W)|BSA D1 Bantam",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "GPSLatitude": {
+              "value": "50.823064",
+              "source": "commons-desc-page"
+            },
+            "GPSLongitude": {
+              "value": "-1.453596",
+              "source": "commons-desc-page"
+            },
+            "GPSMapDatum": {
+              "value": "WGS-84",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "1949 BSA Bantam D1 motorcycle at the National Motor Museum in Beaulieu, Hampshire, England.",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2011-06-07 23:01",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/50415738@N04/5956741177/\">1949 BSA Bantam D1 motorcycle</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/50415738@N04\">sv1ambo</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY 2.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution 2.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by/2.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-2.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2026-12-21T10:23:20.983359+00:00"
+        },
+        {
+          "fileTitle": "File:BMW R24 motorcycle 2.jpg",
+          "pageId": 45217398,
+          "query": null,
+          "sourceSha1": "ea1f7b61b1495cfc069919465ca5381d609463e9",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/BMW_R24_motorcycle_2.jpg/960px-BMW_R24_motorcycle_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/36/BMW_R24_motorcycle_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:BMW_R24_motorcycle_2.jpg",
+          "author": "Jeffrey M Dean",
+          "attribution": "User:Jeffrey M Dean",
+          "creditLine": "own work by the original uploader",
+          "description": "BMW R24",
+          "width": 2000,
+          "height": 1331,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2015-11-24 14:46:02",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "BMW R24 motorcycle 2",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "GFDL|License migration redundant|BMW R24|Self-published work|Photographs taken on 2014-05-18|Files uploaded with For the Common Good",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "BMW R24",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "18 May 2014 (according to <span lang=\"en\" dir=\"ltr\"><a href=\"https://en.wikipedia.org/wiki/Exif\" class=\"extiw\" title=\"en:Exif\">Exif</a></span> data)",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"\">own work by the original uploader</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"https://en.wikipedia.org/wiki/User:Jeffrey_M_Dean\" class=\"extiw\" title=\"en:User:Jeffrey M Dean\">Jeffrey M Dean</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 3.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 3.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Attribution": {
+              "value": "<a href=\"https://en.wikipedia.org/wiki/User:Jeffrey_M_Dean\" class=\"extiw\" title=\"en:User:Jeffrey M Dean\">User:Jeffrey M Dean</a>",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/3.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-3.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2026-12-21T10:23:20.983359+00:00"
+        },
+        {
+          "fileTitle": "File:Vespa 125 Scooter, 1948 - Science Museum, London - DSC05675.jpg",
+          "pageId": 153128050,
+          "query": null,
+          "sourceSha1": "40d32dc3eba59ac2631514dd3c756045d8b87ee4",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Vespa_125_Scooter%2C_1948_-_Science_Museum%2C_London_-_DSC05675.jpg/960px-Vespa_125_Scooter%2C_1948_-_Science_Museum%2C_London_-_DSC05675.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Vespa_125_Scooter%2C_1948_-_Science_Museum%2C_London_-_DSC05675.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Vespa_125_Scooter,_1948_-_Science_Museum,_London_-_DSC05675.jpg",
+          "author": "Daderot",
+          "attribution": "",
+          "creditLine": "Own work",
+          "description": "Exhibit in the Science Museum, London, UK.",
+          "width": 5072,
+          "height": 3257,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC0",
+            "url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "shareAlike": false,
+            "attributionRequired": false,
+            "reason": "Domaine public ou CC0 identifié dans extmetadata"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2024-09-25 11:05:16",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Vespa 125 Scooter, 1948 - Science Museum, London - DSC05675",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "CC-Zero|Vespa 125|Self-published work|Road vehicles in the Science Museum, London",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Exhibit in the Science Museum, London, UK.",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2024-05-27 09:15:35",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:Daderot\" title=\"User:Daderot\">Daderot</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Zero, Public Domain Dedication",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "false",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2026-12-21T10:23:20.983359+00:00"
+        }
+      ]
+    },
+    {
+      "modelId": "reviewed-finalists",
+      "queryMethod": "imageinfo-by-title",
+      "candidates": [
+        {
+          "fileTitle": "File:1948 Lambretta B scooter (5957287960).jpg",
+          "pageId": 38834512,
+          "query": null,
+          "sourceSha1": "97b3de6a46ed4b071247c5cb2fa388c8d8e65b0b",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/1948_Lambretta_B_scooter_%285957287960%29.jpg/960px-1948_Lambretta_B_scooter_%285957287960%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6b/1948_Lambretta_B_scooter_%285957287960%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:1948_Lambretta_B_scooter_(5957287960).jpg",
+          "author": "sv1ambo",
+          "attribution": "",
+          "creditLine": "1948 Lambretta B scooter",
+          "description": "1948 Lambretta B scooter. Taken at the National Motor Museum in Beaulieu, Hampshire, England.",
+          "width": 3648,
+          "height": 2432,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY 2.0",
+            "url": "https://creativecommons.org/licenses/by/2.0/",
+            "shareAlike": false,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2015-03-10 10:30:25",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "1948 Lambretta B scooter (5957287960)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Flickr images reviewed by FlickreviewR|1940s motorcycles in the National Motor Museum, Beaulieu|Photographs by sv1ambo|Files with coordinates missing SDC location of creation (50° N, 2° W)",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "GPSLatitude": {
+              "value": "50.823064",
+              "source": "commons-desc-page"
+            },
+            "GPSLongitude": {
+              "value": "-1.453596",
+              "source": "commons-desc-page"
+            },
+            "GPSMapDatum": {
+              "value": "WGS-84",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "1948 Lambretta B scooter. Taken at the National Motor Museum in Beaulieu, Hampshire, England.",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2011-06-07 22:46",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/50415738@N04/5957287960/\">1948 Lambretta B scooter</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/50415738@N04\">sv1ambo</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY 2.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution 2.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by/2.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-2.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2026-12-21T10:23:45.091614+00:00"
+        },
+        {
+          "fileTitle": "File:1949 BSA Bantam D1 motorcycle (5956743359).jpg",
+          "pageId": 38834518,
+          "query": null,
+          "sourceSha1": "9318089ddb294c2aee2f507099fa67041686665e",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/1949_BSA_Bantam_D1_motorcycle_%285956743359%29.jpg/960px-1949_BSA_Bantam_D1_motorcycle_%285956743359%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2d/1949_BSA_Bantam_D1_motorcycle_%285956743359%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:1949_BSA_Bantam_D1_motorcycle_(5956743359).jpg",
+          "author": "sv1ambo",
+          "attribution": "",
+          "creditLine": "1949 BSA Bantam D1 motorcycle",
+          "description": "Information panel for 1949 BSA D1 Bantam motorcycle in the National Motor Museum in Beaulieu, Hampshire, England.",
+          "width": 3648,
+          "height": 2432,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY 2.0",
+            "url": "https://creativecommons.org/licenses/by/2.0/",
+            "shareAlike": false,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2015-03-10 10:30:32",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "1949 BSA Bantam D1 motorcycle (5956743359)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Flickr images reviewed by FlickreviewR|1941 motorcycles|1940s motorcycles in the National Motor Museum, Beaulieu|Photographs by sv1ambo|Files with coordinates missing SDC location of creation (50° N, 2° W)|BSA D1 Bantam",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "GPSLatitude": {
+              "value": "50.823064",
+              "source": "commons-desc-page"
+            },
+            "GPSLongitude": {
+              "value": "-1.453596",
+              "source": "commons-desc-page"
+            },
+            "GPSMapDatum": {
+              "value": "WGS-84",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Information panel for 1949 BSA D1 Bantam motorcycle in the National Motor Museum in Beaulieu, Hampshire, England.",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2011-06-07 23:01",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/50415738@N04/5956743359/\">1949 BSA Bantam D1 motorcycle</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/50415738@N04\">sv1ambo</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY 2.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution 2.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by/2.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-2.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2026-12-21T10:23:45.091614+00:00"
+        },
+        {
+          "fileTitle": "File:BMW R24 motorcycle 2.jpg",
+          "pageId": 45217398,
+          "query": null,
+          "sourceSha1": "ea1f7b61b1495cfc069919465ca5381d609463e9",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/BMW_R24_motorcycle_2.jpg/960px-BMW_R24_motorcycle_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/36/BMW_R24_motorcycle_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:BMW_R24_motorcycle_2.jpg",
+          "author": "Jeffrey M Dean",
+          "attribution": "User:Jeffrey M Dean",
+          "creditLine": "own work by the original uploader",
+          "description": "BMW R24",
+          "width": 2000,
+          "height": 1331,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2015-11-24 14:46:02",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "BMW R24 motorcycle 2",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "GFDL|License migration redundant|BMW R24|Self-published work|Photographs taken on 2014-05-18|Files uploaded with For the Common Good",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "BMW R24",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "18 May 2014 (according to <span lang=\"en\" dir=\"ltr\"><a href=\"https://en.wikipedia.org/wiki/Exif\" class=\"extiw\" title=\"en:Exif\">Exif</a></span> data)",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"\">own work by the original uploader</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"https://en.wikipedia.org/wiki/User:Jeffrey_M_Dean\" class=\"extiw\" title=\"en:User:Jeffrey M Dean\">Jeffrey M Dean</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 3.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 3.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Attribution": {
+              "value": "<a href=\"https://en.wikipedia.org/wiki/User:Jeffrey_M_Dean\" class=\"extiw\" title=\"en:User:Jeffrey M Dean\">User:Jeffrey M Dean</a>",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/3.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-3.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2026-12-21T10:23:45.091614+00:00"
+        },
+        {
+          "fileTitle": "File:Vespa 125 Scooter, 1948 - Science Museum, London - DSC05675.jpg",
+          "pageId": 153128050,
+          "query": null,
+          "sourceSha1": "40d32dc3eba59ac2631514dd3c756045d8b87ee4",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Vespa_125_Scooter%2C_1948_-_Science_Museum%2C_London_-_DSC05675.jpg/960px-Vespa_125_Scooter%2C_1948_-_Science_Museum%2C_London_-_DSC05675.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Vespa_125_Scooter%2C_1948_-_Science_Museum%2C_London_-_DSC05675.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Vespa_125_Scooter,_1948_-_Science_Museum,_London_-_DSC05675.jpg",
+          "author": "Daderot",
+          "attribution": "",
+          "creditLine": "Own work",
+          "description": "Exhibit in the Science Museum, London, UK.",
+          "width": 5072,
+          "height": 3257,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC0",
+            "url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "shareAlike": false,
+            "attributionRequired": false,
+            "reason": "Domaine public ou CC0 identifié dans extmetadata"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2024-09-25 11:05:16",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Vespa 125 Scooter, 1948 - Science Museum, London - DSC05675",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "CC-Zero|Vespa 125|Self-published work|Road vehicles in the Science Museum, London",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Exhibit in the Science Museum, London, UK.",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2024-05-27 09:15:35",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:Daderot\" title=\"User:Daderot\">Daderot</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Zero, Public Domain Dedication",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "false",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2026-12-21T10:23:45.091614+00:00"
+        }
+      ]
+    },
+    {
+      "modelId": "reviewed-finalists",
+      "queryMethod": "imageinfo-by-title",
+      "candidates": [
+        {
+          "fileTitle": "File:1948 Lambretta B scooter (5957287960).jpg",
+          "pageId": 38834512,
+          "query": null,
+          "sourceSha1": "97b3de6a46ed4b071247c5cb2fa388c8d8e65b0b",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/1948_Lambretta_B_scooter_%285957287960%29.jpg/960px-1948_Lambretta_B_scooter_%285957287960%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6b/1948_Lambretta_B_scooter_%285957287960%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:1948_Lambretta_B_scooter_(5957287960).jpg",
+          "author": "sv1ambo",
+          "attribution": "",
+          "creditLine": "1948 Lambretta B scooter",
+          "description": "1948 Lambretta B scooter. Taken at the National Motor Museum in Beaulieu, Hampshire, England.",
+          "width": 3648,
+          "height": 2432,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY 2.0",
+            "url": "https://creativecommons.org/licenses/by/2.0/",
+            "shareAlike": false,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2015-03-10 10:30:25",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "1948 Lambretta B scooter (5957287960)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Flickr images reviewed by FlickreviewR|1940s motorcycles in the National Motor Museum, Beaulieu|Photographs by sv1ambo|Files with coordinates missing SDC location of creation (50° N, 2° W)",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "GPSLatitude": {
+              "value": "50.823064",
+              "source": "commons-desc-page"
+            },
+            "GPSLongitude": {
+              "value": "-1.453596",
+              "source": "commons-desc-page"
+            },
+            "GPSMapDatum": {
+              "value": "WGS-84",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "1948 Lambretta B scooter. Taken at the National Motor Museum in Beaulieu, Hampshire, England.",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2011-06-07 22:46",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/50415738@N04/5957287960/\">1948 Lambretta B scooter</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/50415738@N04\">sv1ambo</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY 2.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution 2.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by/2.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-2.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2026-12-21T10:24:17.324813+00:00"
+        },
+        {
+          "fileTitle": "File:BMW R24 motorcycle 2.jpg",
+          "pageId": 45217398,
+          "query": null,
+          "sourceSha1": "ea1f7b61b1495cfc069919465ca5381d609463e9",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/BMW_R24_motorcycle_2.jpg/960px-BMW_R24_motorcycle_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/36/BMW_R24_motorcycle_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:BMW_R24_motorcycle_2.jpg",
+          "author": "Jeffrey M Dean",
+          "attribution": "User:Jeffrey M Dean",
+          "creditLine": "own work by the original uploader",
+          "description": "BMW R24",
+          "width": 2000,
+          "height": 1331,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2015-11-24 14:46:02",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "BMW R24 motorcycle 2",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "GFDL|License migration redundant|BMW R24|Self-published work|Photographs taken on 2014-05-18|Files uploaded with For the Common Good",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "BMW R24",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "18 May 2014 (according to <span lang=\"en\" dir=\"ltr\"><a href=\"https://en.wikipedia.org/wiki/Exif\" class=\"extiw\" title=\"en:Exif\">Exif</a></span> data)",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"\">own work by the original uploader</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"https://en.wikipedia.org/wiki/User:Jeffrey_M_Dean\" class=\"extiw\" title=\"en:User:Jeffrey M Dean\">Jeffrey M Dean</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 3.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 3.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Attribution": {
+              "value": "<a href=\"https://en.wikipedia.org/wiki/User:Jeffrey_M_Dean\" class=\"extiw\" title=\"en:User:Jeffrey M Dean\">User:Jeffrey M Dean</a>",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/3.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-3.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2026-12-21T10:24:17.324813+00:00"
+        },
+        {
+          "fileTitle": "File:BSA Bantam D1 (1949) - 8963226678.jpg",
+          "pageId": 58472661,
+          "query": null,
+          "sourceSha1": "914b9689504b2884673a35def914c03aa95a440a",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/BSA_Bantam_D1_%281949%29_-_8963226678.jpg/960px-BSA_Bantam_D1_%281949%29_-_8963226678.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2f/BSA_Bantam_D1_%281949%29_-_8963226678.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:BSA_Bantam_D1_(1949)_-_8963226678.jpg",
+          "author": "SG2012",
+          "attribution": "",
+          "creditLine": "https://www.flickr.com/photos/57664366@N08/8963226678/",
+          "description": "BSA D1 Bantam at Capesthorne Hall Classic Car Show, 26 May 2013",
+          "width": 1600,
+          "height": 1067,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY 2.0",
+            "url": "https://creativecommons.org/licenses/by/2.0/",
+            "shareAlike": false,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2017-05-04 01:12:01",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "BSA Bantam D1 (1949) - 8963226678",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "1949 motorcycles|Flickr images verified by UploadWizard|United Kingdom photographs taken on 2013-05-26|Green and cream motorcycles|Files with coordinates missing SDC location of creation (53° N, 3° W)|BSA D1 Bantam|Motorcycles in Cheshire|Photographs by Steve Glover|Capesthorne Hall Classic Car Show 2013",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "GPSLatitude": {
+              "value": "53.251269",
+              "source": "commons-desc-page"
+            },
+            "GPSLongitude": {
+              "value": "-2.238314",
+              "source": "commons-desc-page"
+            },
+            "GPSMapDatum": {
+              "value": "WGS-84",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "BSA D1 Bantam at Capesthorne Hall Classic Car Show, 26 May 2013",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2013-05-26 11:38:16",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.flickr.com/photos/57664366@N08/8963226678/\">https://www.flickr.com/photos/57664366@N08/8963226678/</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "SG2012",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY 2.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution 2.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by/2.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-2.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2026-12-21T10:24:17.324813+00:00"
+        },
+        {
+          "fileTitle": "File:Vespa 125 Scooter, 1948 - Science Museum, London - DSC05675.jpg",
+          "pageId": 153128050,
+          "query": null,
+          "sourceSha1": "40d32dc3eba59ac2631514dd3c756045d8b87ee4",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Vespa_125_Scooter%2C_1948_-_Science_Museum%2C_London_-_DSC05675.jpg/960px-Vespa_125_Scooter%2C_1948_-_Science_Museum%2C_London_-_DSC05675.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Vespa_125_Scooter%2C_1948_-_Science_Museum%2C_London_-_DSC05675.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Vespa_125_Scooter,_1948_-_Science_Museum,_London_-_DSC05675.jpg",
+          "author": "Daderot",
+          "attribution": "",
+          "creditLine": "Own work",
+          "description": "Exhibit in the Science Museum, London, UK.",
+          "width": 5072,
+          "height": 3257,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC0",
+            "url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "shareAlike": false,
+            "attributionRequired": false,
+            "reason": "Domaine public ou CC0 identifié dans extmetadata"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2024-09-25 11:05:16",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Vespa 125 Scooter, 1948 - Science Museum, London - DSC05675",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "CC-Zero|Vespa 125|Self-published work|Road vehicles in the Science Museum, London",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Exhibit in the Science Museum, London, UK.",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2024-05-27 09:15:35",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:Daderot\" title=\"User:Daderot\">Daderot</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Zero, Public Domain Dedication",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "false",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2026-12-21T10:24:17.324813+00:00"
+        }
+      ]
+    }
+  ]
+}

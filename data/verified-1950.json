@@ -1,0 +1,269 @@
+{
+  "sources": {
+    "r25": {
+      "url": "https://bmbikes.bmw-club.org.uk/specpages/R25.htm",
+      "title": "BMW R25 — fabrication 1950–1951",
+      "organization": "Phil Hawksley / BMW Club UK",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-21",
+      "reliability": "B",
+      "type": "archive"
+    },
+    "r25-bmw": {
+      "url": "https://www.bmwgroup-classic.com/en/services/spare-parts/bmw-motorcycle.html",
+      "title": "BMW Classic — remplacement de la R24 par la R25 en 1950",
+      "organization": "BMW Group Classic",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-21",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "r512": {
+      "url": "https://bmbikes.bmw-club.org.uk/specpages/R51-2.htm",
+      "title": "BMW R51/2 — fabrication 1950–1951",
+      "organization": "Phil Hawksley / BMW Club UK",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-21",
+      "reliability": "B",
+      "type": "archive"
+    },
+    "r512-archive": {
+      "url": "https://bmbikes.bmw-club.org.uk/photopages/photosr51-2.htm",
+      "title": "R51/2 — courrier des archives BMW : construction du châssis520716 le5 décembre1950",
+      "organization": "BMW Club UK / courrier des archives BMW",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-21",
+      "reliability": "B",
+      "type": "archive"
+    },
+    "falcone": {
+      "url": "https://www.moto-collection.org/moto-collection/fmd-moto-Moto_Guzzi-10056.htm",
+      "title": "Moto Guzzi Falcone — première série de 1950",
+      "organization": "François-Marie Dumas / Moto Collection",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-21",
+      "reliability": "B",
+      "type": "archive"
+    },
+    "a10": {
+      "url": "https://www.bsaownersclub.co.uk/bsa-1950-2",
+      "title": "Gamme BSA1950 — A10 Golden Flash",
+      "organization": "BSA Owners Club",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-21",
+      "reliability": "B",
+      "type": "archive"
+    },
+    "a10-dating": {
+      "url": "https://www.bsaownersclub.co.uk/machine_dating/year_listings_print.pdf",
+      "title": "Registre de datation BSA — A10 Golden Flash650 en 1950",
+      "organization": "BSA Owners Club",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-21",
+      "reliability": "B",
+      "type": "archive"
+    },
+    "continued-source-fddcdbcc": {
+      "url": "https://motomuseum.su/izh-350",
+      "title": "IZH-350 — fabrication à l’usine d’Ijevsk de 1946 à 1951",
+      "organization": "Musée des motocyclettes d’Ijevsk",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-20",
+      "reliability": "B",
+      "type": "museum",
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    "continued-source-973ddb0c": {
+      "url": "https://sunbeam-fellowship.org/technical/",
+      "title": "Sunbeam S8 — fabrication à partir du printemps 1949",
+      "organization": "Sunbeam Owners Fellowship",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-21",
+      "reliability": "B",
+      "type": "archive",
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    }
+  },
+  "models": [
+    {
+      "id": "1950-bmw-r25",
+      "manufacturer": "BMW",
+      "brand": "BMW",
+      "name": "R 25 — première série",
+      "origin_country": "Allemagne",
+      "status": "production",
+      "description": "La fiche technique du BMW Club UK documente la R25 produite de 1950 à 1951, avec un monocylindre de 247 cm³ et quatre rapports. La suspension arrière la distingue de la R24. Les R25/2 et R25/3, ultérieures, ne sont pas assimilées à cette première série.",
+      "construction": {
+        "year": 1950,
+        "precision": "exact",
+        "note": "La fiche technique du BMW Club UK documente la R25 produite de 1950 à 1951, avec un monocylindre de 247 cm³ et quatre rapports. La suspension arrière la distingue de la R24. Les R25/2 et R25/3, ultérieures, ne sont pas assimilées à cette première série."
+      },
+      "sources": [
+        "r25",
+        "r25-bmw"
+      ],
+      "technical": {
+        "displacement_cc": 247,
+        "cylinders": 1,
+        "engine_type": "Monocylindre quatre-temps",
+        "gears": 4
+      },
+      "dates": {
+        "production_start_year": 1950,
+        "production_end_year": 1951
+      },
+      "specializations": [
+        "road"
+      ]
+    },
+    {
+      "id": "1950-bmw-r51-2",
+      "manufacturer": "BMW",
+      "brand": "BMW",
+      "name": "R 51/2",
+      "origin_country": "Allemagne",
+      "status": "production",
+      "description": "Le BMW Club UK situe la fabrication de la R51/2 entre 1950 et 1951. Ce boxer de 494 cm³ à quatre rapports marque le retour du bicylindre BMW après-guerre. Il demeure distinct de la R51 d’avant-guerre et de la R51/3 ultérieure.",
+      "construction": {
+        "year": 1950,
+        "precision": "exact",
+        "note": "Le BMW Club UK situe la fabrication de la R51/2 entre 1950 et 1951. Ce boxer de 494 cm³ à quatre rapports marque le retour du bicylindre BMW après-guerre. Il demeure distinct de la R51 d’avant-guerre et de la R51/3 ultérieure."
+      },
+      "sources": [
+        "r512",
+        "r512-archive"
+      ],
+      "technical": {
+        "displacement_cc": 494,
+        "cylinders": 2,
+        "engine_type": "Bicylindre boxer quatre-temps",
+        "gears": 4
+      },
+      "dates": {
+        "production_start_year": 1950,
+        "production_end_year": 1951
+      },
+      "specializations": [
+        "road"
+      ]
+    },
+    {
+      "id": "1950-moto-guzzi-falcone",
+      "manufacturer": "Moto Guzzi",
+      "brand": "Moto Guzzi",
+      "name": "Falcone — première série",
+      "origin_country": "Italie",
+      "status": "production",
+      "description": "Moto Collection documente la Falcone apparue en 1950, à monocylindre horizontal quatre-temps et volant moteur extérieur. La première série sportive précède la différenciation des Sport et Turismo. Les spécifications détaillées des versions 1951 et suivantes et le Nuovo Falcone ultérieur ne sont pas attribués à la série initiale.",
+      "construction": {
+        "year": 1950,
+        "precision": "exact",
+        "note": "Moto Collection documente la Falcone apparue en 1950, à monocylindre horizontal quatre-temps et volant moteur extérieur. La première série sportive précède la différenciation des Sport et Turismo. Les spécifications détaillées des versions 1951 et suivantes et le Nuovo Falcone ultérieur ne sont pas attribués à la série initiale."
+      },
+      "sources": [
+        "falcone"
+      ],
+      "technical": {
+        "displacement_cc": 500,
+        "cylinders": 1,
+        "engine_type": "Monocylindre horizontal quatre-temps"
+      },
+      "dates": {
+        "production_start_year": 1950
+      },
+      "specializations": [
+        "road"
+      ]
+    },
+    {
+      "id": "1950-bsa-a10-golden-flash",
+      "manufacturer": "Birmingham Small Arms Company",
+      "brand": "BSA",
+      "name": "A10 Golden Flash — premières séries",
+      "origin_country": "Royaume-Uni",
+      "status": "production",
+      "description": "Le catalogue de la gamme BSA1950 conservé par le BSA Owners Club recense l’A10 Golden Flash. Cette famille 650 reste distincte de l’A7 et des A10 sportives ultérieures. Les différentes parties-cycle et équipements des années suivantes ne sont pas généralisés à 1950.",
+      "construction": {
+        "year": 1950,
+        "precision": "exact",
+        "note": "Le catalogue de la gamme BSA1950 conservé par le BSA Owners Club recense l’A10 Golden Flash. Cette famille 650 reste distincte de l’A7 et des A10 sportives ultérieures. Les différentes parties-cycle et équipements des années suivantes ne sont pas généralisés à 1950."
+      },
+      "sources": [
+        "a10",
+        "a10-dating"
+      ],
+      "technical": {
+        "displacement_cc": 650
+      },
+      "technical_sources": {
+        "displacement_cc": "a10-dating"
+      },
+      "specializations": [
+        "road"
+      ]
+    }
+  ],
+  "attestations": [
+    {
+      "id": "construction-1950-1945-bsa-b31",
+      "vehicle_id": "1945-bsa-b31",
+      "year": 1950,
+      "sources": [
+        "a10"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "La gamme BSA1950 documente la B31, sans création d’une nouvelle fiche de millésime."
+    },
+    {
+      "id": "construction-1950-1948-bsa-bantam-d1",
+      "vehicle_id": "1948-bsa-bantam-d1",
+      "year": 1950,
+      "sources": [
+        "a10"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "La gamme BSA1950 comporte la D1 standard et la variante à suspension arrière. La famille existante est réutilisée sans recopier les équipements de cette variante."
+    },
+    {
+      "id": "construction-1950-1946-izh350",
+      "vehicle_id": "1946-izh350",
+      "year": 1950,
+      "sources": [
+        "continued-source-fddcdbcc"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "La période de fabrication déjà documentée 1946–1951 comprend 1950. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire."
+    },
+    {
+      "id": "construction-1950-1949-sunbeam-s8",
+      "vehicle_id": "1949-sunbeam-s8",
+      "year": 1950,
+      "sources": [
+        "continued-source-973ddb0c"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "La période de fabrication déjà documentée 1949–1956 comprend 1950. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire."
+    }
+  ]
+}

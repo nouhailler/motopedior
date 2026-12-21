@@ -1,0 +1,159 @@
+{
+  "id": "historical-1951-v1",
+  "title": "Inventaire annuel 1951",
+  "start": 1951,
+  "end": 1951,
+  "consulted_at": "2026-12-21",
+  "references": [
+    {
+      "reference": "001",
+      "name": "Honda Dream E-Type — première série",
+      "requested_year": "1951",
+      "region": "Japon",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1951-honda-dream-e",
+      "group": "motorcycle",
+      "source_keys": [
+        "dream-e"
+      ],
+      "note": "Honda documente le lancement de la Dream E-Type en octobre 1951 avec un moteur quatre-temps de 146 cm³. Elle succède à la Dream D deux-temps, sans se confondre avec les Dream E ultérieures de cylindrée supérieure. L’essai du col de Hakone en juillet précède la commercialisation et ne fixe pas à lui seul la date du tout premier prototype.",
+      "reviewed_at": "2026-12-21"
+    },
+    {
+      "reference": "002",
+      "name": "BMW R 25/2",
+      "requested_year": "1951",
+      "region": "Allemagne",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1951-bmw-r25-2",
+      "group": "motorcycle",
+      "source_keys": [
+        "r252"
+      ],
+      "note": "Le BMW Club UK situe la fabrication de la R25/2 de 1951 à 1953. Son monocylindre de 247 cm³ est associé à quatre rapports. Cette évolution demeure distincte de la première R25 et de la R25/3, dont les équipements et les performances ne sont pas reportés sur cette fiche.",
+      "reviewed_at": "2026-12-21"
+    },
+    {
+      "reference": "003",
+      "name": "BMW R 51/3 — premières séries",
+      "requested_year": "1951",
+      "region": "Allemagne",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1951-bmw-r51-3",
+      "group": "motorcycle",
+      "source_keys": [
+        "r513"
+      ],
+      "note": "La fiche technique du BMW Club UK documente la R51/3 produite à partir de 1951, à moteur boxer de 494 cm³ et quatre rapports. Les freins et plusieurs équipements évoluent pendant la fabrication : les versions de 1952 à 1954 ne définissent pas la configuration initiale. La R51/2 précédente reste une famille distincte.",
+      "reviewed_at": "2026-12-21"
+    },
+    {
+      "reference": "004",
+      "name": "IZH 49 — première série",
+      "requested_year": "1951",
+      "region": "URSS",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1951-izh49",
+      "group": "motorcycle",
+      "source_keys": [
+        "izh49"
+      ],
+      "note": "Le musée d’Ijevsk présente une IZH-49 de 1951. Son historique situe cette même année la relève de l’IZH-350 par l’IZH-49. Les deux familles restent distinctes ; les caractéristiques non établies par les notices retenues restent inconnues.",
+      "reviewed_at": "2026-12-21"
+    },
+    {
+      "reference": "005",
+      "name": "Birmingham Small Arms Company B31 — première série à cadre rigide",
+      "requested_year": "1951",
+      "region": "Royaume-Uni",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1945-bsa-b31",
+      "group": "motorcycle",
+      "source_keys": [
+        "bsa1951"
+      ],
+      "note": "La gamme BSA1951 documente la B31, sans création d’une nouvelle fiche de millésime.",
+      "reviewed_at": "2026-12-21"
+    },
+    {
+      "reference": "006",
+      "name": "Birmingham Small Arms Company Bantam D1 — première série à cadre rigide",
+      "requested_year": "1951",
+      "region": "Royaume-Uni",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1948-bsa-bantam-d1",
+      "group": "motorcycle",
+      "source_keys": [
+        "bsa1951"
+      ],
+      "note": "La gamme BSA1951 comporte la D1 standard et la variante à suspension arrière. La famille existante est réutilisée sans recopier les équipements de cette variante.",
+      "reviewed_at": "2026-12-21"
+    },
+    {
+      "reference": "007",
+      "name": "Usine mécanique d’Ijevsk (Izhmash) 350 — première série d’après-guerre",
+      "requested_year": "1951",
+      "region": "URSS",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1946-izh350",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-fddcdbcc"
+      ],
+      "note": "La période de fabrication déjà documentée 1946–1951 comprend 1951. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-21"
+    },
+    {
+      "reference": "008",
+      "name": "Sunbeam Cycles Limited S8",
+      "requested_year": "1951",
+      "region": "Royaume-Uni",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1949-sunbeam-s8",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-973ddb0c"
+      ],
+      "note": "La période de fabrication déjà documentée 1949–1956 comprend 1951. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-21"
+    },
+    {
+      "reference": "009",
+      "name": "BMW R 25 — première série",
+      "requested_year": "1951",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1950-bmw-r25",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-e42d4d23"
+      ],
+      "note": "La période de fabrication déjà documentée 1950–1951 comprend 1951. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-21"
+    },
+    {
+      "reference": "010",
+      "name": "BMW R 51/2",
+      "requested_year": "1951",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1950-bmw-r51-2",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-ceb5cce3"
+      ],
+      "note": "La période de fabrication déjà documentée 1950–1951 comprend 1951. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-21"
+    }
+  ]
+}

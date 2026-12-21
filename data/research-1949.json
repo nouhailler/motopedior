@@ -1,0 +1,129 @@
+{
+  "id": "historical-1949-v1",
+  "title": "Inventaire annuel 1949",
+  "start": 1949,
+  "end": 1949,
+  "consulted_at": "2026-12-21",
+  "references": [
+    {
+      "reference": "001",
+      "name": "Honda Dream D-Type",
+      "requested_year": "1949",
+      "region": "Japon",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1949-honda-dream-d",
+      "group": "motorcycle",
+      "source_keys": [
+        "dream-d"
+      ],
+      "note": "Honda documente la Dream D-Type apparue en août 1949, première motocyclette complète de la marque. Son cadre en tôle emboutie et sa transmission sans commande manuelle d’embrayage la distinguent des bicyclettes à moteur auxiliaire précédentes. Elle reste distincte de la Dream E quatre-temps ultérieure.",
+      "reviewed_at": "2026-12-21"
+    },
+    {
+      "reference": "002",
+      "name": "Triumph 6T Thunderbird — premières séries",
+      "requested_year": "1949",
+      "region": "Royaume-Uni",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1949-triumph-thunderbird6t",
+      "group": "motorcycle",
+      "source_keys": [
+        "thunderbird"
+      ],
+      "note": "Le musée de Beaulieu conserve une Thunderbird de 1949, utilisée à Montlhéry en septembre avec deux autres machines de démonstration. Ce bicylindre de 649 cm³ dérive de la Speed Twin, mais constitue une famille distincte. L’année de construction de la machine de démonstration ne doit pas être confondue avec son millésime commercial.",
+      "reviewed_at": "2026-12-21"
+    },
+    {
+      "reference": "003",
+      "name": "Norton Dominator Model 7 — premières séries",
+      "requested_year": "1949",
+      "region": "Royaume-Uni",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1949-norton-dominator7",
+      "group": "motorcycle",
+      "source_keys": [
+        "dominator"
+      ],
+      "note": "Le Norton Owners Club situe la fabrication du Model 7 à partir de 1949, après sa présentation au salon de 1948. Le premier bicylindre Dominator possède un cadre à suspension arrière coulissante. Les versions à bras oscillant de fin 1952, les culasses ultérieures et le Model 88 à cadre Featherbed restent distincts.",
+      "reviewed_at": "2026-12-21"
+    },
+    {
+      "reference": "004",
+      "name": "Sunbeam S8",
+      "requested_year": "1949",
+      "region": "Royaume-Uni",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1949-sunbeam-s8",
+      "group": "motorcycle",
+      "source_keys": [
+        "s8"
+      ],
+      "note": "Le Sunbeam Owners Fellowship documente la S8 produite à partir du printemps 1949 par Sunbeam Cycles Limited, filiale du groupe BSA. Sa fourche conventionnelle et ses pneumatiques la distinguent des S7 et S7 Deluxe. Le constructeur d’après-guerre n’est pas assimilé à John Marston ou AMC, anciens détenteurs de la marque.",
+      "reviewed_at": "2026-12-21"
+    },
+    {
+      "reference": "005",
+      "name": "Birmingham Small Arms Company B31 — première série à cadre rigide",
+      "requested_year": "1949",
+      "region": "Royaume-Uni",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1945-bsa-b31",
+      "group": "motorcycle",
+      "source_keys": [
+        "b31-1949"
+      ],
+      "note": "La période de fabrication publiée pour la B31 comprend1949. Continuité de famille sans nouvelle fiche et sans redater l’exemplaire de1945.",
+      "reviewed_at": "2026-12-21"
+    },
+    {
+      "reference": "006",
+      "name": "Birmingham Small Arms Company Bantam D1 — première série à cadre rigide",
+      "requested_year": "1949",
+      "region": "Royaume-Uni",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1948-bsa-bantam-d1",
+      "group": "motorcycle",
+      "source_keys": [
+        "bantam-1949"
+      ],
+      "note": "La D1 de 1949 conservée à Beaulieu documente la continuité de cette famille ; aucune nouvelle fiche de millésime n’est créée.",
+      "reviewed_at": "2026-12-21"
+    },
+    {
+      "reference": "007",
+      "name": "Piaggio Vespa 125 — première série",
+      "requested_year": "1949",
+      "region": "Italie",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1948-piaggio-vespa125",
+      "group": "motorcycle",
+      "source_keys": [
+        "vespa-1949"
+      ],
+      "note": "Le musée Piaggio conserve la version 1949 de la Vespa125, avec refroidissement et commande modifiés. La famille de 1948 est réutilisée sans recopier les caractéristiques de cet exemplaire.",
+      "reviewed_at": "2026-12-21"
+    },
+    {
+      "reference": "008",
+      "name": "Usine mécanique d’Ijevsk (Izhmash) 350 — première série d’après-guerre",
+      "requested_year": "1949",
+      "region": "URSS",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1946-izh350",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-fddcdbcc"
+      ],
+      "note": "La période de fabrication déjà documentée 1946–1951 comprend 1949. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-21"
+    }
+  ]
+}

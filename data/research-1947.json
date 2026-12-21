@@ -1,0 +1,99 @@
+{
+  "id": "historical-1947-v1",
+  "title": "Inventaire annuel 1947",
+  "start": 1947,
+  "end": 1947,
+  "consulted_at": "2026-12-21",
+  "references": [
+    {
+      "reference": "001",
+      "name": "Lambretta 125 A — première série",
+      "requested_year": "1947",
+      "region": "Italie",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1947-lambretta125a",
+      "group": "motorcycle",
+      "source_keys": [
+        "lambretta-a"
+      ],
+      "note": "Le catalogue patrimonial lombard documente le début de production de la Lambretta125 A en octobre1947. Ce scooter Innocenti est distinct des prototypes antérieurs et des modèles B ultérieurs. Les sources divergent sur la fin de fabrication : aucune date de fin n’est imposée ici.",
+      "reviewed_at": "2026-12-21"
+    },
+    {
+      "reference": "002",
+      "name": "BSA A7 — première série longue course",
+      "requested_year": "1947",
+      "region": "Royaume-Uni",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1947-bsa-a7",
+      "group": "motorcycle",
+      "source_keys": [
+        "bsa-a7"
+      ],
+      "note": "Une vente documentée recense une BSA A7 de1947, châssis XA7476, avec son ancien carnet RF60. Cette première série bicylindre longue course reste distincte de la refonte de1950 et des Star Twin. L’année de cet exemplaire ne signifie pas que la famille ait été lancée en1947.",
+      "reviewed_at": "2026-12-21"
+    },
+    {
+      "reference": "003",
+      "name": "Gilera 500 Saturno Sport",
+      "requested_year": "1947",
+      "region": "Italie",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1947-gilera-saturno-sport",
+      "group": "motorcycle",
+      "source_keys": [
+        "saturno"
+      ],
+      "note": "Le musée Nicolis conserve une Saturno Sport de1947. Présentée avant-guerre, la famille entre en production de série en1946 ; la version Sport ne doit pas être confondue avec les Turismo, Competizione et Corsa. Le monocylindre à culbuteurs et sa boîte à quatre rapports caractérisent la machine décrite par le musée.",
+      "reviewed_at": "2026-12-21"
+    },
+    {
+      "reference": "004",
+      "name": "Moto Guzzi Motoleggera65 — Guzzino",
+      "requested_year": "1947",
+      "region": "Italie",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1947-moto-guzzi-guzzino",
+      "group": "motorcycle",
+      "source_keys": [
+        "guzzino"
+      ],
+      "note": "La notice Moto Collection décrit la Motoleggera65 pour1947, dans une famille produite depuis1946. Cette légère deux-temps, surnommée Guzzino, précède le Cardellino qui lui succède. La date1947 ne désigne ni son premier prototype ni le lancement de la famille.",
+      "reviewed_at": "2026-12-21"
+    },
+    {
+      "reference": "005",
+      "name": "Birmingham Small Arms Company B31 — première série à cadre rigide",
+      "requested_year": "1947",
+      "region": "Royaume-Uni",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1945-bsa-b31",
+      "group": "motorcycle",
+      "source_keys": [
+        "b31-1947"
+      ],
+      "note": "La période de fabrication publiée pour la B31 comprend1947. Continuité de famille sans nouvelle fiche et sans redater l’exemplaire de1945.",
+      "reviewed_at": "2026-12-21"
+    },
+    {
+      "reference": "006",
+      "name": "Usine mécanique d’Ijevsk (Izhmash) 350 — première série d’après-guerre",
+      "requested_year": "1947",
+      "region": "URSS",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1946-izh350",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-fddcdbcc"
+      ],
+      "note": "La période de fabrication déjà documentée 1946–1951 comprend 1947. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-21"
+    }
+  ]
+}

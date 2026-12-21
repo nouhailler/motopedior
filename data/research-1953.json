@@ -1,0 +1,189 @@
+{
+  "id": "historical-1953-v1",
+  "title": "Inventaire annuel 1953",
+  "start": 1953,
+  "end": 1953,
+  "consulted_at": "2026-12-21",
+  "references": [
+    {
+      "reference": "001",
+      "name": "BMW R 25/3",
+      "requested_year": "1953",
+      "region": "Allemagne",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1953-bmw-r25-3",
+      "group": "motorcycle",
+      "source_keys": [
+        "r253"
+      ],
+      "note": "Le BMW Club UK documente la R25/3 produite de 1953 à 1956, avec un monocylindre de 247 cm³ et quatre rapports. Cette évolution reste distincte des R25 et R25/2 précédentes. Les spécifications et performances d’une génération ne sont pas attribuées à l’autre.",
+      "reviewed_at": "2026-12-21"
+    },
+    {
+      "reference": "002",
+      "name": "Piaggio Vespa 125 U — Utilitaria",
+      "requested_year": "1953",
+      "region": "Italie",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1953-piaggio-vespa125u",
+      "group": "motorcycle",
+      "source_keys": [
+        "vespa-u"
+      ],
+      "note": "Le musée Piaggio situe en 1953 le lancement de la Vespa125 U, modèle économique destiné à concurrencer la Lambretta. La décision de développer une Vespa utilitaire en 1952 n’est pas assimilée à une construction de série cette année-là. La U reste distincte des Allstate d’exportation et des autres Vespa125.",
+      "reviewed_at": "2026-12-21"
+    },
+    {
+      "reference": "003",
+      "name": "Ducati 98 Sport",
+      "requested_year": "1953",
+      "region": "Italie",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1953-ducati98sport",
+      "group": "motorcycle",
+      "source_keys": [
+        "ducati98sport"
+      ],
+      "note": "L’inventaire du musée de Guadalest documente la Ducati98 Sport pour la période 1953–1959. Elle reste distincte des 98T, 98TL et Super Sport. Cette désignation ne permet pas de reporter les équipements d’un exemplaire tardif sur les premières machines.",
+      "reviewed_at": "2026-12-21"
+    },
+    {
+      "reference": "004",
+      "name": "DKW RT 175 — première série",
+      "requested_year": "1953",
+      "region": "Allemagne",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1953-dkw-rt175",
+      "group": "motorcycle",
+      "source_keys": [
+        "dkw-rt175"
+      ],
+      "note": "L’étude de Moto Collection distingue la RT175 présentée en 1953 des RT175 S de 1955 et VS de 1956. Cette première famille possède une suspension arrière coulissante ; les parties-cycle oscillantes ultérieures ne définissent pas sa configuration. Les données techniques détaillées de la VS ne sont pas recopiées ici.",
+      "reviewed_at": "2026-12-21"
+    },
+    {
+      "reference": "005",
+      "name": "Birmingham Small Arms Company B31 — première série à cadre rigide",
+      "requested_year": "1953",
+      "region": "Royaume-Uni",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1945-bsa-b31",
+      "group": "motorcycle",
+      "source_keys": [
+        "bsa1953"
+      ],
+      "note": "La gamme BSA1953 documente la B31, sans création d’une nouvelle fiche de millésime.",
+      "reviewed_at": "2026-12-21"
+    },
+    {
+      "reference": "006",
+      "name": "Birmingham Small Arms Company Bantam D1 — première série à cadre rigide",
+      "requested_year": "1953",
+      "region": "Royaume-Uni",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1948-bsa-bantam-d1",
+      "group": "motorcycle",
+      "source_keys": [
+        "bsa1953"
+      ],
+      "note": "La gamme BSA1953 comporte la D1 standard et la variante à suspension arrière. La famille existante est réutilisée sans recopier les équipements de cette variante.",
+      "reviewed_at": "2026-12-21"
+    },
+    {
+      "reference": "007",
+      "name": "Birmingham Small Arms Company A10 Golden Flash — premières séries",
+      "requested_year": "1953",
+      "region": "Royaume-Uni",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1950-bsa-a10-golden-flash",
+      "group": "motorcycle",
+      "source_keys": [
+        "bsa1953"
+      ],
+      "note": "La gamme BSA1953 documente l’A10 Golden Flash ; la famille existante est réutilisée sans créer une fiche par année.",
+      "reviewed_at": "2026-12-21"
+    },
+    {
+      "reference": "008",
+      "name": "NSU Max — présérie",
+      "requested_year": "1953",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1952-nsu-max",
+      "group": "motorcycle",
+      "source_keys": [
+        "max-series"
+      ],
+      "note": "La brochure distingue la présérie de septembre1952 de la production de série début1953. La fiche de1952 reste intacte ; cette attestation1953 porte le statut de production commerciale, sans recopier de caractéristiques.",
+      "reviewed_at": "2026-12-21"
+    },
+    {
+      "reference": "009",
+      "name": "Sunbeam Cycles Limited S8",
+      "requested_year": "1953",
+      "region": "Royaume-Uni",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1949-sunbeam-s8",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-973ddb0c"
+      ],
+      "note": "La période de fabrication déjà documentée 1949–1956 comprend 1953. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-21"
+    },
+    {
+      "reference": "010",
+      "name": "BMW R 25/2",
+      "requested_year": "1953",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1951-bmw-r25-2",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-b184cc49"
+      ],
+      "note": "La période de fabrication déjà documentée 1951–1953 comprend 1953. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-21"
+    },
+    {
+      "reference": "011",
+      "name": "BMW R 51/3 — premières séries",
+      "requested_year": "1953",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1951-bmw-r51-3",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-a1dd065"
+      ],
+      "note": "La période de fabrication déjà documentée 1951–1954 comprend 1953. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-21"
+    },
+    {
+      "reference": "012",
+      "name": "BMW R 68",
+      "requested_year": "1953",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1952-bmw-r68",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-311bcfac"
+      ],
+      "note": "La période de fabrication déjà documentée 1952–1954 comprend 1953. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-21"
+    }
+  ]
+}

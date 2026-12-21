@@ -1,0 +1,129 @@
+{
+  "id": "historical-1950-v1",
+  "title": "Inventaire annuel 1950",
+  "start": 1950,
+  "end": 1950,
+  "consulted_at": "2026-12-21",
+  "references": [
+    {
+      "reference": "001",
+      "name": "BMW R 25 — première série",
+      "requested_year": "1950",
+      "region": "Allemagne",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1950-bmw-r25",
+      "group": "motorcycle",
+      "source_keys": [
+        "r25"
+      ],
+      "note": "La fiche technique du BMW Club UK documente la R25 produite de 1950 à 1951, avec un monocylindre de 247 cm³ et quatre rapports. La suspension arrière la distingue de la R24. Les R25/2 et R25/3, ultérieures, ne sont pas assimilées à cette première série.",
+      "reviewed_at": "2026-12-21"
+    },
+    {
+      "reference": "002",
+      "name": "BMW R 51/2",
+      "requested_year": "1950",
+      "region": "Allemagne",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1950-bmw-r51-2",
+      "group": "motorcycle",
+      "source_keys": [
+        "r512"
+      ],
+      "note": "Le BMW Club UK situe la fabrication de la R51/2 entre 1950 et 1951. Ce boxer de 494 cm³ à quatre rapports marque le retour du bicylindre BMW après-guerre. Il demeure distinct de la R51 d’avant-guerre et de la R51/3 ultérieure.",
+      "reviewed_at": "2026-12-21"
+    },
+    {
+      "reference": "003",
+      "name": "Moto Guzzi Falcone — première série",
+      "requested_year": "1950",
+      "region": "Italie",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1950-moto-guzzi-falcone",
+      "group": "motorcycle",
+      "source_keys": [
+        "falcone"
+      ],
+      "note": "Moto Collection documente la Falcone apparue en 1950, à monocylindre horizontal quatre-temps et volant moteur extérieur. La première série sportive précède la différenciation des Sport et Turismo. Les spécifications détaillées des versions 1951 et suivantes et le Nuovo Falcone ultérieur ne sont pas attribués à la série initiale.",
+      "reviewed_at": "2026-12-21"
+    },
+    {
+      "reference": "004",
+      "name": "BSA A10 Golden Flash — premières séries",
+      "requested_year": "1950",
+      "region": "Royaume-Uni",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1950-bsa-a10-golden-flash",
+      "group": "motorcycle",
+      "source_keys": [
+        "a10"
+      ],
+      "note": "Le catalogue de la gamme BSA1950 conservé par le BSA Owners Club recense l’A10 Golden Flash. Cette famille 650 reste distincte de l’A7 et des A10 sportives ultérieures. Les différentes parties-cycle et équipements des années suivantes ne sont pas généralisés à 1950.",
+      "reviewed_at": "2026-12-21"
+    },
+    {
+      "reference": "005",
+      "name": "Birmingham Small Arms Company B31 — première série à cadre rigide",
+      "requested_year": "1950",
+      "region": "Royaume-Uni",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1945-bsa-b31",
+      "group": "motorcycle",
+      "source_keys": [
+        "a10"
+      ],
+      "note": "La gamme BSA1950 documente la B31, sans création d’une nouvelle fiche de millésime.",
+      "reviewed_at": "2026-12-21"
+    },
+    {
+      "reference": "006",
+      "name": "Birmingham Small Arms Company Bantam D1 — première série à cadre rigide",
+      "requested_year": "1950",
+      "region": "Royaume-Uni",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1948-bsa-bantam-d1",
+      "group": "motorcycle",
+      "source_keys": [
+        "a10"
+      ],
+      "note": "La gamme BSA1950 comporte la D1 standard et la variante à suspension arrière. La famille existante est réutilisée sans recopier les équipements de cette variante.",
+      "reviewed_at": "2026-12-21"
+    },
+    {
+      "reference": "007",
+      "name": "Usine mécanique d’Ijevsk (Izhmash) 350 — première série d’après-guerre",
+      "requested_year": "1950",
+      "region": "URSS",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1946-izh350",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-fddcdbcc"
+      ],
+      "note": "La période de fabrication déjà documentée 1946–1951 comprend 1950. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-21"
+    },
+    {
+      "reference": "008",
+      "name": "Sunbeam Cycles Limited S8",
+      "requested_year": "1950",
+      "region": "Royaume-Uni",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1949-sunbeam-s8",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-973ddb0c"
+      ],
+      "note": "La période de fabrication déjà documentée 1949–1956 comprend 1950. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-21"
+    }
+  ]
+}

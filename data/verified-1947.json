@@ -1,0 +1,202 @@
+{
+  "sources": {
+    "lambretta-a": {
+      "url": "https://www.lombardiabeniculturali.it/scienza-tecnologia/schede/ST120-00257/",
+      "title": "Lambretta125A — production commencée en octobre1947",
+      "organization": "Lombardia Beni Culturali / Museo Nazionale della Scienza e della Tecnologia",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-21",
+      "reliability": "A",
+      "type": "museum"
+    },
+    "bsa-a7": {
+      "url": "https://www.carandclassic.com/car/C1896413",
+      "title": "BSA A7 de1947 — exemplaire XA7476 et ancien carnet RF60",
+      "organization": "H&H Classics / Car and Classic",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-21",
+      "reliability": "B",
+      "type": "documented_private_collection"
+    },
+    "saturno": {
+      "url": "https://www.museonicolis.com/gilera-1947-500-saturno-sport/",
+      "title": "Gilera500 Saturno Sport — exemplaire1947",
+      "organization": "Museo Nicolis",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-21",
+      "reliability": "A",
+      "type": "museum"
+    },
+    "guzzino": {
+      "url": "https://www.moto-collection.org/moto-collection/fmd-moto2-Moto-Guzzi-1512.htm",
+      "title": "Moto Guzzi65 Motoleggera — notice1947 et fabrication1946–1953",
+      "organization": "François-Marie Dumas / Moto Collection",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-21",
+      "reliability": "B",
+      "type": "archive"
+    },
+    "b31-1947": {
+      "url": "https://www.moto-collection.org/moto-collection/fmd-moto-BSA-7102.htm",
+      "title": "BSA B31 — période de fabrication comprenant1947",
+      "organization": "François-Marie Dumas / Moto Collection",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-21",
+      "reliability": "B",
+      "type": "archive"
+    },
+    "continued-source-fddcdbcc": {
+      "url": "https://motomuseum.su/izh-350",
+      "title": "IZH-350 — fabrication à l’usine d’Ijevsk de 1946 à 1951",
+      "organization": "Musée des motocyclettes d’Ijevsk",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-20",
+      "reliability": "B",
+      "type": "museum",
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    }
+  },
+  "models": [
+    {
+      "id": "1947-lambretta125a",
+      "manufacturer": "Innocenti",
+      "brand": "Lambretta",
+      "name": "125 A — première série",
+      "origin_country": "Italie",
+      "status": "production",
+      "description": "Le catalogue patrimonial lombard documente le début de production de la Lambretta125 A en octobre1947. Ce scooter Innocenti est distinct des prototypes antérieurs et des modèles B ultérieurs. Les sources divergent sur la fin de fabrication : aucune date de fin n’est imposée ici.",
+      "construction": {
+        "year": 1947,
+        "precision": "exact",
+        "note": "Le catalogue patrimonial lombard documente le début de production de la Lambretta125 A en octobre1947. Ce scooter Innocenti est distinct des prototypes antérieurs et des modèles B ultérieurs. Les sources divergent sur la fin de fabrication : aucune date de fin n’est imposée ici."
+      },
+      "sources": [
+        "lambretta-a"
+      ],
+      "technical": {
+        "displacement_cc": 125
+      },
+      "dates": {
+        "production_start_year": 1947
+      },
+      "specializations": [
+        "road"
+      ]
+    },
+    {
+      "id": "1947-bsa-a7",
+      "manufacturer": "Birmingham Small Arms Company",
+      "brand": "BSA",
+      "name": "A7 — première série longue course",
+      "origin_country": "Royaume-Uni",
+      "status": "production",
+      "description": "Une vente documentée recense une BSA A7 de1947, châssis XA7476, avec son ancien carnet RF60. Cette première série bicylindre longue course reste distincte de la refonte de1950 et des Star Twin. L’année de cet exemplaire ne signifie pas que la famille ait été lancée en1947.",
+      "construction": {
+        "year": 1947,
+        "precision": "exact",
+        "note": "Une vente documentée recense une BSA A7 de1947, châssis XA7476, avec son ancien carnet RF60. Cette première série bicylindre longue course reste distincte de la refonte de1950 et des Star Twin. L’année de cet exemplaire ne signifie pas que la famille ait été lancée en1947."
+      },
+      "sources": [
+        "bsa-a7"
+      ],
+      "technical": {
+        "cylinders": 2,
+        "engine_type": "Bicylindre parallèle quatre-temps"
+      },
+      "specializations": [
+        "road"
+      ]
+    },
+    {
+      "id": "1947-gilera-saturno-sport",
+      "manufacturer": "Gilera",
+      "brand": "Gilera",
+      "name": "500 Saturno Sport",
+      "origin_country": "Italie",
+      "status": "production",
+      "description": "Le musée Nicolis conserve une Saturno Sport de1947. Présentée avant-guerre, la famille entre en production de série en1946 ; la version Sport ne doit pas être confondue avec les Turismo, Competizione et Corsa. Le monocylindre à culbuteurs et sa boîte à quatre rapports caractérisent la machine décrite par le musée.",
+      "construction": {
+        "year": 1947,
+        "precision": "exact",
+        "note": "Le musée Nicolis conserve une Saturno Sport de1947. Présentée avant-guerre, la famille entre en production de série en1946 ; la version Sport ne doit pas être confondue avec les Turismo, Competizione et Corsa. Le monocylindre à culbuteurs et sa boîte à quatre rapports caractérisent la machine décrite par le musée."
+      },
+      "sources": [
+        "saturno"
+      ],
+      "technical": {
+        "displacement_cc": 500,
+        "cylinders": 1,
+        "engine_type": "Monocylindre quatre-temps",
+        "gears": 4
+      },
+      "dates": {
+        "production_start_year": 1946
+      },
+      "specializations": [
+        "road"
+      ]
+    },
+    {
+      "id": "1947-moto-guzzi-guzzino",
+      "manufacturer": "Moto Guzzi",
+      "brand": "Moto Guzzi",
+      "name": "Motoleggera65 — Guzzino",
+      "origin_country": "Italie",
+      "status": "production",
+      "description": "La notice Moto Collection décrit la Motoleggera65 pour1947, dans une famille produite depuis1946. Cette légère deux-temps, surnommée Guzzino, précède le Cardellino qui lui succède. La date1947 ne désigne ni son premier prototype ni le lancement de la famille.",
+      "construction": {
+        "year": 1947,
+        "precision": "exact",
+        "note": "La notice Moto Collection décrit la Motoleggera65 pour1947, dans une famille produite depuis1946. Cette légère deux-temps, surnommée Guzzino, précède le Cardellino qui lui succède. La date1947 ne désigne ni son premier prototype ni le lancement de la famille."
+      },
+      "sources": [
+        "guzzino"
+      ],
+      "technical": {
+        "displacement_cc": 65,
+        "cylinders": 1,
+        "engine_type": "Monocylindre deux-temps"
+      },
+      "dates": {
+        "production_start_year": 1946
+      },
+      "specializations": [
+        "road"
+      ]
+    }
+  ],
+  "attestations": [
+    {
+      "id": "construction-1947-1945-bsa-b31",
+      "vehicle_id": "1945-bsa-b31",
+      "year": 1947,
+      "sources": [
+        "b31-1947"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "La période de fabrication publiée pour la B31 comprend1947. Continuité de famille sans nouvelle fiche et sans redater l’exemplaire de1945."
+    },
+    {
+      "id": "construction-1947-1946-izh350",
+      "vehicle_id": "1946-izh350",
+      "year": 1947,
+      "sources": [
+        "continued-source-fddcdbcc"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "La période de fabrication déjà documentée 1946–1951 comprend 1947. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire."
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "id": "historical-1952-v1",
+  "title": "Inventaire annuel 1952",
+  "start": 1952,
+  "end": 1952,
+  "consulted_at": "2026-12-21",
+  "references": [
+    {
+      "reference": "001",
+      "name": "BMW R 68",
+      "requested_year": "1952",
+      "region": "Allemagne",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1952-bmw-r68",
+      "group": "motorcycle",
+      "source_keys": [
+        "r68"
+      ],
+      "note": "Le BMW Club UK documente la R68 produite de 1952 à 1954. Son boxer de 594 cm³ est associé à quatre rapports. Les freins et moyeux modifiés en 1954 ne sont pas attribués aux premières machines ; la date de production ne prétend pas dater le premier prototype.",
+      "reviewed_at": "2026-12-21"
+    },
+    {
+      "reference": "002",
+      "name": "Norton Dominator Model 88 — premières séries",
+      "requested_year": "1952",
+      "region": "Royaume-Uni",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1952-norton-dominator88",
+      "group": "motorcycle",
+      "source_keys": [
+        "dominator88"
+      ],
+      "note": "La chronologie du Norton Owners Club documente le Model88 à cadre Featherbed pour 1952. Une autre notice du club situe sa présentation au salon de 1951 : aucune date de première construction n’est déduite de ce seul lancement. Il reste distinct du Model7 et des versions SS ou Slimline ultérieures.",
+      "reviewed_at": "2026-12-21"
+    },
+    {
+      "reference": "003",
+      "name": "Ducati Cruiser 175",
+      "requested_year": "1952",
+      "region": "Italie",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1952-ducati-cruiser175",
+      "group": "motorcycle",
+      "source_keys": [
+        "cruiser"
+      ],
+      "note": "Ducati situe le lancement du Cruiser175 en 1952. Ce scooter quatre-temps à transmission automatique reste distinct des petites motos et moteurs Cucciolo antérieurs. Les caractéristiques inconnues des premiers exemplaires ne sont pas complétées avec celles d’une autre version.",
+      "reviewed_at": "2026-12-21"
+    },
+    {
+      "reference": "004",
+      "name": "NSU Max — présérie",
+      "requested_year": "1952",
+      "region": "Allemagne",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1952-nsu-max",
+      "group": "motorcycle",
+      "source_keys": [
+        "nsu-max"
+      ],
+      "note": "La brochure historique reproduite par NSU24 distingue la présérie de septembre 1952 de la production de série commencée au début de 1953. La fiche de 1952 décrit donc une présérie construite, sans présenter les caractéristiques commerciales de 1953 comme une mesure de chaque exemplaire initial. Les Spezialmax, Supermax et machines de compétition ultérieures restent distinctes.",
+      "reviewed_at": "2026-12-21"
+    },
+    {
+      "reference": "005",
+      "name": "Birmingham Small Arms Company B31 — première série à cadre rigide",
+      "requested_year": "1952",
+      "region": "Royaume-Uni",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1945-bsa-b31",
+      "group": "motorcycle",
+      "source_keys": [
+        "bsa1952"
+      ],
+      "note": "La gamme BSA1952 documente la B31, sans création d’une nouvelle fiche de millésime.",
+      "reviewed_at": "2026-12-21"
+    },
+    {
+      "reference": "006",
+      "name": "Birmingham Small Arms Company Bantam D1 — première série à cadre rigide",
+      "requested_year": "1952",
+      "region": "Royaume-Uni",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1948-bsa-bantam-d1",
+      "group": "motorcycle",
+      "source_keys": [
+        "bsa1952"
+      ],
+      "note": "La gamme BSA1952 comporte la D1 standard et la variante à suspension arrière. La famille existante est réutilisée sans recopier les équipements de cette variante.",
+      "reviewed_at": "2026-12-21"
+    },
+    {
+      "reference": "007",
+      "name": "Birmingham Small Arms Company A10 Golden Flash — premières séries",
+      "requested_year": "1952",
+      "region": "Royaume-Uni",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1950-bsa-a10-golden-flash",
+      "group": "motorcycle",
+      "source_keys": [
+        "bsa1952"
+      ],
+      "note": "La gamme BSA1952 documente l’A10 Golden Flash ; la famille existante est réutilisée sans créer une fiche par année.",
+      "reviewed_at": "2026-12-21"
+    },
+    {
+      "reference": "008",
+      "name": "Sunbeam Cycles Limited S8",
+      "requested_year": "1952",
+      "region": "Royaume-Uni",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1949-sunbeam-s8",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-973ddb0c"
+      ],
+      "note": "La période de fabrication déjà documentée 1949–1956 comprend 1952. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-21"
+    },
+    {
+      "reference": "009",
+      "name": "BMW R 25/2",
+      "requested_year": "1952",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1951-bmw-r25-2",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-b184cc49"
+      ],
+      "note": "La période de fabrication déjà documentée 1951–1953 comprend 1952. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-21"
+    },
+    {
+      "reference": "010",
+      "name": "BMW R 51/3 — premières séries",
+      "requested_year": "1952",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1951-bmw-r51-3",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-a1dd065"
+      ],
+      "note": "La période de fabrication déjà documentée 1951–1954 comprend 1952. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-21"
+    }
+  ]
+}

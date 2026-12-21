@@ -1,0 +1,2655 @@
+{
+  "provider": "Wikimedia Commons",
+  "generatedAt": "2026-12-21T15:13:47.604222+00:00",
+  "models": [
+    {
+      "modelId": "1950-bmw-r25",
+      "queries": [
+        "BMW R25 1950"
+      ],
+      "queryMethod": "search",
+      "candidates": [
+        {
+          "fileTitle": "File:BMW R25 (1950).JPG",
+          "pageId": 20624881,
+          "query": "BMW R25 1950",
+          "sourceSha1": "254ec6b497abd0677eacf495bed9fc799012236f",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/BMW_R25_%281950%29.JPG/960px-BMW_R25_%281950%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6f/BMW_R25_%281950%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:BMW_R25_(1950).JPG",
+          "author": "Jörg Hornfischer",
+          "attribution": "",
+          "creditLine": "Own work",
+          "description": "BMW R25, Baujahr 1950; Restauriert 2009; Fotografiert am 08.08.2012 bei Schwarzenbach/Saale; Details unter www.berchermaster.de",
+          "width": 2385,
+          "height": 1492,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2012-08-11 13:05:40",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "BMW R25 (1950)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Taken with Panasonic Lumix DMC-TZ7|BMW R25|Self-published work",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "BMW R25, Baujahr 1950; Restauriert 2009; Fotografiert am 08.08.2012 bei Schwarzenbach/Saale; Details unter www.berchermaster.de",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2012-08-08",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Hornfischer&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Hornfischer (page does not exist)\">Jörg Hornfischer</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 3.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 3.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/3.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-3.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2026-12-21T15:13:47.604222+00:00"
+        }
+      ]
+    },
+    {
+      "modelId": "1950-bmw-r51-2",
+      "queries": [
+        "BMW R51/2 1950"
+      ],
+      "queryMethod": "categorymembers",
+      "candidates": []
+    },
+    {
+      "modelId": "1950-moto-guzzi-falcone",
+      "queries": [
+        "Moto Guzzi Falcone 1950"
+      ],
+      "queryMethod": "categorymembers",
+      "candidates": [
+        {
+          "fileTitle": "File:Moto Guzzi Falcone red vl.jpg",
+          "pageId": 642297,
+          "query": "Moto Guzzi Falcone 1950",
+          "sourceSha1": "8f1b1dc539c97c498771b6904f672d0d88af9d74",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Moto_Guzzi_Falcone_red_vl.jpg/960px-Moto_Guzzi_Falcone_red_vl.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Moto_Guzzi_Falcone_red_vl.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Moto_Guzzi_Falcone_red_vl.jpg",
+          "author": "",
+          "attribution": "",
+          "creditLine": "",
+          "description": "",
+          "width": 1796,
+          "height": 1533,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "excluded",
+            "reason": "Attribution manquante ou incertaine"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2006-03-18 21:57:16",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Moto Guzzi Falcone red vl",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "GFDL|Files with no machine-readable author|Files with no machine-readable source|Moto Guzzi Falcone|License migration completed|Media missing infobox template",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 3.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 3.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "http://creativecommons.org/licenses/by-sa/3.0/",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-3.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2026-12-21T15:13:47.604222+00:00"
+        },
+        {
+          "fileTitle": "File:Moto Guzzi Falcone DOHC red vr.jpg",
+          "pageId": 1416347,
+          "query": "Moto Guzzi Falcone 1950",
+          "sourceSha1": "441b277b64b3c4a2c683439add579f153d9ef20e",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Moto_Guzzi_Falcone_DOHC_red_vr.jpg/960px-Moto_Guzzi_Falcone_DOHC_red_vr.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/34/Moto_Guzzi_Falcone_DOHC_red_vr.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Moto_Guzzi_Falcone_DOHC_red_vr.jpg",
+          "author": "",
+          "attribution": "",
+          "creditLine": "",
+          "description": "",
+          "width": 2146,
+          "height": 1641,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "excluded",
+            "reason": "Attribution manquante ou incertaine"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2006-11-29 20:23:55",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Moto Guzzi Falcone DOHC red vr",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "GFDL|Files with no machine-readable author|Files with no machine-readable source|Moto Guzzi Falcone|License migration completed|Media missing infobox template|Motorcycles of the Technik Museum Speyer",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 3.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 3.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "http://creativecommons.org/licenses/by-sa/3.0/",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-3.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2026-12-21T15:13:47.604222+00:00"
+        },
+        {
+          "fileTitle": "File:Moto Guzzi Falcone white vr.jpg",
+          "pageId": 1416348,
+          "query": "Moto Guzzi Falcone 1950",
+          "sourceSha1": "5fa527ea779b6903651991530abab3558e2388a2",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Moto_Guzzi_Falcone_white_vr.jpg/960px-Moto_Guzzi_Falcone_white_vr.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Moto_Guzzi_Falcone_white_vr.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Moto_Guzzi_Falcone_white_vr.jpg",
+          "author": "",
+          "attribution": "",
+          "creditLine": "",
+          "description": "",
+          "width": 1543,
+          "height": 1721,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "excluded",
+            "reason": "Attribution manquante ou incertaine"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2006-11-29 20:24:26",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Moto Guzzi Falcone white vr",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "GFDL|Files with no machine-readable author|Files with no machine-readable source|Moto Guzzi Falcone|License migration completed|Media missing infobox template|Motorcycles of the Technik Museum Speyer",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 3.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 3.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "http://creativecommons.org/licenses/by-sa/3.0/",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-3.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2026-12-21T15:13:47.604222+00:00"
+        },
+        {
+          "fileTitle": "File:MHV Moto Guzzi Falcone.jpg",
+          "pageId": 2031462,
+          "query": "Moto Guzzi Falcone 1950",
+          "sourceSha1": "38987b40c3b5093707e83d9273eb3ea8ca9dcf17",
+          "thumbnailUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5b/MHV_Moto_Guzzi_Falcone.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5b/MHV_Moto_Guzzi_Falcone.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:MHV_Moto_Guzzi_Falcone.jpg",
+          "author": "MartinHansV at German Wikipedia",
+          "attribution": "",
+          "creditLine": "Transferred from de.wikipedia to Commons.",
+          "description": "Bildbeschreibung: Moto Guzzi Falcone Turismo, Bj. 1962 Quelle: selbst fotografiert Fotograf/Zeichner: ... Datum: MartinHansV Sonstiges: ...",
+          "width": 609,
+          "height": 391,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "Public domain",
+            "url": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "shareAlike": false,
+            "attributionRequired": false,
+            "reason": "Domaine public ou CC0 identifié dans extmetadata"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2007-04-30 14:18:45",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "MHV Moto Guzzi Falcone",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "PD-user|Moto Guzzi Falcone",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "<ul><li>Bildbeschreibung: Moto Guzzi Falcone Turismo, Bj. 1962</li>\n<li>Quelle: selbst fotografiert</li>\n<li>Fotograf/Zeichner: ...</li>\n<li>Datum: MartinHansV</li>\n<li>Sonstiges: ...</li></ul>",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "16 July 2006 (original upload date)",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<bdi lang=\"en\" dir=\"ltr\">Transferred from <span class=\"plainlinks\"><a class=\"external text\" data-mw-original-href=\"//de.wikipedia.org\" href=\"https://de.wikipedia.org\">de.wikipedia</a></span> to Commons.</bdi>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"https://en.wikipedia.org/wiki/de:User:MartinHansV\" class=\"extiw\" title=\"w:de:User:MartinHansV\">MartinHansV</a> at <a href=\"https://en.wikipedia.org/wiki/de:\" class=\"extiw\" title=\"w:de:\">German Wikipedia</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "Public domain",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Public domain",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "false",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Copyrighted": {
+              "value": "False",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "pd",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2026-12-21T15:13:47.604222+00:00"
+        },
+        {
+          "fileTitle": "File:Moto Guzzi Falcone Sport 1953.jpg",
+          "pageId": 3268022,
+          "query": "Moto Guzzi Falcone 1950",
+          "sourceSha1": "417fbd20620c581f0f59e3af321dd15664975262",
+          "thumbnailUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Moto_Guzzi_Falcone_Sport_1953.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Moto_Guzzi_Falcone_Sport_1953.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Moto_Guzzi_Falcone_Sport_1953.jpg",
+          "author": "Unknown author Unknown author",
+          "attribution": "Yesterdays Antique Motorcycles en Classic Motorcycle Archive",
+          "creditLine": "Yesterdays Antique Motorcycles",
+          "description": "Moto Guzzi Falcone Sport 1953.",
+          "width": 639,
+          "height": 455,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2023-05-15 12:36:13",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Moto Guzzi Falcone Sport 1953",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "GFDL|Moto Guzzi Falcone|License migration completed|Self-published work|Items with VRTS permission confirmed|Template Unknown (author)|Photographs taken on 2005-03-09",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Moto Guzzi Falcone Sport 1953.",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "9 March 2005 (according to <span lang=\"en\" dir=\"ltr\"><a href=\"https://en.wikipedia.org/wiki/Exif\" class=\"extiw\" title=\"en:Exif\">Exif</a></span> data)",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"http://www.yesterdays.nl/\">Yesterdays Antique Motorcycles</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "Unknown author<span style=\"display: none;\">Unknown author</span>",
+              "source": "commons-desc-page"
+            },
+            "Permission": {
+              "value": "Toestemming van Yesterdays Antique Motorcycles <a rel=\"nofollow\" class=\"external text\" href=\"http://www.yesterdays.nl\">www.yesterdays.nl</a>",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 3.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 3.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Attribution": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"http://www.yesterdays.nl/\">Yesterdays Antique Motorcycles</a> en <a rel=\"nofollow\" class=\"external text\" href=\"http://www.motorarchive.com/\">Classic Motorcycle Archive</a>",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "http://creativecommons.org/licenses/by-sa/3.0/",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-3.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2026-12-21T15:13:47.604222+00:00"
+        },
+        {
+          "fileTitle": "File:MG500FalconeTurismo1960wp1.JPG",
+          "pageId": 5629667,
+          "query": "Moto Guzzi Falcone 1950",
+          "sourceSha1": "4968d6d7ab8c958cca693ab53b2e57c108d3ff7a",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/MG500FalconeTurismo1960wp1.JPG/960px-MG500FalconeTurismo1960wp1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/38/MG500FalconeTurismo1960wp1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:MG500FalconeTurismo1960wp1.JPG",
+          "author": "Ligabo",
+          "attribution": "",
+          "creditLine": "Own work",
+          "description": "Moto Guzzi 500 Falcone Turismo del 1960 fotografato al Raduno Moto Storiche di Medole nel 2007",
+          "width": 1990,
+          "height": 1039,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2011-07-19 11:28:00",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "MG500FalconeTurismo1960wp1",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Moto Guzzi Falcone|Self-published work|Raduno Moto Storiche a Medole",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Moto Guzzi 500 Falcone Turismo del 1960 fotografato al Raduno Moto Storiche di <a href=\"https://en.wikipedia.org/wiki/it:Medole\" class=\"extiw\" title=\"w:it:Medole\">Medole</a> nel 2007",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2007",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:Ligabo\" title=\"User:Ligabo\">Ligabo</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 3.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 3.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/3.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-3.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2026-12-21T15:13:47.604222+00:00"
+        },
+        {
+          "fileTitle": "File:MG500FalconeTurismo1960wp2.JPG",
+          "pageId": 5629684,
+          "query": "Moto Guzzi Falcone 1950",
+          "sourceSha1": "371b2d3b80c81f118a8a495f618dcb5f796fae62",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/MG500FalconeTurismo1960wp2.JPG/960px-MG500FalconeTurismo1960wp2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b6/MG500FalconeTurismo1960wp2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:MG500FalconeTurismo1960wp2.JPG",
+          "author": "Ligabo",
+          "attribution": "",
+          "creditLine": "Own work",
+          "description": "Moto Guzzi 500 Falcone Turismo del 1960 fotografato al Raduno Moto Storiche di Medole nel 2007",
+          "width": 1978,
+          "height": 1303,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2011-07-19 11:26:50",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "MG500FalconeTurismo1960wp2",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Moto Guzzi Falcone|Self-published work|Raduno Moto Storiche a Medole",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Moto Guzzi 500 Falcone Turismo del 1960 fotografato al Raduno Moto Storiche di <a href=\"https://en.wikipedia.org/wiki/it:Medole\" class=\"extiw\" title=\"w:it:Medole\">Medole</a> nel 2007",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2007",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:Ligabo\" title=\"User:Ligabo\">Ligabo</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 3.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 3.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/3.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-3.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2026-12-21T15:13:47.604222+00:00"
+        },
+        {
+          "fileTitle": "File:Moto Guzzi Falcone Polstrada.jpg",
+          "pageId": 8675663,
+          "query": "Moto Guzzi Falcone 1950",
+          "sourceSha1": "523dbf8893fb9089f77578de812bda1a3b0caf14",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Moto_Guzzi_Falcone_Polstrada.jpg/960px-Moto_Guzzi_Falcone_Polstrada.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Moto_Guzzi_Falcone_Polstrada.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Moto_Guzzi_Falcone_Polstrada.jpg",
+          "author": "grouchomax",
+          "attribution": "",
+          "creditLine": "https://www.flickr.com/photos/grouchomax/418056211/sizes/o/in/set-72157594582970845/",
+          "description": "Moto Guzzi 500 Falcone Polizia Stradale italiana del 1959",
+          "width": 1600,
+          "height": 1200,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY 2.0",
+            "url": "https://creativecommons.org/licenses/by/2.0/",
+            "shareAlike": false,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2009-12-05 08:30:47",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Moto Guzzi Falcone Polstrada",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Moto Guzzi Falcone|Flickr images reviewed by FlickreviewR|Flickr images missing SDC source of file|Polizia di Stato motorcycles|Moto Guzzi police motorcycles|Corpo delle guardie di Pubblica Sicurezza|Flickr images missing SDC Flickr photo ID|Flickr images missing SDC published in",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Moto Guzzi 500 Falcone Polizia Stradale italiana del 1959",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2007-03-11",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.flickr.com/photos/grouchomax/418056211/sizes/o/in/set-72157594582970845/\">https://www.flickr.com/photos/grouchomax/418056211/sizes/o/in/set-72157594582970845/</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "grouchomax",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY 2.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution 2.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by/2.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-2.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2026-12-21T15:13:47.604222+00:00"
+        },
+        {
+          "fileTitle": "File:Moto Guzzi Falcone 500 model Polstrada (1967).jpg",
+          "pageId": 15279223,
+          "query": "Moto Guzzi Falcone 1950",
+          "sourceSha1": "58759190b2546455ba3a501b9b97e8b3ca557994",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Moto_Guzzi_Falcone_500_model_Polstrada_%281967%29.jpg/960px-Moto_Guzzi_Falcone_500_model_Polstrada_%281967%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Moto_Guzzi_Falcone_500_model_Polstrada_%281967%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Moto_Guzzi_Falcone_500_model_Polstrada_(1967).jpg",
+          "author": "Threecharlie",
+          "attribution": "",
+          "creditLine": "Own work",
+          "description": "Modello in scala della Moto Guzzi Falcone 500 utilizzata dalla Polizia Stradale nella colorazione del 1967.",
+          "width": 3968,
+          "height": 2976,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2011-05-22 21:47:10",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Moto Guzzi Falcone 500 model Polstrada (1967)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Moto Guzzi Falcone|Self-published work|Polizia di Stato motorcycles|Moto Guzzi police motorcycles|Models of Moto Guzzi motorcycles|Models of police motorcycles",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Modello in scala della Moto Guzzi Falcone 500 utilizzata dalla Polizia Stradale nella colorazione del 1967.",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2011-05-21 14:24",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:Threecharlie\" title=\"User:Threecharlie\">Threecharlie</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 3.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 3.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/3.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-3.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2026-12-21T15:13:47.604222+00:00"
+        },
+        {
+          "fileTitle": "File:Rovigo, festa della Polizia di Stato 2011, modello Guzzi Falcone 500.JPG",
+          "pageId": 17692617,
+          "query": "Moto Guzzi Falcone 1950",
+          "sourceSha1": "318396c41371eb7e71af4eb9896cea384fbabe6f",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Rovigo%2C_festa_della_Polizia_di_Stato_2011%2C_modello_Guzzi_Falcone_500.JPG/960px-Rovigo%2C_festa_della_Polizia_di_Stato_2011%2C_modello_Guzzi_Falcone_500.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/32/Rovigo%2C_festa_della_Polizia_di_Stato_2011%2C_modello_Guzzi_Falcone_500.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Rovigo,_festa_della_Polizia_di_Stato_2011,_modello_Guzzi_Falcone_500.JPG",
+          "author": "Threecharlie",
+          "attribution": "",
+          "creditLine": "Own work",
+          "description": "Rovigo, festa della Polizia di Stato 2011: manifestazione commemorativa del 159° anniversario della fondazione. Modello Guzzi Falcone 500 in esposizione.",
+          "width": 3968,
+          "height": 2976,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2011-12-16 12:31:16",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Rovigo, festa della Polizia di Stato 2011, modello Guzzi Falcone 500",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Moto Guzzi Falcone|Self-published work|Polizia di Stato motorcycles|Moto Guzzi police motorcycles|Models of Moto Guzzi motorcycles|Models of police motorcycles",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Rovigo, festa della Polizia di Stato 2011: manifestazione commemorativa del 159° anniversario della fondazione. Modello Guzzi Falcone 500 in esposizione.",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2011-05-21",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:Threecharlie\" title=\"User:Threecharlie\">Threecharlie</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 3.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 3.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/3.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-3.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2026-12-21T15:13:47.604222+00:00"
+        },
+        {
+          "fileTitle": "File:Rovigo, festa della Polizia di Stato 2011, modello Guzzi Falcone 500 (2).JPG",
+          "pageId": 17692619,
+          "query": "Moto Guzzi Falcone 1950",
+          "sourceSha1": "8702799a040618b5cf641c78159d056f86b1b810",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Rovigo%2C_festa_della_Polizia_di_Stato_2011%2C_modello_Guzzi_Falcone_500_%282%29.JPG/960px-Rovigo%2C_festa_della_Polizia_di_Stato_2011%2C_modello_Guzzi_Falcone_500_%282%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Rovigo%2C_festa_della_Polizia_di_Stato_2011%2C_modello_Guzzi_Falcone_500_%282%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Rovigo,_festa_della_Polizia_di_Stato_2011,_modello_Guzzi_Falcone_500_(2).JPG",
+          "author": "Threecharlie",
+          "attribution": "",
+          "creditLine": "Own work",
+          "description": "Rovigo, festa della Polizia di Stato 2011: manifestazione commemorativa del 159° anniversario della fondazione. Modello Guzzi Falcone 500 in esposizione.",
+          "width": 3968,
+          "height": 2976,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2011-12-16 12:31:18",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Rovigo, festa della Polizia di Stato 2011, modello Guzzi Falcone 500 (2)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Moto Guzzi Falcone|Self-published work|Moto Guzzi police motorcycles|Models of Moto Guzzi motorcycles|Models of police motorcycles",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Rovigo, festa della Polizia di Stato 2011: manifestazione commemorativa del 159° anniversario della fondazione. Modello Guzzi Falcone 500 in esposizione.",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2011-05-21",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:Threecharlie\" title=\"User:Threecharlie\">Threecharlie</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 3.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 3.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/3.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-3.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2026-12-21T15:13:47.604222+00:00"
+        },
+        {
+          "fileTitle": "File:Moto Guzzi Falcone Sport 500.jpg",
+          "pageId": 29109599,
+          "query": "Moto Guzzi Falcone 1950",
+          "sourceSha1": "91675574a57912d049762bfe3a5add9fa2a5a12a",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Moto_Guzzi_Falcone_Sport_500.jpg/960px-Moto_Guzzi_Falcone_Sport_500.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Moto_Guzzi_Falcone_Sport_500.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Moto_Guzzi_Falcone_Sport_500.jpg",
+          "author": "Midnight bird",
+          "attribution": "",
+          "creditLine": "Own work",
+          "description": "A Moto Guzzi Falcone Sport 500 in Rimini",
+          "width": 4442,
+          "height": 2543,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2013-10-20 22:23:46",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Moto Guzzi Falcone Sport 500",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Moto Guzzi Falcone|Self-published work",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "A Moto Guzzi Falcone Sport 500 in Rimini",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2013-10-13 16:55:17",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:Midnight_bird\" title=\"User:Midnight bird\">Midnight bird</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 3.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 3.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/3.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-3.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2026-12-21T15:13:47.604222+00:00"
+        },
+        {
+          "fileTitle": "File:Moto Guzzi Falcone Sport 500cc (1954).jpg",
+          "pageId": 57931211,
+          "query": "Moto Guzzi Falcone 1950",
+          "sourceSha1": "5b33a99fdee0bae796e80a2abdd4c1d3a46e4f33",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Moto_Guzzi_Falcone_Sport_500cc_%281954%29.jpg/960px-Moto_Guzzi_Falcone_Sport_500cc_%281954%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/24/Moto_Guzzi_Falcone_Sport_500cc_%281954%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Moto_Guzzi_Falcone_Sport_500cc_(1954).jpg",
+          "author": "SG2012",
+          "attribution": "",
+          "creditLine": "https://www.flickr.com/photos/57664366@N08/14870737617/",
+          "description": "Cholmondeley Pageant of Power 14/06/2014",
+          "width": 2000,
+          "height": 1333,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY 2.0",
+            "url": "https://creativecommons.org/licenses/by/2.0/",
+            "shareAlike": false,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2017-04-11 17:07:21",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Moto Guzzi Falcone Sport 500cc (1954)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Moto Guzzi Falcone|1954 motorcycles|Red motorcycles|Number 9 on motorcycles|Flickr images verified by UploadWizard|United Kingdom photographs taken on 2014-06-14|Files with coordinates missing SDC location of creation (53° N, 3° W)|Photographs by Steve Glover|Cholmondeley Pageant of Power 2014",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "GPSLatitude": {
+              "value": "53.054718",
+              "source": "commons-desc-page"
+            },
+            "GPSLongitude": {
+              "value": "-2.689483",
+              "source": "commons-desc-page"
+            },
+            "GPSMapDatum": {
+              "value": "WGS-84",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Cholmondeley Pageant of Power 14/06/2014",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2014-06-14 11:18:11",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.flickr.com/photos/57664366@N08/14870737617/\">https://www.flickr.com/photos/57664366@N08/14870737617/</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "SG2012",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY 2.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution 2.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by/2.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-2.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2026-12-21T15:13:47.604222+00:00"
+        },
+        {
+          "fileTitle": "File:Moto Guzzi Falcone Sport 500cc (1954) - 15057281615.jpg",
+          "pageId": 57931213,
+          "query": "Moto Guzzi Falcone 1950",
+          "sourceSha1": "ceafbef3604ba8ae9b37c574074a494e63ded76c",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Moto_Guzzi_Falcone_Sport_500cc_%281954%29_-_15057281615.jpg/960px-Moto_Guzzi_Falcone_Sport_500cc_%281954%29_-_15057281615.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Moto_Guzzi_Falcone_Sport_500cc_%281954%29_-_15057281615.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Moto_Guzzi_Falcone_Sport_500cc_(1954)_-_15057281615.jpg",
+          "author": "SG2012",
+          "attribution": "",
+          "creditLine": "https://www.flickr.com/photos/57664366@N08/15057281615/",
+          "description": "Cholmondeley Pageant of Power 14/06/2014",
+          "width": 2000,
+          "height": 1333,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY 2.0",
+            "url": "https://creativecommons.org/licenses/by/2.0/",
+            "shareAlike": false,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2017-04-11 17:07:23",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Moto Guzzi Falcone Sport 500cc (1954) - 15057281615",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Moto Guzzi Falcone|1954 motorcycles|Red motorcycles|Number 9 on motorcycles|Flickr images verified by UploadWizard|United Kingdom photographs taken on 2014-06-14|Files with coordinates missing SDC location of creation (53° N, 3° W)|Photographs by Steve Glover|Cholmondeley Pageant of Power 2014",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "GPSLatitude": {
+              "value": "53.054718",
+              "source": "commons-desc-page"
+            },
+            "GPSLongitude": {
+              "value": "-2.689483",
+              "source": "commons-desc-page"
+            },
+            "GPSMapDatum": {
+              "value": "WGS-84",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Cholmondeley Pageant of Power 14/06/2014",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2014-06-14 11:18:23",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.flickr.com/photos/57664366@N08/15057281615/\">https://www.flickr.com/photos/57664366@N08/15057281615/</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "SG2012",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY 2.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution 2.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by/2.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-2.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2026-12-21T15:13:47.604222+00:00"
+        },
+        {
+          "fileTitle": "File:Moto Guzzi Falcone.jpg",
+          "pageId": 130426519,
+          "query": "Moto Guzzi Falcone 1950",
+          "sourceSha1": "cc00106ab8fedd4c4bcacbe78269f118013dcce1",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Moto_Guzzi_Falcone.jpg/960px-Moto_Guzzi_Falcone.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/58/Moto_Guzzi_Falcone.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Moto_Guzzi_Falcone.jpg",
+          "author": "Craig Howell",
+          "attribution": "",
+          "creditLine": "https://www.flickr.com/photos/seat850/3156839011/",
+          "description": "Moto Guzzi Falcone",
+          "width": 1280,
+          "height": 960,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY 2.0",
+            "url": "https://creativecommons.org/licenses/by/2.0/",
+            "shareAlike": false,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2023-04-06 11:25:34",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Moto Guzzi Falcone",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Moto Guzzi Falcone|Files with coordinates missing SDC location of creation|Flickr images reviewed by FlickreviewR 2",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "GPSLatitude": {
+              "value": "34.186050",
+              "source": "commons-desc-page"
+            },
+            "GPSLongitude": {
+              "value": "-118.481637",
+              "source": "commons-desc-page"
+            },
+            "GPSMapDatum": {
+              "value": "WGS-84",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Moto Guzzi Falcone",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2001-11-04 12:22:19",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.flickr.com/photos/seat850/3156839011/\">https://www.flickr.com/photos/seat850/3156839011/</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "Craig Howell",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY 2.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution 2.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by/2.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-2.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2026-12-21T15:13:47.604222+00:00"
+        },
+        {
+          "fileTitle": "File:Moto Guzzi Falcone red VI noBG.jpg",
+          "pageId": 154243880,
+          "query": "Moto Guzzi Falcone 1950",
+          "sourceSha1": "9a209c311a4f1c6845f9119392c575c529aa3899",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Moto_Guzzi_Falcone_red_VI_noBG.jpg/960px-Moto_Guzzi_Falcone_red_VI_noBG.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Moto_Guzzi_Falcone_red_VI_noBG.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Moto_Guzzi_Falcone_red_VI_noBG.jpg",
+          "author": "Quelle: User:Stahlkocher / Freisteller, Bildbearbeitung & Retusche von Auge=mit",
+          "attribution": "",
+          "creditLine": "Own work",
+          "description": "Moto Guzzi Falcone / 498cc (Baujahr 1950 bis 1967)",
+          "width": 2200,
+          "height": 1700,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2024-10-24 16:32:07",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Moto Guzzi Falcone red VI noBG",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Retouched pictures|Moto Guzzi Falcone|Self-published work|Red motorcycles|Motorcycles on white background",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Moto Guzzi Falcone / 498cc (Baujahr 1950 bis 1967)",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2024-10-23 22:37:29",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "Quelle: \t<a href=\"//commons.wikimedia.org/wiki/User:Stahlkocher\" title=\"User:Stahlkocher\">User:Stahlkocher</a>       /   Freisteller, Bildbearbeitung &amp; Retusche von <a href=\"//commons.wikimedia.org/wiki/User:Auge%3Dmit\" title=\"User:Auge=mit\">Auge=mit</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2026-12-21T15:13:47.604222+00:00"
+        },
+        {
+          "fileTitle": "File:Moto Guzzi Falcone 500 Turismo.jpg",
+          "pageId": 199098188,
+          "query": "Moto Guzzi Falcone 1950",
+          "sourceSha1": "66ebc084e9d08039ac2b15529a3436d6b003679c",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Moto_Guzzi_Falcone_500_Turismo.jpg/960px-Moto_Guzzi_Falcone_500_Turismo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Moto_Guzzi_Falcone_500_Turismo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Moto_Guzzi_Falcone_500_Turismo.jpg",
+          "author": "Guzzista76",
+          "attribution": "",
+          "creditLine": "Own work",
+          "description": "Moto Guzzi Falcone 500 Turismo",
+          "width": 1233,
+          "height": 1386,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2026-09-08 07:58:30",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Moto Guzzi Falcone 500 Turismo",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Moto Guzzi Falcone|Self-published work",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Moto Guzzi Falcone 500 Turismo",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2026-09-03",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Guzzista76&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Guzzista76 (page does not exist)\">Guzzista76</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2026-12-21T15:13:47.604222+00:00"
+        }
+      ]
+    },
+    {
+      "modelId": "1950-bsa-a10-golden-flash",
+      "queries": [
+        "BSA A10 Golden Flash 1950"
+      ],
+      "queryMethod": "categorymembers",
+      "candidates": []
+    },
+    {
+      "modelId": "reviewed-finalists",
+      "queryMethod": "imageinfo-by-title",
+      "candidates": [
+        {
+          "fileTitle": "File:BSA Golden Flash 650ccm 1950.jpg",
+          "pageId": 2015940,
+          "query": null,
+          "sourceSha1": "72c118be8464ffa9b9fb7a12ad91932ab4b5ebc4",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/BSA_Golden_Flash_650ccm_1950.jpg/960px-BSA_Golden_Flash_650ccm_1950.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/18/BSA_Golden_Flash_650ccm_1950.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:BSA_Golden_Flash_650ccm_1950.jpg",
+          "author": "No machine-readable author provided. ChiemseeMan assumed (based on copyright claims).",
+          "attribution": "",
+          "creditLine": "No machine-readable source provided. Own work assumed (based on copyright claims).",
+          "description": "Quelle: selbst fotografiert, 04/2007 Fotograf: Späth Chr.",
+          "width": 1280,
+          "height": 960,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "Public domain",
+            "url": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "shareAlike": false,
+            "attributionRequired": false,
+            "reason": "Domaine public ou CC0 identifié dans extmetadata"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2007-04-28 20:25:24",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "BSA Golden Flash 650ccm 1950",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Files with no machine-readable source|BSA A10 Golden Flash|Self-published work|PD-self|Assumed own work",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "<p>Quelle: selbst fotografiert, 04/2007\n</p>\n<ul><li>Fotograf: Späth Chr.</li></ul>",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "28 April 2007 (original upload date)",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "No machine-readable source provided. Own work assumed (based on copyright claims).",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "No machine-readable author provided. <a href=\"//commons.wikimedia.org/wiki/User:ChiemseeMan\" title=\"User:ChiemseeMan\">ChiemseeMan</a> assumed (based on copyright claims).",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "Public domain",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Public domain",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "false",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Copyrighted": {
+              "value": "False",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "pd",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2026-12-21T15:14:16.314073+00:00"
+        },
+        {
+          "fileTitle": "File:BMW R25 (1950).JPG",
+          "pageId": 20624881,
+          "query": null,
+          "sourceSha1": "254ec6b497abd0677eacf495bed9fc799012236f",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/BMW_R25_%281950%29.JPG/960px-BMW_R25_%281950%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6f/BMW_R25_%281950%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:BMW_R25_(1950).JPG",
+          "author": "Jörg Hornfischer",
+          "attribution": "",
+          "creditLine": "Own work",
+          "description": "BMW R25, Baujahr 1950; Restauriert 2009; Fotografiert am 08.08.2012 bei Schwarzenbach/Saale; Details unter www.berchermaster.de",
+          "width": 2385,
+          "height": 1492,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2012-08-11 13:05:40",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "BMW R25 (1950)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Taken with Panasonic Lumix DMC-TZ7|BMW R25|Self-published work",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "BMW R25, Baujahr 1950; Restauriert 2009; Fotografiert am 08.08.2012 bei Schwarzenbach/Saale; Details unter www.berchermaster.de",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2012-08-08",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Hornfischer&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Hornfischer (page does not exist)\">Jörg Hornfischer</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 3.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 3.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/3.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-3.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2026-12-21T15:14:16.314073+00:00"
+        },
+        {
+          "fileTitle": "File:BMW R51-2 1950 (8982237139).jpg",
+          "pageId": 34728703,
+          "query": null,
+          "sourceSha1": "02a7b2fcefd7c46af024307314df1088e8bca7e3",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/BMW_R51-2_1950_%288982237139%29.jpg/960px-BMW_R51-2_1950_%288982237139%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9f/BMW_R51-2_1950_%288982237139%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:BMW_R51-2_1950_(8982237139).jpg",
+          "author": "order_242 from Chile",
+          "attribution": "",
+          "creditLine": "BMW R51-2 1950",
+          "description": "Patrimonio sobre ruedas 2013",
+          "width": 2048,
+          "height": 1536,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 2.0",
+            "url": "https://creativecommons.org/licenses/by-sa/2.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2014-08-14 12:02:40",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "BMW R51-2 1950 (8982237139)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Taken with Canon PowerShot SX30 IS|BMW R51|Flickr images reviewed by FlickreviewR|Photographs by order 242",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Patrimonio sobre ruedas 2013",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2013-05-26 13:39",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/juanelo242a/8982237139/\">BMW R51-2 1950</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/37691369@N08\">order_242</a> from Chile",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 2.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 2.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/2.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-2.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2026-12-21T15:14:16.314073+00:00"
+        },
+        {
+          "fileTitle": "File:Moto Guzzi Falcone Sport 500cc (1954).jpg",
+          "pageId": 57931211,
+          "query": null,
+          "sourceSha1": "5b33a99fdee0bae796e80a2abdd4c1d3a46e4f33",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Moto_Guzzi_Falcone_Sport_500cc_%281954%29.jpg/960px-Moto_Guzzi_Falcone_Sport_500cc_%281954%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/24/Moto_Guzzi_Falcone_Sport_500cc_%281954%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Moto_Guzzi_Falcone_Sport_500cc_(1954).jpg",
+          "author": "SG2012",
+          "attribution": "",
+          "creditLine": "https://www.flickr.com/photos/57664366@N08/14870737617/",
+          "description": "Cholmondeley Pageant of Power 14/06/2014",
+          "width": 2000,
+          "height": 1333,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY 2.0",
+            "url": "https://creativecommons.org/licenses/by/2.0/",
+            "shareAlike": false,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2017-04-11 17:07:21",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Moto Guzzi Falcone Sport 500cc (1954)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Moto Guzzi Falcone|1954 motorcycles|Red motorcycles|Number 9 on motorcycles|Flickr images verified by UploadWizard|United Kingdom photographs taken on 2014-06-14|Files with coordinates missing SDC location of creation (53° N, 3° W)|Photographs by Steve Glover|Cholmondeley Pageant of Power 2014",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "GPSLatitude": {
+              "value": "53.054718",
+              "source": "commons-desc-page"
+            },
+            "GPSLongitude": {
+              "value": "-2.689483",
+              "source": "commons-desc-page"
+            },
+            "GPSMapDatum": {
+              "value": "WGS-84",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Cholmondeley Pageant of Power 14/06/2014",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2014-06-14 11:18:11",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.flickr.com/photos/57664366@N08/14870737617/\">https://www.flickr.com/photos/57664366@N08/14870737617/</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "SG2012",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY 2.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution 2.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by/2.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-2.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2026-12-21T15:14:16.314073+00:00"
+        }
+      ]
+    },
+    {
+      "modelId": "reviewed-finalists",
+      "queryMethod": "imageinfo-by-title",
+      "candidates": [
+        {
+          "fileTitle": "File:BSA Golden Flash 650ccm 1950.jpg",
+          "pageId": 2015940,
+          "query": null,
+          "sourceSha1": "72c118be8464ffa9b9fb7a12ad91932ab4b5ebc4",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/BSA_Golden_Flash_650ccm_1950.jpg/960px-BSA_Golden_Flash_650ccm_1950.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/18/BSA_Golden_Flash_650ccm_1950.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:BSA_Golden_Flash_650ccm_1950.jpg",
+          "author": "No machine-readable author provided. ChiemseeMan assumed (based on copyright claims).",
+          "attribution": "",
+          "creditLine": "No machine-readable source provided. Own work assumed (based on copyright claims).",
+          "description": "Quelle: selbst fotografiert, 04/2007 Fotograf: Späth Chr.",
+          "width": 1280,
+          "height": 960,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "Public domain",
+            "url": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "shareAlike": false,
+            "attributionRequired": false,
+            "reason": "Domaine public ou CC0 identifié dans extmetadata"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2007-04-28 20:25:24",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "BSA Golden Flash 650ccm 1950",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Files with no machine-readable source|BSA A10 Golden Flash|Self-published work|PD-self|Assumed own work",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "<p>Quelle: selbst fotografiert, 04/2007\n</p>\n<ul><li>Fotograf: Späth Chr.</li></ul>",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "28 April 2007 (original upload date)",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "No machine-readable source provided. Own work assumed (based on copyright claims).",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "No machine-readable author provided. <a href=\"//commons.wikimedia.org/wiki/User:ChiemseeMan\" title=\"User:ChiemseeMan\">ChiemseeMan</a> assumed (based on copyright claims).",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "Public domain",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Public domain",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "false",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Copyrighted": {
+              "value": "False",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "pd",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2026-12-21T15:14:48.842408+00:00"
+        },
+        {
+          "fileTitle": "File:BMW R25 (1950).JPG",
+          "pageId": 20624881,
+          "query": null,
+          "sourceSha1": "254ec6b497abd0677eacf495bed9fc799012236f",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/BMW_R25_%281950%29.JPG/960px-BMW_R25_%281950%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6f/BMW_R25_%281950%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:BMW_R25_(1950).JPG",
+          "author": "Jörg Hornfischer",
+          "attribution": "",
+          "creditLine": "Own work",
+          "description": "BMW R25, Baujahr 1950; Restauriert 2009; Fotografiert am 08.08.2012 bei Schwarzenbach/Saale; Details unter www.berchermaster.de",
+          "width": 2385,
+          "height": 1492,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2012-08-11 13:05:40",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "BMW R25 (1950)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Taken with Panasonic Lumix DMC-TZ7|BMW R25|Self-published work",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "BMW R25, Baujahr 1950; Restauriert 2009; Fotografiert am 08.08.2012 bei Schwarzenbach/Saale; Details unter www.berchermaster.de",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2012-08-08",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Hornfischer&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Hornfischer (page does not exist)\">Jörg Hornfischer</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 3.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 3.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/3.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-3.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2026-12-21T15:14:48.842408+00:00"
+        },
+        {
+          "fileTitle": "File:BMW R51-2 1950 (8982237139).jpg",
+          "pageId": 34728703,
+          "query": null,
+          "sourceSha1": "02a7b2fcefd7c46af024307314df1088e8bca7e3",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/BMW_R51-2_1950_%288982237139%29.jpg/960px-BMW_R51-2_1950_%288982237139%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9f/BMW_R51-2_1950_%288982237139%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:BMW_R51-2_1950_(8982237139).jpg",
+          "author": "order_242 from Chile",
+          "attribution": "",
+          "creditLine": "BMW R51-2 1950",
+          "description": "Patrimonio sobre ruedas 2013",
+          "width": 2048,
+          "height": 1536,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 2.0",
+            "url": "https://creativecommons.org/licenses/by-sa/2.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2014-08-14 12:02:40",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "BMW R51-2 1950 (8982237139)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Taken with Canon PowerShot SX30 IS|BMW R51|Flickr images reviewed by FlickreviewR|Photographs by order 242",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Patrimonio sobre ruedas 2013",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2013-05-26 13:39",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/juanelo242a/8982237139/\">BMW R51-2 1950</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/37691369@N08\">order_242</a> from Chile",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 2.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 2.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/2.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-2.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2026-12-21T15:14:48.842408+00:00"
+        },
+        {
+          "fileTitle": "File:Moto Guzzi Falcone Sport 500cc (1954).jpg",
+          "pageId": 57931211,
+          "query": null,
+          "sourceSha1": "5b33a99fdee0bae796e80a2abdd4c1d3a46e4f33",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Moto_Guzzi_Falcone_Sport_500cc_%281954%29.jpg/960px-Moto_Guzzi_Falcone_Sport_500cc_%281954%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/24/Moto_Guzzi_Falcone_Sport_500cc_%281954%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Moto_Guzzi_Falcone_Sport_500cc_(1954).jpg",
+          "author": "SG2012",
+          "attribution": "",
+          "creditLine": "https://www.flickr.com/photos/57664366@N08/14870737617/",
+          "description": "Cholmondeley Pageant of Power 14/06/2014",
+          "width": 2000,
+          "height": 1333,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY 2.0",
+            "url": "https://creativecommons.org/licenses/by/2.0/",
+            "shareAlike": false,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2017-04-11 17:07:21",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Moto Guzzi Falcone Sport 500cc (1954)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Moto Guzzi Falcone|1954 motorcycles|Red motorcycles|Number 9 on motorcycles|Flickr images verified by UploadWizard|United Kingdom photographs taken on 2014-06-14|Files with coordinates missing SDC location of creation (53° N, 3° W)|Photographs by Steve Glover|Cholmondeley Pageant of Power 2014",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "GPSLatitude": {
+              "value": "53.054718",
+              "source": "commons-desc-page"
+            },
+            "GPSLongitude": {
+              "value": "-2.689483",
+              "source": "commons-desc-page"
+            },
+            "GPSMapDatum": {
+              "value": "WGS-84",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Cholmondeley Pageant of Power 14/06/2014",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2014-06-14 11:18:11",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.flickr.com/photos/57664366@N08/14870737617/\">https://www.flickr.com/photos/57664366@N08/14870737617/</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "SG2012",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY 2.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution 2.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by/2.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-2.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2026-12-21T15:14:48.842408+00:00"
+        }
+      ]
+    }
+  ]
+}

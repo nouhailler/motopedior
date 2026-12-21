@@ -1,0 +1,254 @@
+{
+  "sources": {
+    "dream-d": {
+      "url": "https://global.honda/en/heritage/episodes/1949dtype.html",
+      "title": "Dream D-Type — production à partir d’août 1949",
+      "organization": "Honda",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-21",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "thunderbird": {
+      "url": "https://nationalmotormuseum.org.uk/collections/vehicles/triumph-6t-thunderbird/",
+      "title": "Triumph6T Thunderbird — machine de démonstration de septembre 1949",
+      "organization": "National Motor Museum, Beaulieu",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-21",
+      "reliability": "B",
+      "type": "museum"
+    },
+    "dominator": {
+      "url": "https://www.nortonownersclub.org/models/heavy-twins",
+      "title": "Norton Model7 — production dès 1949, présentation en 1948",
+      "organization": "Norton Owners Club",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-21",
+      "reliability": "B",
+      "type": "archive"
+    },
+    "s8": {
+      "url": "https://sunbeam-fellowship.org/technical/",
+      "title": "Sunbeam S8 — fabrication à partir du printemps 1949",
+      "organization": "Sunbeam Owners Fellowship",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-21",
+      "reliability": "B",
+      "type": "archive"
+    },
+    "s8-museum": {
+      "url": "https://collection.sciencemuseumgroup.org.uk/objects/co25341/sunbeam-s7-motorcycle",
+      "title": "Historique Sunbeam — apparition de la S8 en 1949",
+      "organization": "Science Museum Group",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-21",
+      "reliability": "B",
+      "type": "museum"
+    },
+    "b31-1949": {
+      "url": "https://www.moto-collection.org/moto-collection/fmd-moto-BSA-7102.htm",
+      "title": "BSA B31 — période de fabrication comprenant1949",
+      "organization": "François-Marie Dumas / Moto Collection",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-21",
+      "reliability": "B",
+      "type": "archive"
+    },
+    "bantam-1949": {
+      "url": "https://nationalmotormuseum.org.uk/collections/vehicles/bsa-bantam-d1/",
+      "title": "BSA Bantam D1 — exemplaire de 1949",
+      "organization": "National Motor Museum, Beaulieu",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-21",
+      "reliability": "B",
+      "type": "museum"
+    },
+    "vespa-1949": {
+      "url": "https://www.museopiaggio.it/en/models/1-vespa/4-125",
+      "title": "Vespa125 — version de 1949 conservée au musée",
+      "organization": "Museo Piaggio",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-21",
+      "reliability": "A",
+      "type": "museum"
+    },
+    "continued-source-fddcdbcc": {
+      "url": "https://motomuseum.su/izh-350",
+      "title": "IZH-350 — fabrication à l’usine d’Ijevsk de 1946 à 1951",
+      "organization": "Musée des motocyclettes d’Ijevsk",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-20",
+      "reliability": "B",
+      "type": "museum",
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    }
+  },
+  "models": [
+    {
+      "id": "1949-honda-dream-d",
+      "manufacturer": "Honda",
+      "brand": "Honda",
+      "name": "Dream D-Type",
+      "origin_country": "Japon",
+      "status": "production",
+      "description": "Honda documente la Dream D-Type apparue en août 1949, première motocyclette complète de la marque. Son cadre en tôle emboutie et sa transmission sans commande manuelle d’embrayage la distinguent des bicyclettes à moteur auxiliaire précédentes. Elle reste distincte de la Dream E quatre-temps ultérieure.",
+      "construction": {
+        "year": 1949,
+        "precision": "exact",
+        "note": "Honda documente la Dream D-Type apparue en août 1949, première motocyclette complète de la marque. Son cadre en tôle emboutie et sa transmission sans commande manuelle d’embrayage la distinguent des bicyclettes à moteur auxiliaire précédentes. Elle reste distincte de la Dream E quatre-temps ultérieure."
+      },
+      "sources": [
+        "dream-d"
+      ],
+      "technical": {},
+      "dates": {
+        "production_start_year": 1949
+      },
+      "specializations": [
+        "road"
+      ]
+    },
+    {
+      "id": "1949-triumph-thunderbird6t",
+      "manufacturer": "Triumph",
+      "brand": "Triumph",
+      "name": "6T Thunderbird — premières séries",
+      "origin_country": "Royaume-Uni",
+      "status": "production",
+      "description": "Le musée de Beaulieu conserve une Thunderbird de 1949, utilisée à Montlhéry en septembre avec deux autres machines de démonstration. Ce bicylindre de 649 cm³ dérive de la Speed Twin, mais constitue une famille distincte. L’année de construction de la machine de démonstration ne doit pas être confondue avec son millésime commercial.",
+      "construction": {
+        "year": 1949,
+        "precision": "exact",
+        "note": "Le musée de Beaulieu conserve une Thunderbird de 1949, utilisée à Montlhéry en septembre avec deux autres machines de démonstration. Ce bicylindre de 649 cm³ dérive de la Speed Twin, mais constitue une famille distincte. L’année de construction de la machine de démonstration ne doit pas être confondue avec son millésime commercial."
+      },
+      "sources": [
+        "thunderbird"
+      ],
+      "technical": {
+        "displacement_cc": 649,
+        "cylinders": 2,
+        "engine_type": "Bicylindre quatre-temps à soupapes en tête"
+      },
+      "specializations": [
+        "road"
+      ]
+    },
+    {
+      "id": "1949-norton-dominator7",
+      "manufacturer": "Norton",
+      "brand": "Norton",
+      "name": "Dominator Model 7 — premières séries",
+      "origin_country": "Royaume-Uni",
+      "status": "production",
+      "description": "Le Norton Owners Club situe la fabrication du Model 7 à partir de 1949, après sa présentation au salon de 1948. Le premier bicylindre Dominator possède un cadre à suspension arrière coulissante. Les versions à bras oscillant de fin 1952, les culasses ultérieures et le Model 88 à cadre Featherbed restent distincts.",
+      "construction": {
+        "year": 1949,
+        "precision": "exact",
+        "note": "Le Norton Owners Club situe la fabrication du Model 7 à partir de 1949, après sa présentation au salon de 1948. Le premier bicylindre Dominator possède un cadre à suspension arrière coulissante. Les versions à bras oscillant de fin 1952, les culasses ultérieures et le Model 88 à cadre Featherbed restent distincts."
+      },
+      "sources": [
+        "dominator"
+      ],
+      "technical": {
+        "displacement_cc": 500,
+        "cylinders": 2,
+        "engine_type": "Bicylindre quatre-temps à soupapes en tête"
+      },
+      "dates": {
+        "production_start_year": 1949
+      },
+      "specializations": [
+        "road"
+      ]
+    },
+    {
+      "id": "1949-sunbeam-s8",
+      "manufacturer": "Sunbeam Cycles Limited",
+      "brand": "Sunbeam",
+      "name": "S8",
+      "origin_country": "Royaume-Uni",
+      "status": "production",
+      "description": "Le Sunbeam Owners Fellowship documente la S8 produite à partir du printemps 1949 par Sunbeam Cycles Limited, filiale du groupe BSA. Sa fourche conventionnelle et ses pneumatiques la distinguent des S7 et S7 Deluxe. Le constructeur d’après-guerre n’est pas assimilé à John Marston ou AMC, anciens détenteurs de la marque.",
+      "construction": {
+        "year": 1949,
+        "precision": "exact",
+        "note": "Le Sunbeam Owners Fellowship documente la S8 produite à partir du printemps 1949 par Sunbeam Cycles Limited, filiale du groupe BSA. Sa fourche conventionnelle et ses pneumatiques la distinguent des S7 et S7 Deluxe. Le constructeur d’après-guerre n’est pas assimilé à John Marston ou AMC, anciens détenteurs de la marque."
+      },
+      "sources": [
+        "s8",
+        "s8-museum"
+      ],
+      "technical": {},
+      "dates": {
+        "production_start_year": 1949,
+        "production_end_year": 1956
+      },
+      "specializations": [
+        "road"
+      ]
+    }
+  ],
+  "attestations": [
+    {
+      "id": "construction-1949-1945-bsa-b31",
+      "vehicle_id": "1945-bsa-b31",
+      "year": 1949,
+      "sources": [
+        "b31-1949"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "La période de fabrication publiée pour la B31 comprend1949. Continuité de famille sans nouvelle fiche et sans redater l’exemplaire de1945."
+    },
+    {
+      "id": "construction-1949-1948-bsa-bantam-d1",
+      "vehicle_id": "1948-bsa-bantam-d1",
+      "year": 1949,
+      "sources": [
+        "bantam-1949"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "La D1 de 1949 conservée à Beaulieu documente la continuité de cette famille ; aucune nouvelle fiche de millésime n’est créée."
+    },
+    {
+      "id": "construction-1949-1948-piaggio-vespa125",
+      "vehicle_id": "1948-piaggio-vespa125",
+      "year": 1949,
+      "sources": [
+        "vespa-1949"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "Le musée Piaggio conserve la version 1949 de la Vespa125, avec refroidissement et commande modifiés. La famille de 1948 est réutilisée sans recopier les caractéristiques de cet exemplaire."
+    },
+    {
+      "id": "construction-1949-1946-izh350",
+      "vehicle_id": "1946-izh350",
+      "year": 1949,
+      "sources": [
+        "continued-source-fddcdbcc"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "La période de fabrication déjà documentée 1946–1951 comprend 1949. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire."
+    }
+  ]
+}

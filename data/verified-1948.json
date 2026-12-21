@@ -1,0 +1,225 @@
+{
+  "sources": {
+    "r24": {
+      "url": "https://www.bmwgroup.com/en/company/history.html",
+      "title": "BMW R24 — début de fabrication de série en décembre 1948",
+      "organization": "BMW Group",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-21",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "vespa125": {
+      "url": "https://www.museopiaggio.it/en/models/1-vespa/4-125",
+      "title": "Vespa125 — nouvelle série lancée en 1948",
+      "organization": "Museo Piaggio",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-21",
+      "reliability": "A",
+      "type": "museum"
+    },
+    "lambretta-b": {
+      "url": "https://nationalmotormuseum.org.uk/collections/vehicles/lambretta-model-b/",
+      "title": "Lambretta Model B — exemplaire de 1948",
+      "organization": "National Motor Museum, Beaulieu",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-21",
+      "reliability": "B",
+      "type": "museum"
+    },
+    "bantam": {
+      "url": "https://coachhousemuseum.nz/cms_files/general/history%20of%20the%20bsa%20bantam.pdf",
+      "title": "History of the BSA Bantam — D1 de 1948 à cadre rigide",
+      "organization": "Coach House Museum",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-21",
+      "reliability": "B",
+      "type": "museum"
+    },
+    "b31-1948": {
+      "url": "https://www.moto-collection.org/moto-collection/fmd-moto-BSA-7102.htm",
+      "title": "BSA B31 — période de fabrication comprenant1948",
+      "organization": "François-Marie Dumas / Moto Collection",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-21",
+      "reliability": "B",
+      "type": "archive"
+    },
+    "lambretta-a-1948": {
+      "url": "https://www.museonicolis.com/en/innocenti-1948-lambretta-a/",
+      "title": "Innocenti Lambretta125 A — exemplaire de 1948",
+      "organization": "Museo Nicolis",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-21",
+      "reliability": "B",
+      "type": "museum"
+    },
+    "continued-source-fddcdbcc": {
+      "url": "https://motomuseum.su/izh-350",
+      "title": "IZH-350 — fabrication à l’usine d’Ijevsk de 1946 à 1951",
+      "organization": "Musée des motocyclettes d’Ijevsk",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-20",
+      "reliability": "B",
+      "type": "museum",
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    }
+  },
+  "models": [
+    {
+      "id": "1948-bmw-r24",
+      "manufacturer": "BMW",
+      "brand": "BMW",
+      "name": "R 24",
+      "origin_country": "Allemagne",
+      "status": "production",
+      "description": "BMW situe la reprise de sa production de motocyclettes avec la R 24 en décembre 1948. Sa présentation de mars précède donc la fabrication de série. Ce monocylindre reste distinct de la R 23 d’avant-guerre et des R 25 ultérieures.",
+      "construction": {
+        "year": 1948,
+        "precision": "exact",
+        "note": "BMW situe la reprise de sa production de motocyclettes avec la R 24 en décembre 1948. Sa présentation de mars précède donc la fabrication de série. Ce monocylindre reste distinct de la R 23 d’avant-guerre et des R 25 ultérieures."
+      },
+      "sources": [
+        "r24"
+      ],
+      "technical": {
+        "cylinders": 1
+      },
+      "dates": {
+        "production_start_year": 1948
+      },
+      "specializations": [
+        "road"
+      ]
+    },
+    {
+      "id": "1948-piaggio-vespa125",
+      "manufacturer": "Piaggio",
+      "brand": "Piaggio",
+      "name": "Vespa 125 — première série",
+      "origin_country": "Italie",
+      "status": "production",
+      "description": "Le musée Piaggio documente la nouvelle Vespa 125 de 1948, distincte de la 98 et du prototype MP6. Les suspensions évoluent pour améliorer le confort. Le véhicule conservé au musée est une version 1949 modifiée : ses détails de refroidissement et de commande ne sont pas attribués à 1948.",
+      "construction": {
+        "year": 1948,
+        "precision": "exact",
+        "note": "Le musée Piaggio documente la nouvelle Vespa 125 de 1948, distincte de la 98 et du prototype MP6. Les suspensions évoluent pour améliorer le confort. Le véhicule conservé au musée est une version 1949 modifiée : ses détails de refroidissement et de commande ne sont pas attribués à 1948."
+      },
+      "sources": [
+        "vespa125"
+      ],
+      "technical": {
+        "displacement_cc": 125,
+        "cylinders": 1,
+        "engine_type": "Monocylindre deux-temps"
+      },
+      "dates": {
+        "production_start_year": 1948
+      },
+      "specializations": [
+        "road"
+      ]
+    },
+    {
+      "id": "1948-lambretta125b",
+      "manufacturer": "Innocenti",
+      "brand": "Lambretta",
+      "name": "125 B",
+      "origin_country": "Italie",
+      "status": "production",
+      "description": "Le musée de Beaulieu conserve une Lambretta B de 1948, parmi les deux premières importées en Grande-Bretagne. Ce scooter Innocenti succède au modèle A sans se confondre avec lui. La date d’importation de cet exemplaire ne définit pas à elle seule le début de toute la production.",
+      "construction": {
+        "year": 1948,
+        "precision": "exact",
+        "note": "Le musée de Beaulieu conserve une Lambretta B de 1948, parmi les deux premières importées en Grande-Bretagne. Ce scooter Innocenti succède au modèle A sans se confondre avec lui. La date d’importation de cet exemplaire ne définit pas à elle seule le début de toute la production."
+      },
+      "sources": [
+        "lambretta-b"
+      ],
+      "technical": {
+        "displacement_cc": 123,
+        "cylinders": 1
+      },
+      "specializations": [
+        "road"
+      ]
+    },
+    {
+      "id": "1948-bsa-bantam-d1",
+      "manufacturer": "Birmingham Small Arms Company",
+      "brand": "BSA",
+      "name": "Bantam D1 — première série à cadre rigide",
+      "origin_country": "Royaume-Uni",
+      "status": "production",
+      "description": "L’historique conservé par le Coach House Museum décrit la D1 de 1948, à cadre rigide et moteur deux-temps de 123 cm³ associé à trois rapports. Elle reste distincte des D1 à suspension arrière ultérieures et des Bantam de cylindrée supérieure. Sa filiation technique avec DKW ne fusionne pas les constructeurs.",
+      "construction": {
+        "year": 1948,
+        "precision": "exact",
+        "note": "L’historique conservé par le Coach House Museum décrit la D1 de 1948, à cadre rigide et moteur deux-temps de 123 cm³ associé à trois rapports. Elle reste distincte des D1 à suspension arrière ultérieures et des Bantam de cylindrée supérieure. Sa filiation technique avec DKW ne fusionne pas les constructeurs."
+      },
+      "sources": [
+        "bantam"
+      ],
+      "technical": {
+        "displacement_cc": 123,
+        "cylinders": 1,
+        "engine_type": "Monocylindre deux-temps",
+        "gears": 3
+      },
+      "dates": {
+        "production_start_year": 1948
+      },
+      "specializations": [
+        "road"
+      ]
+    }
+  ],
+  "attestations": [
+    {
+      "id": "construction-1948-1945-bsa-b31",
+      "vehicle_id": "1945-bsa-b31",
+      "year": 1948,
+      "sources": [
+        "b31-1948"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "La période de fabrication publiée pour la B31 comprend1948. Continuité de famille sans nouvelle fiche et sans redater l’exemplaire de1945."
+    },
+    {
+      "id": "construction-1948-1947-lambretta125a",
+      "vehicle_id": "1947-lambretta125a",
+      "year": 1948,
+      "sources": [
+        "lambretta-a-1948"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "Le musée Nicolis conserve une Lambretta A de 1948. La fiche de famille de 1947 est réutilisée, distinctement de la nouvelle B."
+    },
+    {
+      "id": "construction-1948-1946-izh350",
+      "vehicle_id": "1946-izh350",
+      "year": 1948,
+      "sources": [
+        "continued-source-fddcdbcc"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "La période de fabrication déjà documentée 1946–1951 comprend 1948. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire."
+    }
+  ]
+}

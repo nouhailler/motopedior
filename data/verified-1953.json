@@ -1,0 +1,330 @@
+{
+  "sources": {
+    "r253": {
+      "url": "https://bmbikes.bmw-club.org.uk/specpages/R25-3.htm",
+      "title": "BMW R25/3 — fabrication1953–1956",
+      "organization": "Phil Hawksley / BMW Club UK",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-21",
+      "reliability": "B",
+      "type": "archive"
+    },
+    "vespa-u": {
+      "url": "https://www.museopiaggio.it/en/models/1-vespa/6-125-u",
+      "title": "Vespa125 U — lancement du modèle utilitaire en1953",
+      "organization": "Museo Piaggio",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-21",
+      "reliability": "A",
+      "type": "museum"
+    },
+    "ducati98sport": {
+      "url": "https://www.museovehiculosguadalest.com/en/list-of-vehicles/",
+      "title": "Ducati98 Sport — période1953–1959 dans l’inventaire du musée",
+      "organization": "Museo Vehículos Antiguos de Guadalest",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-21",
+      "reliability": "B",
+      "type": "museum"
+    },
+    "dkw-rt175": {
+      "url": "https://www.moto-collection.org/moto-collection/fmd-moto-DKW-10294.htm",
+      "title": "Généalogie DKW — RT175 présentée en1953, versions S et VS ultérieures",
+      "organization": "François-Marie Dumas / Moto Collection",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-21",
+      "reliability": "B",
+      "type": "archive"
+    },
+    "dkw-praxis1953": {
+      "url": "https://www.greiner-oldtimerteile.de/out/media/MotorradAusstellung_S._1-25.pdf",
+      "title": "DKW Praxis, octobre1953 — nouvelle RT175 exposée à Francfort",
+      "organization": "Auto Union / DKW, fac-similé diffusé par Greiner",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-21",
+      "reliability": "B",
+      "type": "archive"
+    },
+    "bsa1953": {
+      "url": "https://www.bsaownersclub.co.uk/bsa-1953-2",
+      "title": "Gamme BSA1953 — B31 et Bantam D1 standard et Spring Frame",
+      "organization": "BSA Owners Club",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-21",
+      "reliability": "B",
+      "type": "archive"
+    },
+    "max-series": {
+      "url": "https://www.nsu24.de/download/1953%20NSU%20Max%20wienochnie.pdf",
+      "title": "NSU Max — début de production de série au début de1953",
+      "organization": "Archives NSU reproduites par NSU24",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-21",
+      "reliability": "B",
+      "type": "archive"
+    },
+    "continued-source-973ddb0c": {
+      "url": "https://sunbeam-fellowship.org/technical/",
+      "title": "Sunbeam S8 — fabrication à partir du printemps 1949",
+      "organization": "Sunbeam Owners Fellowship",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-21",
+      "reliability": "B",
+      "type": "archive",
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    "continued-source-b184cc49": {
+      "url": "https://www.bmbikes.bmw-club.org.uk/specpages/R25-2.htm",
+      "title": "BMW R25/2 — fabrication 1951–1953",
+      "organization": "Phil Hawksley / BMW Club UK",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-21",
+      "reliability": "B",
+      "type": "archive",
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    "continued-source-a1dd065": {
+      "url": "https://www.bmbikes.bmw-club.org.uk/specpages/R51-3.htm",
+      "title": "BMW R51/3 — fabrication 1951–1954, évolutions annuelles distinguées",
+      "organization": "Phil Hawksley / BMW Club UK",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-21",
+      "reliability": "B",
+      "type": "archive",
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    "continued-source-311bcfac": {
+      "url": "https://bmbikes.bmw-club.org.uk/specpages/R68.htm",
+      "title": "BMW R68 — fabrication 1952–1954",
+      "organization": "Phil Hawksley / BMW Club UK",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-21",
+      "reliability": "B",
+      "type": "archive",
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    }
+  },
+  "models": [
+    {
+      "id": "1953-bmw-r25-3",
+      "manufacturer": "BMW",
+      "brand": "BMW",
+      "name": "R 25/3",
+      "origin_country": "Allemagne",
+      "status": "production",
+      "description": "Le BMW Club UK documente la R25/3 produite de 1953 à 1956, avec un monocylindre de 247 cm³ et quatre rapports. Cette évolution reste distincte des R25 et R25/2 précédentes. Les spécifications et performances d’une génération ne sont pas attribuées à l’autre.",
+      "construction": {
+        "year": 1953,
+        "precision": "exact",
+        "note": "Le BMW Club UK documente la R25/3 produite de 1953 à 1956, avec un monocylindre de 247 cm³ et quatre rapports. Cette évolution reste distincte des R25 et R25/2 précédentes. Les spécifications et performances d’une génération ne sont pas attribuées à l’autre."
+      },
+      "sources": [
+        "r253"
+      ],
+      "technical": {
+        "displacement_cc": 247,
+        "cylinders": 1,
+        "engine_type": "Monocylindre quatre-temps",
+        "gears": 4
+      },
+      "dates": {
+        "production_start_year": 1953,
+        "production_end_year": 1956
+      },
+      "specializations": [
+        "road"
+      ]
+    },
+    {
+      "id": "1953-piaggio-vespa125u",
+      "manufacturer": "Piaggio",
+      "brand": "Piaggio",
+      "name": "Vespa 125 U — Utilitaria",
+      "origin_country": "Italie",
+      "status": "production",
+      "description": "Le musée Piaggio situe en 1953 le lancement de la Vespa125 U, modèle économique destiné à concurrencer la Lambretta. La décision de développer une Vespa utilitaire en 1952 n’est pas assimilée à une construction de série cette année-là. La U reste distincte des Allstate d’exportation et des autres Vespa125.",
+      "construction": {
+        "year": 1953,
+        "precision": "exact",
+        "note": "Le musée Piaggio situe en 1953 le lancement de la Vespa125 U, modèle économique destiné à concurrencer la Lambretta. La décision de développer une Vespa utilitaire en 1952 n’est pas assimilée à une construction de série cette année-là. La U reste distincte des Allstate d’exportation et des autres Vespa125."
+      },
+      "sources": [
+        "vespa-u"
+      ],
+      "technical": {
+        "displacement_cc": 125
+      },
+      "dates": {
+        "production_start_year": 1953
+      },
+      "specializations": [
+        "road"
+      ]
+    },
+    {
+      "id": "1953-ducati98sport",
+      "manufacturer": "Ducati",
+      "brand": "Ducati",
+      "name": "98 Sport",
+      "origin_country": "Italie",
+      "status": "production",
+      "description": "L’inventaire du musée de Guadalest documente la Ducati98 Sport pour la période 1953–1959. Elle reste distincte des 98T, 98TL et Super Sport. Cette désignation ne permet pas de reporter les équipements d’un exemplaire tardif sur les premières machines.",
+      "construction": {
+        "year": 1953,
+        "precision": "exact",
+        "note": "L’inventaire du musée de Guadalest documente la Ducati98 Sport pour la période 1953–1959. Elle reste distincte des 98T, 98TL et Super Sport. Cette désignation ne permet pas de reporter les équipements d’un exemplaire tardif sur les premières machines."
+      },
+      "sources": [
+        "ducati98sport"
+      ],
+      "technical": {
+        "displacement_cc": 98
+      },
+      "dates": {
+        "production_start_year": 1953
+      },
+      "specializations": [
+        "road"
+      ]
+    },
+    {
+      "id": "1953-dkw-rt175",
+      "manufacturer": "DKW",
+      "brand": "DKW",
+      "name": "RT 175 — première série",
+      "origin_country": "Allemagne",
+      "status": "production",
+      "description": "L’étude de Moto Collection distingue la RT175 présentée en 1953 des RT175 S de 1955 et VS de 1956. Cette première famille possède une suspension arrière coulissante ; les parties-cycle oscillantes ultérieures ne définissent pas sa configuration. Les données techniques détaillées de la VS ne sont pas recopiées ici.",
+      "construction": {
+        "year": 1953,
+        "precision": "exact",
+        "note": "L’étude de Moto Collection distingue la RT175 présentée en 1953 des RT175 S de 1955 et VS de 1956. Cette première famille possède une suspension arrière coulissante ; les parties-cycle oscillantes ultérieures ne définissent pas sa configuration. Les données techniques détaillées de la VS ne sont pas recopiées ici."
+      },
+      "sources": [
+        "dkw-rt175",
+        "dkw-praxis1953"
+      ],
+      "technical": {},
+      "specializations": [
+        "road"
+      ]
+    }
+  ],
+  "attestations": [
+    {
+      "id": "construction-1953-1945-bsa-b31",
+      "vehicle_id": "1945-bsa-b31",
+      "year": 1953,
+      "sources": [
+        "bsa1953"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "La gamme BSA1953 documente la B31, sans création d’une nouvelle fiche de millésime."
+    },
+    {
+      "id": "construction-1953-1948-bsa-bantam-d1",
+      "vehicle_id": "1948-bsa-bantam-d1",
+      "year": 1953,
+      "sources": [
+        "bsa1953"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "La gamme BSA1953 comporte la D1 standard et la variante à suspension arrière. La famille existante est réutilisée sans recopier les équipements de cette variante."
+    },
+    {
+      "id": "construction-1953-1950-bsa-a10-golden-flash",
+      "vehicle_id": "1950-bsa-a10-golden-flash",
+      "year": 1953,
+      "sources": [
+        "bsa1953"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "La gamme BSA1953 documente l’A10 Golden Flash ; la famille existante est réutilisée sans créer une fiche par année."
+    },
+    {
+      "id": "construction-1953-1952-nsu-max",
+      "vehicle_id": "1952-nsu-max",
+      "year": 1953,
+      "sources": [
+        "max-series"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "La brochure distingue la présérie de septembre1952 de la production de série début1953. La fiche de1952 reste intacte ; cette attestation1953 porte le statut de production commerciale, sans recopier de caractéristiques."
+    },
+    {
+      "id": "construction-1953-1949-sunbeam-s8",
+      "vehicle_id": "1949-sunbeam-s8",
+      "year": 1953,
+      "sources": [
+        "continued-source-973ddb0c"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "La période de fabrication déjà documentée 1949–1956 comprend 1953. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire."
+    },
+    {
+      "id": "construction-1953-1951-bmw-r25-2",
+      "vehicle_id": "1951-bmw-r25-2",
+      "year": 1953,
+      "sources": [
+        "continued-source-b184cc49"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "La période de fabrication déjà documentée 1951–1953 comprend 1953. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire."
+    },
+    {
+      "id": "construction-1953-1951-bmw-r51-3",
+      "vehicle_id": "1951-bmw-r51-3",
+      "year": 1953,
+      "sources": [
+        "continued-source-a1dd065"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "La période de fabrication déjà documentée 1951–1954 comprend 1953. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire."
+    },
+    {
+      "id": "construction-1953-1952-bmw-r68",
+      "vehicle_id": "1952-bmw-r68",
+      "year": 1953,
+      "sources": [
+        "continued-source-311bcfac"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "La période de fabrication déjà documentée 1952–1954 comprend 1953. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire."
+    }
+  ]
+}

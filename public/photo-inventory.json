@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T09:25:32.127843+00:00",
+  "generatedAt": "2026-12-21T17:32:06.533939+00:00",
   "models": [
     {
       "modelId": "1",
@@ -29848,6 +29848,3281 @@
               }
             },
             "checkedAt": "2026-12-20T09:25:32.127843+00:00"
+          }
+        }
+      ]
+    },
+    {
+      "modelId": "1947-lambretta125a",
+      "brand": "Lambretta",
+      "model": "125 A — première série",
+      "status": "approximate",
+      "note": "Lambretta125 A du Museo Nazionale della Scienza e della Tecnologia. Millésime individuel non confirmé. Commons attribue la notice au constructeur Innocenti et au concepteur Pier Luigi Torre ; le nom du photographe n’est pas fourni séparément. Crédit institutionnel et licence CC BY-SA4.0 conservés, sans présenter les concepteurs comme photographes.",
+      "reviewedAt": "2026-12-21",
+      "files": [
+        {
+          "fileTitle": "File:Motocicletta tipo scooter - Museo scienza tecnologia Milano 06016 dia.jpg",
+          "match": "approximate",
+          "approved": true,
+          "reviewNote": "Lambretta125 A du Museo Nazionale della Scienza e della Tecnologia. Millésime individuel non confirmé. Commons attribue la notice au constructeur Innocenti et au concepteur Pier Luigi Torre ; le nom du photographe n’est pas fourni séparément. Crédit institutionnel et licence CC BY-SA4.0 conservés, sans présenter les concepteurs comme photographes.",
+          "reason": "Licence et auteur identifiés dans extmetadata",
+          "photo": {
+            "fileTitle": "File:Motocicletta tipo scooter - Museo scienza tecnologia Milano 06016 dia.jpg",
+            "pageId": 48926450,
+            "query": null,
+            "sourceSha1": "72f326fd30e7e48318715c34a7a1682d7ec09f28",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Motocicletta_tipo_scooter_-_Museo_scienza_tecnologia_Milano_06016_dia.jpg/960px-Motocicletta_tipo_scooter_-_Museo_scienza_tecnologia_Milano_06016_dia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Motocicletta_tipo_scooter_-_Museo_scienza_tecnologia_Milano_06016_dia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:Motocicletta_tipo_scooter_-_Museo_scienza_tecnologia_Milano_06016_dia.jpg",
+            "author": "Innocenti (costruttore), Torre Pier Luigi (progettista)",
+            "attribution": "",
+            "creditLine": "Catalogo collezioni (Italian) . Museoscienza.org . Museo nazionale della scienza e della tecnologia Leonardo da Vinci, Milano.",
+            "description": "Motocicletta con telaio in lamiera stampata, parafanghi e serbatoio verniciati di colore grigio chiaro; il serbatoio, la sella e il bauletto portaoggetti sono sostenuti da una coppia di tubi cromati. Al di sotto della sella del conducente è sistemato il motore monocilindrico verticale a due tempi. Al di sopra del motore, incastonato tra i tubi cromati, è situato il serbatoio. La trasmissione avviene mediante albero. La motocicletta è dotata di cambio a tre velocità, comandato da un pedale a bilanciere posto nella parte destra della pedana poggiapiedi. La ruota posteriore è sprovvista di sospensioni, mentre la ruota anteriore ospita una sospensione a parallelogramma deformabile, con manicotto in gomma. L'impianto frenante è a tamburo, con comando sul manubrio per la ruota anteriore e a pedale per la ruota posteriore. La motocicletta è dotata di fanalino di coda e fanale anteriore, con commutatore per l'accensione posto sul manubrio. Il cavalletto reggimacchina è centrale. Notizie storico-critiche Si tratta del primo modello di Lambretta rimasto in produzione dall'ottobre 1947 all'ottobre 1948, quando venne sostituito dal modello successivo. Accolta inizialmente con una certa freddezza, la Lambretta segnò l'avvento della mobilità di massa in Italia, con l'ampissima diffusione di scooter e motociclette di piccola cilindrata e basso costo. In continua concorrenza virtuosa tra loro, la Lambretta della Innocenti e la Vespa della Piaggio si imposero come primo mezzo motorizzato per il pubblico italiano, accompagnando l'Italia durante le fasi della ricostruzione postbellica. Dal punto di vista tecnico, questi scooter si distaccano dalla tradizionale concesione motociclistica applicando delle soluzioni di avanguardia come la trasmissione ad albero. Una novità introdotta dalla Lambretta fu la possibilità di scegliere tra sei differenti colori della carrozzeria, in un periodo in cui era una consuetudine condivisa associare le marche motociclistiche a colori caratteristici.",
+            "width": 1280,
+            "height": 818,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY-SA 4.0",
+              "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+              "shareAlike": true,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "metadata": {
+              "DateTime": {
+                "value": "2016-05-21 12:08:52",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "<div class=\"fn\">\nmotocicletta tipo scooter - Lambretta 125 A.</div>",
+                "source": "commons-desc-page"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Media from Museo Nazionale della Scienza e della Tecnologia (Milan)|Lambretta scooters|Artworks without Wikidata item|Pierluigi Torre|Artworks with known accession number|Ground transport collection in the Museo Nazionale della Scienza e della Tecnologia (Milan)",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Artist": {
+                "value": "<div class=\"fn value\">\nInnocenti (costruttore), Torre Pier Luigi (progettista)</div>",
+                "source": "commons-desc-page"
+              },
+              "ImageDescription": {
+                "value": "Motocicletta con telaio in lamiera stampata, parafanghi e serbatoio verniciati di colore grigio chiaro; il serbatoio, la sella e il bauletto portaoggetti sono sostenuti da una coppia di tubi cromati. Al di sotto della sella del conducente è sistemato il motore monocilindrico verticale a due tempi. Al di sopra del motore, incastonato tra i tubi cromati, è situato il serbatoio. La trasmissione avviene mediante albero. La motocicletta è dotata di cambio a tre velocità, comandato da un pedale a bilanciere posto nella parte destra della pedana poggiapiedi. La ruota posteriore è sprovvista di sospensioni, mentre la ruota anteriore ospita una sospensione a parallelogramma deformabile, con manicotto in gomma. L'impianto frenante è a tamburo, con comando sul manubrio per la ruota anteriore e a pedale per la ruota posteriore. La motocicletta è dotata di fanalino di coda e fanale anteriore, con commutatore per l'accensione posto sul manubrio. Il cavalletto reggimacchina è centrale.\n<p><br>\n</p>\n<dl><dt>Notizie storico-critiche</dt></dl>\nSi tratta del primo modello di Lambretta rimasto in produzione dall'ottobre 1947 all'ottobre 1948, quando venne sostituito dal modello successivo. Accolta inizialmente con una certa freddezza, la Lambretta segnò l'avvento della mobilità di massa in Italia, con l'ampissima diffusione di scooter e motociclette di piccola cilindrata e basso costo. In continua concorrenza virtuosa tra loro, la Lambretta della Innocenti e la Vespa della Piaggio si imposero come primo mezzo motorizzato per il pubblico italiano, accompagnando l'Italia durante le fasi della ricostruzione postbellica. Dal punto di vista tecnico, questi scooter si distaccano dalla tradizionale concesione motociclistica applicando delle soluzioni di avanguardia come la trasmissione ad albero. Una novità introdotta dalla Lambretta fu la possibilità di scegliere tra sei differenti colori della carrozzeria, in un periodo in cui era una consuetudine condivisa associare le marche motociclistiche a colori caratteristici.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "between 1948 and 1948<div style=\"display: none;\">date QS:P571,+1948-00-00T00:00:00Z/10,P1319,+1948-00-00T00:00:00Z/9,P1326,+1948-00-00T00:00:00Z/9</div>",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"http://www.museoscienza.org/dipartimenti/catalogo_collezioni/scheda_oggetto.asp?idk_in=ST120-00257\">Catalogo collezioni</a> <span style=\"font-size: 0.95em; font-weight: bold; color:#555; position: relative;\">(Italian)</span>. <i>Museoscienza.org</i>. Museo nazionale della scienza e della tecnologia Leonardo da Vinci, Milano.",
+                "source": "commons-desc-page"
+              },
+              "Permission": {
+                "value": "<div class=\"responsive-license-cc layouttemplate licensetpl\" dir=\"ltr\" lang=\"en\"><div class=\"rlicense-icons\"><span class=\"skin-invert\" typeof=\"mw:File\"><span title=\"w:en:Creative Commons\"><img alt=\"w:en:Creative Commons\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/CC_some_rights_reserved.svg/120px-CC_some_rights_reserved.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"90\" height=\"36\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/CC_some_rights_reserved.svg/250px-CC_some_rights_reserved.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"744\" data-file-height=\"300\"></span></span><br>\n<span class=\"skin-invert\" typeof=\"mw:File\"><span title=\"attribution\"><img alt=\"attribution\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Cc-by_new_white.svg/40px-Cc-by_new_white.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"24\" height=\"24\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Cc-by_new_white.svg/60px-Cc-by_new_white.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"64\" data-file-height=\"64\"></span></span> <span class=\"skin-invert\" typeof=\"mw:File\"><span title=\"share alike\"><img alt=\"share alike\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Cc-sa_white.svg/40px-Cc-sa_white.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"24\" height=\"24\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Cc-sa_white.svg/60px-Cc-sa_white.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"64\" data-file-height=\"64\"></span></span></div><div class=\"rlicense-text\"><div class=\"rlicense-declaration\">This file is licensed under the <a href=\"https://en.wikipedia.org/wiki/en:Creative_Commons\" class=\"extiw\" title=\"w:en:Creative Commons\">Creative Commons</a> <a href=\"//creativecommons.org/licenses/by-sa/4.0/deed.en\" class=\"extiw\" title=\"creativecommons:by-sa/4.0/deed.en\">Attribution-Share Alike 4.0 International</a> license.</div><div class=\"rlicense-desc\" style=\"text-align:start;\" lang=\"en\">\n<dl><dd>You are free:\n<ul><li><b>to share</b> – to copy, distribute and transmit the work</li>\n<li><b>to remix</b> – to adapt the work</li></ul></dd>\n<dd>Under the following conditions:\n<ul><li><b>attribution</b> – You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use.</li>\n<li><b>share alike</b> – If you remix, transform, or build upon the material, you must distribute your contributions under the <a href=\"https://creativecommons.org/share-your-work/licensing-considerations/compatible-licenses\" class=\"extiw\" title=\"ccorg:share-your-work/licensing-considerations/compatible-licenses\">same or compatible license</a> as the original.</li></ul></dd></dl></div><span class=\"licensetpl_link\" style=\"display:none;\">https://creativecommons.org/licenses/by-sa/4.0</span><span class=\"licensetpl_short\" style=\"display:none;\">CC BY-SA 4.0 </span><span class=\"licensetpl_long\" style=\"display:none;\">Creative Commons Attribution-Share Alike 4.0 </span><span class=\"licensetpl_link_req\" style=\"display:none;\">true</span><span class=\"licensetpl_attr_req\" style=\"display:none;\">true</span></div></div>",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "checkedAt": "2026-12-21T10:16:24.529840+00:00"
+          }
+        }
+      ]
+    },
+    {
+      "modelId": "1947-bsa-a7",
+      "brand": "BSA",
+      "model": "A7 — première série longue course",
+      "status": "approximate",
+      "note": "BSA A7 donnée comme1947 dans Commons. Autre exemplaire que le châssis XA7476 de la source historique ; les accessoires et la restauration photographiés ne certifient pas sa configuration de sortie d’usine.",
+      "reviewedAt": "2026-12-21",
+      "files": [
+        {
+          "fileTitle": "File:BSA A7 (1947) - 29843844571.jpg",
+          "match": "approximate",
+          "approved": true,
+          "reviewNote": "BSA A7 donnée comme1947 dans Commons. Autre exemplaire que le châssis XA7476 de la source historique ; les accessoires et la restauration photographiés ne certifient pas sa configuration de sortie d’usine.",
+          "reason": "Licence et auteur identifiés dans extmetadata",
+          "photo": {
+            "fileTitle": "File:BSA A7 (1947) - 29843844571.jpg",
+            "pageId": 58472941,
+            "query": null,
+            "sourceSha1": "08c7e32e8c8429d8b26b22df3b396e1cb27b2980",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/BSA_A7_%281947%29_-_29843844571.jpg/960px-BSA_A7_%281947%29_-_29843844571.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ad/BSA_A7_%281947%29_-_29843844571.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:BSA_A7_(1947)_-_29843844571.jpg",
+            "author": "Steve Glover",
+            "attribution": "",
+            "creditLine": "https://www.flickr.com/photos/57664366@N08/29843844571/",
+            "description": "Lytham Hall Classic Car Show 31/07/2016",
+            "width": 2000,
+            "height": 1334,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY 2.0",
+              "url": "https://creativecommons.org/licenses/by/2.0/",
+              "shareAlike": false,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "metadata": {
+              "DateTime": {
+                "value": "2017-05-04 01:43:11",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "BSA A7 (1947) - 29843844571",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "BSA A7|Images with extracted images|1947 motorcycles|Flickr images verified by UploadWizard|United Kingdom photographs taken on 2016-07-31|Black and silver motorcycles|Photographs by Steve Glover|Lytham Hall Classic Car & Motorcycle Show|Ambiguous location in EXIF",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Lytham Hall Classic Car Show 31/07/2016",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2016-07-31 11:48:39",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.flickr.com/photos/57664366@N08/29843844571/\">https://www.flickr.com/photos/57664366@N08/29843844571/</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/sg2012/\">Steve Glover</a>",
+                "source": "commons-desc-page"
+              },
+              "Permission": {
+                "value": "<table id=\"FlickrReview\" style=\"width:100%; margin:0.3em auto; text-align:start; background-color:var(--background-color-success-subtle,#d5fdf4); padding: 3px; border:1px solid var(--border-color-base,#a2a9b1); color:inherit;\" dir=\"ltr\" lang=\"en\">\n\n<tbody><tr>\n<td><span typeof=\"mw:File\"><span><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Checked_copyright_icon.svg/60px-Checked_copyright_icon.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"50\" height=\"48\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Checked_copyright_icon.svg/120px-Checked_copyright_icon.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"160\" data-file-height=\"153\"></span></span>\n</td>\n<td>This image was originally posted to <b><span lang=\"en\" dir=\"ltr\"><a href=\"https://en.wikipedia.org/wiki/Flickr\" class=\"extiw\" title=\"en:Flickr\"><span lang=\"en\" dir=\"ltr\">Flickr</span></a></span></b>. Its license was verified as \"cc-by-2.0\" by the <a href=\"https://www.mediawiki.org/wiki/Extension:UploadWizard\" class=\"extiw\" title=\"mw:Extension:UploadWizard\">UploadWizard Extension</a> at the time it was transferred to Commons. See the license information for further details.\n</td>\n<td><span typeof=\"mw:File\"><span><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Flickr_dots.svg/60px-Flickr_dots.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"50\" height=\"50\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Flickr_dots.svg/120px-Flickr_dots.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"512\" data-file-height=\"512\"></span></span>\n</td></tr></tbody></table>",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "CC BY 2.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution 2.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by/2.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-2.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "checkedAt": "2026-12-21T10:16:24.529840+00:00"
+          }
+        }
+      ]
+    },
+    {
+      "modelId": "1947-gilera-saturno-sport",
+      "brand": "Gilera",
+      "model": "500 Saturno Sport",
+      "status": "approximate",
+      "note": "Gilera500 Saturno Sport donnée comme1947 par Commons. Autre exemplaire photographié ; les finitions et accessoires ne sont pas une preuve de configuration d’origine. Les versions Turismo et compétition restent distinctes.",
+      "reviewedAt": "2026-12-21",
+      "files": [
+        {
+          "fileTitle": "File:Gilera500Saturno1947aR01.JPG",
+          "match": "approximate",
+          "approved": true,
+          "reviewNote": "Gilera500 Saturno Sport donnée comme1947 par Commons. Autre exemplaire photographié ; les finitions et accessoires ne sont pas une preuve de configuration d’origine. Les versions Turismo et compétition restent distinctes.",
+          "reason": "Licence et auteur identifiés dans extmetadata",
+          "photo": {
+            "fileTitle": "File:Gilera500Saturno1947aR01.JPG",
+            "pageId": 3816432,
+            "query": null,
+            "sourceSha1": "098ab061cfa2b22ef604aa6420bcfa258422b2e1",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Gilera500Saturno1947aR01.JPG/960px-Gilera500Saturno1947aR01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Gilera500Saturno1947aR01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:Gilera500Saturno1947aR01.JPG",
+            "author": "Danzeb",
+            "attribution": "",
+            "creditLine": "Own work",
+            "description": "Gilera 500 Saturno Sport del 1947",
+            "width": 1435,
+            "height": 831,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY-SA 3.0",
+              "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+              "shareAlike": true,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "metadata": {
+              "DateTime": {
+                "value": "2011-07-19 09:36:11",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Gilera500Saturno1947aR01",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Gilera Saturno|Self-published work|Attribution metadata from licensed image|Raduno Moto Storiche a Medole",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Gilera 500 Saturno Sport del 1947",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2007",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Danzeb\" title=\"User:Danzeb\">Danzeb</a>",
+                "source": "commons-desc-page"
+              },
+              "Permission": {
+                "value": "CC-BY-SA-3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 3.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-3.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "checkedAt": "2026-12-21T10:16:24.529840+00:00"
+          }
+        }
+      ]
+    },
+    {
+      "modelId": "1947-moto-guzzi-guzzino",
+      "brand": "Moto Guzzi",
+      "model": "Motoleggera65 — Guzzino",
+      "status": "approximate",
+      "note": "Moto Guzzi Motoleggera65 Guzzino. Millésime individuel non documenté : illustration de la famille, sans certifier les finitions et accessoires de1947. Le Cardellino ultérieur et la fabrication Hispania ne sont pas assimilés.",
+      "reviewedAt": "2026-12-21",
+      "files": [
+        {
+          "fileTitle": "File:Moto Guzzi Motoleggera 65 Guzzino.jpg",
+          "match": "approximate",
+          "approved": true,
+          "reviewNote": "Moto Guzzi Motoleggera65 Guzzino. Millésime individuel non documenté : illustration de la famille, sans certifier les finitions et accessoires de1947. Le Cardellino ultérieur et la fabrication Hispania ne sont pas assimilés.",
+          "reason": "Licence et auteur identifiés dans extmetadata",
+          "photo": {
+            "fileTitle": "File:Moto Guzzi Motoleggera 65 Guzzino.jpg",
+            "pageId": 199097636,
+            "query": null,
+            "sourceSha1": "55411916a6bdec0ed80c79044b1c39797de04bd9",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Moto_Guzzi_Motoleggera_65_Guzzino.jpg/960px-Moto_Guzzi_Motoleggera_65_Guzzino.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Moto_Guzzi_Motoleggera_65_Guzzino.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:Moto_Guzzi_Motoleggera_65_Guzzino.jpg",
+            "author": "Guzzista76",
+            "attribution": "",
+            "creditLine": "Own work",
+            "description": "Moto Guzzi Motoleggera 65 Guzzino",
+            "width": 1795,
+            "height": 1315,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY-SA 4.0",
+              "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+              "shareAlike": true,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "metadata": {
+              "DateTime": {
+                "value": "2026-09-08 07:45:20",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Moto Guzzi Motoleggera 65 Guzzino",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Moto Guzzi Guzzino|Self-published work",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Moto Guzzi Motoleggera 65 Guzzino",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2026-09-03",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Guzzista76&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Guzzista76 (page does not exist)\">Guzzista76</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "checkedAt": "2026-12-21T10:16:24.529840+00:00"
+          }
+        }
+      ]
+    },
+    {
+      "modelId": "1948-bmw-r24",
+      "brand": "BMW",
+      "model": "R 24",
+      "status": "approximate",
+      "note": "BMW R 24 photographiée par Jeffrey M Dean. Millésime individuel non confirmé ; illustration de la famille, sans attester une fabrication en décembre 1948 ni les finitions d’origine.",
+      "reviewedAt": "2026-12-21",
+      "files": [
+        {
+          "fileTitle": "File:BMW R24 motorcycle 2.jpg",
+          "match": "approximate",
+          "approved": true,
+          "reviewNote": "BMW R 24 photographiée par Jeffrey M Dean. Millésime individuel non confirmé ; illustration de la famille, sans attester une fabrication en décembre 1948 ni les finitions d’origine.",
+          "reason": "Licence et auteur identifiés dans extmetadata",
+          "photo": {
+            "fileTitle": "File:BMW R24 motorcycle 2.jpg",
+            "pageId": 45217398,
+            "query": null,
+            "sourceSha1": "ea1f7b61b1495cfc069919465ca5381d609463e9",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/BMW_R24_motorcycle_2.jpg/960px-BMW_R24_motorcycle_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/36/BMW_R24_motorcycle_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:BMW_R24_motorcycle_2.jpg",
+            "author": "Jeffrey M Dean",
+            "attribution": "User:Jeffrey M Dean",
+            "creditLine": "own work by the original uploader",
+            "description": "BMW R24",
+            "width": 2000,
+            "height": 1331,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY-SA 3.0",
+              "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+              "shareAlike": true,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "metadata": {
+              "DateTime": {
+                "value": "2015-11-24 14:46:02",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "BMW R24 motorcycle 2",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "GFDL|License migration redundant|BMW R24|Self-published work|Photographs taken on 2014-05-18|Files uploaded with For the Common Good",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "BMW R24",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "18 May 2014 (according to <span lang=\"en\" dir=\"ltr\"><a href=\"https://en.wikipedia.org/wiki/Exif\" class=\"extiw\" title=\"en:Exif\">Exif</a></span> data)",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"\">own work by the original uploader</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"https://en.wikipedia.org/wiki/User:Jeffrey_M_Dean\" class=\"extiw\" title=\"en:User:Jeffrey M Dean\">Jeffrey M Dean</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 3.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Attribution": {
+                "value": "<a href=\"https://en.wikipedia.org/wiki/User:Jeffrey_M_Dean\" class=\"extiw\" title=\"en:User:Jeffrey M Dean\">User:Jeffrey M Dean</a>",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-3.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "checkedAt": "2026-12-21T10:24:17.324813+00:00"
+          }
+        }
+      ]
+    },
+    {
+      "modelId": "1948-piaggio-vespa125",
+      "brand": "Piaggio",
+      "model": "Vespa 125 — première série",
+      "status": "approximate",
+      "note": "Vespa 125 donnée comme 1948, exposée au Science Museum de Londres. Autre exemplaire que la version 1949 conservée au musée Piaggio ; l’illustration ne certifie pas chaque détail de sortie d’usine.",
+      "reviewedAt": "2026-12-21",
+      "files": [
+        {
+          "fileTitle": "File:Vespa 125 Scooter, 1948 - Science Museum, London - DSC05675.jpg",
+          "match": "approximate",
+          "approved": true,
+          "reviewNote": "Vespa 125 donnée comme 1948, exposée au Science Museum de Londres. Autre exemplaire que la version 1949 conservée au musée Piaggio ; l’illustration ne certifie pas chaque détail de sortie d’usine.",
+          "reason": "Domaine public ou CC0 identifié dans extmetadata",
+          "photo": {
+            "fileTitle": "File:Vespa 125 Scooter, 1948 - Science Museum, London - DSC05675.jpg",
+            "pageId": 153128050,
+            "query": null,
+            "sourceSha1": "40d32dc3eba59ac2631514dd3c756045d8b87ee4",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Vespa_125_Scooter%2C_1948_-_Science_Museum%2C_London_-_DSC05675.jpg/960px-Vespa_125_Scooter%2C_1948_-_Science_Museum%2C_London_-_DSC05675.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Vespa_125_Scooter%2C_1948_-_Science_Museum%2C_London_-_DSC05675.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:Vespa_125_Scooter,_1948_-_Science_Museum,_London_-_DSC05675.jpg",
+            "author": "Daderot",
+            "attribution": "",
+            "creditLine": "Own work",
+            "description": "Exhibit in the Science Museum, London, UK.",
+            "width": 5072,
+            "height": 3257,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC0",
+              "url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+              "shareAlike": false,
+              "attributionRequired": false,
+              "reason": "Domaine public ou CC0 identifié dans extmetadata"
+            },
+            "metadata": {
+              "DateTime": {
+                "value": "2024-09-25 11:05:16",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Vespa 125 Scooter, 1948 - Science Museum, London - DSC05675",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "CC-Zero|Vespa 125|Self-published work|Road vehicles in the Science Museum, London",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Exhibit in the Science Museum, London, UK.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2024-05-27 09:15:35",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Daderot\" title=\"User:Daderot\">Daderot</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Zero, Public Domain Dedication",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "checkedAt": "2026-12-21T10:24:17.324813+00:00"
+          }
+        }
+      ]
+    },
+    {
+      "modelId": "1948-lambretta125b",
+      "brand": "Lambretta",
+      "model": "125 B",
+      "status": "approximate",
+      "note": "Lambretta B de 1948 photographiée à Beaulieu. Le modèle A reste distinct ; l’état restauré, les accessoires et finitions photographiés ne certifient pas tous les équipements de livraison.",
+      "reviewedAt": "2026-12-21",
+      "files": [
+        {
+          "fileTitle": "File:1948 Lambretta B scooter (5957287960).jpg",
+          "match": "approximate",
+          "approved": true,
+          "reviewNote": "Lambretta B de 1948 photographiée à Beaulieu. Le modèle A reste distinct ; l’état restauré, les accessoires et finitions photographiés ne certifient pas tous les équipements de livraison.",
+          "reason": "Licence et auteur identifiés dans extmetadata",
+          "photo": {
+            "fileTitle": "File:1948 Lambretta B scooter (5957287960).jpg",
+            "pageId": 38834512,
+            "query": null,
+            "sourceSha1": "97b3de6a46ed4b071247c5cb2fa388c8d8e65b0b",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/1948_Lambretta_B_scooter_%285957287960%29.jpg/960px-1948_Lambretta_B_scooter_%285957287960%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6b/1948_Lambretta_B_scooter_%285957287960%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:1948_Lambretta_B_scooter_(5957287960).jpg",
+            "author": "sv1ambo",
+            "attribution": "",
+            "creditLine": "1948 Lambretta B scooter",
+            "description": "1948 Lambretta B scooter. Taken at the National Motor Museum in Beaulieu, Hampshire, England.",
+            "width": 3648,
+            "height": 2432,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY 2.0",
+              "url": "https://creativecommons.org/licenses/by/2.0/",
+              "shareAlike": false,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "metadata": {
+              "DateTime": {
+                "value": "2015-03-10 10:30:25",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "1948 Lambretta B scooter (5957287960)",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Flickr images reviewed by FlickreviewR|1940s motorcycles in the National Motor Museum, Beaulieu|Photographs by sv1ambo|Files with coordinates missing SDC location of creation (50° N, 2° W)",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "GPSLatitude": {
+                "value": "50.823064",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "-1.453596",
+                "source": "commons-desc-page"
+              },
+              "GPSMapDatum": {
+                "value": "WGS-84",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "1948 Lambretta B scooter. Taken at the National Motor Museum in Beaulieu, Hampshire, England.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2011-06-07 22:46",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/50415738@N04/5957287960/\">1948 Lambretta B scooter</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/50415738@N04\">sv1ambo</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY 2.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution 2.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by/2.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-2.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "checkedAt": "2026-12-21T10:24:17.324813+00:00"
+          }
+        }
+      ]
+    },
+    {
+      "modelId": "1948-bsa-bantam-d1",
+      "brand": "BSA",
+      "model": "Bantam D1 — première série à cadre rigide",
+      "status": "approximate",
+      "note": "BSA Bantam D1 donnée comme 1949 dans Commons : autre millésime de la première famille. La photo ne date pas l’exemplaire de 1948 et ne généralise pas les accessoires ou la restauration à la première série.",
+      "reviewedAt": "2026-12-21",
+      "files": [
+        {
+          "fileTitle": "File:BSA Bantam D1 (1949) - 8963226678.jpg",
+          "match": "approximate",
+          "approved": true,
+          "reviewNote": "BSA Bantam D1 donnée comme 1949 dans Commons : autre millésime de la première famille. La photo ne date pas l’exemplaire de 1948 et ne généralise pas les accessoires ou la restauration à la première série.",
+          "reason": "Licence et auteur identifiés dans extmetadata",
+          "photo": {
+            "fileTitle": "File:BSA Bantam D1 (1949) - 8963226678.jpg",
+            "pageId": 58472661,
+            "query": null,
+            "sourceSha1": "914b9689504b2884673a35def914c03aa95a440a",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/BSA_Bantam_D1_%281949%29_-_8963226678.jpg/960px-BSA_Bantam_D1_%281949%29_-_8963226678.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2f/BSA_Bantam_D1_%281949%29_-_8963226678.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:BSA_Bantam_D1_(1949)_-_8963226678.jpg",
+            "author": "SG2012",
+            "attribution": "",
+            "creditLine": "https://www.flickr.com/photos/57664366@N08/8963226678/",
+            "description": "BSA D1 Bantam at Capesthorne Hall Classic Car Show, 26 May 2013",
+            "width": 1600,
+            "height": 1067,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY 2.0",
+              "url": "https://creativecommons.org/licenses/by/2.0/",
+              "shareAlike": false,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "metadata": {
+              "DateTime": {
+                "value": "2017-05-04 01:12:01",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "BSA Bantam D1 (1949) - 8963226678",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "1949 motorcycles|Flickr images verified by UploadWizard|United Kingdom photographs taken on 2013-05-26|Green and cream motorcycles|Files with coordinates missing SDC location of creation (53° N, 3° W)|BSA D1 Bantam|Motorcycles in Cheshire|Photographs by Steve Glover|Capesthorne Hall Classic Car Show 2013",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "GPSLatitude": {
+                "value": "53.251269",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "-2.238314",
+                "source": "commons-desc-page"
+              },
+              "GPSMapDatum": {
+                "value": "WGS-84",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "BSA D1 Bantam at Capesthorne Hall Classic Car Show, 26 May 2013",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2013-05-26 11:38:16",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.flickr.com/photos/57664366@N08/8963226678/\">https://www.flickr.com/photos/57664366@N08/8963226678/</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "SG2012",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY 2.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution 2.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by/2.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-2.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "checkedAt": "2026-12-21T10:24:17.324813+00:00"
+          }
+        }
+      ]
+    },
+    {
+      "modelId": "1949-honda-dream-d",
+      "brand": "Honda",
+      "model": "Dream D-Type",
+      "status": "approximate",
+      "note": "Honda Dream D donnée comme 1949 dans Commons. Autre exemplaire photographié ; les finitions et accessoires restaurés ne certifient pas chaque détail de la production initiale. Ne pas confondre avec la Dream E quatre-temps.",
+      "reviewedAt": "2026-12-21",
+      "files": [
+        {
+          "fileTitle": "File:Honda Dream D.jpg",
+          "match": "approximate",
+          "approved": true,
+          "reviewNote": "Honda Dream D donnée comme 1949 dans Commons. Autre exemplaire photographié ; les finitions et accessoires restaurés ne certifient pas chaque détail de la production initiale. Ne pas confondre avec la Dream E quatre-temps.",
+          "reason": "Licence et auteur identifiés dans extmetadata",
+          "photo": {
+            "fileTitle": "File:Honda Dream D.jpg",
+            "pageId": 23017396,
+            "query": null,
+            "sourceSha1": "0c42d5a4801f799afa30d7a80b79d342b61b89cc",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Honda_Dream_D.jpg/960px-Honda_Dream_D.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Honda_Dream_D.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:Honda_Dream_D.jpg",
+            "author": "Rikita",
+            "attribution": "",
+            "creditLine": "Own work",
+            "description": "Honda Dream D (1949)",
+            "width": 2000,
+            "height": 1616,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY-SA 3.0",
+              "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+              "shareAlike": true,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "metadata": {
+              "DateTime": {
+                "value": "2012-12-05 12:12:44",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Honda Dream D",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Taken with Nikon D90|Self-published work|1940s Honda motorcycles in the Honda Collection Hall|Honda Dream",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Honda Dream D (1949)",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2011-02-18 14:50:46",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Rikita\" title=\"User:Rikita\">Rikita</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 3.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-3.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "checkedAt": "2026-12-21T11:20:14.473512+00:00"
+          }
+        }
+      ]
+    },
+    {
+      "modelId": "1949-triumph-thunderbird6t",
+      "brand": "Triumph",
+      "model": "6T Thunderbird — premières séries",
+      "status": "approximate",
+      "note": "Triumph6T Thunderbird de 1949 au National Motor Museum de Beaulieu. Photographie d’un exemplaire conservé ; son état d’exposition ne certifie pas tous les équipements employés lors de la démonstration de Montlhéry.",
+      "reviewedAt": "2026-12-21",
+      "files": [
+        {
+          "fileTitle": "File:1949 Triumph 6T Thunderbird motorcycle (5956780455).jpg",
+          "match": "approximate",
+          "approved": true,
+          "reviewNote": "Triumph6T Thunderbird de 1949 au National Motor Museum de Beaulieu. Photographie d’un exemplaire conservé ; son état d’exposition ne certifie pas tous les équipements employés lors de la démonstration de Montlhéry.",
+          "reason": "Licence et auteur identifiés dans extmetadata",
+          "photo": {
+            "fileTitle": "File:1949 Triumph 6T Thunderbird motorcycle (5956780455).jpg",
+            "pageId": 38834528,
+            "query": null,
+            "sourceSha1": "3613e8908cca6c76333eb84dfed920ef645b00a3",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/1949_Triumph_6T_Thunderbird_motorcycle_%285956780455%29.jpg/960px-1949_Triumph_6T_Thunderbird_motorcycle_%285956780455%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1e/1949_Triumph_6T_Thunderbird_motorcycle_%285956780455%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:1949_Triumph_6T_Thunderbird_motorcycle_(5956780455).jpg",
+            "author": "sv1ambo",
+            "attribution": "",
+            "creditLine": "1949 Triumph 6T Thunderbird motorcycle",
+            "description": "1949 Triumph 6T Thunderbird motorcycle. Taken at the National Motor Museum in Beaulieu, Hampshire, England.",
+            "width": 2432,
+            "height": 3648,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY 2.0",
+              "url": "https://creativecommons.org/licenses/by/2.0/",
+              "shareAlike": false,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "metadata": {
+              "DateTime": {
+                "value": "2015-03-10 10:30:45",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "1949 Triumph 6T Thunderbird motorcycle (5956780455)",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Flickr images reviewed by FlickreviewR|June 2011 in Hampshire|1940s motorcycles in the National Motor Museum, Beaulieu|Photographs by sv1ambo|Triumph motorcycles in the United Kingdom|Files with coordinates missing SDC location of creation (50° N, 2° W)",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "GPSLatitude": {
+                "value": "50.823064",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "-1.453596",
+                "source": "commons-desc-page"
+              },
+              "GPSMapDatum": {
+                "value": "WGS-84",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "1949 Triumph 6T Thunderbird motorcycle. Taken at the National Motor Museum in Beaulieu, Hampshire, England.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2011-06-07 23:12",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/50415738@N04/5956780455/\">1949 Triumph 6T Thunderbird motorcycle</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/50415738@N04\">sv1ambo</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY 2.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution 2.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by/2.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-2.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "checkedAt": "2026-12-21T11:20:14.473512+00:00"
+          }
+        }
+      ]
+    },
+    {
+      "modelId": "1949-norton-dominator7",
+      "brand": "Norton",
+      "model": "Dominator Model 7 — premières séries",
+      "status": "approximate",
+      "note": "Norton Dominator Model7 donnée comme 1950 : autre millésime de la famille initiale à suspension arrière coulissante. Ce cliché ne certifie pas chaque équipement de 1949. Les versions à bras oscillant et le Model88 Featherbed sont distincts.",
+      "reviewedAt": "2026-12-21",
+      "files": [
+        {
+          "fileTitle": "File:1950 Norton Dominator Model 7 left hand side.jpg",
+          "match": "approximate",
+          "approved": true,
+          "reviewNote": "Norton Dominator Model7 donnée comme 1950 : autre millésime de la famille initiale à suspension arrière coulissante. Ce cliché ne certifie pas chaque équipement de 1949. Les versions à bras oscillant et le Model88 Featherbed sont distincts.",
+          "reason": "Licence et auteur identifiés dans extmetadata",
+          "photo": {
+            "fileTitle": "File:1950 Norton Dominator Model 7 left hand side.jpg",
+            "pageId": 115673189,
+            "query": null,
+            "sourceSha1": "2023d44022788ad547767f7b201447f0f1db7b0a",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/1950_Norton_Dominator_Model_7_left_hand_side.jpg/960px-1950_Norton_Dominator_Model_7_left_hand_side.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/03/1950_Norton_Dominator_Model_7_left_hand_side.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:1950_Norton_Dominator_Model_7_left_hand_side.jpg",
+            "author": "Yesterdays Antique Motorcycles",
+            "attribution": "",
+            "creditLine": "https://www.yesterdays.nl/product/norton-1950-dominator-500cc-2-cyl-ohv/",
+            "description": "1950 Norton Dominator Model 7 engine",
+            "width": 1005,
+            "height": 686,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY-SA 4.0",
+              "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+              "shareAlike": true,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "metadata": {
+              "DateTime": {
+                "value": "2022-03-01 15:36:46",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "1950 Norton Dominator Model 7 left hand side",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Norton Dominator 7|Self-published work|Items with VRTS permission confirmed|Files from Yesterdays Antique Motorcycles or the Classic Motorcycle Archive",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "1950 Norton Dominator Model 7 engine",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "1-3-2022",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.yesterdays.nl/product/norton-1950-dominator-500cc-2-cyl-ohv/\">https://www.yesterdays.nl/product/norton-1950-dominator-500cc-2-cyl-ohv/</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "Yesterdays Antique Motorcycles",
+                "source": "commons-desc-page"
+              },
+              "Permission": {
+                "value": "<div style=\"margin:.5em auto; border:2px solid #e0e0e0; background-color:#f0f0f0; padding:4px 8px\">\n<div style=\"text-align:center;\">This image comes from <a rel=\"nofollow\" class=\"external text\" href=\"http://www.yesterdays.nl/\">Yesterdays Antique Motorcycles</a> or from the <a rel=\"nofollow\" class=\"external text\" href=\"http://www.motorarchive.com/\">Classic Motorcycle Archive</a>. From 2007-april 2020, this image was licensed under both <a href=\"//commons.wikimedia.org/wiki/Commons:GNU_Free_Documentation_License\" title=\"Commons:GNU Free Documentation License\">GFDL</a> and CC-BY-SA-2.5. <br>The current license is CC-BY-SA-4.0.</div>\n<div class=\"responsive-license-cc layouttemplate licensetpl\" dir=\"ltr\" lang=\"en\"><div class=\"rlicense-icons\"><span class=\"skin-invert\" typeof=\"mw:File\"><span title=\"w:en:Creative Commons\"><img alt=\"w:en:Creative Commons\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/CC_some_rights_reserved.svg/120px-CC_some_rights_reserved.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"90\" height=\"36\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/CC_some_rights_reserved.svg/250px-CC_some_rights_reserved.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"744\" data-file-height=\"300\"></span></span><br>\n<span class=\"skin-invert\" typeof=\"mw:File\"><span title=\"attribution\"><img alt=\"attribution\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Cc-by_new_white.svg/40px-Cc-by_new_white.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"24\" height=\"24\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Cc-by_new_white.svg/60px-Cc-by_new_white.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"64\" data-file-height=\"64\"></span></span> <span class=\"skin-invert\" typeof=\"mw:File\"><span title=\"share alike\"><img alt=\"share alike\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Cc-sa_white.svg/40px-Cc-sa_white.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"24\" height=\"24\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Cc-sa_white.svg/60px-Cc-sa_white.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"64\" data-file-height=\"64\"></span></span></div><div class=\"rlicense-text\"><div class=\"rlicense-declaration\">This file is licensed under the <a href=\"https://en.wikipedia.org/wiki/en:Creative_Commons\" class=\"extiw\" title=\"w:en:Creative Commons\">Creative Commons</a> <a href=\"//creativecommons.org/licenses/by-sa/4.0/deed.en\" class=\"extiw\" title=\"creativecommons:by-sa/4.0/deed.en\">Attribution-Share Alike 4.0 International</a> license.</div><div class=\"rlicense-desc\" style=\"text-align:start;\" lang=\"en\">\n<dl><dd>You are free:\n<ul><li><b>to share</b> – to copy, distribute and transmit the work</li>\n<li><b>to remix</b> – to adapt the work</li></ul></dd>\n<dd>Under the following conditions:\n<ul><li><b>attribution</b> – You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use.</li>\n<li><b>share alike</b> – If you remix, transform, or build upon the material, you must distribute your contributions under the <a href=\"https://creativecommons.org/share-your-work/licensing-considerations/compatible-licenses\" class=\"extiw\" title=\"ccorg:share-your-work/licensing-considerations/compatible-licenses\">same or compatible license</a> as the original.</li></ul></dd></dl></div><span class=\"licensetpl_link\" style=\"display:none;\">https://creativecommons.org/licenses/by-sa/4.0</span><span class=\"licensetpl_short\" style=\"display:none;\">CC BY-SA 4.0 </span><span class=\"licensetpl_long\" style=\"display:none;\">Creative Commons Attribution-Share Alike 4.0 </span><span class=\"licensetpl_link_req\" style=\"display:none;\">true</span><span class=\"licensetpl_attr_req\" style=\"display:none;\">true</span></div></div>\n<p><span class=\"layouttemplateargs\" style=\"display:none;speak:none;\" title=\"template=PermissionTicket 1%3Dhttps%3A%2F%2Fticket.wikimedia.org%2Fotrs%2Findex.pl%3FAction%3DAgentTicketZoom%26TicketNumber%3D2007071710013063 2%3D2007071710013063\"> </span>\n</p>\n<style data-mw-deduplicate=\"TemplateStyles:r1254222110\">.mw-parser-output .messagebox{margin:4px 0;width:auto;border-collapse:collapse;border:2px solid var(--border-color-progressive,#6485d1);background-color:var(--background-color-neutral-subtle,#fbfcff);color:var(--color-base,#202122);box-sizing:border-box;border-inline-start-width:8px}.mw-parser-output .messagebox.mbox-small{font-size:88%;line-height:1.25em}.mw-parser-output .mbox-warning,.mw-parser-output .mbox-speedy{border:2px solid var(--border-color-error,#b22222);background:var(--background-color-error-subtle,#ffdbdb);border-inline-start-width:8px}.mw-parser-output .mbox-serious,.mw-parser-output .mbox-delete,.mw-parser-output .mbox-stop{border:2px solid var(--border-color-error,#b22222);border-inline-start-width:8px}.mw-parser-output .mbox-issue,.mw-parser-output .mbox-content{border:2px solid #f28500;background:var(--background-color-warning-subtle,#ffe);border-inline-start-width:8px}.mw-parser-output .mbox-query,.mw-parser-output .mbox-style{border:2px solid #f4c430;background:var(--background-color-warning-subtle,#ffe);border-inline-start-width:8px}.mw-parser-output .mbox-shit{border:2px solid #960;border-inline-start-width:8px}.mw-parser-output .mbox-license{border:2px solid #88a;border-inline-start-width:initial}.mw-parser-output .mbox-legal{border:2px solid var(--border-color-notice,#666);background:var(--background-color-base,#fff);border-inline-start-width:8px}.mw-parser-output .mbox-honor{border:2px solid #ca3;background:var(--background-color-warning-subtle,#fcf4db);border-inline-start-width:8px}.mw-parser-output .mbox-growth{border:2px solid #8d4;background:var(--background-color-success-subtle,#d5fdf4);border-inline-start-width:8px}.mw-parser-output .mbox-move{border:2px solid #93c;border-inline-start-width:8px}.mw-parser-output .mbox-protection,.mw-parser-output .mbox-message{border:2px solid var(--border-color-base,#aaa);border-inline-start-width:8px}.mw-parser-output .messagebox .mbox-text{border:none;padding:0.25em 0.9em;width:100%}.mw-parser-output .messagebox .mbox-image{border:none;padding-top:2px;padding-bottom:2px;padding-inline-start:0.9em;padding-inline-end:0;text-align:center}.mw-parser-output .messagebox .mbox-imageright{border:none;padding-top:2px;padding-bottom:2px;padding-inline-start:0;padding-inline-end:0.9em;text-align:center}.mw-parser-output .messagebox .mbox-empty-cell{border:none;padding:0;width:1px}.mw-parser-output .messagebox .mbox-invalid-type{text-align:center}@media(min-width:720px){.mw-parser-output .messagebox{margin:4px 10%}.mw-parser-output .messagebox.mbox-small{clear:right;float:right;margin:4px 0 4px 1em;width:238px}}body.skin--responsive .mw-parser-output table.messagebox img{max-width:none!important}</style><table class=\"plainlinks messagebox mbox-notice layouttemplate\" role=\"presentation\" style=\"margin:0.3em 0;width:100%;\"><tbody><tr><td class=\"mbox-image\"><span typeof=\"mw:File\"><span title=\"VRT Wikimedia\"><img alt=\"VRT Wikimedia\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Permission_logo_2021.svg/120px-Permission_logo_2021.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"75\" height=\"48\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Permission_logo_2021.svg/250px-Permission_logo_2021.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"935\" data-file-height=\"600\"></span></span></td><td class=\"mbox-text\">This work is <a href=\"https://freedomdefined.org/Definition\" class=\"extiw\" title=\"freedomdefined:Definition\">free</a> and may be used by anyone for any purpose. If you wish to <b><a href=\"//commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia\" title=\"Commons:Reusing content outside Wikimedia\">use this content</a></b>, you do not need to request permission as long as you follow any licensing requirements mentioned on this page.\n<p>The Wikimedia Foundation has received an e-mail confirming that the copyright holder has approved publication under the terms mentioned on this page. This correspondence has been <strong style=\"color: var(--color-content-added, darkgreen);\">reviewed</strong> by a <a href=\"//commons.wikimedia.org/wiki/Template:PermissionTicket/Users\" title=\"Template:PermissionTicket/Users\">Volunteer Response Team (VRT) member</a> and stored in our <a href=\"//commons.wikimedia.org/wiki/Commons:Volunteer_Response_Team\" title=\"Commons:Volunteer Response Team\">permission archive</a>. The correspondence is available to trusted volunteers as <b><a href=\"https://ticket.wikimedia.org/otrs/index.pl?Action=AgentTicketZoom&amp;TicketNumber=2007071710013063\" class=\"extiw\" title=\"ticket:2007071710013063\">ticket #2007071710013063</a></b>.\n</p><p><small>If you have questions about the archived correspondence, please use the <a href=\"//commons.wikimedia.org/wiki/Commons:Volunteer_Response_Team/Noticeboard\" title=\"Commons:Volunteer Response Team/Noticeboard\">VRT noticeboard</a>.</small>\n<small>Ticket link: <a class=\"external free\" href=\"https://ticket.wikimedia.org/otrs/index.pl?Action=AgentTicketZoom&amp;TicketNumber=2007071710013063\">https://ticket.wikimedia.org/otrs/index.pl?Action=AgentTicketZoom&amp;TicketNumber=2007071710013063</a></small>\n<br><small>Find other files from the same ticket:</small> <span typeof=\"mw:File\"><a href=\"https://wcqs-beta.wmflabs.org/#%23defaultView%3AImageGrid%09%0ASELECT%20%3Fimage%20%20%20%7B%0A%20%20%3Ffile%20wdt%3AP6305%20%222007071710013063%22%20.%0A%20%20%3Ffile%20schema%3Aurl%20%3Fimage.%0A%7D%20%0A\" title=\"SDC query (SPARQL)\" rel=\"nofollow\"><img alt=\"SDC query (SPARQL)\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Wikimedia_Commons_Query_Service_Logo.svg/20px-Wikimedia_Commons_Query_Service_Logo.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"15\" height=\"20\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Wikimedia_Commons_Query_Service_Logo.svg/40px-Wikimedia_Commons_Query_Service_Logo.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"512\" data-file-height=\"688\"></a></span>\n</p>\n<span id=\"field-otrs\" title=\"https://ticket.wikimedia.org/otrs/index.pl?Action=AgentTicketZoom&amp;TicketNumber=2007071710013063\"></span></td></tr></tbody></table>\n</div>",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "checkedAt": "2026-12-21T11:20:14.473512+00:00"
+          }
+        }
+      ]
+    },
+    {
+      "modelId": "1949-sunbeam-s8",
+      "brand": "Sunbeam",
+      "model": "S8",
+      "status": "approximate",
+      "note": "Sunbeam S8 donnée comme 1949 dans Commons, photographiée au Classic Show de Brno en 2011. Autre exemplaire restauré ; les accessoires et finitions ne certifient pas tous les détails de sortie d’usine. Distincte de la S7 et de la S7 Deluxe.",
+      "reviewedAt": "2026-12-21",
+      "files": [
+        {
+          "fileTitle": "File:Classic Show Brno 2011 (047).jpg",
+          "match": "approximate",
+          "approved": true,
+          "reviewNote": "Sunbeam S8 donnée comme 1949 dans Commons, photographiée au Classic Show de Brno en 2011. Autre exemplaire restauré ; les accessoires et finitions ne certifient pas tous les détails de sortie d’usine. Distincte de la S7 et de la S7 Deluxe.",
+          "reason": "Licence et auteur identifiés dans extmetadata",
+          "photo": {
+            "fileTitle": "File:Classic Show Brno 2011 (047).jpg",
+            "pageId": 18299002,
+            "query": null,
+            "sourceSha1": "c073a34fd671ac464681830a958878d80cb7ff2a",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Classic_Show_Brno_2011_%28047%29.jpg/960px-Classic_Show_Brno_2011_%28047%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/be/Classic_Show_Brno_2011_%28047%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:Classic_Show_Brno_2011_(047).jpg",
+            "author": "I would appreciate being notified if you use my work outside Wikimedia. Do not copy this image illegally by ignoring the terms of the license below, as it is not in the public domain. If you would like special permission to use, license, or purchase the image please contact me to negotiate terms. More of my work can be found in my personal gallery .",
+            "attribution": "Pavel Ševela",
+            "creditLine": "Own work This photograph was taken with a Panasonic Lumix DMC-TZ5 This file was uploaded with Commonist .",
+            "description": "Motorcycle Sunbeam S8, year 1949 , engine capacity 500, Classic Show Brno 2011 , The Brno Exhibition Grounds",
+            "width": 2867,
+            "height": 2592,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY-SA 3.0",
+              "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+              "shareAlike": true,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "metadata": {
+              "DateTime": {
+                "value": "2012-02-06 20:32:45",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Classic Show Brno 2011 (047)",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Czech Republic photographs taken on 2011-06-08|Taken with Panasonic Lumix DMC-TZ5|Sunbeam motorcycles|Self-published work|Uploaded with Commonist|Files by User:Sevela.p|Classic Show Brno 2011|1949 motorcycles|Black motorcycles|Files with coordinates missing SDC location of creation",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "GPSLatitude": {
+                "value": "49.187903",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "16.582186",
+                "source": "commons-desc-page"
+              },
+              "GPSMapDatum": {
+                "value": "WGS-84",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Motorcycle Sunbeam S8, year <a href=\"//commons.wikimedia.org/wiki/1949\" title=\"1949\">1949</a>, engine capacity 500, Classic Show Brno <a href=\"//commons.wikimedia.org/wiki/2011\" title=\"2011\">2011</a>, The <a href=\"//commons.wikimedia.org/wiki/Brno\" title=\"Brno\">Brno</a> <a href=\"//commons.wikimedia.org/wiki/Exhibition\" class=\"mw-redirect\" title=\"Exhibition\">Exhibition</a> Grounds",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2011-06-08 11:11:36",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span><div style=\"display:table;width:auto;vertical-align:middle;direction:ltr;float:left;line-height:22px;height:24px;font-size:.96em;margin:0px;padding:2px 4px 2px 6px;color:inherit;background:var(--background-color-neutral-subtle,#f8f9fa);border:1px solid var(--border-color-base,#a2a9b1);border-collapse:separate;border-spacing:0px;\"><span typeof=\"mw:File\"><a href=\"//commons.wikimedia.org/wiki/File:Panasonic_logo_(Blue).svg\" class=\"mw-file-description\"><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Panasonic_logo_%28Blue%29.svg/120px-Panasonic_logo_%28Blue%29.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"72\" height=\"11\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Panasonic_logo_%28Blue%29.svg/250px-Panasonic_logo_%28Blue%29.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"504\" data-file-height=\"80\"></a></span> This <a href=\"https://en.wikipedia.org/wiki/photograph\" class=\"extiw\" title=\"w:photograph\">photograph</a> was taken with a <a href=\"https://en.wikipedia.org/wiki/Panasonic_Lumix_DMC-TZ5\" class=\"extiw\" title=\"w:Panasonic Lumix DMC-TZ5\">Panasonic Lumix DMC-TZ5</a></div><div style=\"display:table;width:;vertical-align:middle;direction:ltr;float:left;line-height:22px;height:24px;font-size:.96em;margin:0px;padding:2px 4px 2px 6px;color:inherit;background:var(--background-color-neutral-subtle,#f8f9fa);border:1px solid var(--border-color-base,#a2a9b1);border-collapse:separate;border-spacing:0px;\"><span typeof=\"mw:File\"><a href=\"//commons.wikimedia.org/wiki/File:Commonist.svg\" class=\"mw-file-description\"><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Commonist.svg/40px-Commonist.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"22\" height=\"22\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Commonist.svg/60px-Commonist.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"512\" data-file-height=\"512\"></a></span> This   file was uploaded  with <a href=\"//commons.wikimedia.org/wiki/Commons:Commonist\" title=\"Commons:Commonist\">Commonist</a>.</div>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "I would appreciate <a href=\"//commons.wikimedia.org/wiki/Special:EmailUser/Sevela.p\" title=\"Special:EmailUser/Sevela.p\">being notified</a> if you use my work outside Wikimedia.\n<p>Do not copy this image illegally by ignoring the terms of the license below, as it is not in the public domain. If you would like special permission to use, license, or purchase the image please <a href=\"//commons.wikimedia.org/wiki/Special:EmailUser/Sevela.p\" title=\"Special:EmailUser/Sevela.p\">contact me</a> to negotiate terms.\n</p>\nMore of my work can be found in my <a href=\"//commons.wikimedia.org/wiki/Category:Files_by_User:Sevela.p\" title=\"Category:Files by User:Sevela.p\">personal gallery</a>.",
+                "source": "commons-desc-page"
+              },
+              "Permission": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Sevela.p\" title=\"User:Sevela.p\">Pavel Ševela</a>, the copyright holder of this work, hereby publishes it under the following license:",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 3.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Attribution": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Sevela.p\" title=\"User:Sevela.p\">Pavel Ševela</a>",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-3.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "checkedAt": "2026-12-21T11:20:14.473512+00:00"
+          }
+        }
+      ]
+    },
+    {
+      "modelId": "1950-bmw-r25",
+      "brand": "BMW",
+      "model": "R 25 — première série",
+      "status": "approximate",
+      "note": "BMW R25 donnée comme 1950, restaurée en 2009 puis photographiée en 2012. Les finitions de restauration ne certifient pas tous les équipements de sortie d’usine. Les R25/2 et R25/3 restent distinctes.",
+      "reviewedAt": "2026-12-21",
+      "files": [
+        {
+          "fileTitle": "File:BMW R25 (1950).JPG",
+          "match": "approximate",
+          "approved": true,
+          "reviewNote": "BMW R25 donnée comme 1950, restaurée en 2009 puis photographiée en 2012. Les finitions de restauration ne certifient pas tous les équipements de sortie d’usine. Les R25/2 et R25/3 restent distinctes.",
+          "reason": "Licence et auteur identifiés dans extmetadata",
+          "photo": {
+            "fileTitle": "File:BMW R25 (1950).JPG",
+            "pageId": 20624881,
+            "query": null,
+            "sourceSha1": "254ec6b497abd0677eacf495bed9fc799012236f",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/BMW_R25_%281950%29.JPG/960px-BMW_R25_%281950%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6f/BMW_R25_%281950%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:BMW_R25_(1950).JPG",
+            "author": "Jörg Hornfischer",
+            "attribution": "",
+            "creditLine": "Own work",
+            "description": "BMW R25, Baujahr 1950; Restauriert 2009; Fotografiert am 08.08.2012 bei Schwarzenbach/Saale; Details unter www.berchermaster.de",
+            "width": 2385,
+            "height": 1492,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY-SA 3.0",
+              "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+              "shareAlike": true,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "metadata": {
+              "DateTime": {
+                "value": "2012-08-11 13:05:40",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "BMW R25 (1950)",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Taken with Panasonic Lumix DMC-TZ7|BMW R25|Self-published work",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "BMW R25, Baujahr 1950; Restauriert 2009; Fotografiert am 08.08.2012 bei Schwarzenbach/Saale; Details unter www.berchermaster.de",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2012-08-08",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Hornfischer&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Hornfischer (page does not exist)\">Jörg Hornfischer</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 3.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-3.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "checkedAt": "2026-12-21T15:14:48.842408+00:00"
+          }
+        }
+      ]
+    },
+    {
+      "modelId": "1950-bmw-r51-2",
+      "brand": "BMW",
+      "model": "R 51/2",
+      "status": "approximate",
+      "note": "BMW R51/2 donnée comme 1950, photographiée au rassemblement Patrimonio sobre ruedas en 2013. Autre exemplaire que les châssis cités par les archives ; les accessoires ne sont pas généralisés à toutes les machines. Distincte des R51 et R51/3.",
+      "reviewedAt": "2026-12-21",
+      "files": [
+        {
+          "fileTitle": "File:BMW R51-2 1950 (8982237139).jpg",
+          "match": "approximate",
+          "approved": true,
+          "reviewNote": "BMW R51/2 donnée comme 1950, photographiée au rassemblement Patrimonio sobre ruedas en 2013. Autre exemplaire que les châssis cités par les archives ; les accessoires ne sont pas généralisés à toutes les machines. Distincte des R51 et R51/3.",
+          "reason": "Licence et auteur identifiés dans extmetadata",
+          "photo": {
+            "fileTitle": "File:BMW R51-2 1950 (8982237139).jpg",
+            "pageId": 34728703,
+            "query": null,
+            "sourceSha1": "02a7b2fcefd7c46af024307314df1088e8bca7e3",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/BMW_R51-2_1950_%288982237139%29.jpg/960px-BMW_R51-2_1950_%288982237139%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9f/BMW_R51-2_1950_%288982237139%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:BMW_R51-2_1950_(8982237139).jpg",
+            "author": "order_242 from Chile",
+            "attribution": "",
+            "creditLine": "BMW R51-2 1950",
+            "description": "Patrimonio sobre ruedas 2013",
+            "width": 2048,
+            "height": 1536,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY-SA 2.0",
+              "url": "https://creativecommons.org/licenses/by-sa/2.0/",
+              "shareAlike": true,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "metadata": {
+              "DateTime": {
+                "value": "2014-08-14 12:02:40",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "BMW R51-2 1950 (8982237139)",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Taken with Canon PowerShot SX30 IS|BMW R51|Flickr images reviewed by FlickreviewR|Photographs by order 242",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Patrimonio sobre ruedas 2013",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2013-05-26 13:39",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/juanelo242a/8982237139/\">BMW R51-2 1950</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/37691369@N08\">order_242</a> from Chile",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 2.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 2.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/2.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-2.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "checkedAt": "2026-12-21T15:14:48.842408+00:00"
+          }
+        }
+      ]
+    },
+    {
+      "modelId": "1950-moto-guzzi-falcone",
+      "brand": "Moto Guzzi",
+      "model": "Falcone — première série",
+      "status": "approximate",
+      "note": "Falcone Sport donnée comme 1954, avec plaque numérotée : illustration d’une évolution ultérieure et d’un exemplaire équipé pour exposition ou épreuve. Son réservoir, ses chromes et ses équipements ne représentent pas exactement la première série de 1950. Distincte de la Turismo et du Nuovo Falcone.",
+      "reviewedAt": "2026-12-21",
+      "files": [
+        {
+          "fileTitle": "File:Moto Guzzi Falcone Sport 500cc (1954).jpg",
+          "match": "approximate",
+          "approved": true,
+          "reviewNote": "Falcone Sport donnée comme 1954, avec plaque numérotée : illustration d’une évolution ultérieure et d’un exemplaire équipé pour exposition ou épreuve. Son réservoir, ses chromes et ses équipements ne représentent pas exactement la première série de 1950. Distincte de la Turismo et du Nuovo Falcone.",
+          "reason": "Licence et auteur identifiés dans extmetadata",
+          "photo": {
+            "fileTitle": "File:Moto Guzzi Falcone Sport 500cc (1954).jpg",
+            "pageId": 57931211,
+            "query": null,
+            "sourceSha1": "5b33a99fdee0bae796e80a2abdd4c1d3a46e4f33",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Moto_Guzzi_Falcone_Sport_500cc_%281954%29.jpg/960px-Moto_Guzzi_Falcone_Sport_500cc_%281954%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/24/Moto_Guzzi_Falcone_Sport_500cc_%281954%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:Moto_Guzzi_Falcone_Sport_500cc_(1954).jpg",
+            "author": "SG2012",
+            "attribution": "",
+            "creditLine": "https://www.flickr.com/photos/57664366@N08/14870737617/",
+            "description": "Cholmondeley Pageant of Power 14/06/2014",
+            "width": 2000,
+            "height": 1333,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY 2.0",
+              "url": "https://creativecommons.org/licenses/by/2.0/",
+              "shareAlike": false,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "metadata": {
+              "DateTime": {
+                "value": "2017-04-11 17:07:21",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Moto Guzzi Falcone Sport 500cc (1954)",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Moto Guzzi Falcone|1954 motorcycles|Red motorcycles|Number 9 on motorcycles|Flickr images verified by UploadWizard|United Kingdom photographs taken on 2014-06-14|Files with coordinates missing SDC location of creation (53° N, 3° W)|Photographs by Steve Glover|Cholmondeley Pageant of Power 2014",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "GPSLatitude": {
+                "value": "53.054718",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "-2.689483",
+                "source": "commons-desc-page"
+              },
+              "GPSMapDatum": {
+                "value": "WGS-84",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Cholmondeley Pageant of Power 14/06/2014",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2014-06-14 11:18:11",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.flickr.com/photos/57664366@N08/14870737617/\">https://www.flickr.com/photos/57664366@N08/14870737617/</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "SG2012",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY 2.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution 2.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by/2.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-2.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "checkedAt": "2026-12-21T15:14:48.842408+00:00"
+          }
+        }
+      ]
+    },
+    {
+      "modelId": "1950-bsa-a10-golden-flash",
+      "brand": "BSA",
+      "model": "A10 Golden Flash — premières séries",
+      "status": "approximate",
+      "note": "BSA Golden Flash donnée comme 1950 dans Commons, photographiée en 2007. L’auteur y est identifié comme Späth Chr. et ChiemseeMan ; les métadonnées et le lien source sont conservés. Les finitions et accessoires photographiés ne certifient pas chaque équipement de livraison.",
+      "reviewedAt": "2026-12-21",
+      "files": [
+        {
+          "fileTitle": "File:BSA Golden Flash 650ccm 1950.jpg",
+          "match": "approximate",
+          "approved": true,
+          "reviewNote": "BSA Golden Flash donnée comme 1950 dans Commons, photographiée en 2007. L’auteur y est identifié comme Späth Chr. et ChiemseeMan ; les métadonnées et le lien source sont conservés. Les finitions et accessoires photographiés ne certifient pas chaque équipement de livraison.",
+          "reason": "Domaine public ou CC0 identifié dans extmetadata",
+          "photo": {
+            "fileTitle": "File:BSA Golden Flash 650ccm 1950.jpg",
+            "pageId": 2015940,
+            "query": null,
+            "sourceSha1": "72c118be8464ffa9b9fb7a12ad91932ab4b5ebc4",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/BSA_Golden_Flash_650ccm_1950.jpg/960px-BSA_Golden_Flash_650ccm_1950.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/18/BSA_Golden_Flash_650ccm_1950.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:BSA_Golden_Flash_650ccm_1950.jpg",
+            "author": "No machine-readable author provided. ChiemseeMan assumed (based on copyright claims).",
+            "attribution": "",
+            "creditLine": "No machine-readable source provided. Own work assumed (based on copyright claims).",
+            "description": "Quelle: selbst fotografiert, 04/2007 Fotograf: Späth Chr.",
+            "width": 1280,
+            "height": 960,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "Public domain",
+              "url": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+              "shareAlike": false,
+              "attributionRequired": false,
+              "reason": "Domaine public ou CC0 identifié dans extmetadata"
+            },
+            "metadata": {
+              "DateTime": {
+                "value": "2007-04-28 20:25:24",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "BSA Golden Flash 650ccm 1950",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Files with no machine-readable source|BSA A10 Golden Flash|Self-published work|PD-self|Assumed own work",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "<p>Quelle: selbst fotografiert, 04/2007\n</p>\n<ul><li>Fotograf: Späth Chr.</li></ul>",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "28 April 2007 (original upload date)",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "No machine-readable source provided. Own work assumed (based on copyright claims).",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "No machine-readable author provided. <a href=\"//commons.wikimedia.org/wiki/User:ChiemseeMan\" title=\"User:ChiemseeMan\">ChiemseeMan</a> assumed (based on copyright claims).",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "checkedAt": "2026-12-21T15:14:48.842408+00:00"
+          }
+        }
+      ]
+    },
+    {
+      "modelId": "1951-honda-dream-e",
+      "brand": "Honda",
+      "model": "Dream E-Type — première série",
+      "status": "approximate",
+      "note": "Honda Dream E donnée comme 1951, conservée au Honda Collection Hall. Photographie d’un exemplaire exposé ; les finitions et accessoires ne certifient pas tous les équipements de livraison. Distincte de la Dream D deux-temps et des E de cylindrée supérieure.",
+      "reviewedAt": "2026-12-21",
+      "files": [
+        {
+          "fileTitle": "File:Honda Dream E.jpg",
+          "match": "approximate",
+          "approved": true,
+          "reviewNote": "Honda Dream E donnée comme 1951, conservée au Honda Collection Hall. Photographie d’un exemplaire exposé ; les finitions et accessoires ne certifient pas tous les équipements de livraison. Distincte de la Dream D deux-temps et des E de cylindrée supérieure.",
+          "reason": "Licence et auteur identifiés dans extmetadata",
+          "photo": {
+            "fileTitle": "File:Honda Dream E.jpg",
+            "pageId": 23017517,
+            "query": null,
+            "sourceSha1": "b4eef990727b92b369bc875b0f3157a6148e0356",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Honda_Dream_E.jpg/960px-Honda_Dream_E.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/98/Honda_Dream_E.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:Honda_Dream_E.jpg",
+            "author": "Rikita",
+            "attribution": "",
+            "creditLine": "Own work",
+            "description": "Honda Dream E (1951)",
+            "width": 2000,
+            "height": 1595,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY-SA 3.0",
+              "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+              "shareAlike": true,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "metadata": {
+              "DateTime": {
+                "value": "2012-12-05 12:16:50",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Honda Dream E",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Taken with Nikon D90|Self-published work|1950s Honda motorcycles in the Honda Collection Hall|Honda Dream",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Honda Dream E (1951)",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2011-02-18 14:51:11",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Rikita\" title=\"User:Rikita\">Rikita</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 3.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-3.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "checkedAt": "2026-12-21T16:09:02.889649+00:00"
+          }
+        }
+      ]
+    },
+    {
+      "modelId": "1951-bmw-r25-2",
+      "brand": "BMW",
+      "model": "R 25/2",
+      "status": "approximate",
+      "note": "BMW R25/2 donnée comme 1952 : autre millésime de la famille 1951–1953. Les accessoires et finitions photographiés ne sont pas attribués à toutes les premières machines de 1951. Les R25 et R25/3 restent distinctes.",
+      "reviewedAt": "2026-12-21",
+      "files": [
+        {
+          "fileTitle": "File:BMW R 25-2, Bj. 1952 (2015-09-12 3694).JPG",
+          "match": "approximate",
+          "approved": true,
+          "reviewNote": "BMW R25/2 donnée comme 1952 : autre millésime de la famille 1951–1953. Les accessoires et finitions photographiés ne sont pas attribués à toutes les premières machines de 1951. Les R25 et R25/3 restent distinctes.",
+          "reason": "Licence et auteur identifiés dans extmetadata",
+          "photo": {
+            "fileTitle": "File:BMW R 25-2, Bj. 1952 (2015-09-12 3694).JPG",
+            "pageId": 43255515,
+            "query": null,
+            "sourceSha1": "e5140b3b82b3d83f911fb686fac00f63c1c3799d",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/BMW_R_25-2%2C_Bj._1952_%282015-09-12_3694%29.JPG/960px-BMW_R_25-2%2C_Bj._1952_%282015-09-12_3694%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e5/BMW_R_25-2%2C_Bj._1952_%282015-09-12_3694%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:BMW_R_25-2,_Bj._1952_(2015-09-12_3694).JPG",
+            "author": "Lothar Spurzem",
+            "attribution": "",
+            "creditLine": "Own work",
+            "description": "BMW R 25/2, Baujahr 1952",
+            "width": 4711,
+            "height": 3141,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY-SA 2.0 DE",
+              "url": "https://creativecommons.org/licenses/by-sa/2.0/de/",
+              "shareAlike": true,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "metadata": {
+              "DateTime": {
+                "value": "2015-09-15 06:01:38",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "BMW R 25-2, Bj. 1952 (2015-09-12 3694)",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "BMW R25|Internationale ADAC Moselschiefer-Classic 2015",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "quality",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "BMW R 25/2, Baujahr 1952",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2015-09-12",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Spurzem\" title=\"User:Spurzem\">Lothar Spurzem</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 2.0 de",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 2.0 de",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-2.0-de",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "checkedAt": "2026-12-21T16:09:02.889649+00:00"
+          }
+        }
+      ]
+    },
+    {
+      "modelId": "1951-bmw-r51-3",
+      "brand": "BMW",
+      "model": "R 51/3 — premières séries",
+      "status": "approximate",
+      "note": "BMW R51/3 donnée comme 1951 dans le titre Commons, photographiée par Ronald Saunders. L’état restauré et les accessoires ne certifient pas chaque détail des premières séries ; freins et équipements des années suivantes restent distingués.",
+      "reviewedAt": "2026-12-21",
+      "files": [
+        {
+          "fileTitle": "File:Flickr - ronsaunders47 - BMW. R51 1951..jpg",
+          "match": "approximate",
+          "approved": true,
+          "reviewNote": "BMW R51/3 donnée comme 1951 dans le titre Commons, photographiée par Ronald Saunders. L’état restauré et les accessoires ne certifient pas chaque détail des premières séries ; freins et équipements des années suivantes restent distingués.",
+          "reason": "Licence et auteur identifiés dans extmetadata",
+          "photo": {
+            "fileTitle": "File:Flickr - ronsaunders47 - BMW. R51 1951..jpg",
+            "pageId": 22391031,
+            "query": null,
+            "sourceSha1": "8e04117d675d3f40fdb5bb580fa5072c69c43cf3",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Flickr_-_ronsaunders47_-_BMW._R51_1951..jpg/960px-Flickr_-_ronsaunders47_-_BMW._R51_1951..jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/df/Flickr_-_ronsaunders47_-_BMW._R51_1951..jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:Flickr_-_ronsaunders47_-_BMW._R51_1951..jpg",
+            "author": "Ronald Saunders from Warrington, UK",
+            "attribution": "",
+            "creditLine": "BMW. R51 1951.",
+            "description": "The BMW R51/3 was BMW's first modern postwar 500 cc motorcycle. It used BMW's time-tested boxer engine layout and exposed drive shaft. In 1951, the R51/3 succeeded and modernized the 1950 R51/2, which was essentially a prewar design that was produced after the war. History Following World War II, Germany was precluded from producing motorcycles of any sort by the Allies. When the ban was lifted, in Allied controlled Western Germany, BMW Aktiengesellschaft (AG) had to start from scratch. There were no plans, blueprints, or schematic drawings. Company engineers had to use surviving pre-war motorcycles to create new plans. In 1948, it introduced the 250 cc R24, which was essentially a pre-war R23, complete with rigid rear end. When larger machines were permitted, BMW introduced its R51/2 in 1950, a model that was in production for only one year and that was essentially a pre-war BMW produced after the war. The R51/3 was then introduced in 1951 for a production run of four years. The 600 cc R67, sister model to the R51/3 and almost identical visually, was also introduced in 1951, but it went through two revisions. The R67/2, with 2 hp (1.5 kW) more, came out one year later and was replaced in 1955 by the R67/3, which was in production through the 1956 model year. In 1952, BMW introduced the 600 cc R68. With 35 hp (26 kW) and a compression ratio of 8.0:1, this was the first BMW production motorcycle that could reach and pass 100 mph (160 km/h).",
+            "width": 3008,
+            "height": 2000,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY-SA 2.0",
+              "url": "https://creativecommons.org/licenses/by-sa/2.0/",
+              "shareAlike": true,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "metadata": {
+              "DateTime": {
+                "value": "2012-10-26 07:55:48",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Flickr - ronsaunders47 - BMW. R51 1951.",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Taken with Nikon D40|BMW R51|Flickr images reviewed by FlickreviewR|BMW motorcycles in the United Kingdom|Photographs by Ronald Saunders|Gawthorpe Hall Classic Motorcycle Show",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "<p>The BMW R51/3 was BMW's first modern postwar 500 cc motorcycle. It used BMW's time-tested boxer engine layout and exposed drive shaft. In 1951, the R51/3 succeeded and modernized the 1950 R51/2, which was essentially a prewar design that was produced after the war.\n</p><p>History\nFollowing World War II, Germany was precluded from producing motorcycles of any sort by the Allies. When the ban was lifted, in Allied controlled Western Germany, BMW Aktiengesellschaft (AG) had to start from scratch. There were no plans, blueprints, or schematic drawings. Company engineers had to use surviving pre-war motorcycles to create new plans. In 1948, it introduced the 250 cc R24, which was essentially a pre-war R23, complete with rigid rear end.\n</p><p>When larger machines were permitted, BMW introduced its R51/2 in 1950, a model that was in production for only one year and that was essentially a pre-war BMW produced after the war. The R51/3 was then introduced in 1951 for a production run of four years.\n</p><p>The 600 cc R67, sister model to the R51/3 and almost identical visually, was also introduced in 1951, but it went through two revisions. The R67/2, with 2 hp (1.5 kW) more, came out one year later and was replaced in 1955 by the R67/3, which was in production through the 1956 model year.\n</p>\nIn 1952, BMW introduced the 600 cc R68. With 35 hp (26 kW) and a compression ratio of 8.0:1, this was the first BMW production motorcycle that could reach and pass 100 mph (160 km/h).",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2009-06-21 12:04",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/ronsaunders47/3700363287/\">BMW. R51 1951.</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/46781500@N00\">Ronald Saunders</a> from Warrington, UK",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 2.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 2.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/2.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-2.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "checkedAt": "2026-12-21T16:09:02.889649+00:00"
+          }
+        }
+      ]
+    },
+    {
+      "modelId": "1951-izh49",
+      "brand": "IZH",
+      "model": "49 — première série",
+      "status": "approximate",
+      "note": "IZH-49 restaurée, photographiée par Papkalaci. Millésime individuel non documenté : illustration de la famille, sans certifier les finitions et équipements de 1951. Distincte de l’IZH-350 et des modèles ultérieurs.",
+      "reviewedAt": "2026-12-21",
+      "files": [
+        {
+          "fileTitle": "File:Izh 49 felújított.jpg",
+          "match": "approximate",
+          "approved": true,
+          "reviewNote": "IZH-49 restaurée, photographiée par Papkalaci. Millésime individuel non documenté : illustration de la famille, sans certifier les finitions et équipements de 1951. Distincte de l’IZH-350 et des modèles ultérieurs.",
+          "reason": "Licence et auteur identifiés dans extmetadata",
+          "photo": {
+            "fileTitle": "File:Izh 49 felújított.jpg",
+            "pageId": 131700251,
+            "query": null,
+            "sourceSha1": "abc985c37ae214adac26700d5f916f622e211c2f",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Izh_49_fel%C3%BAj%C3%ADtott.jpg/960px-Izh_49_fel%C3%BAj%C3%ADtott.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Izh_49_fel%C3%BAj%C3%ADtott.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:Izh_49_fel%C3%BAj%C3%ADtott.jpg",
+            "author": "Papkalaci",
+            "attribution": "",
+            "creditLine": "Own work",
+            "description": "Ezt a motort a fotó készítése előtt kb 20 évvel felújították",
+            "width": 4672,
+            "height": 2988,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY-SA 4.0",
+              "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+              "shareAlike": true,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "metadata": {
+              "DateTime": {
+                "value": "2023-05-09 13:37:56",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Izh 49 felújított",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Izh-49|Self-published work",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Ezt a motort a fotó készítése előtt kb 20 évvel felújították",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2020-09-08",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Papkalaci&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Papkalaci (page does not exist)\">Papkalaci</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "checkedAt": "2026-12-21T16:09:02.889649+00:00"
+          }
+        }
+      ]
+    },
+    {
+      "modelId": "1952-bmw-r68",
+      "brand": "BMW",
+      "model": "R 68",
+      "status": "approximate",
+      "note": "BMW R68 photographiée au salon Techno-Classica. Millésime individuel non confirmé : illustration de la famille. L’état d’exposition, les accessoires et restaurations éventuelles ne certifient pas tous les équipements initiaux ; les moyeux de 1954 ne sont pas généralisés à 1952.",
+      "reviewedAt": "2026-12-21",
+      "files": [
+        {
+          "fileTitle": "File:BMW R68 l TCE.jpg",
+          "match": "approximate",
+          "approved": true,
+          "reviewNote": "BMW R68 photographiée au salon Techno-Classica. Millésime individuel non confirmé : illustration de la famille. L’état d’exposition, les accessoires et restaurations éventuelles ne certifient pas tous les équipements initiaux ; les moyeux de 1954 ne sont pas généralisés à 1952.",
+          "reason": "Licence et auteur identifiés dans extmetadata",
+          "photo": {
+            "fileTitle": "File:BMW R68 l TCE.jpg",
+            "pageId": 1952766,
+            "query": null,
+            "sourceSha1": "4047a86d42876a4636e8e343ccf9abae0f4441d6",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/BMW_R68_l_TCE.jpg/960px-BMW_R68_l_TCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b6/BMW_R68_l_TCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:BMW_R68_l_TCE.jpg",
+            "author": "Stahlkocher",
+            "attribution": "",
+            "creditLine": "Own work",
+            "description": "BMW R68",
+            "width": 1739,
+            "height": 970,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY-SA 3.0",
+              "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+              "shareAlike": true,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "metadata": {
+              "DateTime": {
+                "value": "2007-04-15 11:15:36",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "BMW R68 l TCE",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "GFDL|BMW R68|License migration completed|Motorcycles facing left|BMW at the Techno-Classica 2007|Motorcycles at the Techno-Classica 2007",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "BMW R68",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "Stahlkocher",
+                "source": "commons-desc-page"
+              },
+              "Permission": {
+                "value": "GNU Free Documentation License",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 3.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "http://creativecommons.org/licenses/by-sa/3.0/",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-3.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "checkedAt": "2026-12-21T16:47:07.196075+00:00"
+          }
+        }
+      ]
+    },
+    {
+      "modelId": "1952-norton-dominator88",
+      "brand": "Norton",
+      "model": "Dominator Model 88 — premières séries",
+      "status": "approximate",
+      "note": "Norton Dominator Model88 donnée comme 1953 : autre millésime de la première famille Featherbed. Les équipements photographiés ne sont pas attribués à chaque machine de 1952. Distincte du Model7, du Model99 et des 88SS et Slimline ultérieures.",
+      "reviewedAt": "2026-12-21",
+      "files": [
+        {
+          "fileTitle": "File:1953 Norton Dominator Model 88 motorcycle left hand side.jpg",
+          "match": "approximate",
+          "approved": true,
+          "reviewNote": "Norton Dominator Model88 donnée comme 1953 : autre millésime de la première famille Featherbed. Les équipements photographiés ne sont pas attribués à chaque machine de 1952. Distincte du Model7, du Model99 et des 88SS et Slimline ultérieures.",
+          "reason": "Licence et auteur identifiés dans extmetadata",
+          "photo": {
+            "fileTitle": "File:1953 Norton Dominator Model 88 motorcycle left hand side.jpg",
+            "pageId": 115756889,
+            "query": null,
+            "sourceSha1": "da62bff4b178e49355c7307c9a4656d5dc47ab03",
+            "thumbnailUrl": "https://upload.wikimedia.org/wikipedia/commons/5/51/1953_Norton_Dominator_Model_88_motorcycle_left_hand_side.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/51/1953_Norton_Dominator_Model_88_motorcycle_left_hand_side.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:1953_Norton_Dominator_Model_88_motorcycle_left_hand_side.jpg",
+            "author": "Yesterdays Antique Motorcycles",
+            "attribution": "",
+            "creditLine": "https://www.yesterdays.nl/product/norton-1953-dominator-500-cc-2-cyl-ohv/",
+            "description": "1953 Norton Dominator Model 88 motorcycle",
+            "width": 619,
+            "height": 348,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY-SA 4.0",
+              "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+              "shareAlike": true,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "metadata": {
+              "DateTime": {
+                "value": "2022-03-04 09:18:32",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "1953 Norton Dominator Model 88 motorcycle left hand side",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Norton Dominator 88|Self-published work|Items with VRTS permission confirmed|Files from Yesterdays Antique Motorcycles or the Classic Motorcycle Archive",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "1953 Norton Dominator Model 88 motorcycle",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "4-3-2022",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.yesterdays.nl/product/norton-1953-dominator-500-cc-2-cyl-ohv/\">https://www.yesterdays.nl/product/norton-1953-dominator-500-cc-2-cyl-ohv/</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "Yesterdays Antique Motorcycles",
+                "source": "commons-desc-page"
+              },
+              "Permission": {
+                "value": "<div style=\"margin:.5em auto; border:2px solid #e0e0e0; background-color:#f0f0f0; padding:4px 8px\">\n<div style=\"text-align:center;\">This image comes from <a rel=\"nofollow\" class=\"external text\" href=\"http://www.yesterdays.nl/\">Yesterdays Antique Motorcycles</a> or from the <a rel=\"nofollow\" class=\"external text\" href=\"http://www.motorarchive.com/\">Classic Motorcycle Archive</a>. From 2007-april 2020, this image was licensed under both <a href=\"//commons.wikimedia.org/wiki/Commons:GNU_Free_Documentation_License\" title=\"Commons:GNU Free Documentation License\">GFDL</a> and CC-BY-SA-2.5. <br>The current license is CC-BY-SA-4.0.</div>\n<div class=\"responsive-license-cc layouttemplate licensetpl\" dir=\"ltr\" lang=\"en\"><div class=\"rlicense-icons\"><span class=\"skin-invert\" typeof=\"mw:File\"><span title=\"w:en:Creative Commons\"><img alt=\"w:en:Creative Commons\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/CC_some_rights_reserved.svg/120px-CC_some_rights_reserved.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"90\" height=\"36\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/CC_some_rights_reserved.svg/250px-CC_some_rights_reserved.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"744\" data-file-height=\"300\"></span></span><br>\n<span class=\"skin-invert\" typeof=\"mw:File\"><span title=\"attribution\"><img alt=\"attribution\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Cc-by_new_white.svg/40px-Cc-by_new_white.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"24\" height=\"24\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Cc-by_new_white.svg/60px-Cc-by_new_white.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"64\" data-file-height=\"64\"></span></span> <span class=\"skin-invert\" typeof=\"mw:File\"><span title=\"share alike\"><img alt=\"share alike\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Cc-sa_white.svg/40px-Cc-sa_white.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"24\" height=\"24\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Cc-sa_white.svg/60px-Cc-sa_white.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"64\" data-file-height=\"64\"></span></span></div><div class=\"rlicense-text\"><div class=\"rlicense-declaration\">This file is licensed under the <a href=\"https://en.wikipedia.org/wiki/en:Creative_Commons\" class=\"extiw\" title=\"w:en:Creative Commons\">Creative Commons</a> <a href=\"//creativecommons.org/licenses/by-sa/4.0/deed.en\" class=\"extiw\" title=\"creativecommons:by-sa/4.0/deed.en\">Attribution-Share Alike 4.0 International</a> license.</div><div class=\"rlicense-desc\" style=\"text-align:start;\" lang=\"en\">\n<dl><dd>You are free:\n<ul><li><b>to share</b> – to copy, distribute and transmit the work</li>\n<li><b>to remix</b> – to adapt the work</li></ul></dd>\n<dd>Under the following conditions:\n<ul><li><b>attribution</b> – You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use.</li>\n<li><b>share alike</b> – If you remix, transform, or build upon the material, you must distribute your contributions under the <a href=\"https://creativecommons.org/share-your-work/licensing-considerations/compatible-licenses\" class=\"extiw\" title=\"ccorg:share-your-work/licensing-considerations/compatible-licenses\">same or compatible license</a> as the original.</li></ul></dd></dl></div><span class=\"licensetpl_link\" style=\"display:none;\">https://creativecommons.org/licenses/by-sa/4.0</span><span class=\"licensetpl_short\" style=\"display:none;\">CC BY-SA 4.0 </span><span class=\"licensetpl_long\" style=\"display:none;\">Creative Commons Attribution-Share Alike 4.0 </span><span class=\"licensetpl_link_req\" style=\"display:none;\">true</span><span class=\"licensetpl_attr_req\" style=\"display:none;\">true</span></div></div>\n<p><span class=\"layouttemplateargs\" style=\"display:none;speak:none;\" title=\"template=PermissionTicket 1%3Dhttps%3A%2F%2Fticket.wikimedia.org%2Fotrs%2Findex.pl%3FAction%3DAgentTicketZoom%26TicketNumber%3D2007071710013063 2%3D2007071710013063\"> </span>\n</p>\n<style data-mw-deduplicate=\"TemplateStyles:r1254222110\">.mw-parser-output .messagebox{margin:4px 0;width:auto;border-collapse:collapse;border:2px solid var(--border-color-progressive,#6485d1);background-color:var(--background-color-neutral-subtle,#fbfcff);color:var(--color-base,#202122);box-sizing:border-box;border-inline-start-width:8px}.mw-parser-output .messagebox.mbox-small{font-size:88%;line-height:1.25em}.mw-parser-output .mbox-warning,.mw-parser-output .mbox-speedy{border:2px solid var(--border-color-error,#b22222);background:var(--background-color-error-subtle,#ffdbdb);border-inline-start-width:8px}.mw-parser-output .mbox-serious,.mw-parser-output .mbox-delete,.mw-parser-output .mbox-stop{border:2px solid var(--border-color-error,#b22222);border-inline-start-width:8px}.mw-parser-output .mbox-issue,.mw-parser-output .mbox-content{border:2px solid #f28500;background:var(--background-color-warning-subtle,#ffe);border-inline-start-width:8px}.mw-parser-output .mbox-query,.mw-parser-output .mbox-style{border:2px solid #f4c430;background:var(--background-color-warning-subtle,#ffe);border-inline-start-width:8px}.mw-parser-output .mbox-shit{border:2px solid #960;border-inline-start-width:8px}.mw-parser-output .mbox-license{border:2px solid #88a;border-inline-start-width:initial}.mw-parser-output .mbox-legal{border:2px solid var(--border-color-notice,#666);background:var(--background-color-base,#fff);border-inline-start-width:8px}.mw-parser-output .mbox-honor{border:2px solid #ca3;background:var(--background-color-warning-subtle,#fcf4db);border-inline-start-width:8px}.mw-parser-output .mbox-growth{border:2px solid #8d4;background:var(--background-color-success-subtle,#d5fdf4);border-inline-start-width:8px}.mw-parser-output .mbox-move{border:2px solid #93c;border-inline-start-width:8px}.mw-parser-output .mbox-protection,.mw-parser-output .mbox-message{border:2px solid var(--border-color-base,#aaa);border-inline-start-width:8px}.mw-parser-output .messagebox .mbox-text{border:none;padding:0.25em 0.9em;width:100%}.mw-parser-output .messagebox .mbox-image{border:none;padding-top:2px;padding-bottom:2px;padding-inline-start:0.9em;padding-inline-end:0;text-align:center}.mw-parser-output .messagebox .mbox-imageright{border:none;padding-top:2px;padding-bottom:2px;padding-inline-start:0;padding-inline-end:0.9em;text-align:center}.mw-parser-output .messagebox .mbox-empty-cell{border:none;padding:0;width:1px}.mw-parser-output .messagebox .mbox-invalid-type{text-align:center}@media(min-width:720px){.mw-parser-output .messagebox{margin:4px 10%}.mw-parser-output .messagebox.mbox-small{clear:right;float:right;margin:4px 0 4px 1em;width:238px}}body.skin--responsive .mw-parser-output table.messagebox img{max-width:none!important}</style><table class=\"plainlinks messagebox mbox-notice layouttemplate\" role=\"presentation\" style=\"margin:0.3em 0;width:100%;\"><tbody><tr><td class=\"mbox-image\"><span typeof=\"mw:File\"><span title=\"VRT Wikimedia\"><img alt=\"VRT Wikimedia\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Permission_logo_2021.svg/120px-Permission_logo_2021.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"75\" height=\"48\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Permission_logo_2021.svg/250px-Permission_logo_2021.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"935\" data-file-height=\"600\"></span></span></td><td class=\"mbox-text\">This work is <a href=\"https://freedomdefined.org/Definition\" class=\"extiw\" title=\"freedomdefined:Definition\">free</a> and may be used by anyone for any purpose. If you wish to <b><a href=\"//commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia\" title=\"Commons:Reusing content outside Wikimedia\">use this content</a></b>, you do not need to request permission as long as you follow any licensing requirements mentioned on this page.\n<p>The Wikimedia Foundation has received an e-mail confirming that the copyright holder has approved publication under the terms mentioned on this page. This correspondence has been <strong style=\"color: var(--color-content-added, darkgreen);\">reviewed</strong> by a <a href=\"//commons.wikimedia.org/wiki/Template:PermissionTicket/Users\" title=\"Template:PermissionTicket/Users\">Volunteer Response Team (VRT) member</a> and stored in our <a href=\"//commons.wikimedia.org/wiki/Commons:Volunteer_Response_Team\" title=\"Commons:Volunteer Response Team\">permission archive</a>. The correspondence is available to trusted volunteers as <b><a href=\"https://ticket.wikimedia.org/otrs/index.pl?Action=AgentTicketZoom&amp;TicketNumber=2007071710013063\" class=\"extiw\" title=\"ticket:2007071710013063\">ticket #2007071710013063</a></b>.\n</p><p><small>If you have questions about the archived correspondence, please use the <a href=\"//commons.wikimedia.org/wiki/Commons:Volunteer_Response_Team/Noticeboard\" title=\"Commons:Volunteer Response Team/Noticeboard\">VRT noticeboard</a>.</small>\n<small>Ticket link: <a class=\"external free\" href=\"https://ticket.wikimedia.org/otrs/index.pl?Action=AgentTicketZoom&amp;TicketNumber=2007071710013063\">https://ticket.wikimedia.org/otrs/index.pl?Action=AgentTicketZoom&amp;TicketNumber=2007071710013063</a></small>\n<br><small>Find other files from the same ticket:</small> <span typeof=\"mw:File\"><a href=\"https://wcqs-beta.wmflabs.org/#%23defaultView%3AImageGrid%09%0ASELECT%20%3Fimage%20%20%20%7B%0A%20%20%3Ffile%20wdt%3AP6305%20%222007071710013063%22%20.%0A%20%20%3Ffile%20schema%3Aurl%20%3Fimage.%0A%7D%20%0A\" title=\"SDC query (SPARQL)\" rel=\"nofollow\"><img alt=\"SDC query (SPARQL)\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Wikimedia_Commons_Query_Service_Logo.svg/20px-Wikimedia_Commons_Query_Service_Logo.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"15\" height=\"20\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Wikimedia_Commons_Query_Service_Logo.svg/40px-Wikimedia_Commons_Query_Service_Logo.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"512\" data-file-height=\"688\"></a></span>\n</p>\n<span id=\"field-otrs\" title=\"https://ticket.wikimedia.org/otrs/index.pl?Action=AgentTicketZoom&amp;TicketNumber=2007071710013063\"></span></td></tr></tbody></table>\n</div>",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "checkedAt": "2026-12-21T16:47:07.196075+00:00"
+          }
+        }
+      ]
+    },
+    {
+      "modelId": "1952-ducati-cruiser175",
+      "brand": "Ducati",
+      "model": "Cruiser 175",
+      "status": "approximate",
+      "note": "Ducati175 Cruiser donné comme 1952 dans la description Commons, photographié au musée privé des scooters d’Assise. Les éléments d’autres scooters à proximité ne doivent pas être attribués au Cruiser. Les finitions de l’exemplaire exposé ne certifient pas tous les équipements d’origine.",
+      "reviewedAt": "2026-12-21",
+      "files": [
+        {
+          "fileTitle": "File:Scooters.Assisi026.jpg",
+          "match": "approximate",
+          "approved": true,
+          "reviewNote": "Ducati175 Cruiser donné comme 1952 dans la description Commons, photographié au musée privé des scooters d’Assise. Les éléments d’autres scooters à proximité ne doivent pas être attribués au Cruiser. Les finitions de l’exemplaire exposé ne certifient pas tous les équipements d’origine.",
+          "reason": "Licence et auteur identifiés dans extmetadata",
+          "photo": {
+            "fileTitle": "File:Scooters.Assisi026.jpg",
+            "pageId": 4146629,
+            "query": null,
+            "sourceSha1": "0aa529acad5f507e050d35cba067dd057a34282a",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Scooters.Assisi026.jpg/960px-Scooters.Assisi026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Scooters.Assisi026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:Scooters.Assisi026.jpg",
+            "author": "Georges Jansoone ( JoJan )",
+            "attribution": "",
+            "creditLine": "private scootermuseum in Assisi",
+            "description": "Historic scooters in the private scootermuseum, Assisi, Italy",
+            "width": 1810,
+            "height": 1646,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY-SA 4.0",
+              "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+              "shareAlike": true,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "metadata": {
+              "DateTime": {
+                "value": "2022-12-26 23:30:29",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Scooters.Assisi026",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "GFDL|MV Agusta motorcycles|Images with annotations|License migration redundant|CC-BY-SA-4.0,3.0,2.5,2.0,1.0|Self-published work|Italy photographs taken on 2008-04-30|Scootermuseum, Assisi|Ducati scooters",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Historic scooters in the private scootermuseum, Assisi, Italy",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2008-04-30",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "private scootermuseum in Assisi",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "Georges Jansoone (<a href=\"//commons.wikimedia.org/wiki/User:JoJan\" title=\"User:JoJan\">JoJan</a>)",
+                "source": "commons-desc-page"
+              },
+              "Permission": {
+                "value": "own photo (authorized by the owner of the museum)",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "checkedAt": "2026-12-21T16:47:07.196075+00:00"
+          }
+        }
+      ]
+    },
+    {
+      "modelId": "1952-nsu-max",
+      "brand": "NSU",
+      "model": "Max — présérie",
+      "status": "approximate",
+      "note": "NSU Max de série donnée comme 1956 : illustration d’une évolution postérieure, et non photographie de la présérie de 1952. Ses finitions, freins et caractéristiques commerciales ne documentent pas la configuration des premières machines. Les Supermax et machines de compétition restent distinctes.",
+      "reviewedAt": "2026-12-21",
+      "files": [
+        {
+          "fileTitle": "File:NSU Max, Bj. 1956 (2014-09-13 7015).JPG",
+          "match": "approximate",
+          "approved": true,
+          "reviewNote": "NSU Max de série donnée comme 1956 : illustration d’une évolution postérieure, et non photographie de la présérie de 1952. Ses finitions, freins et caractéristiques commerciales ne documentent pas la configuration des premières machines. Les Supermax et machines de compétition restent distinctes.",
+          "reason": "Licence et auteur identifiés dans extmetadata",
+          "photo": {
+            "fileTitle": "File:NSU Max, Bj. 1956 (2014-09-13 7015).JPG",
+            "pageId": 35383944,
+            "query": null,
+            "sourceSha1": "114c62e7dca85b6235a3104684959081a3c17ed6",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/NSU_Max%2C_Bj._1956_%282014-09-13_7015%29.JPG/960px-NSU_Max%2C_Bj._1956_%282014-09-13_7015%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/19/NSU_Max%2C_Bj._1956_%282014-09-13_7015%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:NSU_Max,_Bj._1956_(2014-09-13_7015).JPG",
+            "author": "Lothar Spurzem",
+            "attribution": "",
+            "creditLine": "Own work",
+            "description": "NSU Max, Baujahr 1956, 247 cm³, 17 PS bei 6500/min",
+            "width": 5184,
+            "height": 3456,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY-SA 2.0 DE",
+              "url": "https://creativecommons.org/licenses/by-sa/2.0/de/",
+              "shareAlike": true,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "metadata": {
+              "DateTime": {
+                "value": "2014-09-15 15:43:58",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "NSU Max, Bj. 1956 (2014-09-13 7015)",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Taken with Canon EOS 550D|NSU Max|Internationale ADAC Moselschiefer-Classic 2014",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "quality",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "NSU Max, Baujahr 1956, 247 cm³, 17 PS bei 6500/min",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2014-09-13",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Spurzem\" title=\"User:Spurzem\">Lothar Spurzem</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 2.0 de",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 2.0 de",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-2.0-de",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "checkedAt": "2026-12-21T16:47:07.196075+00:00"
+          }
+        }
+      ]
+    },
+    {
+      "modelId": "1953-bmw-r25-3",
+      "brand": "BMW",
+      "model": "R 25/3",
+      "status": "approximate",
+      "note": "BMW R25/3 donnée comme 1955 : autre millésime de la famille 1953–1956. Les accessoires et finitions de l’exemplaire photographié ne certifient pas la configuration des premières machines. Distincte des R25 et R25/2.",
+      "reviewedAt": "2026-12-21",
+      "files": [
+        {
+          "fileTitle": "File:BMW R25-3.jpg",
+          "match": "approximate",
+          "approved": true,
+          "reviewNote": "BMW R25/3 donnée comme 1955 : autre millésime de la famille 1953–1956. Les accessoires et finitions de l’exemplaire photographié ne certifient pas la configuration des premières machines. Distincte des R25 et R25/2.",
+          "reason": "Licence et auteur identifiés dans extmetadata",
+          "photo": {
+            "fileTitle": "File:BMW R25-3.jpg",
+            "pageId": 47351488,
+            "query": null,
+            "sourceSha1": "694e2f9e16a8638cf56c7895f079febcb43960c6",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/BMW_R25-3.jpg/960px-BMW_R25-3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/92/BMW_R25-3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:BMW_R25-3.jpg",
+            "author": "Rikita",
+            "attribution": "",
+            "creditLine": "Own work",
+            "description": "BMW R25/3 (1955)",
+            "width": 1800,
+            "height": 1212,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY-SA 4.0",
+              "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+              "shareAlike": true,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "metadata": {
+              "DateTime": {
+                "value": "2016-03-06 07:54:38",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "BMW R25-3",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "BMW R25|Self-published work|1950s motorcycles in the Honda Collection Hall",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "BMW R25/3 (1955)",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2016-02-25 12:02:06",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Rikita\" title=\"User:Rikita\">Rikita</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "checkedAt": "2026-12-21T17:32:06.533939+00:00"
+          }
+        }
+      ]
+    },
+    {
+      "modelId": "1953-piaggio-vespa125u",
+      "brand": "Piaggio",
+      "model": "Vespa 125 U — Utilitaria",
+      "status": "none",
+      "note": "Aucune photo réutilisable de la Vespa125 U n’a été identifiée et validée dans Commons. Les Vespa125 standard et Allstate ne sont pas utilisées comme illustrations du modèle U.",
+      "reviewedAt": "2026-12-21",
+      "files": []
+    },
+    {
+      "modelId": "1953-ducati98sport",
+      "brand": "Ducati",
+      "model": "98 Sport",
+      "status": "approximate",
+      "note": "Ducati98 donnée comme 1953 dans Commons. La variante Sport n’est pas identifiée explicitement : illustration de la famille98, sans certifier les équipements, la boîte ni la préparation Sport. Ne pas considérer cette photo comme une correspondance exacte de version.",
+      "reviewedAt": "2026-12-21",
+      "files": [
+        {
+          "fileTitle": "File:Ducati 98 ccm (1953).JPG",
+          "match": "approximate",
+          "approved": true,
+          "reviewNote": "Ducati98 donnée comme 1953 dans Commons. La variante Sport n’est pas identifiée explicitement : illustration de la famille98, sans certifier les équipements, la boîte ni la préparation Sport. Ne pas considérer cette photo comme une correspondance exacte de version.",
+          "reason": "Licence et auteur identifiés dans extmetadata",
+          "photo": {
+            "fileTitle": "File:Ducati 98 ccm (1953).JPG",
+            "pageId": 29339174,
+            "query": null,
+            "sourceSha1": "9c53d9f9b0280301e1a78cd9ade4a277d7bfa0d3",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Ducati_98_ccm_%281953%29.JPG/960px-Ducati_98_ccm_%281953%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Ducati_98_ccm_%281953%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:Ducati_98_ccm_(1953).JPG",
+            "author": "Addvisor",
+            "attribution": "",
+            "creditLine": "Own work",
+            "description": "Ducati 98 ccm (1953)",
+            "width": 1984,
+            "height": 1488,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY-SA 3.0",
+              "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+              "shareAlike": true,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "metadata": {
+              "DateTime": {
+                "value": "2013-11-01 21:06:19",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Ducati 98 ccm (1953)",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Taken with Olympus C-725UZ|Ducati 98|Self-published work",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Ducati 98 ccm (1953)",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2013-10-27 14:13:39",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Addvisor\" title=\"User:Addvisor\">Addvisor</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 3.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-3.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "checkedAt": "2026-12-21T17:32:06.533939+00:00"
+          }
+        }
+      ]
+    },
+    {
+      "modelId": "1953-dkw-rt175",
+      "brand": "DKW",
+      "model": "RT 175 — première série",
+      "status": "approximate",
+      "note": "DKW RT175 donnée comme 1954 : autre millésime de la famille initiale à suspension arrière coulissante. Le carénage de carburateur est retiré et l’image a été retouchée selon Commons ; la configuration ne certifie pas tous les équipements de 1953. Distincte des RT175 S et VS ultérieures.",
+      "reviewedAt": "2026-12-21",
+      "files": [
+        {
+          "fileTitle": "File:DKW RT 175, Bj. 1954, u. NSU Max (2015-09-12 3635 d).jpg",
+          "match": "approximate",
+          "approved": true,
+          "reviewNote": "DKW RT175 donnée comme 1954 : autre millésime de la famille initiale à suspension arrière coulissante. Le carénage de carburateur est retiré et l’image a été retouchée selon Commons ; la configuration ne certifie pas tous les équipements de 1953. Distincte des RT175 S et VS ultérieures.",
+          "reason": "Licence et auteur identifiés dans extmetadata",
+          "photo": {
+            "fileTitle": "File:DKW RT 175, Bj. 1954, u. NSU Max (2015-09-12 3635 d).jpg",
+            "pageId": 93626100,
+            "query": null,
+            "sourceSha1": "5d8f688e7c35635a00c9bf70b79f3c898f34c643",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/DKW_RT_175%2C_Bj._1954%2C_u._NSU_Max_%282015-09-12_3635_d%29.jpg/960px-DKW_RT_175%2C_Bj._1954%2C_u._NSU_Max_%282015-09-12_3635_d%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5a/DKW_RT_175%2C_Bj._1954%2C_u._NSU_Max_%282015-09-12_3635_d%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:DKW_RT_175,_Bj._1954,_u._NSU_Max_(2015-09-12_3635_d).jpg",
+            "author": "Lothar Spurzem",
+            "attribution": "",
+            "creditLine": "Own work",
+            "description": "DKW RT 175, Baujahr 1954, 1-Zylinder-Zweitaktmotor, 174 cm³, 9,6 PS bei 5000/min, Vergaserverkleidung abgenommen, Fahrgestell-Nr. 45527494, bei der ADAC Moselschiefer Classic in Mayen",
+            "width": 3748,
+            "height": 2883,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY-SA 2.0 DE",
+              "url": "https://creativecommons.org/licenses/by-sa/2.0/de/",
+              "shareAlike": true,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "metadata": {
+              "DateTime": {
+                "value": "2020-08-28 16:05:52",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "DKW RT 175, Bj. 1954, u. NSU Max (2015-09-12 3635 d)",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Retouched pictures|DKW RT175|DKW motorcycle engines|Internationale ADAC Moselschiefer-Classic 2015",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "DKW RT 175, Baujahr 1954, 1-Zylinder-Zweitaktmotor, 174 cm³, 9,6 PS bei 5000/min, Vergaserverkleidung abgenommen, Fahrgestell-Nr. 45527494, bei der ADAC Moselschiefer Classic in Mayen",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2015-09-12",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Spurzem\" title=\"User:Spurzem\">Lothar Spurzem</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 2.0 de",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 2.0 de",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-2.0-de",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "checkedAt": "2026-12-21T17:32:06.533939+00:00"
           }
         }
       ]

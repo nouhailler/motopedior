@@ -1,0 +1,306 @@
+{
+  "sources": {
+    "r68": {
+      "url": "https://bmbikes.bmw-club.org.uk/specpages/R68.htm",
+      "title": "BMW R68 — fabrication 1952–1954",
+      "organization": "Phil Hawksley / BMW Club UK",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-21",
+      "reliability": "B",
+      "type": "archive"
+    },
+    "dominator88": {
+      "url": "https://www.nortonownersclub.org/history/dominator",
+      "title": "Norton Dominator — Model88 à cadre Featherbed dans la chronologie1952",
+      "organization": "Norton Owners Club",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-21",
+      "reliability": "B",
+      "type": "archive"
+    },
+    "dominator88-show": {
+      "url": "https://www.nortonownersclub.org/models/heavy-twins",
+      "title": "Norton Model88 — présentation de 1951 et évolutions annuelles",
+      "organization": "Norton Owners Club",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-21",
+      "reliability": "B",
+      "type": "archive"
+    },
+    "cruiser": {
+      "url": "https://www.ducati.com/ww/en/heritage/1926-1945/gian-luigi-capellino",
+      "title": "Ducati Heritage — lancement du Cruiser175 en 1952",
+      "organization": "Ducati",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-21",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "cruiser-technical": {
+      "url": "https://www.moto-collection.org/moto-collection/fmd-moto-Ducati-3315.htm",
+      "title": "Ducati175 Cruiser — fabrication1952–1954 et description mécanique",
+      "organization": "François-Marie Dumas / Didier Ganneau, Moto Collection",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-21",
+      "reliability": "B",
+      "type": "archive"
+    },
+    "nsu-max": {
+      "url": "https://www.nsu24.de/download/1953%20NSU%20Max%20wienochnie.pdf",
+      "title": "NSU Max wie noch nie — présérie de septembre1952, série début1953",
+      "organization": "Archives NSU reproduites par NSU24",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-21",
+      "reliability": "B",
+      "type": "archive"
+    },
+    "bsa1952": {
+      "url": "https://www.bsaownersclub.co.uk/bsa-1952-2",
+      "title": "Gamme BSA1952 — B31 et Bantam D1 standard et Spring Frame",
+      "organization": "BSA Owners Club",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-21",
+      "reliability": "B",
+      "type": "archive"
+    },
+    "continued-source-973ddb0c": {
+      "url": "https://sunbeam-fellowship.org/technical/",
+      "title": "Sunbeam S8 — fabrication à partir du printemps 1949",
+      "organization": "Sunbeam Owners Fellowship",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-21",
+      "reliability": "B",
+      "type": "archive",
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    "continued-source-b184cc49": {
+      "url": "https://www.bmbikes.bmw-club.org.uk/specpages/R25-2.htm",
+      "title": "BMW R25/2 — fabrication 1951–1953",
+      "organization": "Phil Hawksley / BMW Club UK",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-21",
+      "reliability": "B",
+      "type": "archive",
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    "continued-source-a1dd065": {
+      "url": "https://www.bmbikes.bmw-club.org.uk/specpages/R51-3.htm",
+      "title": "BMW R51/3 — fabrication 1951–1954, évolutions annuelles distinguées",
+      "organization": "Phil Hawksley / BMW Club UK",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-21",
+      "reliability": "B",
+      "type": "archive",
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    }
+  },
+  "models": [
+    {
+      "id": "1952-bmw-r68",
+      "manufacturer": "BMW",
+      "brand": "BMW",
+      "name": "R 68",
+      "origin_country": "Allemagne",
+      "status": "production",
+      "description": "Le BMW Club UK documente la R68 produite de 1952 à 1954. Son boxer de 594 cm³ est associé à quatre rapports. Les freins et moyeux modifiés en 1954 ne sont pas attribués aux premières machines ; la date de production ne prétend pas dater le premier prototype.",
+      "construction": {
+        "year": 1952,
+        "precision": "exact",
+        "note": "Le BMW Club UK documente la R68 produite de 1952 à 1954. Son boxer de 594 cm³ est associé à quatre rapports. Les freins et moyeux modifiés en 1954 ne sont pas attribués aux premières machines ; la date de production ne prétend pas dater le premier prototype."
+      },
+      "sources": [
+        "r68"
+      ],
+      "technical": {
+        "displacement_cc": 594,
+        "cylinders": 2,
+        "engine_type": "Bicylindre boxer quatre-temps",
+        "gears": 4
+      },
+      "dates": {
+        "production_start_year": 1952,
+        "production_end_year": 1954
+      },
+      "specializations": [
+        "road"
+      ]
+    },
+    {
+      "id": "1952-norton-dominator88",
+      "manufacturer": "Norton",
+      "brand": "Norton",
+      "name": "Dominator Model 88 — premières séries",
+      "origin_country": "Royaume-Uni",
+      "status": "production",
+      "description": "La chronologie du Norton Owners Club documente le Model88 à cadre Featherbed pour 1952. Une autre notice du club situe sa présentation au salon de 1951 : aucune date de première construction n’est déduite de ce seul lancement. Il reste distinct du Model7 et des versions SS ou Slimline ultérieures.",
+      "construction": {
+        "year": 1952,
+        "precision": "exact",
+        "note": "La chronologie du Norton Owners Club documente le Model88 à cadre Featherbed pour 1952. Une autre notice du club situe sa présentation au salon de 1951 : aucune date de première construction n’est déduite de ce seul lancement. Il reste distinct du Model7 et des versions SS ou Slimline ultérieures."
+      },
+      "sources": [
+        "dominator88",
+        "dominator88-show"
+      ],
+      "technical": {
+        "displacement_cc": 500,
+        "cylinders": 2
+      },
+      "technical_sources": {
+        "displacement_cc": "dominator88-show",
+        "cylinders": "dominator88-show"
+      },
+      "specializations": [
+        "road"
+      ]
+    },
+    {
+      "id": "1952-ducati-cruiser175",
+      "manufacturer": "Ducati",
+      "brand": "Ducati",
+      "name": "Cruiser 175",
+      "origin_country": "Italie",
+      "status": "production",
+      "description": "Ducati situe le lancement du Cruiser175 en 1952. Ce scooter quatre-temps à transmission automatique reste distinct des petites motos et moteurs Cucciolo antérieurs. Les caractéristiques inconnues des premiers exemplaires ne sont pas complétées avec celles d’une autre version.",
+      "construction": {
+        "year": 1952,
+        "precision": "exact",
+        "note": "Ducati situe le lancement du Cruiser175 en 1952. Ce scooter quatre-temps à transmission automatique reste distinct des petites motos et moteurs Cucciolo antérieurs. Les caractéristiques inconnues des premiers exemplaires ne sont pas complétées avec celles d’une autre version."
+      },
+      "sources": [
+        "cruiser",
+        "cruiser-technical"
+      ],
+      "technical": {
+        "displacement_cc": 175,
+        "cylinders": 1,
+        "engine_type": "Monocylindre quatre-temps"
+      },
+      "dates": {
+        "production_start_year": 1952
+      },
+      "technical_sources": {
+        "displacement_cc": "cruiser-technical",
+        "cylinders": "cruiser-technical",
+        "engine_type": "cruiser-technical"
+      },
+      "specializations": [
+        "road"
+      ]
+    },
+    {
+      "id": "1952-nsu-max",
+      "manufacturer": "NSU",
+      "brand": "NSU",
+      "name": "Max — présérie",
+      "origin_country": "Allemagne",
+      "status": "pre_production",
+      "description": "La brochure historique reproduite par NSU24 distingue la présérie de septembre 1952 de la production de série commencée au début de 1953. La fiche de 1952 décrit donc une présérie construite, sans présenter les caractéristiques commerciales de 1953 comme une mesure de chaque exemplaire initial. Les Spezialmax, Supermax et machines de compétition ultérieures restent distinctes.",
+      "construction": {
+        "year": 1952,
+        "precision": "exact",
+        "note": "La brochure historique reproduite par NSU24 distingue la présérie de septembre 1952 de la production de série commencée au début de 1953. La fiche de 1952 décrit donc une présérie construite, sans présenter les caractéristiques commerciales de 1953 comme une mesure de chaque exemplaire initial. Les Spezialmax, Supermax et machines de compétition ultérieures restent distinctes."
+      },
+      "sources": [
+        "nsu-max"
+      ],
+      "technical": {},
+      "dates": {
+        "production_start_year": 1953
+      },
+      "specializations": [
+        "road"
+      ]
+    }
+  ],
+  "attestations": [
+    {
+      "id": "construction-1952-1945-bsa-b31",
+      "vehicle_id": "1945-bsa-b31",
+      "year": 1952,
+      "sources": [
+        "bsa1952"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "La gamme BSA1952 documente la B31, sans création d’une nouvelle fiche de millésime."
+    },
+    {
+      "id": "construction-1952-1948-bsa-bantam-d1",
+      "vehicle_id": "1948-bsa-bantam-d1",
+      "year": 1952,
+      "sources": [
+        "bsa1952"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "La gamme BSA1952 comporte la D1 standard et la variante à suspension arrière. La famille existante est réutilisée sans recopier les équipements de cette variante."
+    },
+    {
+      "id": "construction-1952-1950-bsa-a10-golden-flash",
+      "vehicle_id": "1950-bsa-a10-golden-flash",
+      "year": 1952,
+      "sources": [
+        "bsa1952"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "La gamme BSA1952 documente l’A10 Golden Flash ; la famille existante est réutilisée sans créer une fiche par année."
+    },
+    {
+      "id": "construction-1952-1949-sunbeam-s8",
+      "vehicle_id": "1949-sunbeam-s8",
+      "year": 1952,
+      "sources": [
+        "continued-source-973ddb0c"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "La période de fabrication déjà documentée 1949–1956 comprend 1952. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire."
+    },
+    {
+      "id": "construction-1952-1951-bmw-r25-2",
+      "vehicle_id": "1951-bmw-r25-2",
+      "year": 1952,
+      "sources": [
+        "continued-source-b184cc49"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "La période de fabrication déjà documentée 1951–1953 comprend 1952. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire."
+    },
+    {
+      "id": "construction-1952-1951-bmw-r51-3",
+      "vehicle_id": "1951-bmw-r51-3",
+      "year": 1952,
+      "sources": [
+        "continued-source-a1dd065"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "La période de fabrication déjà documentée 1951–1954 comprend 1952. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire."
+    }
+  ]
+}
