@@ -23,7 +23,7 @@ L’interface suit une présentation muséale double thème (**Noir Musée** par
 
 ## Données et extension
 
-`public/inventory.json` contient 257 fiches normalisées (dont 223 vérifiées, 103 constructeurs, 623 sources, 26 lots de recherche et 182 attestations annuelles), ainsi que les anciennes fiches non validées conservées pour compatibilité. Les 54 nouvelles candidates du lot 1901–1910 sont séparées dans `research_batches`, hors de la liste des véhicules. C’est la source historique chargée par `HistoryProvider`, puis conservée dans IndexedDB. `data/models.json` et le catalogue généré `public/motos.json` alimentent le pipeline iconographique ; ils ne remplacent pas les assertions documentaires de l’inventaire. Pour plusieurs milliers d’entrées, prévoir une API paginée, déplacer les filtres et la recherche côté API et charger les pages avec le même IntersectionObserver. Les collections référencent les identifiants techniques stables.
+`public/inventory.json` contient 261 fiches normalisées (dont 227 vérifiées, 104 constructeurs, 633 sources, 27 lots de recherche et 185 attestations annuelles), ainsi que les anciennes fiches non validées conservées pour compatibilité. Les 54 nouvelles candidates du lot 1901–1910 sont séparées dans `research_batches`, hors de la liste des véhicules. C’est la source historique chargée par `HistoryProvider`, puis conservée dans IndexedDB. `data/models.json` et le catalogue généré `public/motos.json` alimentent le pipeline iconographique ; ils ne remplacent pas les assertions documentaires de l’inventaire. Pour plusieurs milliers d’entrées, prévoir une API paginée, déplacer les filtres et la recherche côté API et charger les pages avec le même IntersectionObserver. Les collections référencent les identifiants techniques stables.
 
 IndexedDB conserve les collections et les 20 dernières consultations. Workbox précache l’interface et le catalogue ; les images locales optimisées sont distribuées en trois tailles et mises en cache à la consultation. Un visuel de secours local remplace les photos absentes ou non validées. Les favoris restent propres à l’appareil ; pas de synchronisation serveur.
 
@@ -172,3 +172,7 @@ Trois nouvelles fiches : Cushman Model 53 Airborne, DKW NZ350-1 et Indian Chief.
 ## Lot 1945
 
 Quatre nouvelles fiches : Piaggio MP6 (prototype construit), AJS 16M, BSA B31 et Harley-Davidson U. Quatre continuités documentées, soit 257 véhicules au catalogue. Trois photos Commons créditées d’autres millésimes ; le MP6 conserve le visuel de secours faute d’image identifiée et réutilisable validée. [Sources et limites](docs/inventories/1945.md).
+
+## Lot 1946
+
+Quatre nouvelles fiches : Vespa 98, Vincent Rapide Series B, Jawa 250 Pérák et IZH-350. Trois continuités sans doublons, soit 261 véhicules. Quatre photos Commons créditées avec les autres millésimes et variantes signalés. [Sources et limites](docs/inventories/1946.md).

@@ -1,0 +1,253 @@
+{
+  "sources": {
+    "vespa98": {
+      "url": "https://www.museopiaggio.it/en/models/1-vespa/3-98-mp6",
+      "title": "Vespa 98 — premières machines produites à Pontedera en avril 1946",
+      "organization": "Museo Piaggio",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-20",
+      "reliability": "A",
+      "type": "museum"
+    },
+    "rapide-b": {
+      "url": "https://www.moto-collection.org/moto-collection/fmd-moto-Vincent-HRD-10207.htm",
+      "title": "Vincent-HRD Rapide série B — début de fabrication en septembre 1946",
+      "organization": "Moto Collection / Hugues Desceliers",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-20",
+      "reliability": "B",
+      "type": "archive"
+    },
+    "perak": {
+      "url": "https://motomuseum-hostalek.cz/index.php?grhead=2&id_art=449&id_group=15&nav=01&t=_art_print",
+      "title": "Jawa 250 Pérák — machine présentée au salon de Paris en octobre 1946",
+      "organization": "Jihočeské motocyklové museum / Petr Hošťálek",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-20",
+      "reliability": "B",
+      "type": "museum"
+    },
+    "perak-production": {
+      "url": "https://jawa-moto.ch/about-jawa/",
+      "title": "Jawa 250 Pérák — période de production commençant en 1946",
+      "organization": "Jawa Motorcycles Switzerland",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-20",
+      "reliability": "B",
+      "type": "archive"
+    },
+    "izh350": {
+      "url": "https://motomuseum.su/izh-350",
+      "title": "IZH-350 — fabrication à l’usine d’Ijevsk de 1946 à 1951",
+      "organization": "Musée des motocyclettes d’Ijevsk",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-20",
+      "reliability": "B",
+      "type": "museum"
+    },
+    "izh-museum": {
+      "url": "https://nmur.ru/afisha/vstrecha-yubilejnaya-moto-letopis-2021-na-vystavke-izhevskie-motoczikly",
+      "title": "IZH-350 — 75e anniversaire de la première série d’après-guerre en 2021",
+      "organization": "Musée national de la République d’Oudmourtie, K. Gerd",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-20",
+      "reliability": "B",
+      "type": "museum"
+    },
+    "16m-1946": {
+      "url": "https://nationalmotormuseum.org.uk/collections/vehicles/ajs-model-16m/",
+      "title": "AJS16M — exemplaire de 1946 conservé à Beaulieu",
+      "organization": "National Motor Museum, Beaulieu",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-20",
+      "reliability": "B",
+      "type": "museum"
+    },
+    "b31-1946": {
+      "url": "https://www.moto-collection.org/moto-collection/fmd-moto-BSA-7102.htm",
+      "title": "BSA B31 — période de fabrication débutant en 1945 et comprenant 1946",
+      "organization": "François-Marie Dumas / Moto Collection",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-20",
+      "reliability": "B",
+      "type": "archive"
+    },
+    "continued-source-27a83515": {
+      "url": "https://www.mladejov.cz/jawa-350-ohv",
+      "title": "JAWA 350 OHV — fabrication 1935–1946",
+      "organization": "Průmyslové muzeum Mladějov",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-09",
+      "reliability": "B",
+      "type": "museum",
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    }
+  },
+  "models": [
+    {
+      "id": "1946-piaggio-vespa98",
+      "manufacturer": "Piaggio",
+      "brand": "Piaggio",
+      "name": "Vespa 98 — première série",
+      "origin_country": "Italie",
+      "status": "production",
+      "description": "Le musée Piaggio documente la fabrication des cinquante premières Vespa de série à Pontedera lors de leur présentation en avril 1946. Cette famille commerciale reste distincte du prototype MP6 de 1945 déjà inventorié. Certains véhicules d’exportation avaient un moteur125 : la cylindrée98 n’est pas généralisée à tous les véhicules produits cette année.",
+      "construction": {
+        "year": 1946,
+        "precision": "exact",
+        "note": "Le musée Piaggio documente la fabrication des cinquante premières Vespa de série à Pontedera lors de leur présentation en avril 1946. Cette famille commerciale reste distincte du prototype MP6 de 1945 déjà inventorié. Certains véhicules d’exportation avaient un moteur125 : la cylindrée98 n’est pas généralisée à tous les véhicules produits cette année."
+      },
+      "sources": [
+        "vespa98"
+      ],
+      "technical": {
+        "displacement_cc": 98,
+        "cylinders": 1,
+        "engine_type": "Monocylindre deux-temps"
+      },
+      "dates": {
+        "production_start_year": 1946
+      },
+      "specializations": [
+        "road"
+      ]
+    },
+    {
+      "id": "1946-vincent-rapide-b",
+      "manufacturer": "Vincent",
+      "brand": "Vincent",
+      "name": "Rapide — Series B",
+      "origin_country": "Royaume-Uni",
+      "status": "production",
+      "description": "L’étude de Moto Collection situe le début de fabrication de la Rapide série B en septembre 1946. Le bicylindre en V et sa boîte forment un ensemble profondément remanié par rapport à la série A d’avant-guerre. La fourche Brampton de la série B ne doit pas être remplacée dans les illustrations par la fourche Girdraulic d’une série C ; les machines de compétition sont signalées comme telles.",
+      "construction": {
+        "year": 1946,
+        "precision": "exact",
+        "note": "L’étude de Moto Collection situe le début de fabrication de la Rapide série B en septembre 1946. Le bicylindre en V et sa boîte forment un ensemble profondément remanié par rapport à la série A d’avant-guerre. La fourche Brampton de la série B ne doit pas être remplacée dans les illustrations par la fourche Girdraulic d’une série C ; les machines de compétition sont signalées comme telles."
+      },
+      "sources": [
+        "rapide-b"
+      ],
+      "technical": {
+        "cylinders": 2,
+        "engine_type": "Bicylindre en V quatre-temps",
+        "gears": 4
+      },
+      "dates": {
+        "production_start_year": 1946
+      },
+      "specializations": [
+        "road"
+      ]
+    },
+    {
+      "id": "1946-jawa-perak250",
+      "manufacturer": "JAWA",
+      "brand": "JAWA",
+      "name": "250 Pérák — premières séries",
+      "origin_country": "Tchécoslovaquie",
+      "status": "production",
+      "description": "Le musée de České Budějovice documente la Jawa 250 Pérák présentée au salon de Paris en octobre 1946. Son monocylindre deux-temps est associé à une boîte à quatre rapports et à la suspension des deux roues. Cette250 reste distincte des350 bicylindres ultérieures et de la 350OHV d’avant-guerre déjà présente.",
+      "construction": {
+        "year": 1946,
+        "precision": "exact",
+        "note": "Le musée de České Budějovice documente la Jawa 250 Pérák présentée au salon de Paris en octobre 1946. Son monocylindre deux-temps est associé à une boîte à quatre rapports et à la suspension des deux roues. Cette250 reste distincte des350 bicylindres ultérieures et de la 350OHV d’avant-guerre déjà présente."
+      },
+      "sources": [
+        "perak",
+        "perak-production"
+      ],
+      "technical": {
+        "displacement_cc": 248.5,
+        "cylinders": 1,
+        "engine_type": "Monocylindre deux-temps",
+        "gears": 4
+      },
+      "dates": {
+        "production_start_year": 1946
+      },
+      "date_sources": {
+        "production_start_year": "perak-production"
+      },
+      "specializations": [
+        "road"
+      ]
+    },
+    {
+      "id": "1946-izh350",
+      "manufacturer": "Usine mécanique d’Ijevsk (Izhmash)",
+      "brand": "IZH",
+      "name": "350 — première série d’après-guerre",
+      "origin_country": "URSS",
+      "status": "production",
+      "description": "Le musée d’Ijevsk documente la production de l’IZH-350 de 1946 à 1951, dérivée de la DKW NZ350. Cette routière à fourche à parallélogramme reste distincte de la 350S sportive apparue en 1948 et de l’IZH49 ultérieure. La période de famille ne redéfinit pas la date individuelle d’un autre exemplaire photographié.",
+      "construction": {
+        "year": 1946,
+        "precision": "exact",
+        "note": "Le musée d’Ijevsk documente la production de l’IZH-350 de 1946 à 1951, dérivée de la DKW NZ350. Cette routière à fourche à parallélogramme reste distincte de la 350S sportive apparue en 1948 et de l’IZH49 ultérieure. La période de famille ne redéfinit pas la date individuelle d’un autre exemplaire photographié."
+      },
+      "sources": [
+        "izh350",
+        "izh-museum"
+      ],
+      "technical": {
+        "displacement_cc": 346
+      },
+      "dates": {
+        "production_start_year": 1946,
+        "production_end_year": 1951
+      },
+      "specializations": [
+        "road"
+      ]
+    }
+  ],
+  "attestations": [
+    {
+      "id": "construction-1946-1945-ajs-16m",
+      "vehicle_id": "1945-ajs-16m",
+      "year": 1946,
+      "sources": [
+        "16m-1946"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "Le musée de Beaulieu conserve une AJS16M de 1946. La famille de 1945 est réutilisée, sans créer de doublon ni recopier les équipements de cet exemplaire."
+    },
+    {
+      "id": "construction-1946-1945-bsa-b31",
+      "vehicle_id": "1945-bsa-b31",
+      "year": 1946,
+      "sources": [
+        "b31-1946"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "La période de fabrication publiée pour la B31 comprend 1946. Cette attestation porte sur la famille, et non sur une fabrication en 1946 de la XB31.1221 de 1945 livrée en 1946."
+    },
+    {
+      "id": "construction-1946-1935-jawa-350ohv",
+      "vehicle_id": "1935-jawa-350ohv",
+      "year": 1946,
+      "sources": [
+        "continued-source-27a83515"
+      ],
+      "historical_status": "production",
+      "specializations": [],
+      "note": "La période de fabrication déjà documentée 1935–1946 comprend 1946. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire."
+    }
+  ]
+}

@@ -92460,6 +92460,1701 @@
         "verified": true,
         "note": "Le musée Motorworld conserve une Harley-Davidson U civile de 1945, proposée cette année dans la teinte grise de la production civile autorisée. Cette famille est distincte des EL à soupapes en tête, des WLA/WLC et de la XA expérimentale. L’année documente l’exemplaire, sans fixer la première fabrication de la famille U ni transposer les équipements d’un autre modèle."
       }
+    },
+    {
+      "id": "1946-piaggio-vespa98",
+      "name": "Vespa 98 — première série",
+      "aliases": [
+        "Piaggio Vespa 98 — première série"
+      ],
+      "manufacturer_id": "manufacturer-9d21ef8f",
+      "brand_id": "brand-9d21ef8f",
+      "origin_country": "Italie",
+      "category": "motorcycle",
+      "subcategory": "gasoline",
+      "propulsion": "gasoline",
+      "specializations": [
+        "road"
+      ],
+      "historical_status": "production",
+      "existence_verified": true,
+      "variant": null,
+      "edition": null,
+      "description": "Le musée Piaggio documente la fabrication des cinquante premières Vespa de série à Pontedera lors de leur présentation en avril 1946. Cette famille commerciale reste distincte du prototype MP6 de 1945 déjà inventorié. Certains véhicules d’exportation avaient un moteur125 : la cylindrée98 n’est pas généralisée à tous les véhicules produits cette année.",
+      "dates": {
+        "design_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "patent_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "prototype_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "production_start_year": {
+          "year": 1946,
+          "earliest": null,
+          "latest": null,
+          "precision": "exact",
+          "source_ids": [
+            "source-4dfb45e2"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "Le musée Piaggio documente la fabrication des cinquante premières Vespa de série à Pontedera lors de leur présentation en avril 1946. Cette famille commerciale reste distincte du prototype MP6 de 1945 déjà inventorié. Certains véhicules d’exportation avaient un moteur125 : la cylindrée98 n’est pas généralisée à tous les véhicules produits cette année."
+        },
+        "production_end_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "commercialization_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        }
+      },
+      "technical": {
+        "engine_type": "Monocylindre deux-temps",
+        "cylinders": 1,
+        "displacement_cc": 98,
+        "power_hp": null,
+        "power_kw": null,
+        "torque_nm": null,
+        "cooling": null,
+        "transmission": null,
+        "gears": null,
+        "starting": null,
+        "top_speed_kmh": null,
+        "weight_kg": null,
+        "chassis": null,
+        "brakes": null,
+        "length_mm": null,
+        "width_mm": null,
+        "height_mm": null,
+        "wheelbase_mm": null
+      },
+      "production": {
+        "units_built": null,
+        "manufacturing_countries": [],
+        "type": null,
+        "period_note": null,
+        "notes": null
+      },
+      "source_ids": [
+        "source-4dfb45e2",
+        "source-a3467c4c"
+      ],
+      "evidence": [
+        {
+          "id": "evidence-f8a57f99",
+          "field_path": "documented_construction",
+          "value": {
+            "year": 1946,
+            "earliest": null,
+            "latest": null,
+            "precision": "exact"
+          },
+          "source_ids": [
+            "source-4dfb45e2"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-20"
+        },
+        {
+          "id": "evidence-dc2f2813",
+          "field_path": "specializations",
+          "value": [
+            "road"
+          ],
+          "source_ids": [
+            "source-4dfb45e2"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-20"
+        },
+        {
+          "id": "evidence-3ba61e8c",
+          "field_path": "dates.production_start_year",
+          "value": {
+            "year": 1946,
+            "precision": "exact"
+          },
+          "source_ids": [
+            "source-4dfb45e2"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-20"
+        },
+        {
+          "id": "evidence-f3ff3c73",
+          "field_path": "technical.displacement_cc",
+          "value": 98,
+          "source_ids": [
+            "source-4dfb45e2"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-20"
+        },
+        {
+          "id": "evidence-46e66648",
+          "field_path": "technical.cylinders",
+          "value": 1,
+          "source_ids": [
+            "source-4dfb45e2"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-20"
+        },
+        {
+          "id": "evidence-c26346a8",
+          "field_path": "technical.engine_type",
+          "value": "Monocylindre deux-temps",
+          "source_ids": [
+            "source-4dfb45e2"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-20"
+        },
+        {
+          "id": "evidence-9253a596",
+          "field_path": "name",
+          "value": "Vespa 98 — première série",
+          "source_ids": [
+            "source-4dfb45e2"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-20"
+        },
+        {
+          "id": "evidence-91f056fd",
+          "field_path": "manufacturer_id",
+          "value": "manufacturer-9d21ef8f",
+          "source_ids": [
+            "source-4dfb45e2"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-20"
+        },
+        {
+          "id": "evidence-6910731a",
+          "field_path": "origin_country",
+          "value": "Italie",
+          "source_ids": [
+            "source-4dfb45e2"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-20"
+        },
+        {
+          "id": "evidence-d3909a86",
+          "field_path": "existence_verified",
+          "value": true,
+          "source_ids": [
+            "source-4dfb45e2"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-20"
+        },
+        {
+          "id": "evidence-de0e59ef",
+          "field_path": "historical_status",
+          "value": "production",
+          "source_ids": [
+            "source-4dfb45e2"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-20"
+        },
+        {
+          "id": "evidence-99ba305a",
+          "field_path": "category",
+          "value": "motorcycle",
+          "source_ids": [
+            "source-4dfb45e2"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-20"
+        },
+        {
+          "id": "evidence-8c139b35",
+          "field_path": "subcategory",
+          "value": "gasoline",
+          "source_ids": [
+            "source-4dfb45e2"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-20"
+        },
+        {
+          "id": "evidence-a3394d4a",
+          "field_path": "propulsion",
+          "value": "gasoline",
+          "source_ids": [
+            "source-4dfb45e2"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-20"
+        }
+      ],
+      "contradictions": [],
+      "justifications": [],
+      "relationships": [],
+      "confidence": {
+        "global": "A",
+        "dates": "A",
+        "technical": "A",
+        "production": "A"
+      },
+      "review": {
+        "status": "verified",
+        "reviewed_at": "2026-12-20",
+        "note": "Validation limitée aux faits renseignés et à l’identité de la version ; valeurs inconnues nulles, sources et dates indépendantes conservées."
+      },
+      "history": [
+        {
+          "at": "2026-12-20",
+          "action": "integrate_1946_1946",
+          "note": "Existence et version documentées avant insertion. Les fiches antérieures ne sont pas réécrites."
+        }
+      ],
+      "legacy": {
+        "id": "1946-piaggio-vespa98",
+        "brand": "Piaggio",
+        "model": "Vespa 98 — première série",
+        "year": null,
+        "endYear": null,
+        "country": "Italie",
+        "category": "Vintage",
+        "description": "Le musée Piaggio documente la fabrication des cinquante premières Vespa de série à Pontedera lors de leur présentation en avril 1946. Cette famille commerciale reste distincte du prototype MP6 de 1945 déjà inventorié. Certains véhicules d’exportation avaient un moteur125 : la cylindrée98 n’est pas généralisée à tous les véhicules produits cette année.",
+        "sourcePage": "https://www.museopiaggio.it/en/models/1-vespa/3-98-mp6",
+        "photo": {
+          "fileTitle": "File:1947 Vespa 98 100cc.jpg",
+          "pageId": 4545569,
+          "sourceSha1": "2499c47d16fff892696f2912e54906980fd06a64",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/1947_Vespa_98_100cc.jpg/960px-1947_Vespa_98_100cc.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d3/1947_Vespa_98_100cc.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:1947_Vespa_98_100cc.jpg",
+          "author": "Jay Cross",
+          "attribution": "",
+          "creditLine": "originally posted to Flickr as DSC06465",
+          "width": 1944,
+          "height": 2592,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY 2.0",
+            "url": "https://creativecommons.org/licenses/by/2.0/",
+            "shareAlike": false,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "checkedAt": "2026-12-20T09:25:32.127843+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d3/1947_Vespa_98_100cc.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2026-12-20T09:23:57.198513+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1946-piaggio-vespa98-4df894764a03-480.webp",
+            "800": "/images/1946-piaggio-vespa98-4df894764a03-800.webp",
+            "1600": "/images/1946-piaggio-vespa98-4df894764a03-1600.webp"
+          },
+          "image": "/images/1946-piaggio-vespa98-4df894764a03-1600.webp",
+          "match": "approximate",
+          "reviewNote": "Vespa 98 donnée comme 1947 dans Commons, autre millésime de la famille. Le titre du fichier emploie100cc comme désignation ; les98cm³ de la fiche viennent du musée Piaggio. Ce cliché ne représente pas le prototype MP6 de 1945.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2026-12-20"
+        },
+        "image": "/images/1946-piaggio-vespa98-4df894764a03-1600.webp",
+        "gallery": [],
+        "photoStatus": "approximate",
+        "photoStatusNote": "Vespa 98 donnée comme 1947 dans Commons, autre millésime de la famille. Le titre du fichier emploie100cc comme désignation ; les98cm³ de la fiche viennent du musée Piaggio. Ce cliché ne représente pas le prototype MP6 de 1945."
+      },
+      "media": {
+        "photo": {
+          "fileTitle": "File:1947 Vespa 98 100cc.jpg",
+          "pageId": 4545569,
+          "sourceSha1": "2499c47d16fff892696f2912e54906980fd06a64",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/1947_Vespa_98_100cc.jpg/960px-1947_Vespa_98_100cc.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d3/1947_Vespa_98_100cc.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:1947_Vespa_98_100cc.jpg",
+          "author": "Jay Cross",
+          "attribution": "",
+          "creditLine": "originally posted to Flickr as DSC06465",
+          "width": 1944,
+          "height": 2592,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY 2.0",
+            "url": "https://creativecommons.org/licenses/by/2.0/",
+            "shareAlike": false,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "checkedAt": "2026-12-20T09:25:32.127843+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d3/1947_Vespa_98_100cc.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2026-12-20T09:23:57.198513+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1946-piaggio-vespa98-4df894764a03-480.webp",
+            "800": "/images/1946-piaggio-vespa98-4df894764a03-800.webp",
+            "1600": "/images/1946-piaggio-vespa98-4df894764a03-1600.webp"
+          },
+          "image": "/images/1946-piaggio-vespa98-4df894764a03-1600.webp",
+          "match": "approximate",
+          "reviewNote": "Vespa 98 donnée comme 1947 dans Commons, autre millésime de la famille. Le titre du fichier emploie100cc comme désignation ; les98cm³ de la fiche viennent du musée Piaggio. Ce cliché ne représente pas le prototype MP6 de 1945.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2026-12-20"
+        },
+        "gallery": [],
+        "photoStatus": "approximate",
+        "photoStatusNote": "Vespa 98 donnée comme 1947 dans Commons, autre millésime de la famille. Le titre du fichier emploie100cc comme désignation ; les98cm³ de la fiche viennent du musée Piaggio. Ce cliché ne représente pas le prototype MP6 de 1945."
+      },
+      "historical_manufacturer": null,
+      "documented_construction": {
+        "year": 1946,
+        "earliest": null,
+        "latest": null,
+        "precision": "exact",
+        "source_ids": [
+          "source-4dfb45e2"
+        ],
+        "confidence": "A",
+        "verified": true,
+        "note": "Le musée Piaggio documente la fabrication des cinquante premières Vespa de série à Pontedera lors de leur présentation en avril 1946. Cette famille commerciale reste distincte du prototype MP6 de 1945 déjà inventorié. Certains véhicules d’exportation avaient un moteur125 : la cylindrée98 n’est pas généralisée à tous les véhicules produits cette année."
+      }
+    },
+    {
+      "id": "1946-vincent-rapide-b",
+      "name": "Rapide — Series B",
+      "aliases": [
+        "Vincent Rapide — Series B"
+      ],
+      "manufacturer_id": "manufacturer-ce877948",
+      "brand_id": "brand-ce877948",
+      "origin_country": "Royaume-Uni",
+      "category": "motorcycle",
+      "subcategory": "gasoline",
+      "propulsion": "gasoline",
+      "specializations": [
+        "road"
+      ],
+      "historical_status": "production",
+      "existence_verified": true,
+      "variant": null,
+      "edition": null,
+      "description": "L’étude de Moto Collection situe le début de fabrication de la Rapide série B en septembre 1946. Le bicylindre en V et sa boîte forment un ensemble profondément remanié par rapport à la série A d’avant-guerre. La fourche Brampton de la série B ne doit pas être remplacée dans les illustrations par la fourche Girdraulic d’une série C ; les machines de compétition sont signalées comme telles.",
+      "dates": {
+        "design_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "patent_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "prototype_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "production_start_year": {
+          "year": 1946,
+          "earliest": null,
+          "latest": null,
+          "precision": "exact",
+          "source_ids": [
+            "source-924eef1f"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "L’étude de Moto Collection situe le début de fabrication de la Rapide série B en septembre 1946. Le bicylindre en V et sa boîte forment un ensemble profondément remanié par rapport à la série A d’avant-guerre. La fourche Brampton de la série B ne doit pas être remplacée dans les illustrations par la fourche Girdraulic d’une série C ; les machines de compétition sont signalées comme telles."
+        },
+        "production_end_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "commercialization_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        }
+      },
+      "technical": {
+        "engine_type": "Bicylindre en V quatre-temps",
+        "cylinders": 2,
+        "displacement_cc": null,
+        "power_hp": null,
+        "power_kw": null,
+        "torque_nm": null,
+        "cooling": null,
+        "transmission": null,
+        "gears": 4,
+        "starting": null,
+        "top_speed_kmh": null,
+        "weight_kg": null,
+        "chassis": null,
+        "brakes": null,
+        "length_mm": null,
+        "width_mm": null,
+        "height_mm": null,
+        "wheelbase_mm": null
+      },
+      "production": {
+        "units_built": null,
+        "manufacturing_countries": [],
+        "type": null,
+        "period_note": null,
+        "notes": null
+      },
+      "source_ids": [
+        "source-924eef1f",
+        "source-f8a16e33"
+      ],
+      "evidence": [
+        {
+          "id": "evidence-4c2933a0",
+          "field_path": "documented_construction",
+          "value": {
+            "year": 1946,
+            "earliest": null,
+            "latest": null,
+            "precision": "exact"
+          },
+          "source_ids": [
+            "source-924eef1f"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-20"
+        },
+        {
+          "id": "evidence-9e6dfbfc",
+          "field_path": "specializations",
+          "value": [
+            "road"
+          ],
+          "source_ids": [
+            "source-924eef1f"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-20"
+        },
+        {
+          "id": "evidence-af8f39f9",
+          "field_path": "dates.production_start_year",
+          "value": {
+            "year": 1946,
+            "precision": "exact"
+          },
+          "source_ids": [
+            "source-924eef1f"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-20"
+        },
+        {
+          "id": "evidence-59e4aac",
+          "field_path": "technical.cylinders",
+          "value": 2,
+          "source_ids": [
+            "source-924eef1f"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-20"
+        },
+        {
+          "id": "evidence-7c172b5c",
+          "field_path": "technical.engine_type",
+          "value": "Bicylindre en V quatre-temps",
+          "source_ids": [
+            "source-924eef1f"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-20"
+        },
+        {
+          "id": "evidence-caa8f375",
+          "field_path": "technical.gears",
+          "value": 4,
+          "source_ids": [
+            "source-924eef1f"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-20"
+        },
+        {
+          "id": "evidence-7ff20a63",
+          "field_path": "name",
+          "value": "Rapide — Series B",
+          "source_ids": [
+            "source-924eef1f"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-20"
+        },
+        {
+          "id": "evidence-b558cfcc",
+          "field_path": "manufacturer_id",
+          "value": "manufacturer-ce877948",
+          "source_ids": [
+            "source-924eef1f"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-20"
+        },
+        {
+          "id": "evidence-8caf2bd4",
+          "field_path": "origin_country",
+          "value": "Royaume-Uni",
+          "source_ids": [
+            "source-924eef1f"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-20"
+        },
+        {
+          "id": "evidence-c7fb934f",
+          "field_path": "existence_verified",
+          "value": true,
+          "source_ids": [
+            "source-924eef1f"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-20"
+        },
+        {
+          "id": "evidence-6c429560",
+          "field_path": "historical_status",
+          "value": "production",
+          "source_ids": [
+            "source-924eef1f"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-20"
+        },
+        {
+          "id": "evidence-68e1597f",
+          "field_path": "category",
+          "value": "motorcycle",
+          "source_ids": [
+            "source-924eef1f"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-20"
+        },
+        {
+          "id": "evidence-234c6786",
+          "field_path": "subcategory",
+          "value": "gasoline",
+          "source_ids": [
+            "source-924eef1f"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-20"
+        },
+        {
+          "id": "evidence-1b8045f",
+          "field_path": "propulsion",
+          "value": "gasoline",
+          "source_ids": [
+            "source-924eef1f"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-20"
+        }
+      ],
+      "contradictions": [],
+      "justifications": [],
+      "relationships": [],
+      "confidence": {
+        "global": "B",
+        "dates": "B",
+        "technical": "B",
+        "production": "B"
+      },
+      "review": {
+        "status": "verified",
+        "reviewed_at": "2026-12-20",
+        "note": "Validation limitée aux faits renseignés et à l’identité de la version ; valeurs inconnues nulles, sources et dates indépendantes conservées."
+      },
+      "history": [
+        {
+          "at": "2026-12-20",
+          "action": "integrate_1946_1946",
+          "note": "Existence et version documentées avant insertion. Les fiches antérieures ne sont pas réécrites."
+        }
+      ],
+      "legacy": {
+        "id": "1946-vincent-rapide-b",
+        "brand": "Vincent",
+        "model": "Rapide — Series B",
+        "year": null,
+        "endYear": null,
+        "country": "Royaume-Uni",
+        "category": "Vintage",
+        "description": "L’étude de Moto Collection situe le début de fabrication de la Rapide série B en septembre 1946. Le bicylindre en V et sa boîte forment un ensemble profondément remanié par rapport à la série A d’avant-guerre. La fourche Brampton de la série B ne doit pas être remplacée dans les illustrations par la fourche Girdraulic d’une série C ; les machines de compétition sont signalées comme telles.",
+        "sourcePage": "https://www.moto-collection.org/moto-collection/fmd-moto-Vincent-HRD-10207.htm",
+        "photo": {
+          "fileTitle": "File:1947 Vincent Series B Rapide Special \"Gunga Din\" (3828478887).jpg",
+          "pageId": 29392177,
+          "sourceSha1": "691407b67f0641ace34f07ce1f461a3a7df9ca19",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/1947_Vincent_Series_B_Rapide_Special_%22Gunga_Din%22_%283828478887%29.jpg/960px-1947_Vincent_Series_B_Rapide_Special_%22Gunga_Din%22_%283828478887%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ae/1947_Vincent_Series_B_Rapide_Special_%22Gunga_Din%22_%283828478887%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:1947_Vincent_Series_B_Rapide_Special_%22Gunga_Din%22_(3828478887).jpg",
+          "author": "Craig Howell from San Carlos, CA, USA",
+          "attribution": "",
+          "creditLine": "1947 Vincent Series B Rapide Special \"Gunga Din\"",
+          "width": 3648,
+          "height": 2736,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY 2.0",
+            "url": "https://creativecommons.org/licenses/by/2.0/",
+            "shareAlike": false,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "checkedAt": "2026-12-20T09:25:32.127843+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ae/1947_Vincent_Series_B_Rapide_Special_%22Gunga_Din%22_%283828478887%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2026-12-20T09:23:57.198513+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1946-vincent-rapide-b-4f3d08e4a819-480.webp",
+            "800": "/images/1946-vincent-rapide-b-4f3d08e4a819-800.webp",
+            "1600": "/images/1946-vincent-rapide-b-4f3d08e4a819-1600.webp"
+          },
+          "image": "/images/1946-vincent-rapide-b-4f3d08e4a819-1600.webp",
+          "match": "approximate",
+          "reviewNote": "Special de compétition Gunga Din, série B donnée comme 1947. Illustration d’une variante modifiée et d’un autre millésime ; elle ne certifie ni la configuration routière, ni la fourche, ni les accessoires des premières Rapide B de 1946. Distincte de la sérieA.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2026-12-20"
+        },
+        "image": "/images/1946-vincent-rapide-b-4f3d08e4a819-1600.webp",
+        "gallery": [],
+        "photoStatus": "approximate",
+        "photoStatusNote": "Special de compétition Gunga Din, série B donnée comme 1947. Illustration d’une variante modifiée et d’un autre millésime ; elle ne certifie ni la configuration routière, ni la fourche, ni les accessoires des premières Rapide B de 1946. Distincte de la sérieA."
+      },
+      "media": {
+        "photo": {
+          "fileTitle": "File:1947 Vincent Series B Rapide Special \"Gunga Din\" (3828478887).jpg",
+          "pageId": 29392177,
+          "sourceSha1": "691407b67f0641ace34f07ce1f461a3a7df9ca19",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/1947_Vincent_Series_B_Rapide_Special_%22Gunga_Din%22_%283828478887%29.jpg/960px-1947_Vincent_Series_B_Rapide_Special_%22Gunga_Din%22_%283828478887%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ae/1947_Vincent_Series_B_Rapide_Special_%22Gunga_Din%22_%283828478887%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:1947_Vincent_Series_B_Rapide_Special_%22Gunga_Din%22_(3828478887).jpg",
+          "author": "Craig Howell from San Carlos, CA, USA",
+          "attribution": "",
+          "creditLine": "1947 Vincent Series B Rapide Special \"Gunga Din\"",
+          "width": 3648,
+          "height": 2736,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY 2.0",
+            "url": "https://creativecommons.org/licenses/by/2.0/",
+            "shareAlike": false,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "checkedAt": "2026-12-20T09:25:32.127843+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ae/1947_Vincent_Series_B_Rapide_Special_%22Gunga_Din%22_%283828478887%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2026-12-20T09:23:57.198513+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1946-vincent-rapide-b-4f3d08e4a819-480.webp",
+            "800": "/images/1946-vincent-rapide-b-4f3d08e4a819-800.webp",
+            "1600": "/images/1946-vincent-rapide-b-4f3d08e4a819-1600.webp"
+          },
+          "image": "/images/1946-vincent-rapide-b-4f3d08e4a819-1600.webp",
+          "match": "approximate",
+          "reviewNote": "Special de compétition Gunga Din, série B donnée comme 1947. Illustration d’une variante modifiée et d’un autre millésime ; elle ne certifie ni la configuration routière, ni la fourche, ni les accessoires des premières Rapide B de 1946. Distincte de la sérieA.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2026-12-20"
+        },
+        "gallery": [],
+        "photoStatus": "approximate",
+        "photoStatusNote": "Special de compétition Gunga Din, série B donnée comme 1947. Illustration d’une variante modifiée et d’un autre millésime ; elle ne certifie ni la configuration routière, ni la fourche, ni les accessoires des premières Rapide B de 1946. Distincte de la sérieA."
+      },
+      "historical_manufacturer": null,
+      "documented_construction": {
+        "year": 1946,
+        "earliest": null,
+        "latest": null,
+        "precision": "exact",
+        "source_ids": [
+          "source-924eef1f"
+        ],
+        "confidence": "B",
+        "verified": true,
+        "note": "L’étude de Moto Collection situe le début de fabrication de la Rapide série B en septembre 1946. Le bicylindre en V et sa boîte forment un ensemble profondément remanié par rapport à la série A d’avant-guerre. La fourche Brampton de la série B ne doit pas être remplacée dans les illustrations par la fourche Girdraulic d’une série C ; les machines de compétition sont signalées comme telles."
+      }
+    },
+    {
+      "id": "1946-jawa-perak250",
+      "name": "250 Pérák — premières séries",
+      "aliases": [
+        "JAWA 250 Pérák — premières séries"
+      ],
+      "manufacturer_id": "manufacturer-153e6ee8",
+      "brand_id": "brand-153e6ee8",
+      "origin_country": "Tchécoslovaquie",
+      "category": "motorcycle",
+      "subcategory": "gasoline",
+      "propulsion": "gasoline",
+      "specializations": [
+        "road"
+      ],
+      "historical_status": "production",
+      "existence_verified": true,
+      "variant": null,
+      "edition": null,
+      "description": "Le musée de České Budějovice documente la Jawa 250 Pérák présentée au salon de Paris en octobre 1946. Son monocylindre deux-temps est associé à une boîte à quatre rapports et à la suspension des deux roues. Cette250 reste distincte des350 bicylindres ultérieures et de la 350OHV d’avant-guerre déjà présente.",
+      "dates": {
+        "design_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "patent_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "prototype_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "production_start_year": {
+          "year": 1946,
+          "earliest": null,
+          "latest": null,
+          "precision": "exact",
+          "source_ids": [
+            "source-64b9d8bd"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "Le musée de České Budějovice documente la Jawa 250 Pérák présentée au salon de Paris en octobre 1946. Son monocylindre deux-temps est associé à une boîte à quatre rapports et à la suspension des deux roues. Cette250 reste distincte des350 bicylindres ultérieures et de la 350OHV d’avant-guerre déjà présente."
+        },
+        "production_end_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "commercialization_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        }
+      },
+      "technical": {
+        "engine_type": "Monocylindre deux-temps",
+        "cylinders": 1,
+        "displacement_cc": 248.5,
+        "power_hp": null,
+        "power_kw": null,
+        "torque_nm": null,
+        "cooling": null,
+        "transmission": null,
+        "gears": 4,
+        "starting": null,
+        "top_speed_kmh": null,
+        "weight_kg": null,
+        "chassis": null,
+        "brakes": null,
+        "length_mm": null,
+        "width_mm": null,
+        "height_mm": null,
+        "wheelbase_mm": null
+      },
+      "production": {
+        "units_built": null,
+        "manufacturing_countries": [],
+        "type": null,
+        "period_note": null,
+        "notes": null
+      },
+      "source_ids": [
+        "source-1bd2d99",
+        "source-64b9d8bd",
+        "source-ff6a6dd8"
+      ],
+      "evidence": [
+        {
+          "id": "evidence-fd8150ea",
+          "field_path": "documented_construction",
+          "value": {
+            "year": 1946,
+            "earliest": null,
+            "latest": null,
+            "precision": "exact"
+          },
+          "source_ids": [
+            "source-1bd2d99"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-20"
+        },
+        {
+          "id": "evidence-317542de",
+          "field_path": "specializations",
+          "value": [
+            "road"
+          ],
+          "source_ids": [
+            "source-1bd2d99"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-20"
+        },
+        {
+          "id": "evidence-1c4ba87f",
+          "field_path": "dates.production_start_year",
+          "value": {
+            "year": 1946,
+            "precision": "exact"
+          },
+          "source_ids": [
+            "source-64b9d8bd"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-20"
+        },
+        {
+          "id": "evidence-937eeb1a",
+          "field_path": "technical.displacement_cc",
+          "value": 248.5,
+          "source_ids": [
+            "source-1bd2d99"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-20"
+        },
+        {
+          "id": "evidence-f1943357",
+          "field_path": "technical.cylinders",
+          "value": 1,
+          "source_ids": [
+            "source-1bd2d99"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-20"
+        },
+        {
+          "id": "evidence-d35bc73f",
+          "field_path": "technical.engine_type",
+          "value": "Monocylindre deux-temps",
+          "source_ids": [
+            "source-1bd2d99"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-20"
+        },
+        {
+          "id": "evidence-91ecf58b",
+          "field_path": "technical.gears",
+          "value": 4,
+          "source_ids": [
+            "source-1bd2d99"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-20"
+        },
+        {
+          "id": "evidence-732d4789",
+          "field_path": "name",
+          "value": "250 Pérák — premières séries",
+          "source_ids": [
+            "source-1bd2d99"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-20"
+        },
+        {
+          "id": "evidence-e2ce5f7",
+          "field_path": "manufacturer_id",
+          "value": "manufacturer-153e6ee8",
+          "source_ids": [
+            "source-1bd2d99"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-20"
+        },
+        {
+          "id": "evidence-1faccfaa",
+          "field_path": "origin_country",
+          "value": "Tchécoslovaquie",
+          "source_ids": [
+            "source-1bd2d99"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-20"
+        },
+        {
+          "id": "evidence-80752ed1",
+          "field_path": "existence_verified",
+          "value": true,
+          "source_ids": [
+            "source-1bd2d99"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-20"
+        },
+        {
+          "id": "evidence-49630c06",
+          "field_path": "historical_status",
+          "value": "production",
+          "source_ids": [
+            "source-1bd2d99"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-20"
+        },
+        {
+          "id": "evidence-886adb7d",
+          "field_path": "category",
+          "value": "motorcycle",
+          "source_ids": [
+            "source-1bd2d99"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-20"
+        },
+        {
+          "id": "evidence-a07fd92c",
+          "field_path": "subcategory",
+          "value": "gasoline",
+          "source_ids": [
+            "source-1bd2d99"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-20"
+        },
+        {
+          "id": "evidence-d2b01c5d",
+          "field_path": "propulsion",
+          "value": "gasoline",
+          "source_ids": [
+            "source-1bd2d99"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-20"
+        }
+      ],
+      "contradictions": [],
+      "justifications": [],
+      "relationships": [],
+      "confidence": {
+        "global": "B",
+        "dates": "B",
+        "technical": "B",
+        "production": "B"
+      },
+      "review": {
+        "status": "verified",
+        "reviewed_at": "2026-12-20",
+        "note": "Validation limitée aux faits renseignés et à l’identité de la version ; valeurs inconnues nulles, sources et dates indépendantes conservées."
+      },
+      "history": [
+        {
+          "at": "2026-12-20",
+          "action": "integrate_1946_1946",
+          "note": "Existence et version documentées avant insertion. Les fiches antérieures ne sont pas réécrites."
+        }
+      ],
+      "legacy": {
+        "id": "1946-jawa-perak250",
+        "brand": "JAWA",
+        "model": "250 Pérák — premières séries",
+        "year": null,
+        "endYear": null,
+        "country": "Tchécoslovaquie",
+        "category": "Vintage",
+        "description": "Le musée de České Budějovice documente la Jawa 250 Pérák présentée au salon de Paris en octobre 1946. Son monocylindre deux-temps est associé à une boîte à quatre rapports et à la suspension des deux roues. Cette250 reste distincte des350 bicylindres ultérieures et de la 350OHV d’avant-guerre déjà présente.",
+        "sourcePage": "https://motomuseum-hostalek.cz/index.php?grhead=2&id_art=449&id_group=15&nav=01&t=_art_print",
+        "photo": {
+          "fileTitle": "File:Jawa 250 Pérák.jpg",
+          "pageId": 58576825,
+          "sourceSha1": "35efd4791298eac27ca687ad9c9adc8f7ec340e2",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Jawa_250_P%C3%A9r%C3%A1k.jpg/960px-Jawa_250_P%C3%A9r%C3%A1k.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/01/Jawa_250_P%C3%A9r%C3%A1k.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Jawa_250_P%C3%A9r%C3%A1k.jpg",
+          "author": "Marek Koudelka",
+          "attribution": "",
+          "creditLine": "Own work",
+          "width": 4541,
+          "height": 2498,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "checkedAt": "2026-12-20T09:25:32.127843+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/0/01/Jawa_250_P%C3%A9r%C3%A1k.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2026-12-20T09:25:32.127843+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1946-jawa-perak250-8205dbef2aff-480.webp",
+            "800": "/images/1946-jawa-perak250-8205dbef2aff-800.webp",
+            "1600": "/images/1946-jawa-perak250-8205dbef2aff-1600.webp"
+          },
+          "image": "/images/1946-jawa-perak250-8205dbef2aff-1600.webp",
+          "match": "approximate",
+          "reviewNote": "Jawa 250 Pérák photographiée lors du Veteran Rallye Křivonoska. Autre exemplaire, millésime individuel non confirmé ; les logos, finitions et accessoires ne sont pas attribués aux premières séries de 1946. Ce n’est pas une 350 bicylindre.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2026-12-20"
+        },
+        "image": "/images/1946-jawa-perak250-8205dbef2aff-1600.webp",
+        "gallery": [],
+        "photoStatus": "approximate",
+        "photoStatusNote": "Jawa 250 Pérák photographiée lors du Veteran Rallye Křivonoska. Autre exemplaire, millésime individuel non confirmé ; les logos, finitions et accessoires ne sont pas attribués aux premières séries de 1946. Ce n’est pas une 350 bicylindre."
+      },
+      "media": {
+        "photo": {
+          "fileTitle": "File:Jawa 250 Pérák.jpg",
+          "pageId": 58576825,
+          "sourceSha1": "35efd4791298eac27ca687ad9c9adc8f7ec340e2",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Jawa_250_P%C3%A9r%C3%A1k.jpg/960px-Jawa_250_P%C3%A9r%C3%A1k.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/01/Jawa_250_P%C3%A9r%C3%A1k.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Jawa_250_P%C3%A9r%C3%A1k.jpg",
+          "author": "Marek Koudelka",
+          "attribution": "",
+          "creditLine": "Own work",
+          "width": 4541,
+          "height": 2498,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "checkedAt": "2026-12-20T09:25:32.127843+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/0/01/Jawa_250_P%C3%A9r%C3%A1k.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2026-12-20T09:25:32.127843+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1946-jawa-perak250-8205dbef2aff-480.webp",
+            "800": "/images/1946-jawa-perak250-8205dbef2aff-800.webp",
+            "1600": "/images/1946-jawa-perak250-8205dbef2aff-1600.webp"
+          },
+          "image": "/images/1946-jawa-perak250-8205dbef2aff-1600.webp",
+          "match": "approximate",
+          "reviewNote": "Jawa 250 Pérák photographiée lors du Veteran Rallye Křivonoska. Autre exemplaire, millésime individuel non confirmé ; les logos, finitions et accessoires ne sont pas attribués aux premières séries de 1946. Ce n’est pas une 350 bicylindre.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2026-12-20"
+        },
+        "gallery": [],
+        "photoStatus": "approximate",
+        "photoStatusNote": "Jawa 250 Pérák photographiée lors du Veteran Rallye Křivonoska. Autre exemplaire, millésime individuel non confirmé ; les logos, finitions et accessoires ne sont pas attribués aux premières séries de 1946. Ce n’est pas une 350 bicylindre."
+      },
+      "historical_manufacturer": null,
+      "documented_construction": {
+        "year": 1946,
+        "earliest": null,
+        "latest": null,
+        "precision": "exact",
+        "source_ids": [
+          "source-1bd2d99"
+        ],
+        "confidence": "B",
+        "verified": true,
+        "note": "Le musée de České Budějovice documente la Jawa 250 Pérák présentée au salon de Paris en octobre 1946. Son monocylindre deux-temps est associé à une boîte à quatre rapports et à la suspension des deux roues. Cette250 reste distincte des350 bicylindres ultérieures et de la 350OHV d’avant-guerre déjà présente."
+      }
+    },
+    {
+      "id": "1946-izh350",
+      "name": "350 — première série d’après-guerre",
+      "aliases": [
+        "IZH 350 — première série d’après-guerre"
+      ],
+      "manufacturer_id": "manufacturer-ed177e5",
+      "brand_id": "brand-dcf53896",
+      "origin_country": "URSS",
+      "category": "motorcycle",
+      "subcategory": "gasoline",
+      "propulsion": "gasoline",
+      "specializations": [
+        "road"
+      ],
+      "historical_status": "production",
+      "existence_verified": true,
+      "variant": null,
+      "edition": null,
+      "description": "Le musée d’Ijevsk documente la production de l’IZH-350 de 1946 à 1951, dérivée de la DKW NZ350. Cette routière à fourche à parallélogramme reste distincte de la 350S sportive apparue en 1948 et de l’IZH49 ultérieure. La période de famille ne redéfinit pas la date individuelle d’un autre exemplaire photographié.",
+      "dates": {
+        "design_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "patent_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "prototype_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "production_start_year": {
+          "year": 1946,
+          "earliest": null,
+          "latest": null,
+          "precision": "exact",
+          "source_ids": [
+            "source-fddcdbcc"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "Le musée d’Ijevsk documente la production de l’IZH-350 de 1946 à 1951, dérivée de la DKW NZ350. Cette routière à fourche à parallélogramme reste distincte de la 350S sportive apparue en 1948 et de l’IZH49 ultérieure. La période de famille ne redéfinit pas la date individuelle d’un autre exemplaire photographié."
+        },
+        "production_end_year": {
+          "year": 1951,
+          "earliest": null,
+          "latest": null,
+          "precision": "exact",
+          "source_ids": [
+            "source-fddcdbcc"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "Le musée d’Ijevsk documente la production de l’IZH-350 de 1946 à 1951, dérivée de la DKW NZ350. Cette routière à fourche à parallélogramme reste distincte de la 350S sportive apparue en 1948 et de l’IZH49 ultérieure. La période de famille ne redéfinit pas la date individuelle d’un autre exemplaire photographié."
+        },
+        "commercialization_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        }
+      },
+      "technical": {
+        "engine_type": null,
+        "cylinders": null,
+        "displacement_cc": 346,
+        "power_hp": null,
+        "power_kw": null,
+        "torque_nm": null,
+        "cooling": null,
+        "transmission": null,
+        "gears": null,
+        "starting": null,
+        "top_speed_kmh": null,
+        "weight_kg": null,
+        "chassis": null,
+        "brakes": null,
+        "length_mm": null,
+        "width_mm": null,
+        "height_mm": null,
+        "wheelbase_mm": null
+      },
+      "production": {
+        "units_built": null,
+        "manufacturing_countries": [],
+        "type": null,
+        "period_note": null,
+        "notes": null
+      },
+      "source_ids": [
+        "source-fddcdbcc",
+        "source-8a64bd69",
+        "source-c4af9fcd"
+      ],
+      "evidence": [
+        {
+          "id": "evidence-81f790ab",
+          "field_path": "documented_construction",
+          "value": {
+            "year": 1946,
+            "earliest": null,
+            "latest": null,
+            "precision": "exact"
+          },
+          "source_ids": [
+            "source-fddcdbcc"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-20"
+        },
+        {
+          "id": "evidence-5cbafe25",
+          "field_path": "specializations",
+          "value": [
+            "road"
+          ],
+          "source_ids": [
+            "source-fddcdbcc"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-20"
+        },
+        {
+          "id": "evidence-1c1f622a",
+          "field_path": "dates.production_start_year",
+          "value": {
+            "year": 1946,
+            "precision": "exact"
+          },
+          "source_ids": [
+            "source-fddcdbcc"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-20"
+        },
+        {
+          "id": "evidence-3876a239",
+          "field_path": "dates.production_end_year",
+          "value": {
+            "year": 1951,
+            "precision": "exact"
+          },
+          "source_ids": [
+            "source-fddcdbcc"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-20"
+        },
+        {
+          "id": "evidence-e8e622eb",
+          "field_path": "technical.displacement_cc",
+          "value": 346,
+          "source_ids": [
+            "source-fddcdbcc"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-20"
+        },
+        {
+          "id": "evidence-7aaa4188",
+          "field_path": "name",
+          "value": "350 — première série d’après-guerre",
+          "source_ids": [
+            "source-fddcdbcc"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-20"
+        },
+        {
+          "id": "evidence-c565d308",
+          "field_path": "manufacturer_id",
+          "value": "manufacturer-ed177e5",
+          "source_ids": [
+            "source-fddcdbcc"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-20"
+        },
+        {
+          "id": "evidence-7ef2bdbd",
+          "field_path": "origin_country",
+          "value": "URSS",
+          "source_ids": [
+            "source-fddcdbcc"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-20"
+        },
+        {
+          "id": "evidence-c43a96b0",
+          "field_path": "existence_verified",
+          "value": true,
+          "source_ids": [
+            "source-fddcdbcc"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-20"
+        },
+        {
+          "id": "evidence-b3b45afd",
+          "field_path": "historical_status",
+          "value": "production",
+          "source_ids": [
+            "source-fddcdbcc"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-20"
+        },
+        {
+          "id": "evidence-64174a98",
+          "field_path": "category",
+          "value": "motorcycle",
+          "source_ids": [
+            "source-fddcdbcc"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-20"
+        },
+        {
+          "id": "evidence-65f2c0bb",
+          "field_path": "subcategory",
+          "value": "gasoline",
+          "source_ids": [
+            "source-fddcdbcc"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-20"
+        },
+        {
+          "id": "evidence-2573b240",
+          "field_path": "propulsion",
+          "value": "gasoline",
+          "source_ids": [
+            "source-fddcdbcc"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-20"
+        }
+      ],
+      "contradictions": [],
+      "justifications": [],
+      "relationships": [],
+      "confidence": {
+        "global": "B",
+        "dates": "B",
+        "technical": "B",
+        "production": "B"
+      },
+      "review": {
+        "status": "verified",
+        "reviewed_at": "2026-12-20",
+        "note": "Validation limitée aux faits renseignés et à l’identité de la version ; valeurs inconnues nulles, sources et dates indépendantes conservées."
+      },
+      "history": [
+        {
+          "at": "2026-12-20",
+          "action": "integrate_1946_1946",
+          "note": "Existence et version documentées avant insertion. Les fiches antérieures ne sont pas réécrites."
+        }
+      ],
+      "legacy": {
+        "id": "1946-izh350",
+        "brand": "IZH",
+        "model": "350 — première série d’après-guerre",
+        "year": null,
+        "endYear": null,
+        "country": "URSS",
+        "category": "Vintage",
+        "description": "Le musée d’Ijevsk documente la production de l’IZH-350 de 1946 à 1951, dérivée de la DKW NZ350. Cette routière à fourche à parallélogramme reste distincte de la 350S sportive apparue en 1948 et de l’IZH49 ultérieure. La période de famille ne redéfinit pas la date individuelle d’un autre exemplaire photographié.",
+        "sourcePage": "https://motomuseum.su/izh-350",
+        "photo": {
+          "fileTitle": "File:I 350.jpg",
+          "pageId": 73992104,
+          "sourceSha1": "f6e3c72a6c6f7ffd286bce24578a8ae5d5519a27",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/I_350.jpg/960px-I_350.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b6/I_350.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:I_350.jpg",
+          "author": "Віктор Ходєєв /Viktor Khodyeyev",
+          "attribution": "",
+          "creditLine": "Own work",
+          "width": 2442,
+          "height": 1391,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "Public domain",
+            "url": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "shareAlike": false,
+            "attributionRequired": false,
+            "reason": "Domaine public ou CC0 identifié dans extmetadata"
+          },
+          "checkedAt": "2026-12-20T09:25:32.127843+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b6/I_350.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2026-12-20T09:23:57.198513+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1946-izh350-ab11332a58c2-480.webp",
+            "800": "/images/1946-izh350-ab11332a58c2-800.webp",
+            "1600": "/images/1946-izh350-ab11332a58c2-1600.webp"
+          },
+          "image": "/images/1946-izh350-ab11332a58c2-1600.webp",
+          "match": "approximate",
+          "reviewNote": "IZH-350 de 1951 dans la collection Oleg Zavgorodniy à Kharkiv, photographiée par Viktor Khodyeyev. Autre millésime de la famille 1946–1951 ; ne représente pas une 350S sportive ni uneIZH49 à fourche télescopique.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2026-12-20"
+        },
+        "image": "/images/1946-izh350-ab11332a58c2-1600.webp",
+        "gallery": [],
+        "photoStatus": "approximate",
+        "photoStatusNote": "IZH-350 de 1951 dans la collection Oleg Zavgorodniy à Kharkiv, photographiée par Viktor Khodyeyev. Autre millésime de la famille 1946–1951 ; ne représente pas une 350S sportive ni uneIZH49 à fourche télescopique."
+      },
+      "media": {
+        "photo": {
+          "fileTitle": "File:I 350.jpg",
+          "pageId": 73992104,
+          "sourceSha1": "f6e3c72a6c6f7ffd286bce24578a8ae5d5519a27",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/I_350.jpg/960px-I_350.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b6/I_350.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:I_350.jpg",
+          "author": "Віктор Ходєєв /Viktor Khodyeyev",
+          "attribution": "",
+          "creditLine": "Own work",
+          "width": 2442,
+          "height": 1391,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "Public domain",
+            "url": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "shareAlike": false,
+            "attributionRequired": false,
+            "reason": "Domaine public ou CC0 identifié dans extmetadata"
+          },
+          "checkedAt": "2026-12-20T09:25:32.127843+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b6/I_350.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2026-12-20T09:23:57.198513+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1946-izh350-ab11332a58c2-480.webp",
+            "800": "/images/1946-izh350-ab11332a58c2-800.webp",
+            "1600": "/images/1946-izh350-ab11332a58c2-1600.webp"
+          },
+          "image": "/images/1946-izh350-ab11332a58c2-1600.webp",
+          "match": "approximate",
+          "reviewNote": "IZH-350 de 1951 dans la collection Oleg Zavgorodniy à Kharkiv, photographiée par Viktor Khodyeyev. Autre millésime de la famille 1946–1951 ; ne représente pas une 350S sportive ni uneIZH49 à fourche télescopique.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2026-12-20"
+        },
+        "gallery": [],
+        "photoStatus": "approximate",
+        "photoStatusNote": "IZH-350 de 1951 dans la collection Oleg Zavgorodniy à Kharkiv, photographiée par Viktor Khodyeyev. Autre millésime de la famille 1946–1951 ; ne représente pas une 350S sportive ni uneIZH49 à fourche télescopique."
+      },
+      "historical_manufacturer": null,
+      "documented_construction": {
+        "year": 1946,
+        "earliest": null,
+        "latest": null,
+        "precision": "exact",
+        "source_ids": [
+          "source-fddcdbcc"
+        ],
+        "confidence": "B",
+        "verified": true,
+        "note": "Le musée d’Ijevsk documente la production de l’IZH-350 de 1946 à 1951, dérivée de la DKW NZ350. Cette routière à fourche à parallélogramme reste distincte de la 350S sportive apparue en 1948 et de l’IZH49 ultérieure. La période de famille ne redéfinit pas la date individuelle d’un autre exemplaire photographié."
+      }
     }
   ],
   "manufacturers": [
@@ -94467,6 +96162,28 @@
       ],
       "ownership_events": [],
       "confidence": "A"
+    },
+    {
+      "id": "manufacturer-ed177e5",
+      "name": "Usine mécanique d’Ijevsk (Izhmash)",
+      "official_name": null,
+      "aliases": [
+        "IZH"
+      ],
+      "origin_country": "URSS",
+      "foundation_year": null,
+      "dissolution_year": null,
+      "history": "Identité et nom historique documentés dans les fiches de ce lot ; aucune fusion ou reprise de marque supposée.",
+      "official_website": null,
+      "brand_ids": [
+        "brand-dcf53896"
+      ],
+      "source_ids": [
+        "source-fddcdbcc",
+        "source-8a64bd69"
+      ],
+      "ownership_events": [],
+      "confidence": "B"
     }
   ],
   "brands": [
@@ -95196,6 +96913,13 @@
       "name": "AJS",
       "aliases": [],
       "manufacturer_id": "manufacturer-494c84b9",
+      "history": []
+    },
+    {
+      "id": "brand-dcf53896",
+      "name": "IZH",
+      "aliases": [],
+      "manufacturer_id": "manufacturer-ed177e5",
       "history": []
     }
   ],
@@ -106611,6 +108335,205 @@
       "type": "museum",
       "confirmed_fields": [],
       "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    {
+      "id": "source-4dfb45e2",
+      "url": "https://www.museopiaggio.it/en/models/1-vespa/3-98-mp6",
+      "title": "Vespa 98 — premières machines produites à Pontedera en avril 1946",
+      "organization": "Museo Piaggio",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-20",
+      "reliability": "A",
+      "type": "museum",
+      "confirmed_fields": [
+        "1946-piaggio-vespa98:documented_construction",
+        "1946-piaggio-vespa98:specializations",
+        "1946-piaggio-vespa98:dates.production_start_year",
+        "1946-piaggio-vespa98:technical.displacement_cc",
+        "1946-piaggio-vespa98:technical.cylinders",
+        "1946-piaggio-vespa98:technical.engine_type",
+        "1946-piaggio-vespa98:name",
+        "1946-piaggio-vespa98:manufacturer_id",
+        "1946-piaggio-vespa98:origin_country",
+        "1946-piaggio-vespa98:existence_verified",
+        "1946-piaggio-vespa98:historical_status",
+        "1946-piaggio-vespa98:category",
+        "1946-piaggio-vespa98:subcategory",
+        "1946-piaggio-vespa98:propulsion"
+      ],
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    {
+      "id": "source-a3467c4c",
+      "title": "File:1947 Vespa 98 100cc.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:1947_Vespa_98_100cc.jpg",
+      "author": "Jay Cross",
+      "organization": "Wikimedia Commons",
+      "published_at": null,
+      "consulted_at": "2026-12-20T09:25:32.127843+00:00",
+      "type": "iconographic",
+      "reliability": "C",
+      "confirmed_fields": [
+        "1946-piaggio-vespa98:media"
+      ],
+      "notes": "Droits et identification du fichier, pas une preuve des spécifications mécaniques."
+    },
+    {
+      "id": "source-924eef1f",
+      "url": "https://www.moto-collection.org/moto-collection/fmd-moto-Vincent-HRD-10207.htm",
+      "title": "Vincent-HRD Rapide série B — début de fabrication en septembre 1946",
+      "organization": "Moto Collection / Hugues Desceliers",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-20",
+      "reliability": "B",
+      "type": "archive",
+      "confirmed_fields": [
+        "1946-vincent-rapide-b:documented_construction",
+        "1946-vincent-rapide-b:specializations",
+        "1946-vincent-rapide-b:dates.production_start_year",
+        "1946-vincent-rapide-b:technical.cylinders",
+        "1946-vincent-rapide-b:technical.engine_type",
+        "1946-vincent-rapide-b:technical.gears",
+        "1946-vincent-rapide-b:name",
+        "1946-vincent-rapide-b:manufacturer_id",
+        "1946-vincent-rapide-b:origin_country",
+        "1946-vincent-rapide-b:existence_verified",
+        "1946-vincent-rapide-b:historical_status",
+        "1946-vincent-rapide-b:category",
+        "1946-vincent-rapide-b:subcategory",
+        "1946-vincent-rapide-b:propulsion"
+      ],
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    {
+      "id": "source-f8a16e33",
+      "title": "File:1947 Vincent Series B Rapide Special \"Gunga Din\" (3828478887).jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:1947_Vincent_Series_B_Rapide_Special_%22Gunga_Din%22_(3828478887).jpg",
+      "author": "Craig Howell from San Carlos, CA, USA",
+      "organization": "Wikimedia Commons",
+      "published_at": null,
+      "consulted_at": "2026-12-20T09:25:32.127843+00:00",
+      "type": "iconographic",
+      "reliability": "C",
+      "confirmed_fields": [
+        "1946-vincent-rapide-b:media"
+      ],
+      "notes": "Droits et identification du fichier, pas une preuve des spécifications mécaniques."
+    },
+    {
+      "id": "source-1bd2d99",
+      "url": "https://motomuseum-hostalek.cz/index.php?grhead=2&id_art=449&id_group=15&nav=01&t=_art_print",
+      "title": "Jawa 250 Pérák — machine présentée au salon de Paris en octobre 1946",
+      "organization": "Jihočeské motocyklové museum / Petr Hošťálek",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-20",
+      "reliability": "B",
+      "type": "museum",
+      "confirmed_fields": [
+        "1946-jawa-perak250:documented_construction",
+        "1946-jawa-perak250:specializations",
+        "1946-jawa-perak250:technical.displacement_cc",
+        "1946-jawa-perak250:technical.cylinders",
+        "1946-jawa-perak250:technical.engine_type",
+        "1946-jawa-perak250:technical.gears",
+        "1946-jawa-perak250:name",
+        "1946-jawa-perak250:manufacturer_id",
+        "1946-jawa-perak250:origin_country",
+        "1946-jawa-perak250:existence_verified",
+        "1946-jawa-perak250:historical_status",
+        "1946-jawa-perak250:category",
+        "1946-jawa-perak250:subcategory",
+        "1946-jawa-perak250:propulsion"
+      ],
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    {
+      "id": "source-64b9d8bd",
+      "url": "https://jawa-moto.ch/about-jawa/",
+      "title": "Jawa 250 Pérák — période de production commençant en 1946",
+      "organization": "Jawa Motorcycles Switzerland",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-20",
+      "reliability": "B",
+      "type": "archive",
+      "confirmed_fields": [
+        "1946-jawa-perak250:dates.production_start_year"
+      ],
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    {
+      "id": "source-ff6a6dd8",
+      "title": "File:Jawa 250 Pérák.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Jawa_250_P%C3%A9r%C3%A1k.jpg",
+      "author": "Marek Koudelka",
+      "organization": "Wikimedia Commons",
+      "published_at": null,
+      "consulted_at": "2026-12-20T09:25:32.127843+00:00",
+      "type": "iconographic",
+      "reliability": "C",
+      "confirmed_fields": [
+        "1946-jawa-perak250:media"
+      ],
+      "notes": "Droits et identification du fichier, pas une preuve des spécifications mécaniques."
+    },
+    {
+      "id": "source-fddcdbcc",
+      "url": "https://motomuseum.su/izh-350",
+      "title": "IZH-350 — fabrication à l’usine d’Ijevsk de 1946 à 1951",
+      "organization": "Musée des motocyclettes d’Ijevsk",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-20",
+      "reliability": "B",
+      "type": "museum",
+      "confirmed_fields": [
+        "1946-izh350:documented_construction",
+        "1946-izh350:specializations",
+        "1946-izh350:dates.production_start_year",
+        "1946-izh350:dates.production_end_year",
+        "1946-izh350:technical.displacement_cc",
+        "1946-izh350:name",
+        "1946-izh350:manufacturer_id",
+        "1946-izh350:origin_country",
+        "1946-izh350:existence_verified",
+        "1946-izh350:historical_status",
+        "1946-izh350:category",
+        "1946-izh350:subcategory",
+        "1946-izh350:propulsion"
+      ],
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    {
+      "id": "source-8a64bd69",
+      "url": "https://nmur.ru/afisha/vstrecha-yubilejnaya-moto-letopis-2021-na-vystavke-izhevskie-motoczikly",
+      "title": "IZH-350 — 75e anniversaire de la première série d’après-guerre en 2021",
+      "organization": "Musée national de la République d’Oudmourtie, K. Gerd",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-20",
+      "reliability": "B",
+      "type": "museum",
+      "confirmed_fields": [],
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    {
+      "id": "source-c4af9fcd",
+      "title": "File:I 350.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:I_350.jpg",
+      "author": "Віктор Ходєєв /Viktor Khodyeyev",
+      "organization": "Wikimedia Commons",
+      "published_at": null,
+      "consulted_at": "2026-12-20T09:25:32.127843+00:00",
+      "type": "iconographic",
+      "reliability": "C",
+      "confirmed_fields": [
+        "1946-izh350:media"
+      ],
+      "notes": "Droits et identification du fichier, pas une preuve des spécifications mécaniques."
     }
   ],
   "redirects": {},
@@ -108318,6 +110241,42 @@
         "construction-1945-1935-jawa-350ohv"
       ],
       "note": "Continuités de construction documentées, sans réécrire les fiches antérieures."
+    },
+    {
+      "at": "2026-12-20T09:25:56.864Z",
+      "action": "insert_vehicle",
+      "vehicle_id": "1946-piaggio-vespa98"
+    },
+    {
+      "at": "2026-12-20T09:25:56.911Z",
+      "action": "insert_vehicle",
+      "vehicle_id": "1946-vincent-rapide-b"
+    },
+    {
+      "at": "2026-12-20T09:25:56.957Z",
+      "action": "insert_vehicle",
+      "vehicle_id": "1946-jawa-perak250"
+    },
+    {
+      "at": "2026-12-20T09:25:56.993Z",
+      "action": "insert_vehicle",
+      "vehicle_id": "1946-izh350"
+    },
+    {
+      "at": "2026-12-20",
+      "action": "append_research_batch",
+      "batch_id": "historical-1946-v1",
+      "note": "7 références de travail ; les entrées non documentées sont des candidates séparées, pas des véhicules validés."
+    },
+    {
+      "at": "2026-12-20",
+      "action": "append_annual_construction",
+      "attestation_ids": [
+        "construction-1946-1945-ajs-16m",
+        "construction-1946-1945-bsa-b31",
+        "construction-1946-1935-jawa-350ohv"
+      ],
+      "note": "Continuités de construction documentées, sans réécrire les fiches antérieures."
     }
   ],
   "legacy_archive": [
@@ -109554,7 +111513,7 @@
       "photoStatusNote": "Document ancien du projet Butler, daté vers 1885 par Commons ; variante précoce, à distinguer de la construction documentée en 1888."
     }
   ],
-  "catalogue_release": "historical-1945-v1",
+  "catalogue_release": "historical-1946-v1",
   "research_batches": [
     {
       "id": "historical-1890-1900-v1",
@@ -232912,6 +234871,120 @@
           ]
         }
       ]
+    },
+    {
+      "id": "historical-1946-v1",
+      "title": "Inventaire annuel 1946",
+      "start": 1946,
+      "end": 1946,
+      "consulted_at": "2026-12-20",
+      "references": [
+        {
+          "reference": "001",
+          "name": "Piaggio Vespa 98 — première série",
+          "requested_year": "1946",
+          "region": "Italie",
+          "decision": "added",
+          "assessment": "confirmed",
+          "vehicle_id": "1946-piaggio-vespa98",
+          "group": "motorcycle",
+          "note": "Le musée Piaggio documente la fabrication des cinquante premières Vespa de série à Pontedera lors de leur présentation en avril 1946. Cette famille commerciale reste distincte du prototype MP6 de 1945 déjà inventorié. Certains véhicules d’exportation avaient un moteur125 : la cylindrée98 n’est pas généralisée à tous les véhicules produits cette année.",
+          "reviewed_at": "2026-12-20",
+          "source_ids": [
+            "source-4dfb45e2"
+          ]
+        },
+        {
+          "reference": "002",
+          "name": "Vincent Rapide — Series B",
+          "requested_year": "1946",
+          "region": "Royaume-Uni",
+          "decision": "added",
+          "assessment": "confirmed",
+          "vehicle_id": "1946-vincent-rapide-b",
+          "group": "motorcycle",
+          "note": "L’étude de Moto Collection situe le début de fabrication de la Rapide série B en septembre 1946. Le bicylindre en V et sa boîte forment un ensemble profondément remanié par rapport à la série A d’avant-guerre. La fourche Brampton de la série B ne doit pas être remplacée dans les illustrations par la fourche Girdraulic d’une série C ; les machines de compétition sont signalées comme telles.",
+          "reviewed_at": "2026-12-20",
+          "source_ids": [
+            "source-924eef1f"
+          ]
+        },
+        {
+          "reference": "003",
+          "name": "JAWA 250 Pérák — premières séries",
+          "requested_year": "1946",
+          "region": "Tchécoslovaquie",
+          "decision": "added",
+          "assessment": "confirmed",
+          "vehicle_id": "1946-jawa-perak250",
+          "group": "motorcycle",
+          "note": "Le musée de České Budějovice documente la Jawa 250 Pérák présentée au salon de Paris en octobre 1946. Son monocylindre deux-temps est associé à une boîte à quatre rapports et à la suspension des deux roues. Cette250 reste distincte des350 bicylindres ultérieures et de la 350OHV d’avant-guerre déjà présente.",
+          "reviewed_at": "2026-12-20",
+          "source_ids": [
+            "source-1bd2d99"
+          ]
+        },
+        {
+          "reference": "004",
+          "name": "IZH 350 — première série d’après-guerre",
+          "requested_year": "1946",
+          "region": "URSS",
+          "decision": "added",
+          "assessment": "confirmed",
+          "vehicle_id": "1946-izh350",
+          "group": "motorcycle",
+          "note": "Le musée d’Ijevsk documente la production de l’IZH-350 de 1946 à 1951, dérivée de la DKW NZ350. Cette routière à fourche à parallélogramme reste distincte de la 350S sportive apparue en 1948 et de l’IZH49 ultérieure. La période de famille ne redéfinit pas la date individuelle d’un autre exemplaire photographié.",
+          "reviewed_at": "2026-12-20",
+          "source_ids": [
+            "source-fddcdbcc"
+          ]
+        },
+        {
+          "reference": "005",
+          "name": "Associated Motor Cycles Ltd 16M — cadre rigide",
+          "requested_year": "1946",
+          "region": "Royaume-Uni",
+          "decision": "existing",
+          "assessment": "existing",
+          "vehicle_id": "1945-ajs-16m",
+          "group": "motorcycle",
+          "note": "Le musée de Beaulieu conserve une AJS16M de 1946. La famille de 1945 est réutilisée, sans créer de doublon ni recopier les équipements de cet exemplaire.",
+          "reviewed_at": "2026-12-20",
+          "source_ids": [
+            "source-3aa9bb0a"
+          ]
+        },
+        {
+          "reference": "006",
+          "name": "Birmingham Small Arms Company B31 — première série à cadre rigide",
+          "requested_year": "1946",
+          "region": "Royaume-Uni",
+          "decision": "existing",
+          "assessment": "existing",
+          "vehicle_id": "1945-bsa-b31",
+          "group": "motorcycle",
+          "note": "La période de fabrication publiée pour la B31 comprend 1946. Cette attestation porte sur la famille, et non sur une fabrication en 1946 de la XB31.1221 de 1945 livrée en 1946.",
+          "reviewed_at": "2026-12-20",
+          "source_ids": [
+            "source-379c2373"
+          ]
+        },
+        {
+          "reference": "007",
+          "name": "JAWA 350 OHV",
+          "requested_year": "1946",
+          "region": "Tchécoslovaquie",
+          "decision": "existing",
+          "assessment": "existing",
+          "vehicle_id": "1935-jawa-350ohv",
+          "group": "motorcycle",
+          "note": "La période de fabrication déjà documentée 1935–1946 comprend 1946. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+          "reviewed_at": "2026-12-20",
+          "source_ids": [
+            "source-27a83515"
+          ]
+        }
+      ]
     }
   ],
   "construction_attestations": [
@@ -237497,6 +239570,85 @@
       "historical_status": "production",
       "specializations": [],
       "note": "La période de fabrication déjà documentée 1935–1946 comprend 1945. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "recorded_at": "2026-12-20"
+    },
+    {
+      "id": "construction-1946-1945-ajs-16m",
+      "vehicle_id": "1945-ajs-16m",
+      "verified": true,
+      "date": {
+        "year": 1946,
+        "earliest": null,
+        "latest": null,
+        "precision": "exact",
+        "source_ids": [
+          "source-3aa9bb0a"
+        ],
+        "confidence": "B",
+        "verified": true,
+        "note": "Le musée de Beaulieu conserve une AJS16M de 1946. La famille de 1945 est réutilisée, sans créer de doublon ni recopier les équipements de cet exemplaire."
+      },
+      "source_ids": [
+        "source-3aa9bb0a"
+      ],
+      "confidence": "B",
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "Le musée de Beaulieu conserve une AJS16M de 1946. La famille de 1945 est réutilisée, sans créer de doublon ni recopier les équipements de cet exemplaire.",
+      "recorded_at": "2026-12-20"
+    },
+    {
+      "id": "construction-1946-1945-bsa-b31",
+      "vehicle_id": "1945-bsa-b31",
+      "verified": true,
+      "date": {
+        "year": 1946,
+        "earliest": null,
+        "latest": null,
+        "precision": "exact",
+        "source_ids": [
+          "source-379c2373"
+        ],
+        "confidence": "B",
+        "verified": true,
+        "note": "La période de fabrication publiée pour la B31 comprend 1946. Cette attestation porte sur la famille, et non sur une fabrication en 1946 de la XB31.1221 de 1945 livrée en 1946."
+      },
+      "source_ids": [
+        "source-379c2373"
+      ],
+      "confidence": "B",
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "La période de fabrication publiée pour la B31 comprend 1946. Cette attestation porte sur la famille, et non sur une fabrication en 1946 de la XB31.1221 de 1945 livrée en 1946.",
+      "recorded_at": "2026-12-20"
+    },
+    {
+      "id": "construction-1946-1935-jawa-350ohv",
+      "vehicle_id": "1935-jawa-350ohv",
+      "verified": true,
+      "date": {
+        "year": 1946,
+        "earliest": null,
+        "latest": null,
+        "precision": "exact",
+        "source_ids": [
+          "source-27a83515"
+        ],
+        "confidence": "B",
+        "verified": true,
+        "note": "La période de fabrication déjà documentée 1935–1946 comprend 1946. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire."
+      },
+      "source_ids": [
+        "source-27a83515"
+      ],
+      "confidence": "B",
+      "historical_status": "production",
+      "specializations": [],
+      "note": "La période de fabrication déjà documentée 1935–1946 comprend 1946. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
       "recorded_at": "2026-12-20"
     }
   ]

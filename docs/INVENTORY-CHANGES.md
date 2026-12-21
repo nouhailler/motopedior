@@ -121,3 +121,7 @@ Trois nouvelles fiches, six continuités et trois photos Commons : 253 véhicule
 ## 1945
 
 Quatre nouvelles fiches dont le prototype MP6, quatre continuités sans doublons et trois photos Commons créditées ; 257 véhicules. [Dossier et sources](inventories/1945.md).
+
+## 1946
+
+Quatre nouvelles fiches, trois continuités et quatre photos Wikimedia : 261 véhicules. [Dossier, sources et limites](inventories/1946.md).
