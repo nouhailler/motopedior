@@ -153,3 +153,11 @@ Quatre fiches, dont la présérie NSU Max, et six continuités sans doublons ; q
 ## 1953 — 21 décembre 2026
 
 Quatre fiches et huit continuités sans doublons ; trois photos Commons locales, Vespa U sans photo validée. Passage de la NSU Max à la production commerciale attesté sans modifier la fiche1952. [Sources, crédits et limites](inventories/1953.md).
+
+## 1954 — 21 décembre 2026
+
+Quatre fiches et sept continuités sans doublons ; quatre photos Commons locales. La Zigolo est datée vers 1954, avec sa présentation indépendante en 1953. La photo de Tiger Cub représente un millésime ultérieur explicitement signalé. [Sources, crédits et limites](inventories/1954.md).
+
+## 1955 — 21 décembre 2026
+
+Cinq fiches et cinq continuités de familles existantes, plus une attestation de série pour la nouvelle YA-1. Prototype et fabrication 1954 restent distincts de sa vente en 1955. Cinq images principales et deux vues de galerie ; la COX utilise une illustration apparentée explicitement signalée. Total : 298 véhicules. [Sources, crédits et limites](inventories/1955.md).

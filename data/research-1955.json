@@ -1,0 +1,159 @@
+{
+  "id": "historical-1955-v1",
+  "title": "Inventaire annuel 1955",
+  "start": 1955,
+  "end": 1955,
+  "consulted_at": "2026-12-21",
+  "references": [
+    {
+      "reference": "001",
+      "name": "BMW R 50 — série initiale",
+      "requested_year": "1955",
+      "region": "Allemagne",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1955-bmw-r50",
+      "group": "motorcycle",
+      "source_keys": [
+        "r50"
+      ],
+      "note": "Présentée à Bruxelles en janvier 1955, la BMW R50 inaugure avec la R69 la génération à suspension oscillante avant et arrière. Son bicylindre à plat de 494 cm³ et sa transmission par arbre caractérisent cette routière. La R50/2 et la sportive R50S ultérieures ne sont pas assimilées à cette première série.",
+      "reviewed_at": "2026-12-21"
+    },
+    {
+      "reference": "002",
+      "name": "BMW R 69",
+      "requested_year": "1955",
+      "region": "Allemagne",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1955-bmw-r69",
+      "group": "motorcycle",
+      "source_keys": [
+        "r69"
+      ],
+      "note": "La BMW R69 appartient à la nouvelle génération présentée en 1955, avec suspension oscillante aux deux roues et arbre de transmission enfermé dans le bras arrière. Son bicylindre à plat de 594 cm³ développe 35 ch selon BMW Group Classic. Elle reste distincte de la R69S plus puissante des années 1960.",
+      "reviewed_at": "2026-12-21"
+    },
+    {
+      "reference": "003",
+      "name": "Yamaha YA-1 — modèle de série",
+      "requested_year": "1955",
+      "region": "Japon",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1955-yamaha-ya1",
+      "group": "motorcycle",
+      "source_keys": [
+        "ya1-museum"
+      ],
+      "note": "La YA-1 commercialisée en 1955 est la première motocyclette de Yamaha, surnommée « libellule rouge » pour sa livrée marron rouge. Le modèle de série conservé au Communication Plaza possède un monocylindre deux-temps de 123 cm³. Le prototype achevé en août 1954 et le démarrage de fabrication en décembre 1954 restent distincts de sa mise en vente en février 1955. Le Communication Plaza conserve la YA-1 de série de 1955. Cette attestation de série reste indépendante du prototype et du début de fabrication de 1954.",
+      "reviewed_at": "2026-12-21"
+    },
+    {
+      "reference": "004",
+      "name": "Piaggio Vespa 150 GS — premières séries",
+      "requested_year": "1955",
+      "region": "Italie",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1955-piaggio-vespa150gs",
+      "group": "motorcycle",
+      "source_keys": [
+        "vespa-gs"
+      ],
+      "note": "Lancée en 1955, la Vespa 150 GS est une évolution sportive de la gamme Piaggio, avec selle longue, roues de dix pouces et boîte à quatre rapports. Son monocylindre deux-temps de 145,6 cm³ appartient à la classe commerciale 150. Les séries VS1 à VS5 évoluent ensuite ; la GS160 des années 1960 reste une autre famille.",
+      "reviewed_at": "2026-12-21"
+    },
+    {
+      "reference": "005",
+      "name": "Suzuki Colleda COX",
+      "requested_year": "1955",
+      "region": "Japon",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1955-suzuki-colleda-cox",
+      "group": "motorcycle",
+      "source_keys": [
+        "colleda-cox"
+      ],
+      "note": "La Colleda COX de 1955 fait évoluer la CO de 90 cm³ avec une cylindrée accrue, dans la classe commerciale 125. L’archive Suzuki donne précisément 123 cm³, un monocylindre quatre-temps à soupapes en tête et trois rapports. Cette évolution mécanique reste une variante distincte de la CO de 1954 et des Colleda deux-temps.",
+      "reviewed_at": "2026-12-21"
+    },
+    {
+      "reference": "006",
+      "name": "Birmingham Small Arms Company B31 — première série à cadre rigide",
+      "requested_year": "1955",
+      "region": "Royaume-Uni",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1945-bsa-b31",
+      "group": "motorcycle",
+      "source_keys": [
+        "bsa1955"
+      ],
+      "note": "La gamme BSA 1955 documente la B31, sans création d’une nouvelle fiche de millésime.",
+      "reviewed_at": "2026-12-21"
+    },
+    {
+      "reference": "007",
+      "name": "Birmingham Small Arms Company Bantam D1 — première série à cadre rigide",
+      "requested_year": "1955",
+      "region": "Royaume-Uni",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1948-bsa-bantam-d1",
+      "group": "motorcycle",
+      "source_keys": [
+        "bsa1955"
+      ],
+      "note": "La gamme BSA 1955 documente la Bantam D1. La famille existante est réutilisée sans créer une fiche par année ni lui attribuer les équipements de la D3.",
+      "reviewed_at": "2026-12-21"
+    },
+    {
+      "reference": "008",
+      "name": "Birmingham Small Arms Company A10 Golden Flash — premières séries",
+      "requested_year": "1955",
+      "region": "Royaume-Uni",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1950-bsa-a10-golden-flash",
+      "group": "motorcycle",
+      "source_keys": [
+        "bsa1955"
+      ],
+      "note": "La gamme BSA 1955 documente l’A10 Golden Flash ; la famille existante est réutilisée sans créer une fiche par année.",
+      "reviewed_at": "2026-12-21"
+    },
+    {
+      "reference": "009",
+      "name": "Sunbeam Cycles Limited S8",
+      "requested_year": "1955",
+      "region": "Royaume-Uni",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1949-sunbeam-s8",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-973ddb0c"
+      ],
+      "note": "La période de fabrication déjà documentée 1949–1956 comprend 1955. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-21"
+    },
+    {
+      "reference": "010",
+      "name": "BMW R 25/3",
+      "requested_year": "1955",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1953-bmw-r25-3",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-16598ba3"
+      ],
+      "note": "La période de fabrication déjà documentée 1953–1956 comprend 1955. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-21"
+    }
+  ]
+}

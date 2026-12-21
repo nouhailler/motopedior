@@ -1,0 +1,376 @@
+{
+  "sources": {
+    "r50": {
+      "url": "https://www.bmwgroup-classic.com/de/modelle/bmw-motorrad-klassiker/product-description-page.md-605-1.bmw-r-50.html",
+      "title": "BMW R 50 — fabrication 1955–1960",
+      "organization": "BMW Group Classic",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-21",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "r69": {
+      "url": "https://www.bmwgroup-classic.com/de/modelle/bmw-motorrad-klassiker/product-description-page.md-606-1.bmw-r-69.html",
+      "title": "BMW R 69 — fabrication 1955–1960, distincte de la R69S",
+      "organization": "BMW Group Classic",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-21",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "ya1-museum": {
+      "url": "https://global.yamaha-motor.com/showroom/cp/collection/ya-1/",
+      "title": "Yamaha Communication Plaza — YA-1 de série 1955, 123 cm³",
+      "organization": "Yamaha Motor",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-21",
+      "reliability": "A",
+      "type": "museum"
+    },
+    "ya1-development": {
+      "url": "https://global.yamaha-motor.com/design_technology/technology/spread/001/",
+      "title": "Yamaha — prototype en août 1954, fabrication en décembre 1954, vente en février 1955",
+      "organization": "Yamaha Motor",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-21",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "vespa-gs": {
+      "url": "https://wide.piaggiogroup.com/en/articles/corporate/vespa-150-gs-and-vespa-90-ss/",
+      "title": "Piaggio Wide — Vespa 150 GS, lancement en 1955 et caractéristiques de la famille",
+      "organization": "Piaggio Group",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-21",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "vespa-moma": {
+      "url": "https://www.moma.org/collection/works/90009",
+      "title": "MoMA — Vespa GS 150, 1955, fabriquée par Piaggio",
+      "organization": "Museum of Modern Art",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-21",
+      "reliability": "A",
+      "type": "museum"
+    },
+    "colleda-cox": {
+      "url": "https://www.globalsuzuki.com/motorcycle/smgs/digital-archive/2_bike/ss2_010.php",
+      "title": "Suzuki Colleda CO et COX — version COX 1955 de classe 125",
+      "organization": "Suzuki Digital Library",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-21",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "bsa1955": {
+      "url": "https://www.bsaownersclub.co.uk/bsa-1955-2",
+      "title": "Gamme BSA 1955 — B31, Bantam D1 et A10 Golden Flash",
+      "organization": "BSA Owners Club",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-21",
+      "reliability": "B",
+      "type": "archive"
+    },
+    "continued-source-973ddb0c": {
+      "url": "https://sunbeam-fellowship.org/technical/",
+      "title": "Sunbeam S8 — fabrication à partir du printemps 1949",
+      "organization": "Sunbeam Owners Fellowship",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-21",
+      "reliability": "B",
+      "type": "archive",
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    "continued-source-16598ba3": {
+      "url": "https://bmbikes.bmw-club.org.uk/specpages/R25-3.htm",
+      "title": "BMW R25/3 — fabrication1953–1956",
+      "organization": "Phil Hawksley / BMW Club UK",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-21",
+      "reliability": "B",
+      "type": "archive",
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    }
+  },
+  "models": [
+    {
+      "id": "1955-bmw-r50",
+      "manufacturer": "BMW",
+      "brand": "BMW",
+      "name": "R 50 — série initiale",
+      "origin_country": "Allemagne",
+      "status": "production",
+      "description": "Présentée à Bruxelles en janvier 1955, la BMW R50 inaugure avec la R69 la génération à suspension oscillante avant et arrière. Son bicylindre à plat de 494 cm³ et sa transmission par arbre caractérisent cette routière. La R50/2 et la sportive R50S ultérieures ne sont pas assimilées à cette première série.",
+      "construction": {
+        "year": 1955,
+        "precision": "exact",
+        "note": "Présentée à Bruxelles en janvier 1955, la BMW R50 inaugure avec la R69 la génération à suspension oscillante avant et arrière. Son bicylindre à plat de 494 cm³ et sa transmission par arbre caractérisent cette routière. La R50/2 et la sportive R50S ultérieures ne sont pas assimilées à cette première série."
+      },
+      "sources": [
+        "r50"
+      ],
+      "technical": {
+        "displacement_cc": 494,
+        "cylinders": 2,
+        "engine_type": "Bicylindre à plat",
+        "power_hp": 26,
+        "power_kw": 19,
+        "top_speed_kmh": 140
+      },
+      "dates": {
+        "production_start_year": 1955,
+        "production_end_year": 1960
+      },
+      "presentation_year": 1955,
+      "specializations": [
+        "road"
+      ]
+    },
+    {
+      "id": "1955-bmw-r69",
+      "manufacturer": "BMW",
+      "brand": "BMW",
+      "name": "R 69",
+      "origin_country": "Allemagne",
+      "status": "production",
+      "description": "La BMW R69 appartient à la nouvelle génération présentée en 1955, avec suspension oscillante aux deux roues et arbre de transmission enfermé dans le bras arrière. Son bicylindre à plat de 594 cm³ développe 35 ch selon BMW Group Classic. Elle reste distincte de la R69S plus puissante des années 1960.",
+      "construction": {
+        "year": 1955,
+        "precision": "exact",
+        "note": "La BMW R69 appartient à la nouvelle génération présentée en 1955, avec suspension oscillante aux deux roues et arbre de transmission enfermé dans le bras arrière. Son bicylindre à plat de 594 cm³ développe 35 ch selon BMW Group Classic. Elle reste distincte de la R69S plus puissante des années 1960."
+      },
+      "sources": [
+        "r69"
+      ],
+      "technical": {
+        "displacement_cc": 594,
+        "cylinders": 2,
+        "engine_type": "Bicylindre à plat",
+        "power_hp": 35,
+        "power_kw": 26,
+        "top_speed_kmh": 165
+      },
+      "dates": {
+        "production_start_year": 1955,
+        "production_end_year": 1960
+      },
+      "presentation_year": 1955,
+      "specializations": [
+        "road"
+      ]
+    },
+    {
+      "id": "1955-yamaha-ya1",
+      "manufacturer": "Yamaha",
+      "brand": "Yamaha",
+      "name": "YA-1 — modèle de série",
+      "origin_country": "Japon",
+      "status": "production",
+      "description": "La YA-1 commercialisée en 1955 est la première motocyclette de Yamaha, surnommée « libellule rouge » pour sa livrée marron rouge. Le modèle de série conservé au Communication Plaza possède un monocylindre deux-temps de 123 cm³. Le prototype achevé en août 1954 et le démarrage de fabrication en décembre 1954 restent distincts de sa mise en vente en février 1955.",
+      "construction": {
+        "year": 1955,
+        "precision": "exact",
+        "note": "La YA-1 commercialisée en 1955 est la première motocyclette de Yamaha, surnommée « libellule rouge » pour sa livrée marron rouge. Le modèle de série conservé au Communication Plaza possède un monocylindre deux-temps de 123 cm³. Le prototype achevé en août 1954 et le démarrage de fabrication en décembre 1954 restent distincts de sa mise en vente en février 1955."
+      },
+      "sources": [
+        "ya1-museum",
+        "ya1-development"
+      ],
+      "technical": {
+        "displacement_cc": 123,
+        "cylinders": 1,
+        "engine_type": "Monocylindre deux-temps",
+        "cooling": "Air",
+        "power_kw": 4.1,
+        "power_hp": 5.6,
+        "torque_nm": 9.4,
+        "weight_kg": 94,
+        "gears": 4
+      },
+      "dates": {
+        "prototype_year": 1954,
+        "production_start_year": 1954,
+        "commercialization_year": 1955
+      },
+      "date_sources": {
+        "prototype_year": "ya1-development",
+        "production_start_year": "ya1-development",
+        "commercialization_year": "ya1-development"
+      },
+      "technical_sources": {
+        "gears": "ya1-development"
+      },
+      "technical_notes": "Les caractéristiques techniques viennent du modèle de série 1955 du Communication Plaza ; elles ne certifient pas la configuration du prototype 1954. La fabrication et le prototype commencent avant la constitution de Yamaha Motor en juillet 1955 : l’activité relève alors de Nippon Gakki. La cylindrée précise de la notice de collection est 123 cm³, dans la classe nominale 125.",
+      "specializations": [
+        "road"
+      ]
+    },
+    {
+      "id": "1955-piaggio-vespa150gs",
+      "manufacturer": "Piaggio",
+      "brand": "Piaggio",
+      "name": "Vespa 150 GS — premières séries",
+      "origin_country": "Italie",
+      "status": "production",
+      "description": "Lancée en 1955, la Vespa 150 GS est une évolution sportive de la gamme Piaggio, avec selle longue, roues de dix pouces et boîte à quatre rapports. Son monocylindre deux-temps de 145,6 cm³ appartient à la classe commerciale 150. Les séries VS1 à VS5 évoluent ensuite ; la GS160 des années 1960 reste une autre famille.",
+      "construction": {
+        "year": 1955,
+        "precision": "exact",
+        "note": "Lancée en 1955, la Vespa 150 GS est une évolution sportive de la gamme Piaggio, avec selle longue, roues de dix pouces et boîte à quatre rapports. Son monocylindre deux-temps de 145,6 cm³ appartient à la classe commerciale 150. Les séries VS1 à VS5 évoluent ensuite ; la GS160 des années 1960 reste une autre famille."
+      },
+      "sources": [
+        "vespa-gs",
+        "vespa-moma"
+      ],
+      "technical": {
+        "displacement_cc": 145.6,
+        "cylinders": 1,
+        "engine_type": "Monocylindre deux-temps",
+        "gears": 4
+      },
+      "dates": {
+        "production_start_year": 1955,
+        "commercialization_year": 1955
+      },
+      "technical_notes": "Valeurs de famille données par Piaggio. Les évolutions VS2 à VS5 ne sont pas projetées sur chaque équipement du premier millésime. Les formulations promotionnelles de supériorité esthétique et les traductions ambiguës sur l’admission ne sont pas reprises.",
+      "specializations": [
+        "road"
+      ]
+    },
+    {
+      "id": "1955-suzuki-colleda-cox",
+      "manufacturer": "Suzuki",
+      "brand": "Suzuki",
+      "name": "Colleda COX",
+      "origin_country": "Japon",
+      "status": "production",
+      "description": "La Colleda COX de 1955 fait évoluer la CO de 90 cm³ avec une cylindrée accrue, dans la classe commerciale 125. L’archive Suzuki donne précisément 123 cm³, un monocylindre quatre-temps à soupapes en tête et trois rapports. Cette évolution mécanique reste une variante distincte de la CO de 1954 et des Colleda deux-temps.",
+      "construction": {
+        "year": 1955,
+        "precision": "exact",
+        "note": "La Colleda COX de 1955 fait évoluer la CO de 90 cm³ avec une cylindrée accrue, dans la classe commerciale 125. L’archive Suzuki donne précisément 123 cm³, un monocylindre quatre-temps à soupapes en tête et trois rapports. Cette évolution mécanique reste une variante distincte de la CO de 1954 et des Colleda deux-temps."
+      },
+      "sources": [
+        "colleda-cox"
+      ],
+      "technical": {
+        "displacement_cc": 123,
+        "cylinders": 1,
+        "engine_type": "Monocylindre quatre-temps à soupapes en tête",
+        "cooling": "Air",
+        "gears": 3,
+        "power_hp": 4,
+        "power_kw": 2.9,
+        "top_speed_kmh": 75
+      },
+      "dates": {
+        "production_start_year": 1955
+      },
+      "relationships": [
+        {
+          "type": "variant_of",
+          "target_id": "1954-suzuki-colleda-co",
+          "sources": [
+            "colleda-cox"
+          ],
+          "note": "Évolution à cylindrée accrue décrite par Suzuki, distincte de la CO 90 de 1954."
+        }
+      ],
+      "technical_notes": "125 est la classe nominale dans le texte Suzuki ; le tableau technique indique 123 cm³. Les données de la CO 90 ne sont pas recopiées sur cette version.",
+      "specializations": [
+        "road"
+      ]
+    }
+  ],
+  "attestations": [
+    {
+      "id": "construction-1955-1945-bsa-b31",
+      "vehicle_id": "1945-bsa-b31",
+      "year": 1955,
+      "sources": [
+        "bsa1955"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "La gamme BSA 1955 documente la B31, sans création d’une nouvelle fiche de millésime."
+    },
+    {
+      "id": "construction-1955-1948-bsa-bantam-d1",
+      "vehicle_id": "1948-bsa-bantam-d1",
+      "year": 1955,
+      "sources": [
+        "bsa1955"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "La gamme BSA 1955 documente la Bantam D1. La famille existante est réutilisée sans créer une fiche par année ni lui attribuer les équipements de la D3."
+    },
+    {
+      "id": "construction-1955-1950-bsa-a10-golden-flash",
+      "vehicle_id": "1950-bsa-a10-golden-flash",
+      "year": 1955,
+      "sources": [
+        "bsa1955"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "La gamme BSA 1955 documente l’A10 Golden Flash ; la famille existante est réutilisée sans créer une fiche par année."
+    },
+    {
+      "id": "construction-1955-1955-yamaha-ya1",
+      "vehicle_id": "1955-yamaha-ya1",
+      "year": 1955,
+      "sources": [
+        "ya1-museum"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "Le Communication Plaza conserve la YA-1 de série de 1955. Cette attestation de série reste indépendante du prototype et du début de fabrication de 1954."
+    },
+    {
+      "id": "construction-1955-1949-sunbeam-s8",
+      "vehicle_id": "1949-sunbeam-s8",
+      "year": 1955,
+      "sources": [
+        "continued-source-973ddb0c"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "La période de fabrication déjà documentée 1949–1956 comprend 1955. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire."
+    },
+    {
+      "id": "construction-1955-1953-bmw-r25-3",
+      "vehicle_id": "1953-bmw-r25-3",
+      "year": 1955,
+      "sources": [
+        "continued-source-16598ba3"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "La période de fabrication déjà documentée 1953–1956 comprend 1955. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire."
+    }
+  ]
+}

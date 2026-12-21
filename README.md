@@ -23,7 +23,7 @@ L’interface suit une présentation muséale double thème (**Noir Musée** par
 
 ## Données et extension
 
-`public/inventory.json` contient 289 fiches normalisées (dont 255 vérifiées, 106 constructeurs, 700 sources, 34 lots de recherche et 218 attestations annuelles), ainsi que les anciennes fiches non validées conservées pour compatibilité. Les 54 nouvelles candidates du lot 1901–1910 sont séparées dans `research_batches`, hors de la liste des véhicules. C’est la source historique chargée par `HistoryProvider`, puis conservée dans IndexedDB. `data/models.json` et le catalogue généré `public/motos.json` alimentent le pipeline iconographique ; ils ne remplacent pas les assertions documentaires de l’inventaire. Pour plusieurs milliers d’entrées, prévoir une API paginée, déplacer les filtres et la recherche côté API et charger les pages avec le même IntersectionObserver. Les collections référencent les identifiants techniques stables.
+`public/inventory.json` contient 298 fiches normalisées (dont 264 vérifiées, 106 constructeurs, 723 sources, 36 lots de recherche et 231 attestations annuelles), ainsi que les anciennes fiches non validées conservées pour compatibilité. Les 54 nouvelles candidates du lot 1901–1910 sont séparées dans `research_batches`, hors de la liste des véhicules. C’est la source historique chargée par `HistoryProvider`, puis conservée dans IndexedDB. `data/models.json` et le catalogue généré `public/motos.json` alimentent le pipeline iconographique ; ils ne remplacent pas les assertions documentaires de l’inventaire. Pour plusieurs milliers d’entrées, prévoir une API paginée, déplacer les filtres et la recherche côté API et charger les pages avec le même IntersectionObserver. Les collections référencent les identifiants techniques stables.
 
 IndexedDB conserve les collections et les 20 dernières consultations. Workbox précache l’interface et le catalogue ; les images locales optimisées sont distribuées en trois tailles et mises en cache à la consultation. Un visuel de secours local remplace les photos absentes ou non validées. Les favoris restent propres à l’appareil ; pas de synchronisation serveur.
 
@@ -204,3 +204,11 @@ Quatre nouvelles fiches : BMW R68, Norton Dominator88, Ducati Cruiser175 et NSU 
 ## Lot 1953
 
 Quatre nouvelles fiches : BMW R25/3, Vespa125 U, Ducati98 Sport et DKW RT175. Huit continuités sans doublons, soit 289 véhicules. Trois photos Commons locales créditées ; aucune correspondance réutilisable de la Vespa U n’a pu être validée. La NSU Max conserve sa présérie1952 et reçoit une attestation de série1953. [Sources et limites](docs/inventories/1953.md).
+
+## Lot 1954
+
+Quatre nouvelles fiches : Honda Juno K-Type, Suzuki Colleda CO, Triumph T20 Tiger Cub et Moto Guzzi Zigolo 98 (vers 1954). Sept continuités sans doublons, soit 293 véhicules. Quatre photos Commons locales créditées ; la Tiger Cub photographiée date de 1963 et les différences de millésime sont signalées. La présentation de la Zigolo en 1953 reste distincte de la datation approximative de l’exemplaire. [Sources, crédits et limites](docs/inventories/1954.md).
+
+## Lot 1955
+
+Cinq nouvelles fiches : BMW R50, BMW R69, Yamaha YA-1, Piaggio Vespa150 GS et Suzuki Colleda COX. Cinq familles existantes sont attestées sans doublons, soit 298 véhicules. La YA-1 conserve son prototype et son démarrage de fabrication en 1954, avec une attestation indépendante de série et une commercialisation en 1955. Cinq images principales et deux vues de galerie sont créditées ; la COX est illustrée par une photo apparentée de CO90, clairement signalée. [Sources, crédits et limites](docs/inventories/1955.md).

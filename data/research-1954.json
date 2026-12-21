@@ -1,0 +1,174 @@
+{
+  "id": "historical-1954-v1",
+  "title": "Inventaire annuel 1954",
+  "start": 1954,
+  "end": 1954,
+  "consulted_at": "2026-12-21",
+  "references": [
+    {
+      "reference": "001",
+      "name": "Honda Juno K-Type",
+      "requested_year": "1954",
+      "region": "Japon",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1954-honda-juno-k",
+      "group": "motorcycle",
+      "source_keys": [
+        "juno-k"
+      ],
+      "note": "Honda situe le lancement du Juno K-Type en janvier 1954. Ce scooter expérimente notamment une carrosserie en plastique renforcé et un équipement de protection important. Il reste distinct des KA, KB et des Juno M ultérieurs ; leurs cylindrées et mécaniques ne sont pas reportées sur cette fiche.",
+      "reviewed_at": "2026-12-21"
+    },
+    {
+      "reference": "002",
+      "name": "Suzuki Colleda CO — CO-L",
+      "requested_year": "1954",
+      "region": "Japon",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1954-suzuki-colleda-co",
+      "group": "motorcycle",
+      "source_keys": [
+        "colleda-co"
+      ],
+      "note": "L’archive Suzuki documente la Colleda CO de 1954 à moteur quatre-temps de 90 cm³ et trois rapports. La version CO-L utilise un cadre en tôle emboutie ; une CO-K à cadre tubulaire est également décrite. La COX de 1955 et les Colleda deux-temps ultérieures ne sont pas assimilées à cette machine.",
+      "reviewed_at": "2026-12-21"
+    },
+    {
+      "reference": "003",
+      "name": "Triumph T20 Tiger Cub — premières séries",
+      "requested_year": "1954",
+      "region": "Royaume-Uni",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1954-triumph-tiger-cub",
+      "group": "motorcycle",
+      "source_keys": [
+        "tiger-cub"
+      ],
+      "note": "Le catalogue Triumph de 1954 conservé dans les archives Bruce Main-Smith du National Motorcycle Museum recense la Tiger Cub à soupapes en tête de 199 cm³. Elle reste distincte de la Terrier 149 et des Cub tout-terrain ou de compétition ultérieures. Sa présence dans la gamme 1954 ne date pas à elle seule le tout premier prototype.",
+      "reviewed_at": "2026-12-21"
+    },
+    {
+      "reference": "004",
+      "name": "Moto Guzzi Zigolo 98",
+      "requested_year": "1954",
+      "region": "Italie",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1954-moto-guzzi-zigolo98",
+      "group": "motorcycle",
+      "source_keys": [
+        "zigolo"
+      ],
+      "note": "La notice patrimoniale lombarde décrit une Zigolo 98 datée vers 1954, avec monocylindre horizontal deux-temps et boîte à trois rapports. Elle situe la présentation du modèle en 1953. La datation approximative de cet exemplaire n’est pas transformée en année certaine de première production ; les Zigolo 110 et variantes sportives restent distinctes.",
+      "reviewed_at": "2026-12-21"
+    },
+    {
+      "reference": "005",
+      "name": "Birmingham Small Arms Company B31 — première série à cadre rigide",
+      "requested_year": "1954",
+      "region": "Royaume-Uni",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1945-bsa-b31",
+      "group": "motorcycle",
+      "source_keys": [
+        "bsa1954"
+      ],
+      "note": "La gamme BSA 1954 documente la B31, sans création d’une nouvelle fiche de millésime.",
+      "reviewed_at": "2026-12-21"
+    },
+    {
+      "reference": "006",
+      "name": "Birmingham Small Arms Company Bantam D1 — première série à cadre rigide",
+      "requested_year": "1954",
+      "region": "Royaume-Uni",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1948-bsa-bantam-d1",
+      "group": "motorcycle",
+      "source_keys": [
+        "bsa1954"
+      ],
+      "note": "La gamme BSA 1954 documente la Bantam D1. La famille existante est réutilisée sans créer une fiche par année ni lui attribuer les équipements de la nouvelle D3.",
+      "reviewed_at": "2026-12-21"
+    },
+    {
+      "reference": "007",
+      "name": "Birmingham Small Arms Company A10 Golden Flash — premières séries",
+      "requested_year": "1954",
+      "region": "Royaume-Uni",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1950-bsa-a10-golden-flash",
+      "group": "motorcycle",
+      "source_keys": [
+        "bsa1954"
+      ],
+      "note": "La gamme BSA 1954 documente l’A10 Golden Flash ; la famille existante est réutilisée sans créer une fiche par année.",
+      "reviewed_at": "2026-12-21"
+    },
+    {
+      "reference": "008",
+      "name": "Sunbeam Cycles Limited S8",
+      "requested_year": "1954",
+      "region": "Royaume-Uni",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1949-sunbeam-s8",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-973ddb0c"
+      ],
+      "note": "La période de fabrication déjà documentée 1949–1956 comprend 1954. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-21"
+    },
+    {
+      "reference": "009",
+      "name": "BMW R 51/3 — premières séries",
+      "requested_year": "1954",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1951-bmw-r51-3",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-a1dd065"
+      ],
+      "note": "La période de fabrication déjà documentée 1951–1954 comprend 1954. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-21"
+    },
+    {
+      "reference": "010",
+      "name": "BMW R 68",
+      "requested_year": "1954",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1952-bmw-r68",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-311bcfac"
+      ],
+      "note": "La période de fabrication déjà documentée 1952–1954 comprend 1954. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-21"
+    },
+    {
+      "reference": "011",
+      "name": "BMW R 25/3",
+      "requested_year": "1954",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1953-bmw-r25-3",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-16598ba3"
+      ],
+      "note": "La période de fabrication déjà documentée 1953–1956 comprend 1954. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-21"
+    }
+  ]
+}
