@@ -1,0 +1,205 @@
+{
+  "id": "historical-1956-v1",
+  "title": "Inventaire annuel 1956",
+  "start": 1956,
+  "end": 1956,
+  "consulted_at": "2026-12-22",
+  "references": [
+    {
+      "reference": "001",
+      "name": "BMW R 26",
+      "requested_year": "1956",
+      "region": "Allemagne",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1956-bmw-r26",
+      "group": "motorcycle",
+      "source_keys": [
+        "r26"
+      ],
+      "note": "Lancée en janvier 1956 pour succéder à la R25/3, la BMW R26 adopte une suspension oscillante à l’avant et à l’arrière. Son monocylindre de 247 cm³ développe 15 ch selon BMW Group Classic. Elle reste distincte de la R27 ultérieure et de son montage moteur modifié.",
+      "reviewed_at": "2026-12-22"
+    },
+    {
+      "reference": "002",
+      "name": "BMW R 60 — série initiale",
+      "requested_year": "1956",
+      "region": "Allemagne",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1956-bmw-r60",
+      "group": "motorcycle",
+      "source_keys": [
+        "r60"
+      ],
+      "note": "La BMW R60 rejoint la gamme en avril 1956 avec un bicylindre à plat de 594 cm³ et une partie-cycle à suspension oscillante aux deux roues. BMW la décrit comme une routière de la classe 600, également adaptée à l’attelage. Les R60/2, R60US et les modèles /5 ultérieurs ne sont pas assimilés à cette première série.",
+      "reviewed_at": "2026-12-22"
+    },
+    {
+      "reference": "003",
+      "name": "Norton Dominator Model 99 — premières séries",
+      "requested_year": "1956",
+      "region": "Royaume-Uni",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1956-norton-dominator99",
+      "group": "motorcycle",
+      "source_keys": [
+        "dominator99"
+      ],
+      "note": "Le Norton Owners Club documente la Dominator 99 dans la gamme de 1956 à 1962, comme une évolution de plus forte cylindrée que la Model 88. Son bicylindre vertical à soupapes en tête appartient à la classe 600, avec une cylindrée donnée comme 596 cm³ par le club. Les premières séries à cadre Featherbed large ne sont pas assimilées aux versions Slimline et 99SS ultérieures.",
+      "reviewed_at": "2026-12-22"
+    },
+    {
+      "reference": "004",
+      "name": "NSU Supermax 250",
+      "requested_year": "1956",
+      "region": "Allemagne",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1956-nsu-supermax",
+      "group": "motorcycle",
+      "source_keys": [
+        "supermax"
+      ],
+      "note": "La Supermax apparaît à la fin de 1956 dans la famille NSU Max. Elle se distingue notamment par ses deux éléments de suspension arrière apparents, à la place du système dissimulé des versions précédentes. Cette routière monocylindre quatre-temps reste distincte de la Spezial Max, de la Sportmax de course et des variantes à cylindrée augmentée.",
+      "reviewed_at": "2026-12-22"
+    },
+    {
+      "reference": "005",
+      "name": "Yamaha YC-1",
+      "requested_year": "1956",
+      "region": "Japon",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1956-yamaha-yc1",
+      "group": "motorcycle",
+      "source_keys": [
+        "yc1"
+      ],
+      "note": "La Yamaha YC-1 de 1956 enrichit la gamme au-dessus de la YA-1, avec un monocylindre deux-temps de 174 cm³. Le Communication Plaza documente sa présentation au salon de Tokyo d’avril 1956 et sa livrée gris-brun. Les caractéristiques de la YA-1 de 123 cm³ ne sont pas recopiées sur ce modèle.",
+      "reviewed_at": "2026-12-22"
+    },
+    {
+      "reference": "006",
+      "name": "Birmingham Small Arms Company B31 — première série à cadre rigide",
+      "requested_year": "1956",
+      "region": "Royaume-Uni",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1945-bsa-b31",
+      "group": "motorcycle",
+      "source_keys": [
+        "bsa1956"
+      ],
+      "note": "La gamme BSA 1956 documente la B31, sans création d’une nouvelle fiche de millésime.",
+      "reviewed_at": "2026-12-22"
+    },
+    {
+      "reference": "007",
+      "name": "Birmingham Small Arms Company Bantam D1 — première série à cadre rigide",
+      "requested_year": "1956",
+      "region": "Royaume-Uni",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1948-bsa-bantam-d1",
+      "group": "motorcycle",
+      "source_keys": [
+        "bsa1956"
+      ],
+      "note": "La gamme BSA 1956 documente la Bantam D1. La famille existante est réutilisée sans créer une fiche par année ni lui attribuer les équipements de la D3.",
+      "reviewed_at": "2026-12-22"
+    },
+    {
+      "reference": "008",
+      "name": "Birmingham Small Arms Company A10 Golden Flash — premières séries",
+      "requested_year": "1956",
+      "region": "Royaume-Uni",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1950-bsa-a10-golden-flash",
+      "group": "motorcycle",
+      "source_keys": [
+        "bsa1956"
+      ],
+      "note": "La gamme BSA 1956 documente l’A10 Golden Flash ; la famille existante est réutilisée sans créer une fiche par année.",
+      "reviewed_at": "2026-12-22"
+    },
+    {
+      "reference": "009",
+      "name": "Yamaha YA-1 — modèle de série",
+      "requested_year": "1956",
+      "region": "Japon",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1955-yamaha-ya1",
+      "group": "motorcycle",
+      "source_keys": [
+        "yc1",
+        "yamaha1956-output"
+      ],
+      "note": "Le Communication Plaza décrit en 1956 l’objectif mensuel atteint conjointement par les YA-1 et YC-1. Continuité de série, sans modifier le prototype et le début de fabrication de 1954 ni copier une configuration technique.",
+      "reviewed_at": "2026-12-22"
+    },
+    {
+      "reference": "010",
+      "name": "Sunbeam Cycles Limited S8",
+      "requested_year": "1956",
+      "region": "Royaume-Uni",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1949-sunbeam-s8",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-973ddb0c"
+      ],
+      "note": "La période de fabrication déjà documentée 1949–1956 comprend 1956. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-22"
+    },
+    {
+      "reference": "011",
+      "name": "BMW R 25/3",
+      "requested_year": "1956",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1953-bmw-r25-3",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-16598ba3"
+      ],
+      "note": "La période de fabrication déjà documentée 1953–1956 comprend 1956. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-22"
+    },
+    {
+      "reference": "012",
+      "name": "BMW R 50 — série initiale",
+      "requested_year": "1956",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1955-bmw-r50",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-2c2de859"
+      ],
+      "note": "La période de fabrication déjà documentée 1955–1960 comprend 1956. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-22"
+    },
+    {
+      "reference": "013",
+      "name": "BMW R 69",
+      "requested_year": "1956",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1955-bmw-r69",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-5a1a9538"
+      ],
+      "note": "La période de fabrication déjà documentée 1955–1960 comprend 1956. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-22"
+    }
+  ]
+}

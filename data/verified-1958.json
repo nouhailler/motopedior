@@ -1,0 +1,414 @@
+{
+  "sources": {
+    "cub-release": {
+      "url": "https://global.honda/en/newsroom/news/2017/c171019aeng.html",
+      "title": "Honda — production et vente de la première Super Cub C100 en août 1958",
+      "organization": "Honda",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-22",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "cub-model": {
+      "url": "https://global.honda/jp/Cub/models/1958_super-cub-c100/",
+      "title": "Honda — Super Cub C100 de 1958, moteur OHV et boîte trois rapports",
+      "organization": "Honda",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-22",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "leader-museum": {
+      "url": "https://collection.sciencemuseumgroup.org.uk/objects/co25262/ariel-leader-motorcycle",
+      "title": "Science Museum Group — Ariel Leader, début de fabrication en juillet 1958",
+      "organization": "Science Museum Group",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-22",
+      "reliability": "A",
+      "type": "museum"
+    },
+    "leader-specs": {
+      "url": "https://www.hagerty.com/valuation-tools/ariel/leader/1958/1958-ariel-leader",
+      "title": "Hagerty — Ariel Leader 1958, bicylindre 247 cm³ et boîte quatre rapports",
+      "organization": "Hagerty",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-22",
+      "reliability": "B",
+      "type": "secondary"
+    },
+    "c15-history": {
+      "url": "https://british-classic-motorcycles.co.uk/index.php/bsa-c15/",
+      "title": "British Classic Motorcycles — C15 Star vendue en 1958, millésime modèle 1959",
+      "organization": "British Classic Motorcycles",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-22",
+      "reliability": "B",
+      "type": "technical_publication"
+    },
+    "cs71-archive": {
+      "url": "https://global.honda/jp/pressroom/products/motor/dream-cs/",
+      "title": "Honda — archive de gamme DREAM CS, CS71 de 1958",
+      "organization": "Honda",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-22",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "cs71-specs": {
+      "url": "https://www.bikebros.co.jp/catalog/1/999_128/",
+      "title": "BikeBros — Honda Dream CS71, modèle japonais commercialisé en juin 1958",
+      "organization": "BikeBros",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-22",
+      "reliability": "B",
+      "type": "specialist_press"
+    },
+    "bsa1958": {
+      "url": "https://www.bsaownersclub.co.uk/bsa-1958-2",
+      "title": "Gamme BSA 1958 — B31, Bantam D1 et A10 Golden Flash",
+      "organization": "BSA Owners Club",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-22",
+      "reliability": "B",
+      "type": "archive"
+    },
+    "continued-range-source-2bbfcbda": {
+      "url": "https://www.nortonownersclub.org/models/heavy-twins",
+      "title": "Norton Model7 — production dès 1949, présentation en 1948",
+      "organization": "Norton Owners Club",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-21",
+      "reliability": "B",
+      "type": "archive",
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    "continued-range-source-9caf2977": {
+      "url": "https://cybermotorcycle.com/gallery/nsu-supermax/NSU-1956-Supermax-Cat-02.htm",
+      "title": "NSU Supermax — brochure de 1956 et fabrication de fin 1956 à 1963",
+      "organization": "Archives Sheldons EMU / Cybermotorcycle",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-22",
+      "reliability": "B",
+      "type": "archive",
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    "continued-source-2c2de859": {
+      "url": "https://www.bmwgroup-classic.com/de/modelle/bmw-motorrad-klassiker/product-description-page.md-605-1.bmw-r-50.html",
+      "title": "BMW R 50 — fabrication 1955–1960",
+      "organization": "BMW Group Classic",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-21",
+      "reliability": "A",
+      "type": "archive",
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    "continued-source-5a1a9538": {
+      "url": "https://www.bmwgroup-classic.com/de/modelle/bmw-motorrad-klassiker/product-description-page.md-606-1.bmw-r-69.html",
+      "title": "BMW R 69 — fabrication 1955–1960, distincte de la R69S",
+      "organization": "BMW Group Classic",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-21",
+      "reliability": "A",
+      "type": "archive",
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    "continued-source-683935ef": {
+      "url": "https://www.bmwgroup-classic.com/en/models/bmw-motorcycle-classics/product-description-page.md-607-1.bmw-r-26.html",
+      "title": "BMW R26 — fabrication 1956–1960",
+      "organization": "BMW Group Classic",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-22",
+      "reliability": "A",
+      "type": "archive",
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    "continued-source-240fc5ef": {
+      "url": "https://www.bmwgroup-classic.com/de/modelle/bmw-motorrad-klassiker/product-description-page.md-608-1.bmw-r-60.html",
+      "title": "BMW R60 — fabrication 1956–1960, modèle distinct de la R60/2",
+      "organization": "BMW Group Classic",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-22",
+      "reliability": "A",
+      "type": "archive",
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    }
+  },
+  "models": [
+    {
+      "id": "1958-honda-supercub-c100",
+      "manufacturer": "Honda",
+      "brand": "Honda",
+      "name": "Super Cub C100 — première génération",
+      "origin_country": "Japon",
+      "status": "production",
+      "description": "La première Super Cub C100 est fabriquée et commercialisée au Japon en août 1958. Son monocylindre quatre-temps de 49 cm³, son cadre ouvert et ses grands protège-jambes répondent à un usage quotidien. Elle reste distincte des Cub F auxiliaires, des C50 à arbre à cames en tête et des Super Cub modernes.",
+      "construction": {
+        "year": 1958,
+        "precision": "exact",
+        "note": "La première Super Cub C100 est fabriquée et commercialisée au Japon en août 1958. Son monocylindre quatre-temps de 49 cm³, son cadre ouvert et ses grands protège-jambes répondent à un usage quotidien. Elle reste distincte des Cub F auxiliaires, des C50 à arbre à cames en tête et des Super Cub modernes."
+      },
+      "sources": [
+        "cub-release",
+        "cub-model"
+      ],
+      "technical": {
+        "displacement_cc": 49,
+        "cylinders": 1,
+        "engine_type": "Monocylindre quatre-temps à soupapes en tête",
+        "cooling": "Air",
+        "gears": 3,
+        "transmission": "Boîte trois rapports et embrayage centrifuge automatique"
+      },
+      "dates": {
+        "production_start_year": 1958,
+        "commercialization_year": 1958
+      },
+      "technical_sources": {
+        "engine_type": "cub-model",
+        "cooling": "cub-model",
+        "gears": "cub-model",
+        "transmission": "cub-model"
+      },
+      "technical_notes": "Spécifications limitées à la C100 OHV initiale. Les équipements, cylindrées et l’injection des Super Cub plus récentes ne sont pas transférés sur cette première génération. La production au Japon en 1958 reste distincte des premières exportations américaines en 1959.",
+      "specializations": [
+        "road"
+      ]
+    },
+    {
+      "id": "1958-ariel-leader",
+      "manufacturer": "Ariel",
+      "brand": "Ariel",
+      "name": "Leader",
+      "origin_country": "Royaume-Uni",
+      "status": "production",
+      "description": "L’Ariel Leader entre en fabrication en juillet 1958, selon l’historique du Science Museum Group. Dessinée par Val Page, elle abrite son bicylindre deux-temps sous une carrosserie enveloppante et privilégie la protection contre les intempéries. L’Arrow à moteur découvert et les équipements des exemplaires plus tardifs ne lui sont pas automatiquement attribués.",
+      "construction": {
+        "year": 1958,
+        "precision": "exact",
+        "note": "L’Ariel Leader entre en fabrication en juillet 1958, selon l’historique du Science Museum Group. Dessinée par Val Page, elle abrite son bicylindre deux-temps sous une carrosserie enveloppante et privilégie la protection contre les intempéries. L’Arrow à moteur découvert et les équipements des exemplaires plus tardifs ne lui sont pas automatiquement attribués."
+      },
+      "sources": [
+        "leader-museum",
+        "leader-specs"
+      ],
+      "technical": {
+        "displacement_cc": 247,
+        "cylinders": 2,
+        "engine_type": "Bicylindre deux-temps",
+        "gears": 4
+      },
+      "dates": {
+        "production_start_year": 1958
+      },
+      "technical_sources": {
+        "displacement_cc": "leader-specs",
+        "cylinders": "leader-specs",
+        "engine_type": "leader-specs",
+        "gears": "leader-specs"
+      },
+      "technical_notes": "Le début de série est daté par l’historique muséal, dont l’objet conservé est de 1963. Ses dimensions et sa masse ne sont pas utilisées pour 1958. Les caractéristiques retenues proviennent de la notice de modèle 1958 de Hagerty ; les chiffres de puissance variables et les versions Arrow sont écartés.",
+      "specializations": [
+        "road"
+      ]
+    },
+    {
+      "id": "1958-bsa-c15",
+      "manufacturer": "BSA",
+      "brand": "BSA",
+      "name": "C15 Star — premières séries",
+      "origin_country": "Royaume-Uni",
+      "status": "production",
+      "description": "La BSA C15 Star est vendue dès 1958, au début du millésime catalogue 1959 qui commence le 1er août 1958. Cette routière de la classe 250 adopte un monocylindre à soupapes en tête et une boîte intégrée au bloc moteur. Les versions Trials, Scrambles, Sports SS80 et Starfire ultérieures restent distinctes.",
+      "construction": {
+        "year": 1958,
+        "precision": "exact",
+        "note": "La BSA C15 Star est vendue dès 1958, au début du millésime catalogue 1959 qui commence le 1er août 1958. Cette routière de la classe 250 adopte un monocylindre à soupapes en tête et une boîte intégrée au bloc moteur. Les versions Trials, Scrambles, Sports SS80 et Starfire ultérieures restent distinctes."
+      },
+      "sources": [
+        "c15-history"
+      ],
+      "technical": {
+        "cylinders": 1,
+        "engine_type": "Monocylindre quatre-temps à soupapes en tête",
+        "gears": 4
+      },
+      "dates": {
+        "commercialization_year": 1958
+      },
+      "technical_notes": "1958 est l’année de mise en vente, tandis que 1959 est le premier millésime catalogue. Aucune date de prototype ni de début exact de fabrication n’en est déduite. La source donne la classe nominale 250 ; la cylindrée précise reste inconnue dans ce lot. Les changements mécaniques et équipements ultérieurs ne sont pas rétroactivement attribués aux premières séries.",
+      "specializations": [
+        "road"
+      ]
+    },
+    {
+      "id": "1958-honda-dream-cs71",
+      "manufacturer": "Honda",
+      "brand": "Honda",
+      "name": "Dream CS71",
+      "origin_country": "Japon",
+      "status": "production",
+      "description": "La Dream CS71 figure dans la gamme Honda de 1958. Cette sportive de la famille Dream reçoit un bicylindre quatre-temps de 247 cm³, des échappements relevés et une selle double. Elle reste distincte de la Dream C70 de 1957, des CS76 et des CB72 Super Sports ultérieures.",
+      "construction": {
+        "year": 1958,
+        "precision": "exact",
+        "note": "La Dream CS71 figure dans la gamme Honda de 1958. Cette sportive de la famille Dream reçoit un bicylindre quatre-temps de 247 cm³, des échappements relevés et une selle double. Elle reste distincte de la Dream C70 de 1957, des CS76 et des CB72 Super Sports ultérieures."
+      },
+      "sources": [
+        "cs71-archive",
+        "cs71-specs"
+      ],
+      "technical": {
+        "displacement_cc": 247,
+        "cylinders": 2,
+        "engine_type": "Bicylindre parallèle quatre-temps à arbre à cames en tête",
+        "cooling": "Air"
+      },
+      "dates": {
+        "commercialization_year": 1958
+      },
+      "technical_sources": {
+        "displacement_cc": "cs71-specs",
+        "cylinders": "cs71-specs",
+        "engine_type": "cs71-specs",
+        "cooling": "cs71-specs"
+      },
+      "technical_notes": "Cylindrée et architecture rattachées à la notice japonaise CS71 de 1958. Les chiffres de puissance et de poids, dont les conventions peuvent différer, ne sont pas généralisés. Aucune date de premier prototype ni de démarrage exact de fabrication n’est déduite de la mise en vente.",
+      "specializations": [
+        "road"
+      ]
+    }
+  ],
+  "attestations": [
+    {
+      "id": "construction-1958-1945-bsa-b31",
+      "vehicle_id": "1945-bsa-b31",
+      "year": 1958,
+      "sources": [
+        "bsa1958"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "La gamme BSA 1958 documente la B31, sans création d’une nouvelle fiche de millésime."
+    },
+    {
+      "id": "construction-1958-1948-bsa-bantam-d1",
+      "vehicle_id": "1948-bsa-bantam-d1",
+      "year": 1958,
+      "sources": [
+        "bsa1958"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "La gamme BSA 1958 documente la Bantam D1. La famille existante est réutilisée sans créer une fiche par année ni lui attribuer les équipements de la D3."
+    },
+    {
+      "id": "construction-1958-1950-bsa-a10-golden-flash",
+      "vehicle_id": "1950-bsa-a10-golden-flash",
+      "year": 1958,
+      "sources": [
+        "bsa1958"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "La gamme BSA 1958 documente l’A10 Golden Flash ; la famille existante est réutilisée sans créer une fiche par année."
+    },
+    {
+      "id": "construction-1958-1956-norton-dominator99",
+      "vehicle_id": "1956-norton-dominator99",
+      "year": 1958,
+      "sources": [
+        "continued-range-source-2bbfcbda"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "La période de fabrication de cette famille, explicitement décrite dans la source déjà vérifiée, comprend 1958. Continuité annuelle sans réécriture de la première série ni copie de ses équipements."
+    },
+    {
+      "id": "construction-1958-1956-nsu-supermax",
+      "vehicle_id": "1956-nsu-supermax",
+      "year": 1958,
+      "sources": [
+        "continued-range-source-9caf2977"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "La période de fabrication de cette famille, explicitement décrite dans la source déjà vérifiée, comprend 1958. Continuité annuelle sans réécriture de la première série ni copie de ses équipements."
+    },
+    {
+      "id": "construction-1958-1955-bmw-r50",
+      "vehicle_id": "1955-bmw-r50",
+      "year": 1958,
+      "sources": [
+        "continued-source-2c2de859"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "La période de fabrication déjà documentée 1955–1960 comprend 1958. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire."
+    },
+    {
+      "id": "construction-1958-1955-bmw-r69",
+      "vehicle_id": "1955-bmw-r69",
+      "year": 1958,
+      "sources": [
+        "continued-source-5a1a9538"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "La période de fabrication déjà documentée 1955–1960 comprend 1958. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire."
+    },
+    {
+      "id": "construction-1958-1956-bmw-r26",
+      "vehicle_id": "1956-bmw-r26",
+      "year": 1958,
+      "sources": [
+        "continued-source-683935ef"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "La période de fabrication déjà documentée 1956–1960 comprend 1958. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire."
+    },
+    {
+      "id": "construction-1958-1956-bmw-r60",
+      "vehicle_id": "1956-bmw-r60",
+      "year": 1958,
+      "sources": [
+        "continued-source-240fc5ef"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "La période de fabrication déjà documentée 1956–1960 comprend 1958. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire."
+    }
+  ]
+}

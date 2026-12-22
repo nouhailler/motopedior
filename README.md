@@ -1,8 +1,34 @@
-# MotoPedia
+# 🏍️ MotoPedia
+
+**Une encyclopédie photographique des motocyclettes, avec des dates documentées et des crédits vérifiables.**
+
+[📦 Dépôt GitHub](https://github.com/nouhailler/motopedior) · [🧭 Contexte et prochaines étapes](CONTEXT.md) · [📝 Changelog](CHANGELOG.md) · [📚 Rapports historiques](docs/INVENTORY-CHANGES.md)
+
+## 📊 État actuel — 22 décembre 2026
+
+| Indicateur | État |
+| --- | --- |
+| Catalogue | **312 fiches**, dont **278 vérifiées** ; 27 non revues et 7 en cours de revue |
+| Références | **106 constructeurs**, 107 marques et **768 sources** |
+| Historique | **39 lots de recherche**, **257 attestations annuelles** ; dernier lot intégré : **1958** |
+| Catalogue photo | **224 fiches illustrées**, **88 sans photo validée**, selon `public/motos.json` |
+| Médias publiés | 235 utilisations de photos, 232 fichiers sources distincts ; versions WebP locales avec crédits |
+| Recherche restante | **1 156 références en attente** dans les lots ; ce sont des pistes, pas autant de modèles distincts |
+| Validation | 314 tests JavaScript + 5 tests Python réussis ; build PWA et contrôle du précache réussis |
+
+Le catalogue est une sélection documentée, pas encore un inventaire mondial exhaustif. Les fiches modernes de départ sont conservées : « dernier lot 1958 » décrit la progression des recherches historiques et non la date maximale de tous les modèles présents. Les compteurs photo décrivent le catalogue média ; l’inventaire historique conserve aussi ses propres médias, complétés à l’affichage lorsque nécessaire.
+
+### 🆕 Livraisons 1956–1958
+
+- **1956** : BMW R26, BMW R60, Norton Dominator 99, NSU Supermax et Yamaha YC-1 ; huit continuités, quatre photos principales et deux vues de galerie. La YC-1 reste sans photo validée.
+- **1957** : Harley-Davidson XL Sportster initiale, Honda Dream C70, Yamaha YD-1, Ducati 175 Sport et Triumph Twenty One ; neuf continuités, quatre photos principales et trois vues de galerie. La Dream C70 reste sans photo validée.
+- **1958** : Honda Super Cub C100, Ariel Leader, BSA C15 Star et Honda Dream CS71 ; neuf continuités, quatre photos principales et deux vues de galerie. La C15 distingue vente en 1958 et millésime catalogue 1959 ; les autres millésimes photographiés sont signalés.
+
+Rapports détaillés : [1956](docs/inventories/1956.md), [1957](docs/inventories/1957.md), [1958](docs/inventories/1958.md). Le [CONTEXT](CONTEXT.md) conserve les règles, les limites, les commandes de reprise et le travail restant.
 
 PWA mobile-first en français, avec React 19, Vite, Tailwind CSS 4, IndexedDB (`idb`), Fuse.js et Workbox via `vite-plugin-pwa`.
 
-## Développement
+## 🚀 Développement
 
 ```sh
 npm install
@@ -12,7 +38,7 @@ npm run build
 
 Le build statique se trouve dans `dist`. Servir en HTTPS pour l’installation et le service worker (localhost fonctionne pour le développement). Le service worker est généré uniquement pour le build de production.
 
-## Interface éditoriale (*The Motorcycle Heritage Archive*)
+## 🎨 Interface éditoriale (*The Motorcycle Heritage Archive*)
 
 L’interface suit une présentation muséale double thème (**Noir Musée** par défaut et **Ivoire d’Archive** via le sélecteur d’en-tête, tokens CSS `--mp-*` dans `src/style.css` et `src/history/history.css`), structurée autour de composants modulaires (`src/components/`) :
 
@@ -21,21 +47,21 @@ L’interface suit une présentation muséale double thème (**Noir Musée** par
 - **Dossier documentaire en 10 rubriques (`VehicleModal.jsx`, `src/history/Detail.jsx`)** : identité, validation et crédits photo, présentation historique, tableau technique, rail chronologique multi-dates, relations, sources, confiance `A`–`D`, contradictions conservées, collections et partage (`#moto=<id>`).
 - **Rapports d’évolution** : l’audit initial, l’audit visuel correctif, les captures comparatives avant/après et le bilan final sont conservés dans `reports/design-evolution/`.
 
-## Données et extension
+## 🗃️ Données et extension
 
-`public/inventory.json` contient 298 fiches normalisées (dont 264 vérifiées, 106 constructeurs, 723 sources, 36 lots de recherche et 231 attestations annuelles), ainsi que les anciennes fiches non validées conservées pour compatibilité. Les 54 nouvelles candidates du lot 1901–1910 sont séparées dans `research_batches`, hors de la liste des véhicules. C’est la source historique chargée par `HistoryProvider`, puis conservée dans IndexedDB. `data/models.json` et le catalogue généré `public/motos.json` alimentent le pipeline iconographique ; ils ne remplacent pas les assertions documentaires de l’inventaire. Pour plusieurs milliers d’entrées, prévoir une API paginée, déplacer les filtres et la recherche côté API et charger les pages avec le même IntersectionObserver. Les collections référencent les identifiants techniques stables.
+`public/inventory.json` contient 312 fiches normalisées (dont 278 vérifiées, 106 constructeurs, 768 sources, 39 lots de recherche et 257 attestations annuelles), ainsi que les anciennes fiches non validées conservées pour compatibilité. Les 54 nouvelles candidates du lot 1901–1910 sont séparées dans `research_batches`, hors de la liste des véhicules. C’est la source historique chargée par `HistoryProvider`, puis conservée dans IndexedDB. `data/models.json` et le catalogue généré `public/motos.json` alimentent le pipeline iconographique ; ils ne remplacent pas les assertions documentaires de l’inventaire. Pour plusieurs milliers d’entrées, prévoir une API paginée, déplacer les filtres et la recherche côté API et charger les pages avec le même IntersectionObserver. Les collections référencent les identifiants techniques stables.
 
 IndexedDB conserve les collections et les 20 dernières consultations. Workbox précache l’interface et le catalogue ; les images locales optimisées sont distribuées en trois tailles et mises en cache à la consultation. Un visuel de secours local remplace les photos absentes ou non validées. Les favoris restent propres à l’appareil ; pas de synchronisation serveur.
 
-## Vérification
+## ✅ Vérification
 
 La compilation produit le manifest, les icônes PNG 192/512 et le service worker. Vérifier installation, offline et Lighthouse sur le build de production en HTTPS ; aucun score Lighthouse n’est annoncé sans mesure. Les spécifications sont indicatives et varient selon millésime et marché.
 
-## Photos
+## 📷 Photos
 
 Les photographies Wikimedia Commons sont accompagnées de leur page source dans le catalogue. Les éventuelles photos d’ambiance sont explicitement identifiées. Consulter les pages des fichiers pour les crédits et les licences.
 
-## Sources et validation photo
+## 🔎 Sources et validation photo
 
 Commons est la source principale des photographies ; Wikipédia est uniquement une référence documentaire complémentaire. L’import n’est jamais exécuté à l’ouverture de la PWA.
 
@@ -65,11 +91,15 @@ L’interface, les données et les crédits sont précachés. Les photos autoris
 
 Pour étendre le catalogue : importer les modèles par lots, ajouter les variantes de nom et traductions aux requêtes, réviser les correspondances et compléter les lacunes par des musées ou contributeurs avec droits documentés. Aucun résultat de musée ou d’archive n’est accepté automatiquement sans les mêmes informations de licence et de provenance.
 
-## Pionniers
+## 🗂️ Historique des intégrations
+
+Les totaux et résultats de test ci-dessous décrivent les étapes au moment de leur livraison. L’état courant est celui du tableau en tête de ce document ; les rapports anciens sont conservés comme traces de leurs validations.
+
+## ⏳ Pionniers
 
 Le catalogue inclut le Copeland Steam Bicycle (vers 1884–1885, vapeur), le Daimler Reitwagen (1885, essence, identifiant 15 conservé) et le Butler Petrol Cycle (construction en 1888, projet présenté en 1884, tricycle à essence). Les prototypes affichent un repère historique plutôt qu’une période de production. Les dates incertaines et les spécifications non documentées sont explicites. Les dessins d’archives sont signalés comme illustrations ; les répliques restent identifiées comme variantes proches. Les références primaires du Smithsonian, de Mercedes-Benz et du Science Museum complètent les liens Wikipédia.
 
-## Inventaire historique, schéma 2
+## 📐 Inventaire historique, schéma 2
 
 L’application inclut un inventaire chronologique à partir de 1867, sans prétendre posséder une fiche par année. Les 17 fiches originales sont conservées avec archive brute, six dates indépendantes, spécifications nullables, constructeurs/marques, sources, assertions, confiance A–D, contradictions, détection de doublons, fusion documentée et imports/exports sans écrasement silencieux.
 
@@ -212,3 +242,26 @@ Quatre nouvelles fiches : Honda Juno K-Type, Suzuki Colleda CO, Triumph T20 Tige
 ## Lot 1955
 
 Cinq nouvelles fiches : BMW R50, BMW R69, Yamaha YA-1, Piaggio Vespa150 GS et Suzuki Colleda COX. Cinq familles existantes sont attestées sans doublons, soit 298 véhicules. La YA-1 conserve son prototype et son démarrage de fabrication en 1954, avec une attestation indépendante de série et une commercialisation en 1955. Cinq images principales et deux vues de galerie sont créditées ; la COX est illustrée par une photo apparentée de CO90, clairement signalée. [Sources, crédits et limites](docs/inventories/1955.md).
+
+## Lot 1956
+
+Cinq nouvelles fiches : BMW R26, BMW R60, Norton Dominator Model99, NSU Supermax250 et Yamaha YC-1. Huit continuités sans doublons, soit 303 véhicules. Quatre fiches illustrées et deux vues de galerie supplémentaires, avec licences et réserves de correspondance affichées. La YC-1 conserve le visuel de remplacement faute de photo réutilisable validée ; la sous-version de la R60 photographiée reste incertaine. [Sources, crédits et limites](docs/inventories/1956.md).
+
+## Lot 1957
+
+Cinq nouvelles fiches : Harley-Davidson XL Sportster, Honda Dream C70, Yamaha YD-1, Ducati175 Sport et Triumph Twenty One T21. Neuf continuités sans doublons, soit 308 véhicules. Quatre fiches illustrées et trois vues de galerie supplémentaires, avec crédits et réserves de correspondance. Dream C70 sans photo réutilisable validée ; le Cub C70 et une Triumph mal identifiée sont écartés. [Sources, crédits et limites](docs/inventories/1957.md).
+
+## Lot 1958
+
+Quatre fiches : Honda Super Cub C100, Ariel Leader, BSA C15 Star et Honda Dream CS71 ; neuf continuités de modèles existants, soit **312 véhicules**. Les quatre fiches sont illustrées ; deux vues de galerie complètent les photos principales. Le millésime catalogue 1959 de la C15 ne remplace pas son année de vente 1958. [Sources, crédits et limites](docs/inventories/1958.md).
+
+## 🧭 Prochaines étapes
+
+1. Compléter les **88 fiches sans photo validée** et améliorer les correspondances approximatives, avec contrôle de chaque fichier et de chaque licence.
+2. Reprendre les pistes documentaires ouvertes, en particulier les lots anciens ; ne pas recréer les familles existantes. Les **108 pistes de 1923** font encore partie de ce registre.
+3. Préparer le lot **1959** selon le processus documenté, puis poursuivre les décennies suivantes ; vérifier aussi les lacunes de couverture de 1927 et 1929.
+4. Actualiser les salles éditoriales de l’accueil au-delà de 1941 et distinguer les modèles datés d’après-guerre des fiches réellement sans date.
+5. Recetter le build sur mobile : installation, mises à jour, hors ligne, favoris, galeries, gestes, accessibilité et Lighthouse. Le score 90+ reste un objectif à mesurer.
+6. Préparer le chargement par lots/API pour plusieurs milliers de modèles, en conservant une consultation hors ligne cohérente et les sauvegardes des utilisateurs.
+
+La liste complète, les fichiers concernés et les critères de validation figurent dans [CONTEXT.md](CONTEXT.md). Un push GitHub ne constitue pas un déploiement du site ; l’ancienne URL de démonstration n’est pas une preuve de publication de cette version.

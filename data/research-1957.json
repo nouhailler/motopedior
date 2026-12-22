@@ -1,0 +1,219 @@
+{
+  "id": "historical-1957-v1",
+  "title": "Inventaire annuel 1957",
+  "start": 1957,
+  "end": 1957,
+  "consulted_at": "2026-12-22",
+  "references": [
+    {
+      "reference": "001",
+      "name": "Harley-Davidson XL Sportster — première série",
+      "requested_year": "1957",
+      "region": "États-Unis",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1957-harley-davidson-xl",
+      "group": "motorcycle",
+      "source_keys": [
+        "xl-history"
+      ],
+      "note": "La XL Sportster apparaît en 1957 comme une évolution de la famille K, avec des soupapes en tête à la place des soupapes latérales. Son bicylindre en V de 883 cm³ appartient à la première génération surnommée Ironhead. Elle reste distincte de la Sportster 1200 moderne déjà cataloguée et des versions XLCH, Evolution ou Sportster S ultérieures.",
+      "reviewed_at": "2026-12-22"
+    },
+    {
+      "reference": "002",
+      "name": "Honda Dream C70 — bicylindre 250",
+      "requested_year": "1957",
+      "region": "Japon",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1957-honda-dream-c70",
+      "group": "motorcycle",
+      "source_keys": [
+        "dream-c70"
+      ],
+      "note": "Honda documente la Dream C70 en 1957, avec un bicylindre quatre-temps à arbre à cames en tête de la classe 250. Sa carrosserie anguleuse reçoit le surnom de « temple bouddhiste ». Elle reste distincte du petit Cub C70, de la Dream C71 à démarreur électrique et des C72 ou C77 ultérieures.",
+      "reviewed_at": "2026-12-22"
+    },
+    {
+      "reference": "003",
+      "name": "Yamaha YD-1",
+      "requested_year": "1957",
+      "region": "Japon",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1957-yamaha-yd1",
+      "group": "motorcycle",
+      "source_keys": [
+        "yd1"
+      ],
+      "note": "La Yamaha YD-1 de 1957 inaugure le bicylindre de la marque, avec un moteur deux-temps de 247 cm³ et une carrosserie compacte au dessin original. Le Communication Plaza conserve et documente ce modèle de série. Les YD2, YD3 et les sportives YDS ultérieures restent des modèles distincts.",
+      "reviewed_at": "2026-12-22"
+    },
+    {
+      "reference": "004",
+      "name": "Ducati 175 Sport — exemplaire du Museo Nicolis",
+      "requested_year": "1957",
+      "region": "Italie",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1957-ducati-175sport",
+      "group": "motorcycle",
+      "source_keys": [
+        "ducati-sport"
+      ],
+      "note": "Le Museo Nicolis conserve une Ducati Sport 175 datée de 1957, à monocylindre de 174,5 cm³. Sa notice distingue les versions T, TS et Sport de cette famille. Les équipements de tourisme, les préparations Silverstone et la F3 de course ne sont pas assimilés à cet exemplaire.",
+      "reviewed_at": "2026-12-22"
+    },
+    {
+      "reference": "005",
+      "name": "Triumph Twenty One — T21, premières séries",
+      "requested_year": "1957",
+      "region": "Royaume-Uni",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1957-triumph-twentyone",
+      "group": "motorcycle",
+      "source_keys": [
+        "twentyone"
+      ],
+      "note": "La Triumph Twenty One apparaît en 1957 avec un bicylindre de la classe 350 et une boîte intégrée au bloc moteur. Le carénage enveloppant l’arrière lui vaut le surnom de « bathtub ». Les premières T21 restent distinguées des 3TA de millésimes ultérieurs, des 5TA 500 et des Tiger 90.",
+      "reviewed_at": "2026-12-22"
+    },
+    {
+      "reference": "006",
+      "name": "Birmingham Small Arms Company B31 — première série à cadre rigide",
+      "requested_year": "1957",
+      "region": "Royaume-Uni",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1945-bsa-b31",
+      "group": "motorcycle",
+      "source_keys": [
+        "bsa1957"
+      ],
+      "note": "La gamme BSA 1957 documente la B31, sans création d’une nouvelle fiche de millésime.",
+      "reviewed_at": "2026-12-22"
+    },
+    {
+      "reference": "007",
+      "name": "Birmingham Small Arms Company Bantam D1 — première série à cadre rigide",
+      "requested_year": "1957",
+      "region": "Royaume-Uni",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1948-bsa-bantam-d1",
+      "group": "motorcycle",
+      "source_keys": [
+        "bsa1957"
+      ],
+      "note": "La gamme BSA 1957 documente la Bantam D1. La famille existante est réutilisée sans créer une fiche par année ni lui attribuer les équipements de la D3.",
+      "reviewed_at": "2026-12-22"
+    },
+    {
+      "reference": "008",
+      "name": "Birmingham Small Arms Company A10 Golden Flash — premières séries",
+      "requested_year": "1957",
+      "region": "Royaume-Uni",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1950-bsa-a10-golden-flash",
+      "group": "motorcycle",
+      "source_keys": [
+        "bsa1957"
+      ],
+      "note": "La gamme BSA 1957 documente l’A10 Golden Flash ; la famille existante est réutilisée sans créer une fiche par année.",
+      "reviewed_at": "2026-12-22"
+    },
+    {
+      "reference": "009",
+      "name": "Norton Dominator Model 99 — premières séries",
+      "requested_year": "1957",
+      "region": "Royaume-Uni",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1956-norton-dominator99",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-range-source-2bbfcbda"
+      ],
+      "note": "La période de fabrication de cette famille, explicitement décrite dans la source déjà vérifiée, comprend 1957. Continuité annuelle sans réécriture de la première série ni copie de ses équipements.",
+      "reviewed_at": "2026-12-22"
+    },
+    {
+      "reference": "010",
+      "name": "NSU Supermax 250",
+      "requested_year": "1957",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1956-nsu-supermax",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-range-source-9caf2977"
+      ],
+      "note": "La période de fabrication de cette famille, explicitement décrite dans la source déjà vérifiée, comprend 1957. Continuité annuelle sans réécriture de la première série ni copie de ses équipements.",
+      "reviewed_at": "2026-12-22"
+    },
+    {
+      "reference": "011",
+      "name": "BMW R 50 — série initiale",
+      "requested_year": "1957",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1955-bmw-r50",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-2c2de859"
+      ],
+      "note": "La période de fabrication déjà documentée 1955–1960 comprend 1957. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-22"
+    },
+    {
+      "reference": "012",
+      "name": "BMW R 69",
+      "requested_year": "1957",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1955-bmw-r69",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-5a1a9538"
+      ],
+      "note": "La période de fabrication déjà documentée 1955–1960 comprend 1957. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-22"
+    },
+    {
+      "reference": "013",
+      "name": "BMW R 26",
+      "requested_year": "1957",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1956-bmw-r26",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-683935ef"
+      ],
+      "note": "La période de fabrication déjà documentée 1956–1960 comprend 1957. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-22"
+    },
+    {
+      "reference": "014",
+      "name": "BMW R 60 — série initiale",
+      "requested_year": "1957",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1956-bmw-r60",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-240fc5ef"
+      ],
+      "note": "La période de fabrication déjà documentée 1956–1960 comprend 1957. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-22"
+    }
+  ]
+}

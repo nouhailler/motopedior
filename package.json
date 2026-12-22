@@ -7,7 +7,7 @@
     "build": "vite build && node scripts/check-offline-catalog.mjs",
     "preview": "vite preview --host 0.0.0.0",
     "test:photos": "python3 scripts/test_commons.py",
-    "test:history": "node tests/history.test.js && node tests/storage.test.js && node tests/early-additions.test.js && node tests/peugeot-de-dion.test.js && node tests/period-1890-1900.test.js && node tests/period-1901-1910.test.js && node tests/period-1911-1920.test.js && node tests/year-1921.test.js && node tests/year-1922.test.js && node tests/year-1923.test.js && node tests/year-1924.test.js && node tests/year-1925.test.js && node tests/year-1926.test.js && node tests/year-1928.test.js && node tests/year-1930.test.js && node tests/year-1931.test.js && node tests/year-1932.test.js && node tests/year-1933.test.js && node tests/year-1934.test.js && node tests/year-1935.test.js && node tests/year-1936.test.js && node tests/year-1937.test.js && node tests/year-1938.test.js && node tests/year-1939.test.js && node tests/design-evolution.test.js && node tests/year-1940.test.js && node tests/year-1941.test.js && node tests/year-1942.test.js && node tests/year-1943.test.js && node tests/year-1944.test.js && node tests/year-1945.test.js && node tests/year-1946.test.js && node tests/year-1947.test.js && node tests/year-1948.test.js && node tests/year-1949.test.js && node tests/year-1950.test.js && node tests/year-1951.test.js && node tests/year-1952.test.js && node tests/year-1953.test.js && node tests/year-1954.test.js && node tests/year-1955.test.js",
+    "test:history": "node tests/history.test.js && node tests/storage.test.js && node tests/early-additions.test.js && node tests/peugeot-de-dion.test.js && node tests/period-1890-1900.test.js && node tests/period-1901-1910.test.js && node tests/period-1911-1920.test.js && node tests/year-1921.test.js && node tests/year-1922.test.js && node tests/year-1923.test.js && node tests/year-1924.test.js && node tests/year-1925.test.js && node tests/year-1926.test.js && node tests/year-1928.test.js && node tests/year-1930.test.js && node tests/year-1931.test.js && node tests/year-1932.test.js && node tests/year-1933.test.js && node tests/year-1934.test.js && node tests/year-1935.test.js && node tests/year-1936.test.js && node tests/year-1937.test.js && node tests/year-1938.test.js && node tests/year-1939.test.js && node tests/design-evolution.test.js && node tests/year-1940.test.js && node tests/year-1941.test.js && node tests/year-1942.test.js && node tests/year-1943.test.js && node tests/year-1944.test.js && node tests/year-1945.test.js && node tests/year-1946.test.js && node tests/year-1947.test.js && node tests/year-1948.test.js && node tests/year-1949.test.js && node tests/year-1950.test.js && node tests/year-1951.test.js && node tests/year-1952.test.js && node tests/year-1953.test.js && node tests/year-1954.test.js && node tests/year-1955.test.js && node tests/year-1956.test.js && node tests/year-1957.test.js && node tests/year-1958.test.js",
     "test": "npm run test:history && npm run test:photos",
     "migrate:history": "node scripts/migrate-inventory.mjs",
     "add:early-history": "node scripts/add-early-inventory.mjs",
@@ -102,7 +102,16 @@
     "prepare:1954-media": "node scripts/prepare-1954-media.mjs",
     "add:1955": "node scripts/add-1955.mjs",
     "prepare:1955-data": "python3 scripts/prepare-1955-data.py",
-    "prepare:1955-media": "node scripts/prepare-1955-media.mjs"
+    "prepare:1955-media": "node scripts/prepare-1955-media.mjs",
+    "add:1956": "node scripts/add-1956.mjs",
+    "prepare:1956-data": "python3 scripts/prepare-1956-data.py",
+    "prepare:1956-media": "node scripts/prepare-1956-media.mjs",
+    "add:1957": "node scripts/add-1957.mjs",
+    "prepare:1957-data": "python3 scripts/prepare-1957-data.py",
+    "prepare:1957-media": "node scripts/prepare-1957-media.mjs",
+    "add:1958": "node scripts/add-1958.mjs",
+    "prepare:1958-data": "python3 scripts/prepare-1958-data.py",
+    "prepare:1958-media": "node scripts/prepare-1958-media.mjs"
   },
   "dependencies": {
     "fuse.js": "^7.0.0",

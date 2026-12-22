@@ -161,3 +161,19 @@ Quatre fiches et sept continuités sans doublons ; quatre photos Commons locales
 ## 1955 — 21 décembre 2026
 
 Cinq fiches et cinq continuités de familles existantes, plus une attestation de série pour la nouvelle YA-1. Prototype et fabrication 1954 restent distincts de sa vente en 1955. Cinq images principales et deux vues de galerie ; la COX utilise une illustration apparentée explicitement signalée. Total : 298 véhicules. [Sources, crédits et limites](inventories/1955.md).
+
+## 1956 — 22 décembre 2026
+
+Cinq fiches et huit continuités sans doublons, quatre images principales et deux vues de galerie. YC-1 sans photo réutilisable validée ; sous-version de la R60 illustrée non confirmée. Les dates et fiches antérieures sont préservées. Total : 303 véhicules. [Sources, crédits et limites](inventories/1956.md).
+
+## 1957 — 22 décembre 2026
+
+Cinq fiches et neuf continuités sans doublons. Quatre photos principales et trois vues de galerie ; Dream C70 sans photo réutilisable validée. Les Cub C70 et une Triumph mal identifiée sont écartés. Les fiches antérieures restent intactes. Total : 308 véhicules. [Sources, crédits et limites](inventories/1957.md).
+
+## 1958 — 22 décembre 2026
+
+Quatre nouvelles fiches : Honda Super Cub C100, Ariel Leader, BSA C15 Star et Honda Dream CS71 ; neuf continuités annuelles sans doublons. Quatre photos principales et deux vues de galerie avec droits et millésimes explicités. Les 308 fiches antérieures sont préservées ; total 312 véhicules. [Sources, crédits et limites](inventories/1958.md).
+
+## Documentation de reprise — 22 décembre 2026
+
+README enrichi de navigation Markdown, icônes, compteurs à jour et prochaines étapes. Création de `CONTEXT.md` pour les règles documentaires, l’architecture, les travaux livrés, l’état photo, les références ouvertes, les limites et la procédure des prochains lots. Création de `CHANGELOG.md`, distinct de ce journal détaillé des inventaires. Les rapports antérieurs restent conservés et datés.

@@ -1,0 +1,204 @@
+{
+  "id": "historical-1958-v1",
+  "title": "Inventaire annuel 1958",
+  "start": 1958,
+  "end": 1958,
+  "consulted_at": "2026-12-22",
+  "references": [
+    {
+      "reference": "001",
+      "name": "Honda Super Cub C100 — première génération",
+      "requested_year": "1958",
+      "region": "Japon",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1958-honda-supercub-c100",
+      "group": "motorcycle",
+      "source_keys": [
+        "cub-release"
+      ],
+      "note": "La première Super Cub C100 est fabriquée et commercialisée au Japon en août 1958. Son monocylindre quatre-temps de 49 cm³, son cadre ouvert et ses grands protège-jambes répondent à un usage quotidien. Elle reste distincte des Cub F auxiliaires, des C50 à arbre à cames en tête et des Super Cub modernes.",
+      "reviewed_at": "2026-12-22"
+    },
+    {
+      "reference": "002",
+      "name": "Ariel Leader",
+      "requested_year": "1958",
+      "region": "Royaume-Uni",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1958-ariel-leader",
+      "group": "motorcycle",
+      "source_keys": [
+        "leader-museum"
+      ],
+      "note": "L’Ariel Leader entre en fabrication en juillet 1958, selon l’historique du Science Museum Group. Dessinée par Val Page, elle abrite son bicylindre deux-temps sous une carrosserie enveloppante et privilégie la protection contre les intempéries. L’Arrow à moteur découvert et les équipements des exemplaires plus tardifs ne lui sont pas automatiquement attribués.",
+      "reviewed_at": "2026-12-22"
+    },
+    {
+      "reference": "003",
+      "name": "BSA C15 Star — premières séries",
+      "requested_year": "1958",
+      "region": "Royaume-Uni",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1958-bsa-c15",
+      "group": "motorcycle",
+      "source_keys": [
+        "c15-history"
+      ],
+      "note": "La BSA C15 Star est vendue dès 1958, au début du millésime catalogue 1959 qui commence le 1er août 1958. Cette routière de la classe 250 adopte un monocylindre à soupapes en tête et une boîte intégrée au bloc moteur. Les versions Trials, Scrambles, Sports SS80 et Starfire ultérieures restent distinctes.",
+      "reviewed_at": "2026-12-22"
+    },
+    {
+      "reference": "004",
+      "name": "Honda Dream CS71",
+      "requested_year": "1958",
+      "region": "Japon",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1958-honda-dream-cs71",
+      "group": "motorcycle",
+      "source_keys": [
+        "cs71-archive"
+      ],
+      "note": "La Dream CS71 figure dans la gamme Honda de 1958. Cette sportive de la famille Dream reçoit un bicylindre quatre-temps de 247 cm³, des échappements relevés et une selle double. Elle reste distincte de la Dream C70 de 1957, des CS76 et des CB72 Super Sports ultérieures.",
+      "reviewed_at": "2026-12-22"
+    },
+    {
+      "reference": "005",
+      "name": "Birmingham Small Arms Company B31 — première série à cadre rigide",
+      "requested_year": "1958",
+      "region": "Royaume-Uni",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1945-bsa-b31",
+      "group": "motorcycle",
+      "source_keys": [
+        "bsa1958"
+      ],
+      "note": "La gamme BSA 1958 documente la B31, sans création d’une nouvelle fiche de millésime.",
+      "reviewed_at": "2026-12-22"
+    },
+    {
+      "reference": "006",
+      "name": "Birmingham Small Arms Company Bantam D1 — première série à cadre rigide",
+      "requested_year": "1958",
+      "region": "Royaume-Uni",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1948-bsa-bantam-d1",
+      "group": "motorcycle",
+      "source_keys": [
+        "bsa1958"
+      ],
+      "note": "La gamme BSA 1958 documente la Bantam D1. La famille existante est réutilisée sans créer une fiche par année ni lui attribuer les équipements de la D3.",
+      "reviewed_at": "2026-12-22"
+    },
+    {
+      "reference": "007",
+      "name": "Birmingham Small Arms Company A10 Golden Flash — premières séries",
+      "requested_year": "1958",
+      "region": "Royaume-Uni",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1950-bsa-a10-golden-flash",
+      "group": "motorcycle",
+      "source_keys": [
+        "bsa1958"
+      ],
+      "note": "La gamme BSA 1958 documente l’A10 Golden Flash ; la famille existante est réutilisée sans créer une fiche par année.",
+      "reviewed_at": "2026-12-22"
+    },
+    {
+      "reference": "008",
+      "name": "Norton Dominator Model 99 — premières séries",
+      "requested_year": "1958",
+      "region": "Royaume-Uni",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1956-norton-dominator99",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-range-source-2bbfcbda"
+      ],
+      "note": "La période de fabrication de cette famille, explicitement décrite dans la source déjà vérifiée, comprend 1958. Continuité annuelle sans réécriture de la première série ni copie de ses équipements.",
+      "reviewed_at": "2026-12-22"
+    },
+    {
+      "reference": "009",
+      "name": "NSU Supermax 250",
+      "requested_year": "1958",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1956-nsu-supermax",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-range-source-9caf2977"
+      ],
+      "note": "La période de fabrication de cette famille, explicitement décrite dans la source déjà vérifiée, comprend 1958. Continuité annuelle sans réécriture de la première série ni copie de ses équipements.",
+      "reviewed_at": "2026-12-22"
+    },
+    {
+      "reference": "010",
+      "name": "BMW R 50 — série initiale",
+      "requested_year": "1958",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1955-bmw-r50",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-2c2de859"
+      ],
+      "note": "La période de fabrication déjà documentée 1955–1960 comprend 1958. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-22"
+    },
+    {
+      "reference": "011",
+      "name": "BMW R 69",
+      "requested_year": "1958",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1955-bmw-r69",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-5a1a9538"
+      ],
+      "note": "La période de fabrication déjà documentée 1955–1960 comprend 1958. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-22"
+    },
+    {
+      "reference": "012",
+      "name": "BMW R 26",
+      "requested_year": "1958",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1956-bmw-r26",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-683935ef"
+      ],
+      "note": "La période de fabrication déjà documentée 1956–1960 comprend 1958. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-22"
+    },
+    {
+      "reference": "013",
+      "name": "BMW R 60 — série initiale",
+      "requested_year": "1958",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1956-bmw-r60",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-240fc5ef"
+      ],
+      "note": "La période de fabrication déjà documentée 1956–1960 comprend 1958. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-22"
+    }
+  ]
+}
