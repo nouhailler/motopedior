@@ -144244,6 +144244,1510 @@
         "verified": true,
         "note": "Modèle de série documenté pour 1972 ; le millésime ne fixe pas la date du premier prototype."
       }
+    },
+    {
+      "id": "1973-bmw-r90s",
+      "name": "R 90 S",
+      "aliases": [
+        "R90S",
+        "R 90S",
+        "BMW R 90 S"
+      ],
+      "manufacturer_id": "manufacturer-b877221d",
+      "brand_id": "brand-b877221d",
+      "origin_country": "Allemagne",
+      "category": "motorcycle",
+      "subcategory": "gasoline",
+      "propulsion": "gasoline",
+      "specializations": [
+        "road"
+      ],
+      "historical_status": "production",
+      "existence_verified": true,
+      "variant": null,
+      "edition": null,
+      "description": "La BMW R90S rejoint en 1973 la nouvelle série /6 avec un bicylindre à plat de 898 cm³. Son dessin signé Hans Muth associe un petit carénage de guidon à une silhouette sportive. La livrée Daytona Orange apparaît en 1975 ; elle illustre ici la famille avec une réserve explicite pour 1973.",
+      "dates": {
+        "design_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "patent_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "prototype_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "production_start_year": {
+          "year": 1973,
+          "earliest": null,
+          "latest": null,
+          "precision": "exact",
+          "source_ids": [
+            "source-1a6a9836"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "Modèle de série documenté pour 1973, pas une date de tout premier prototype déduite du millésime."
+        },
+        "production_end_year": {
+          "year": 1976,
+          "earliest": null,
+          "latest": null,
+          "precision": "exact",
+          "source_ids": [
+            "source-1a6a9836"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "Modèle de série documenté pour 1973, pas une date de tout premier prototype déduite du millésime."
+        },
+        "commercialization_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        }
+      },
+      "technical": {
+        "engine_type": "Bicylindre à plat",
+        "cylinders": 2,
+        "displacement_cc": 898,
+        "power_hp": 67,
+        "power_kw": 49.3,
+        "torque_nm": null,
+        "cooling": null,
+        "transmission": null,
+        "gears": null,
+        "starting": null,
+        "top_speed_kmh": null,
+        "weight_kg": null,
+        "chassis": null,
+        "brakes": null,
+        "length_mm": null,
+        "width_mm": null,
+        "height_mm": null,
+        "wheelbase_mm": null
+      },
+      "production": {
+        "units_built": null,
+        "manufacturing_countries": [],
+        "type": null,
+        "period_note": null,
+        "notes": null
+      },
+      "source_ids": [
+        "source-1a6a9836",
+        "source-51dfc638",
+        "source-b82b15f8"
+      ],
+      "evidence": [
+        {
+          "id": "evidence-54e7d751",
+          "field_path": "documented_construction",
+          "value": {
+            "year": 1973,
+            "earliest": null,
+            "latest": null,
+            "precision": "exact"
+          },
+          "source_ids": [
+            "source-1a6a9836"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-24"
+        },
+        {
+          "id": "evidence-bf677083",
+          "field_path": "specializations",
+          "value": [
+            "road"
+          ],
+          "source_ids": [
+            "source-1a6a9836"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-24"
+        },
+        {
+          "id": "evidence-64af2ab8",
+          "field_path": "dates.production_start_year",
+          "value": {
+            "year": 1973,
+            "precision": "exact"
+          },
+          "source_ids": [
+            "source-1a6a9836"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-24"
+        },
+        {
+          "id": "evidence-564fda82",
+          "field_path": "dates.production_end_year",
+          "value": {
+            "year": 1976,
+            "precision": "exact"
+          },
+          "source_ids": [
+            "source-1a6a9836"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-24"
+        },
+        {
+          "id": "evidence-df30c6a6",
+          "field_path": "presentation_date",
+          "value": {
+            "year": 1973,
+            "precision": "exact"
+          },
+          "source_ids": [
+            "source-1a6a9836"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-24"
+        },
+        {
+          "id": "evidence-9097595f",
+          "field_path": "technical.displacement_cc",
+          "value": 898,
+          "source_ids": [
+            "source-1a6a9836"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-24"
+        },
+        {
+          "id": "evidence-c0659671",
+          "field_path": "technical.cylinders",
+          "value": 2,
+          "source_ids": [
+            "source-1a6a9836"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-24"
+        },
+        {
+          "id": "evidence-321dad1",
+          "field_path": "technical.engine_type",
+          "value": "Bicylindre à plat",
+          "source_ids": [
+            "source-1a6a9836"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-24"
+        },
+        {
+          "id": "evidence-705bfc10",
+          "field_path": "technical.power_kw",
+          "value": 49.3,
+          "source_ids": [
+            "source-1a6a9836"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-24"
+        },
+        {
+          "id": "evidence-258cd7cd",
+          "field_path": "technical.power_hp",
+          "value": 67,
+          "source_ids": [
+            "source-51dfc638"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-24"
+        },
+        {
+          "id": "evidence-ea224232",
+          "field_path": "name",
+          "value": "R 90 S",
+          "source_ids": [
+            "source-1a6a9836"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-24"
+        },
+        {
+          "id": "evidence-1ef42cb5",
+          "field_path": "manufacturer_id",
+          "value": "manufacturer-b877221d",
+          "source_ids": [
+            "source-1a6a9836"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-24"
+        },
+        {
+          "id": "evidence-518faf14",
+          "field_path": "origin_country",
+          "value": "Allemagne",
+          "source_ids": [
+            "source-1a6a9836"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-24"
+        },
+        {
+          "id": "evidence-51e11ef6",
+          "field_path": "existence_verified",
+          "value": true,
+          "source_ids": [
+            "source-1a6a9836"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-24"
+        },
+        {
+          "id": "evidence-d127143f",
+          "field_path": "historical_status",
+          "value": "production",
+          "source_ids": [
+            "source-1a6a9836"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-24"
+        },
+        {
+          "id": "evidence-e77ef86a",
+          "field_path": "category",
+          "value": "motorcycle",
+          "source_ids": [
+            "source-1a6a9836"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-24"
+        },
+        {
+          "id": "evidence-9ff4a965",
+          "field_path": "subcategory",
+          "value": "gasoline",
+          "source_ids": [
+            "source-1a6a9836"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-24"
+        },
+        {
+          "id": "evidence-bc55515a",
+          "field_path": "propulsion",
+          "value": "gasoline",
+          "source_ids": [
+            "source-1a6a9836"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-24"
+        }
+      ],
+      "contradictions": [],
+      "justifications": [
+        {
+          "code": "scope_of_specifications",
+          "note": "Production 1973–1976 selon BMW Classic. Les 67 PS sont corroborés par le communiqué allemand ; pas de conversion du libellé anglais hp en une autre unité. La notice Classic indique un contenu créé avec IA : corroboration indépendante du communiqué constructeur allemand pour 1973 et 67 PS, sans déduire une première mondiale ni copier les équipements de la R12S moderne. Masse, boîte et refroidissement laissés inconnus dans les notices retenues. Photo Daytona Orange explicitement postérieure à la configuration initiale ; préparation de course distincte.",
+          "source_ids": [
+            "source-1a6a9836",
+            "source-51dfc638"
+          ]
+        }
+      ],
+      "relationships": [],
+      "confidence": {
+        "global": "A",
+        "dates": "A",
+        "technical": "A",
+        "production": "A"
+      },
+      "review": {
+        "status": "verified",
+        "reviewed_at": "2026-12-24",
+        "note": "Validation limitée aux faits renseignés et à l’identité de la version ; valeurs inconnues nulles, sources et dates indépendantes conservées."
+      },
+      "history": [
+        {
+          "at": "2026-12-24",
+          "action": "integrate_1973_1973",
+          "note": "Existence et version documentées avant insertion. Les fiches antérieures ne sont pas réécrites."
+        }
+      ],
+      "legacy": {
+        "id": "1973-bmw-r90s",
+        "brand": "BMW",
+        "model": "R 90 S",
+        "year": null,
+        "endYear": null,
+        "country": "Allemagne",
+        "category": "Vintage",
+        "description": "La BMW R90S rejoint en 1973 la nouvelle série /6 avec un bicylindre à plat de 898 cm³. Son dessin signé Hans Muth associe un petit carénage de guidon à une silhouette sportive. La livrée Daytona Orange apparaît en 1975 ; elle illustre ici la famille avec une réserve explicite pour 1973.",
+        "sourcePage": "https://www.bmwgroup-classic.com/en/models/bmw-motorcycle-classics/product-description-page.md-623-1.bmw-r-90-s.html",
+        "photo": {
+          "fileTitle": "File:BMW R 90 S, Bauzeit 1973-76 (2018-06-30 Sp).jpg",
+          "pageId": 70671974,
+          "sourceSha1": "dc1538af990a1a35f70cf0609f8ae7e325a601de",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/BMW_R_90_S%2C_Bauzeit_1973-76_%282018-06-30_Sp%29.jpg/960px-BMW_R_90_S%2C_Bauzeit_1973-76_%282018-06-30_Sp%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/45/BMW_R_90_S%2C_Bauzeit_1973-76_%282018-06-30_Sp%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:BMW_R_90_S,_Bauzeit_1973-76_(2018-06-30_Sp).jpg",
+          "author": "Lothar Spurzem",
+          "attribution": "",
+          "creditLine": "Own work",
+          "width": 4219,
+          "height": 2813,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 2.0 DE",
+            "url": "https://creativecommons.org/licenses/by-sa/2.0/de/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "checkedAt": "2026-12-24T16:00:25.675201+00:00",
+          "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/BMW_R_90_S%2C_Bauzeit_1973-76_%282018-06-30_Sp%29.jpg/960px-BMW_R_90_S%2C_Bauzeit_1973-76_%282018-06-30_Sp%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalImportedAt": "2026-12-24T21:14:56.772124+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1973-bmw-r90s-ef7f0e8ef3f5-480.webp",
+            "800": "/images/1973-bmw-r90s-ef7f0e8ef3f5-800.webp",
+            "1600": "/images/1973-bmw-r90s-ef7f0e8ef3f5-1600.webp"
+          },
+          "image": "/images/1973-bmw-r90s-ef7f0e8ef3f5-1600.webp",
+          "match": "approximate",
+          "reviewNote": "R90S en livrée Daytona Orange documentée à partir de 1975, autre finition/millésime pour la fiche 1973. Photo de Lothar Spurzem en 2018 ; moto entière de trois quarts arrière, casque sur la selle. Pas une R12S moderne ni une préparation de course, authenticité de chaque accessoire non certifiée.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2026-12-24"
+        },
+        "image": "/images/1973-bmw-r90s-ef7f0e8ef3f5-1600.webp",
+        "gallery": [],
+        "photoStatus": "approximate",
+        "photoStatusNote": "R90S en livrée Daytona Orange documentée à partir de 1975, autre finition/millésime pour la fiche 1973. Photo de Lothar Spurzem en 2018 ; moto entière de trois quarts arrière, casque sur la selle. Pas une R12S moderne ni une préparation de course, authenticité de chaque accessoire non certifiée."
+      },
+      "media": {
+        "photo": {
+          "fileTitle": "File:BMW R 90 S, Bauzeit 1973-76 (2018-06-30 Sp).jpg",
+          "pageId": 70671974,
+          "sourceSha1": "dc1538af990a1a35f70cf0609f8ae7e325a601de",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/BMW_R_90_S%2C_Bauzeit_1973-76_%282018-06-30_Sp%29.jpg/960px-BMW_R_90_S%2C_Bauzeit_1973-76_%282018-06-30_Sp%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/45/BMW_R_90_S%2C_Bauzeit_1973-76_%282018-06-30_Sp%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:BMW_R_90_S,_Bauzeit_1973-76_(2018-06-30_Sp).jpg",
+          "author": "Lothar Spurzem",
+          "attribution": "",
+          "creditLine": "Own work",
+          "width": 4219,
+          "height": 2813,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 2.0 DE",
+            "url": "https://creativecommons.org/licenses/by-sa/2.0/de/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "checkedAt": "2026-12-24T16:00:25.675201+00:00",
+          "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/BMW_R_90_S%2C_Bauzeit_1973-76_%282018-06-30_Sp%29.jpg/960px-BMW_R_90_S%2C_Bauzeit_1973-76_%282018-06-30_Sp%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalImportedAt": "2026-12-24T21:14:56.772124+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1973-bmw-r90s-ef7f0e8ef3f5-480.webp",
+            "800": "/images/1973-bmw-r90s-ef7f0e8ef3f5-800.webp",
+            "1600": "/images/1973-bmw-r90s-ef7f0e8ef3f5-1600.webp"
+          },
+          "image": "/images/1973-bmw-r90s-ef7f0e8ef3f5-1600.webp",
+          "match": "approximate",
+          "reviewNote": "R90S en livrée Daytona Orange documentée à partir de 1975, autre finition/millésime pour la fiche 1973. Photo de Lothar Spurzem en 2018 ; moto entière de trois quarts arrière, casque sur la selle. Pas une R12S moderne ni une préparation de course, authenticité de chaque accessoire non certifiée.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2026-12-24"
+        },
+        "gallery": [],
+        "photoStatus": "approximate",
+        "photoStatusNote": "R90S en livrée Daytona Orange documentée à partir de 1975, autre finition/millésime pour la fiche 1973. Photo de Lothar Spurzem en 2018 ; moto entière de trois quarts arrière, casque sur la selle. Pas une R12S moderne ni une préparation de course, authenticité de chaque accessoire non certifiée."
+      },
+      "historical_manufacturer": null,
+      "documented_construction": {
+        "year": 1973,
+        "earliest": null,
+        "latest": null,
+        "precision": "exact",
+        "source_ids": [
+          "source-1a6a9836"
+        ],
+        "confidence": "A",
+        "verified": true,
+        "note": "Modèle de série documenté pour 1973, pas une date de tout premier prototype déduite du millésime."
+      },
+      "presentation_date": {
+        "year": 1973,
+        "earliest": null,
+        "latest": null,
+        "precision": "exact",
+        "source_ids": [
+          "source-1a6a9836"
+        ],
+        "confidence": "A",
+        "verified": true,
+        "note": "Présentation publique distincte de la date de fabrication de l’exemplaire."
+      }
+    },
+    {
+      "id": "1973-yamaha-rd350",
+      "name": "RD350 — famille routière à air",
+      "aliases": [
+        "RD 350",
+        "RD350 Torque Induction",
+        "Yamaha RD350 — famille routière à air"
+      ],
+      "manufacturer_id": "manufacturer-46c37742",
+      "brand_id": "brand-46c37742",
+      "origin_country": "Japon",
+      "category": "motorcycle",
+      "subcategory": "gasoline",
+      "propulsion": "gasoline",
+      "specializations": [
+        "road"
+      ],
+      "historical_status": "production",
+      "existence_verified": true,
+      "variant": null,
+      "edition": null,
+      "description": "La Yamaha RD350 est documentée dans la gamme de 1973 par le constructeur. Cette routière deux-temps à deux cylindres adopte une admission à clapets, connue sous le nom Torque Induction. Elle reste distincte des RD350LC refroidies par liquide et des versions Rajdoot produites ultérieurement en Inde.",
+      "dates": {
+        "design_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "patent_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "prototype_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "production_start_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "production_end_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "commercialization_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        }
+      },
+      "technical": {
+        "engine_type": "Bicylindre parallèle deux-temps à clapets",
+        "cylinders": 2,
+        "displacement_cc": 347,
+        "power_hp": null,
+        "power_kw": null,
+        "torque_nm": null,
+        "cooling": "Air",
+        "transmission": null,
+        "gears": null,
+        "starting": null,
+        "top_speed_kmh": null,
+        "weight_kg": null,
+        "chassis": null,
+        "brakes": null,
+        "length_mm": null,
+        "width_mm": null,
+        "height_mm": null,
+        "wheelbase_mm": null
+      },
+      "production": {
+        "units_built": null,
+        "manufacturing_countries": [],
+        "type": null,
+        "period_note": null,
+        "notes": null
+      },
+      "source_ids": [
+        "source-bf3bce20",
+        "source-808956a8",
+        "source-75a228bd",
+        "source-d4c36c8b",
+        "source-2544bc35"
+      ],
+      "evidence": [
+        {
+          "id": "evidence-7a58ea60",
+          "field_path": "documented_construction",
+          "value": {
+            "year": 1973,
+            "earliest": null,
+            "latest": null,
+            "precision": "exact"
+          },
+          "source_ids": [
+            "source-bf3bce20"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-24"
+        },
+        {
+          "id": "evidence-d4e6c574",
+          "field_path": "specializations",
+          "value": [
+            "road"
+          ],
+          "source_ids": [
+            "source-bf3bce20"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-24"
+        },
+        {
+          "id": "evidence-4b9a799f",
+          "field_path": "technical.displacement_cc",
+          "value": 347,
+          "source_ids": [
+            "source-808956a8"
+          ],
+          "confidence": "C",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-24"
+        },
+        {
+          "id": "evidence-98a54c4",
+          "field_path": "technical.cylinders",
+          "value": 2,
+          "source_ids": [
+            "source-808956a8"
+          ],
+          "confidence": "C",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-24"
+        },
+        {
+          "id": "evidence-5ed7f66a",
+          "field_path": "technical.engine_type",
+          "value": "Bicylindre parallèle deux-temps à clapets",
+          "source_ids": [
+            "source-808956a8"
+          ],
+          "confidence": "C",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-24"
+        },
+        {
+          "id": "evidence-5fda86c6",
+          "field_path": "technical.cooling",
+          "value": "Air",
+          "source_ids": [
+            "source-808956a8"
+          ],
+          "confidence": "C",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-24"
+        },
+        {
+          "id": "evidence-7438f523",
+          "field_path": "name",
+          "value": "RD350 — famille routière à air",
+          "source_ids": [
+            "source-bf3bce20"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-24"
+        },
+        {
+          "id": "evidence-9f19fcaf",
+          "field_path": "manufacturer_id",
+          "value": "manufacturer-46c37742",
+          "source_ids": [
+            "source-bf3bce20"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-24"
+        },
+        {
+          "id": "evidence-81cf0095",
+          "field_path": "origin_country",
+          "value": "Japon",
+          "source_ids": [
+            "source-bf3bce20"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-24"
+        },
+        {
+          "id": "evidence-f1dfdf97",
+          "field_path": "existence_verified",
+          "value": true,
+          "source_ids": [
+            "source-bf3bce20"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-24"
+        },
+        {
+          "id": "evidence-126c69d8",
+          "field_path": "historical_status",
+          "value": "production",
+          "source_ids": [
+            "source-bf3bce20"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-24"
+        },
+        {
+          "id": "evidence-d9c8af7",
+          "field_path": "category",
+          "value": "motorcycle",
+          "source_ids": [
+            "source-bf3bce20"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-24"
+        },
+        {
+          "id": "evidence-84fe53fe",
+          "field_path": "subcategory",
+          "value": "gasoline",
+          "source_ids": [
+            "source-bf3bce20"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-24"
+        },
+        {
+          "id": "evidence-fb96017",
+          "field_path": "propulsion",
+          "value": "gasoline",
+          "source_ids": [
+            "source-bf3bce20"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-24"
+        }
+      ],
+      "contradictions": [],
+      "justifications": [
+        {
+          "code": "scope_of_specifications",
+          "note": "Année de modèle 1973 attestée par Yamaha ; premier prototype inconnu. Cylindrée et architecture corroborées par Wikipédia en complément, pas par le nom nominal 350. Puissance 39 bhp, masse Wet et boîte cinq/six selon les marchés non généralisées ; laissées inconnues dans les champs. Aucun chiffre de RD350LC, RZ ou Rajdoot indien transféré. Photos de la famille à air, millésime de chaque exemplaire non certifié ; détail réservé à la galerie.",
+          "source_ids": [
+            "source-bf3bce20",
+            "source-808956a8"
+          ]
+        }
+      ],
+      "relationships": [],
+      "confidence": {
+        "global": "C",
+        "dates": "A",
+        "technical": "C",
+        "production": "A"
+      },
+      "review": {
+        "status": "verified",
+        "reviewed_at": "2026-12-24",
+        "note": "Validation limitée aux faits renseignés et à l’identité de la version ; valeurs inconnues nulles, sources et dates indépendantes conservées."
+      },
+      "history": [
+        {
+          "at": "2026-12-24",
+          "action": "integrate_1973_1973",
+          "note": "Existence et version documentées avant insertion. Les fiches antérieures ne sont pas réécrites."
+        }
+      ],
+      "legacy": {
+        "id": "1973-yamaha-rd350",
+        "brand": "Yamaha",
+        "model": "RD350 — famille routière à air",
+        "year": null,
+        "endYear": null,
+        "country": "Japon",
+        "category": "Vintage",
+        "description": "La Yamaha RD350 est documentée dans la gamme de 1973 par le constructeur. Cette routière deux-temps à deux cylindres adopte une admission à clapets, connue sous le nom Torque Induction. Elle reste distincte des RD350LC refroidies par liquide et des versions Rajdoot produites ultérieurement en Inde.",
+        "sourcePage": "https://global.yamaha-motor.com/stories/history/products/index_ajax.html",
+        "photo": {
+          "fileTitle": "File:Yamaha RD 350 2011-01-29.jpg",
+          "pageId": 12860454,
+          "sourceSha1": "09ab903d1342dd1975ddfcab19cbd1ac3258bc96",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Yamaha_RD_350_2011-01-29.jpg/960px-Yamaha_RD_350_2011-01-29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/69/Yamaha_RD_350_2011-01-29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Yamaha_RD_350_2011-01-29.jpg",
+          "author": "Bergfalke2",
+          "attribution": "",
+          "creditLine": "Own work",
+          "width": 2424,
+          "height": 1559,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "checkedAt": "2026-12-24T16:00:25.675201+00:00",
+          "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Yamaha_RD_350_2011-01-29.jpg/960px-Yamaha_RD_350_2011-01-29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalImportedAt": "2026-12-24T21:14:56.772124+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1973-yamaha-rd350-d82770917cb5-480.webp",
+            "800": "/images/1973-yamaha-rd350-d82770917cb5-800.webp",
+            "1600": "/images/1973-yamaha-rd350-d82770917cb5-1600.webp"
+          },
+          "image": "/images/1973-yamaha-rd350-d82770917cb5-1600.webp",
+          "match": "approximate",
+          "reviewNote": "RD350 routière à air exposée au musée, badge 350 Torque Induction visible, photographiée en 2011. Millésime individuel et marché non certifiés ; pas une RD350LC ni une Rajdoot indienne à tambour avant. Configuration des pièces restaurées non certifiée.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2026-12-24"
+        },
+        "image": "/images/1973-yamaha-rd350-d82770917cb5-1600.webp",
+        "gallery": [
+          {
+            "fileTitle": "File:Yamaha RD 350 Detail 2011-01-29.jpg",
+            "pageId": 13282698,
+            "sourceSha1": "c8f133f0b41a6bcb0ca999b7f440e1f342f98709",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Yamaha_RD_350_Detail_2011-01-29.jpg/960px-Yamaha_RD_350_Detail_2011-01-29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/29/Yamaha_RD_350_Detail_2011-01-29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:Yamaha_RD_350_Detail_2011-01-29.jpg",
+            "author": "Bergfalke2",
+            "attribution": "",
+            "creditLine": "Own work",
+            "width": 2560,
+            "height": 1920,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY-SA 3.0",
+              "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+              "shareAlike": true,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "checkedAt": "2026-12-24T16:00:25.675201+00:00",
+            "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Yamaha_RD_350_Detail_2011-01-29.jpg/960px-Yamaha_RD_350_Detail_2011-01-29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalImportedAt": "2026-12-24T21:14:56.772124+00:00",
+            "mediaKind": "photo",
+            "local": {
+              "480": "/images/1973-yamaha-rd350-15557dda2abe-480.webp",
+              "800": "/images/1973-yamaha-rd350-15557dda2abe-800.webp",
+              "1600": "/images/1973-yamaha-rd350-15557dda2abe-1600.webp"
+            },
+            "image": "/images/1973-yamaha-rd350-15557dda2abe-1600.webp",
+            "match": "approximate",
+            "reviewNote": "Détail droit du moteur et du badge 350 Torque Induction du même exemplaire. Réservé à la galerie ; millésime et configuration de livraison 1973 non certifiés.",
+            "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+            "reviewedAt": "2026-12-24"
+          },
+          {
+            "fileTitle": "File:Yamaha RD350 01.jpg",
+            "pageId": 4363939,
+            "sourceSha1": "089304bdecd3b7fc41dc4dc8fd81bda99b5185d0",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Yamaha_RD350_01.jpg/960px-Yamaha_RD350_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Yamaha_RD350_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:Yamaha_RD350_01.jpg",
+            "author": "k.ivoutin",
+            "attribution": "",
+            "creditLine": "originally posted to Flickr as P4082908",
+            "width": 2048,
+            "height": 1536,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY 2.0",
+              "url": "https://creativecommons.org/licenses/by/2.0/",
+              "shareAlike": false,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "checkedAt": "2026-12-24T16:00:25.675201+00:00",
+            "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Yamaha_RD350_01.jpg/960px-Yamaha_RD350_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalImportedAt": "2026-12-24T21:14:56.772124+00:00",
+            "mediaKind": "photo",
+            "local": {
+              "480": "/images/1973-yamaha-rd350-0c4ce3456524-480.webp",
+              "800": "/images/1973-yamaha-rd350-0c4ce3456524-800.webp",
+              "1600": "/images/1973-yamaha-rd350-0c4ce3456524-1600.webp"
+            },
+            "image": "/images/1973-yamaha-rd350-0c4ce3456524-1600.webp",
+            "match": "approximate",
+            "reviewNote": "Autre RD350 routière à air en rassemblement, photographiée par k.ivoutin. Année individuelle inconnue, public et motos voisines visibles ; illustration de famille, pas preuve de finition initiale 1973.",
+            "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+            "reviewedAt": "2026-12-24"
+          }
+        ],
+        "photoStatus": "approximate",
+        "photoStatusNote": "RD350 routière à air exposée au musée, badge 350 Torque Induction visible, photographiée en 2011. Millésime individuel et marché non certifiés ; pas une RD350LC ni une Rajdoot indienne à tambour avant. Configuration des pièces restaurées non certifiée."
+      },
+      "media": {
+        "photo": {
+          "fileTitle": "File:Yamaha RD 350 2011-01-29.jpg",
+          "pageId": 12860454,
+          "sourceSha1": "09ab903d1342dd1975ddfcab19cbd1ac3258bc96",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Yamaha_RD_350_2011-01-29.jpg/960px-Yamaha_RD_350_2011-01-29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/69/Yamaha_RD_350_2011-01-29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Yamaha_RD_350_2011-01-29.jpg",
+          "author": "Bergfalke2",
+          "attribution": "",
+          "creditLine": "Own work",
+          "width": 2424,
+          "height": 1559,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "checkedAt": "2026-12-24T16:00:25.675201+00:00",
+          "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Yamaha_RD_350_2011-01-29.jpg/960px-Yamaha_RD_350_2011-01-29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalImportedAt": "2026-12-24T21:14:56.772124+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1973-yamaha-rd350-d82770917cb5-480.webp",
+            "800": "/images/1973-yamaha-rd350-d82770917cb5-800.webp",
+            "1600": "/images/1973-yamaha-rd350-d82770917cb5-1600.webp"
+          },
+          "image": "/images/1973-yamaha-rd350-d82770917cb5-1600.webp",
+          "match": "approximate",
+          "reviewNote": "RD350 routière à air exposée au musée, badge 350 Torque Induction visible, photographiée en 2011. Millésime individuel et marché non certifiés ; pas une RD350LC ni une Rajdoot indienne à tambour avant. Configuration des pièces restaurées non certifiée.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2026-12-24"
+        },
+        "gallery": [
+          {
+            "fileTitle": "File:Yamaha RD 350 Detail 2011-01-29.jpg",
+            "pageId": 13282698,
+            "sourceSha1": "c8f133f0b41a6bcb0ca999b7f440e1f342f98709",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Yamaha_RD_350_Detail_2011-01-29.jpg/960px-Yamaha_RD_350_Detail_2011-01-29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/29/Yamaha_RD_350_Detail_2011-01-29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:Yamaha_RD_350_Detail_2011-01-29.jpg",
+            "author": "Bergfalke2",
+            "attribution": "",
+            "creditLine": "Own work",
+            "width": 2560,
+            "height": 1920,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY-SA 3.0",
+              "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+              "shareAlike": true,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "checkedAt": "2026-12-24T16:00:25.675201+00:00",
+            "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Yamaha_RD_350_Detail_2011-01-29.jpg/960px-Yamaha_RD_350_Detail_2011-01-29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalImportedAt": "2026-12-24T21:14:56.772124+00:00",
+            "mediaKind": "photo",
+            "local": {
+              "480": "/images/1973-yamaha-rd350-15557dda2abe-480.webp",
+              "800": "/images/1973-yamaha-rd350-15557dda2abe-800.webp",
+              "1600": "/images/1973-yamaha-rd350-15557dda2abe-1600.webp"
+            },
+            "image": "/images/1973-yamaha-rd350-15557dda2abe-1600.webp",
+            "match": "approximate",
+            "reviewNote": "Détail droit du moteur et du badge 350 Torque Induction du même exemplaire. Réservé à la galerie ; millésime et configuration de livraison 1973 non certifiés.",
+            "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+            "reviewedAt": "2026-12-24"
+          },
+          {
+            "fileTitle": "File:Yamaha RD350 01.jpg",
+            "pageId": 4363939,
+            "sourceSha1": "089304bdecd3b7fc41dc4dc8fd81bda99b5185d0",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Yamaha_RD350_01.jpg/960px-Yamaha_RD350_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Yamaha_RD350_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:Yamaha_RD350_01.jpg",
+            "author": "k.ivoutin",
+            "attribution": "",
+            "creditLine": "originally posted to Flickr as P4082908",
+            "width": 2048,
+            "height": 1536,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY 2.0",
+              "url": "https://creativecommons.org/licenses/by/2.0/",
+              "shareAlike": false,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "checkedAt": "2026-12-24T16:00:25.675201+00:00",
+            "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Yamaha_RD350_01.jpg/960px-Yamaha_RD350_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalImportedAt": "2026-12-24T21:14:56.772124+00:00",
+            "mediaKind": "photo",
+            "local": {
+              "480": "/images/1973-yamaha-rd350-0c4ce3456524-480.webp",
+              "800": "/images/1973-yamaha-rd350-0c4ce3456524-800.webp",
+              "1600": "/images/1973-yamaha-rd350-0c4ce3456524-1600.webp"
+            },
+            "image": "/images/1973-yamaha-rd350-0c4ce3456524-1600.webp",
+            "match": "approximate",
+            "reviewNote": "Autre RD350 routière à air en rassemblement, photographiée par k.ivoutin. Année individuelle inconnue, public et motos voisines visibles ; illustration de famille, pas preuve de finition initiale 1973.",
+            "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+            "reviewedAt": "2026-12-24"
+          }
+        ],
+        "photoStatus": "approximate",
+        "photoStatusNote": "RD350 routière à air exposée au musée, badge 350 Torque Induction visible, photographiée en 2011. Millésime individuel et marché non certifiés ; pas une RD350LC ni une Rajdoot indienne à tambour avant. Configuration des pièces restaurées non certifiée."
+      },
+      "historical_manufacturer": null,
+      "documented_construction": {
+        "year": 1973,
+        "earliest": null,
+        "latest": null,
+        "precision": "exact",
+        "source_ids": [
+          "source-bf3bce20"
+        ],
+        "confidence": "A",
+        "verified": true,
+        "note": "Modèle de série documenté pour 1973, pas une date de tout premier prototype déduite du millésime."
+      }
+    },
+    {
+      "id": "1973-honda-cr250m",
+      "name": "Elsinore CR250M",
+      "aliases": [
+        "CR250M",
+        "CR 250 M",
+        "Elsinore 250",
+        "Honda Elsinore CR250M"
+      ],
+      "manufacturer_id": "manufacturer-bb251b59",
+      "brand_id": "brand-bb251b59",
+      "origin_country": "Japon",
+      "category": "motorcycle",
+      "subcategory": "gasoline",
+      "propulsion": "gasoline",
+      "specializations": [
+        "off_road",
+        "competition"
+      ],
+      "historical_status": "production",
+      "existence_verified": true,
+      "variant": null,
+      "edition": null,
+      "description": "La Honda Elsinore CR250M figure dans la chronologie du constructeur au millésime 1973 comme motocross de série. Sa mise en vente japonaise était déjà annoncée le 26 septembre 1972. La machine de compétition se distingue de la MT250 routière et des CR250R modernes, malgré certaines légendes Commons ambiguës.",
+      "dates": {
+        "design_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "patent_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "prototype_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "production_start_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "production_end_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "commercialization_year": {
+          "year": 1972,
+          "earliest": null,
+          "latest": null,
+          "precision": "exact",
+          "source_ids": [
+            "source-97db23d6"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "Date de commercialisation indépendante de la construction de cet exemplaire."
+        }
+      },
+      "technical": {
+        "engine_type": "Monocylindre deux-temps à admission par piston",
+        "cylinders": 1,
+        "displacement_cc": null,
+        "power_hp": null,
+        "power_kw": null,
+        "torque_nm": null,
+        "cooling": null,
+        "transmission": null,
+        "gears": null,
+        "starting": null,
+        "top_speed_kmh": null,
+        "weight_kg": null,
+        "chassis": null,
+        "brakes": null,
+        "length_mm": null,
+        "width_mm": null,
+        "height_mm": null,
+        "wheelbase_mm": null
+      },
+      "production": {
+        "units_built": null,
+        "manufacturing_countries": [],
+        "type": null,
+        "period_note": null,
+        "notes": null
+      },
+      "source_ids": [
+        "source-25c1e913",
+        "source-97db23d6",
+        "source-a6964c05"
+      ],
+      "evidence": [
+        {
+          "id": "evidence-efa5a56",
+          "field_path": "documented_construction",
+          "value": {
+            "year": 1973,
+            "earliest": null,
+            "latest": null,
+            "precision": "exact"
+          },
+          "source_ids": [
+            "source-25c1e913"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-24"
+        },
+        {
+          "id": "evidence-d508fee3",
+          "field_path": "specializations",
+          "value": [
+            "off_road",
+            "competition"
+          ],
+          "source_ids": [
+            "source-25c1e913"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-24"
+        },
+        {
+          "id": "evidence-2dcd991a",
+          "field_path": "dates.commercialization_year",
+          "value": {
+            "year": 1972,
+            "precision": "exact"
+          },
+          "source_ids": [
+            "source-97db23d6"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-24"
+        },
+        {
+          "id": "evidence-d394bdb7",
+          "field_path": "technical.cylinders",
+          "value": 1,
+          "source_ids": [
+            "source-97db23d6"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-24"
+        },
+        {
+          "id": "evidence-6be7feb4",
+          "field_path": "technical.engine_type",
+          "value": "Monocylindre deux-temps à admission par piston",
+          "source_ids": [
+            "source-97db23d6"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-24"
+        },
+        {
+          "id": "evidence-de898abf",
+          "field_path": "name",
+          "value": "Elsinore CR250M",
+          "source_ids": [
+            "source-25c1e913"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-24"
+        },
+        {
+          "id": "evidence-4e821781",
+          "field_path": "manufacturer_id",
+          "value": "manufacturer-bb251b59",
+          "source_ids": [
+            "source-25c1e913"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-24"
+        },
+        {
+          "id": "evidence-d325c0d3",
+          "field_path": "origin_country",
+          "value": "Japon",
+          "source_ids": [
+            "source-25c1e913"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-24"
+        },
+        {
+          "id": "evidence-883b99f1",
+          "field_path": "existence_verified",
+          "value": true,
+          "source_ids": [
+            "source-25c1e913"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-24"
+        },
+        {
+          "id": "evidence-8d326226",
+          "field_path": "historical_status",
+          "value": "production",
+          "source_ids": [
+            "source-25c1e913"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-24"
+        },
+        {
+          "id": "evidence-d4142d5d",
+          "field_path": "category",
+          "value": "motorcycle",
+          "source_ids": [
+            "source-25c1e913"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-24"
+        },
+        {
+          "id": "evidence-2aa2648c",
+          "field_path": "subcategory",
+          "value": "gasoline",
+          "source_ids": [
+            "source-25c1e913"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-24"
+        },
+        {
+          "id": "evidence-f4f58c3d",
+          "field_path": "propulsion",
+          "value": "gasoline",
+          "source_ids": [
+            "source-25c1e913"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-24"
+        }
+      ],
+      "contradictions": [],
+      "justifications": [
+        {
+          "code": "scope_of_specifications",
+          "note": "La chronologie Honda est explicitement par millésime et donne 1973 ; le communiqué japonais de lancement fixe la vente au 26 septembre 1972. Événements conservés séparément, pas de faux prototype ni premier lancement mondial 1973. Le tableau initial 1972 donne 248 cm³, 33 PS, 96 kg À SEC et cinq rapports, mais ces chiffres ne sont pas automatiquement attribués à tous les marchés/configurations 1973 ; champs laissés inconnus. RC250M usine, CR125M, MT250 et CR250R 1996 distinctes. Photo du premier type au musée, millésime individuel non certifié.",
+          "source_ids": [
+            "source-25c1e913",
+            "source-97db23d6"
+          ]
+        }
+      ],
+      "relationships": [],
+      "confidence": {
+        "global": "A",
+        "dates": "A",
+        "technical": "A",
+        "production": "A"
+      },
+      "review": {
+        "status": "verified",
+        "reviewed_at": "2026-12-24",
+        "note": "Validation limitée aux faits renseignés et à l’identité de la version ; valeurs inconnues nulles, sources et dates indépendantes conservées."
+      },
+      "history": [
+        {
+          "at": "2026-12-24",
+          "action": "integrate_1973_1973",
+          "note": "Existence et version documentées avant insertion. Les fiches antérieures ne sont pas réécrites."
+        }
+      ],
+      "legacy": {
+        "id": "1973-honda-cr250m",
+        "brand": "Honda",
+        "model": "Elsinore CR250M",
+        "year": null,
+        "endYear": null,
+        "country": "Japon",
+        "category": "Vintage",
+        "description": "La Honda Elsinore CR250M figure dans la chronologie du constructeur au millésime 1973 comme motocross de série. Sa mise en vente japonaise était déjà annoncée le 26 septembre 1972. La machine de compétition se distingue de la MT250 routière et des CR250R modernes, malgré certaines légendes Commons ambiguës.",
+        "sourcePage": "https://global.honda/en/CRF/history/timeline/",
+        "photo": {
+          "fileTitle": "File:Honda ELSINORE CR250M in the honda collection hall.JPG",
+          "pageId": 32066782,
+          "sourceSha1": "8a205e7caf6b4fe452b60e2287fe308eac3353f0",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Honda_ELSINORE_CR250M_in_the_honda_collection_hall.JPG/960px-Honda_ELSINORE_CR250M_in_the_honda_collection_hall.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Honda_ELSINORE_CR250M_in_the_honda_collection_hall.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Honda_ELSINORE_CR250M_in_the_honda_collection_hall.JPG",
+          "author": "Rainmaker47",
+          "attribution": "",
+          "creditLine": "Own work",
+          "width": 3872,
+          "height": 2592,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "checkedAt": "2026-12-24T16:00:25.675201+00:00",
+          "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Honda_ELSINORE_CR250M_in_the_honda_collection_hall.JPG/960px-Honda_ELSINORE_CR250M_in_the_honda_collection_hall.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalImportedAt": "2026-12-24T21:14:56.772124+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1973-honda-cr250m-325da924ffeb-480.webp",
+            "800": "/images/1973-honda-cr250m-325da924ffeb-800.webp",
+            "1600": "/images/1973-honda-cr250m-325da924ffeb-1600.webp"
+          },
+          "image": "/images/1973-honda-cr250m-325da924ffeb-1600.webp",
+          "match": "approximate",
+          "reviewNote": "Première famille Elsinore CR250M au Honda Collection Hall, photo Rainmaker47 de 2014. Millésime individuel non indiqué par la légende Commons ; ne prouve pas une première vente en 1973. Pas la CR moderne de 1996 malgré une autre légende Commons employant aussi CR250M.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2026-12-24"
+        },
+        "image": "/images/1973-honda-cr250m-325da924ffeb-1600.webp",
+        "gallery": [],
+        "photoStatus": "approximate",
+        "photoStatusNote": "Première famille Elsinore CR250M au Honda Collection Hall, photo Rainmaker47 de 2014. Millésime individuel non indiqué par la légende Commons ; ne prouve pas une première vente en 1973. Pas la CR moderne de 1996 malgré une autre légende Commons employant aussi CR250M."
+      },
+      "media": {
+        "photo": {
+          "fileTitle": "File:Honda ELSINORE CR250M in the honda collection hall.JPG",
+          "pageId": 32066782,
+          "sourceSha1": "8a205e7caf6b4fe452b60e2287fe308eac3353f0",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Honda_ELSINORE_CR250M_in_the_honda_collection_hall.JPG/960px-Honda_ELSINORE_CR250M_in_the_honda_collection_hall.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Honda_ELSINORE_CR250M_in_the_honda_collection_hall.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Honda_ELSINORE_CR250M_in_the_honda_collection_hall.JPG",
+          "author": "Rainmaker47",
+          "attribution": "",
+          "creditLine": "Own work",
+          "width": 3872,
+          "height": 2592,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "checkedAt": "2026-12-24T16:00:25.675201+00:00",
+          "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Honda_ELSINORE_CR250M_in_the_honda_collection_hall.JPG/960px-Honda_ELSINORE_CR250M_in_the_honda_collection_hall.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalImportedAt": "2026-12-24T21:14:56.772124+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1973-honda-cr250m-325da924ffeb-480.webp",
+            "800": "/images/1973-honda-cr250m-325da924ffeb-800.webp",
+            "1600": "/images/1973-honda-cr250m-325da924ffeb-1600.webp"
+          },
+          "image": "/images/1973-honda-cr250m-325da924ffeb-1600.webp",
+          "match": "approximate",
+          "reviewNote": "Première famille Elsinore CR250M au Honda Collection Hall, photo Rainmaker47 de 2014. Millésime individuel non indiqué par la légende Commons ; ne prouve pas une première vente en 1973. Pas la CR moderne de 1996 malgré une autre légende Commons employant aussi CR250M.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2026-12-24"
+        },
+        "gallery": [],
+        "photoStatus": "approximate",
+        "photoStatusNote": "Première famille Elsinore CR250M au Honda Collection Hall, photo Rainmaker47 de 2014. Millésime individuel non indiqué par la légende Commons ; ne prouve pas une première vente en 1973. Pas la CR moderne de 1996 malgré une autre légende Commons employant aussi CR250M."
+      },
+      "historical_manufacturer": null,
+      "documented_construction": {
+        "year": 1973,
+        "earliest": null,
+        "latest": null,
+        "precision": "exact",
+        "source_ids": [
+          "source-25c1e913"
+        ],
+        "confidence": "A",
+        "verified": true,
+        "note": "Modèle de série documenté pour 1973, pas une date de tout premier prototype déduite du millésime."
+      }
     }
   ],
   "manufacturers": [
@@ -164649,6 +166153,236 @@
         "1972-yamaha-tx750:media"
       ],
       "notes": "Droits et identification du fichier, pas une preuve des spécifications mécaniques."
+    },
+    {
+      "id": "source-1a6a9836",
+      "url": "https://www.bmwgroup-classic.com/en/models/bmw-motorcycle-classics/product-description-page.md-623-1.bmw-r-90-s.html",
+      "title": "BMW Group Classic — R90S, production 1973–1976 et Daytona Orange à partir de 1975",
+      "organization": "BMW Group",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-24",
+      "reliability": "A",
+      "type": "archive",
+      "confirmed_fields": [
+        "1973-bmw-r90s:documented_construction",
+        "1973-bmw-r90s:specializations",
+        "1973-bmw-r90s:dates.production_start_year",
+        "1973-bmw-r90s:dates.production_end_year",
+        "1973-bmw-r90s:presentation_date",
+        "1973-bmw-r90s:technical.displacement_cc",
+        "1973-bmw-r90s:technical.cylinders",
+        "1973-bmw-r90s:technical.engine_type",
+        "1973-bmw-r90s:technical.power_kw",
+        "1973-bmw-r90s:name",
+        "1973-bmw-r90s:manufacturer_id",
+        "1973-bmw-r90s:origin_country",
+        "1973-bmw-r90s:existence_verified",
+        "1973-bmw-r90s:historical_status",
+        "1973-bmw-r90s:category",
+        "1973-bmw-r90s:subcategory",
+        "1973-bmw-r90s:propulsion"
+      ],
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    {
+      "id": "source-51dfc638",
+      "url": "https://www.press.bmwgroup.com/deutschland/article/detail/T0446447DE/bmw-motorrad-praesentiert-die-bmw-r-12-s",
+      "title": "BMW PressClub allemand — rappel R90S de 1973, 67 PS et Daytona Orange de 1975",
+      "organization": "BMW Group",
+      "author": null,
+      "published_at": "2024-11-28",
+      "consulted_at": "2026-12-24",
+      "reliability": "A",
+      "type": "archive",
+      "confirmed_fields": [
+        "1973-bmw-r90s:technical.power_hp"
+      ],
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    {
+      "id": "source-b82b15f8",
+      "title": "File:BMW R 90 S, Bauzeit 1973-76 (2018-06-30 Sp).jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:BMW_R_90_S,_Bauzeit_1973-76_(2018-06-30_Sp).jpg",
+      "author": "Lothar Spurzem",
+      "organization": "Wikimedia Commons",
+      "published_at": null,
+      "consulted_at": "2026-12-24T16:00:25.675201+00:00",
+      "type": "iconographic",
+      "reliability": "C",
+      "confirmed_fields": [
+        "1973-bmw-r90s:media"
+      ],
+      "notes": "Droits et identification du fichier, pas une preuve des spécifications mécaniques."
+    },
+    {
+      "id": "source-bf3bce20",
+      "url": "https://global.yamaha-motor.com/stories/history/products/index_ajax.html",
+      "title": "Yamaha Products History — RD350, release year 1973",
+      "organization": "Yamaha Motor",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-24",
+      "reliability": "A",
+      "type": "archive",
+      "confirmed_fields": [
+        "1973-yamaha-rd350:documented_construction",
+        "1973-yamaha-rd350:specializations",
+        "1973-yamaha-rd350:name",
+        "1973-yamaha-rd350:manufacturer_id",
+        "1973-yamaha-rd350:origin_country",
+        "1973-yamaha-rd350:existence_verified",
+        "1973-yamaha-rd350:historical_status",
+        "1973-yamaha-rd350:category",
+        "1973-yamaha-rd350:subcategory",
+        "1973-yamaha-rd350:propulsion"
+      ],
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    {
+      "id": "source-808956a8",
+      "url": "https://en.wikipedia.org/wiki/Yamaha_RD350",
+      "title": "Wikipédia — RD350 à air, variantes de marchés et distinction Rajdoot/LC",
+      "organization": "Wikipédia",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-24",
+      "reliability": "C",
+      "type": "secondary",
+      "confirmed_fields": [
+        "1973-yamaha-rd350:technical.displacement_cc",
+        "1973-yamaha-rd350:technical.cylinders",
+        "1973-yamaha-rd350:technical.engine_type",
+        "1973-yamaha-rd350:technical.cooling"
+      ],
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    {
+      "id": "source-75a228bd",
+      "title": "File:Yamaha RD 350 2011-01-29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Yamaha_RD_350_2011-01-29.jpg",
+      "author": "Bergfalke2",
+      "organization": "Wikimedia Commons",
+      "published_at": null,
+      "consulted_at": "2026-12-24T16:00:25.675201+00:00",
+      "type": "iconographic",
+      "reliability": "C",
+      "confirmed_fields": [
+        "1973-yamaha-rd350:media"
+      ],
+      "notes": "Droits et identification du fichier, pas une preuve des spécifications mécaniques."
+    },
+    {
+      "id": "source-d4c36c8b",
+      "title": "File:Yamaha RD 350 Detail 2011-01-29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Yamaha_RD_350_Detail_2011-01-29.jpg",
+      "author": "Bergfalke2",
+      "organization": "Wikimedia Commons",
+      "published_at": null,
+      "consulted_at": "2026-12-24T16:00:25.675201+00:00",
+      "type": "iconographic",
+      "reliability": "C",
+      "confirmed_fields": [
+        "1973-yamaha-rd350:media"
+      ],
+      "notes": "Droits et identification du fichier, pas une preuve des spécifications mécaniques."
+    },
+    {
+      "id": "source-2544bc35",
+      "title": "File:Yamaha RD350 01.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Yamaha_RD350_01.jpg",
+      "author": "k.ivoutin",
+      "organization": "Wikimedia Commons",
+      "published_at": null,
+      "consulted_at": "2026-12-24T16:00:25.675201+00:00",
+      "type": "iconographic",
+      "reliability": "C",
+      "confirmed_fields": [
+        "1973-yamaha-rd350:media"
+      ],
+      "notes": "Droits et identification du fichier, pas une preuve des spécifications mécaniques."
+    },
+    {
+      "id": "source-25c1e913",
+      "url": "https://global.honda/en/CRF/history/timeline/",
+      "title": "Honda CRF Timeline — Elsinore CR250M, modèle de série 1973",
+      "organization": "Honda",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-24",
+      "reliability": "A",
+      "type": "archive",
+      "confirmed_fields": [
+        "1973-honda-cr250m:documented_construction",
+        "1973-honda-cr250m:specializations",
+        "1973-honda-cr250m:name",
+        "1973-honda-cr250m:manufacturer_id",
+        "1973-honda-cr250m:origin_country",
+        "1973-honda-cr250m:existence_verified",
+        "1973-honda-cr250m:historical_status",
+        "1973-honda-cr250m:category",
+        "1973-honda-cr250m:subcategory",
+        "1973-honda-cr250m:propulsion"
+      ],
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    {
+      "id": "source-97db23d6",
+      "url": "https://global.honda/jp/news/1972/2720926.html",
+      "title": "Honda communiqué japonais du 26 septembre 1972 — première Elsinore CR250M mise en vente",
+      "organization": "Honda",
+      "author": null,
+      "published_at": "1972-09-26",
+      "consulted_at": "2026-12-24",
+      "reliability": "A",
+      "type": "archive",
+      "confirmed_fields": [
+        "1973-honda-cr250m:dates.commercialization_year",
+        "1973-honda-cr250m:technical.cylinders",
+        "1973-honda-cr250m:technical.engine_type"
+      ],
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    {
+      "id": "source-a6964c05",
+      "title": "File:Honda ELSINORE CR250M in the honda collection hall.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Honda_ELSINORE_CR250M_in_the_honda_collection_hall.JPG",
+      "author": "Rainmaker47",
+      "organization": "Wikimedia Commons",
+      "published_at": null,
+      "consulted_at": "2026-12-24T16:00:25.675201+00:00",
+      "type": "iconographic",
+      "reliability": "C",
+      "confirmed_fields": [
+        "1973-honda-cr250m:media"
+      ],
+      "notes": "Droits et identification du fichier, pas une preuve des spécifications mécaniques."
+    },
+    {
+      "id": "source-94ca1176",
+      "url": "https://global.yamaha-motor.com/showroom/cp/collection/rd250/",
+      "title": "Yamaha Communication Plaza — RD250 de série 1973",
+      "organization": "Yamaha Motor",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-24",
+      "reliability": "A",
+      "type": "archive",
+      "confirmed_fields": [],
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    {
+      "id": "source-962ebdb0",
+      "url": "https://global.yamaha-motor.com/showroom/cp/collection/tx500/",
+      "title": "Yamaha Communication Plaza — TX500 de série 1973",
+      "organization": "Yamaha Motor",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-24",
+      "reliability": "A",
+      "type": "archive",
+      "confirmed_fields": [],
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
     }
   ],
   "redirects": {},
@@ -167450,6 +169184,37 @@
         "construction-1972-1970-bmw-r60-5"
       ],
       "note": "Continuités de construction documentées, sans réécrire les fiches antérieures."
+    },
+    {
+      "at": "2026-12-24T21:15:27.960Z",
+      "action": "insert_vehicle",
+      "vehicle_id": "1973-bmw-r90s"
+    },
+    {
+      "at": "2026-12-24T21:15:28.051Z",
+      "action": "insert_vehicle",
+      "vehicle_id": "1973-yamaha-rd350"
+    },
+    {
+      "at": "2026-12-24T21:15:28.097Z",
+      "action": "insert_vehicle",
+      "vehicle_id": "1973-honda-cr250m"
+    },
+    {
+      "at": "2026-12-24",
+      "action": "append_research_batch",
+      "batch_id": "historical-1973-v1",
+      "note": "8 références de travail ; les entrées non documentées sont des candidates séparées, pas des véhicules validés."
+    },
+    {
+      "at": "2026-12-24",
+      "action": "append_annual_construction",
+      "attestation_ids": [
+        "construction-1973-4",
+        "construction-1973-1970-bmw-r75-5",
+        "construction-1973-1970-bmw-r60-5"
+      ],
+      "note": "Continuités de construction documentées, sans réécrire les fiches antérieures."
     }
   ],
   "legacy_archive": [
@@ -168686,7 +170451,7 @@
       "photoStatusNote": "Document ancien du projet Butler, daté vers 1885 par Commons ; variante précoce, à distinguer de la construction documentée en 1888."
     }
   ],
-  "catalogue_release": "historical-1972-v1",
+  "catalogue_release": "historical-1973-v1",
   "research_batches": [
     {
       "id": "historical-1890-1900-v1",
@@ -297113,6 +298878,311 @@
           ]
         }
       ]
+    },
+    {
+      "id": "historical-1973-v1",
+      "title": "Inventaire annuel 1973",
+      "start": 1973,
+      "end": 1973,
+      "consulted_at": "2026-12-24",
+      "references": [
+        {
+          "reference": "001",
+          "name": "BMW R 90 S",
+          "requested_year": "1973",
+          "region": "Allemagne",
+          "decision": "added",
+          "assessment": "confirmed",
+          "vehicle_id": "1973-bmw-r90s",
+          "group": "motorcycle",
+          "note": "La BMW R90S rejoint en 1973 la nouvelle série /6 avec un bicylindre à plat de 898 cm³. Son dessin signé Hans Muth associe un petit carénage de guidon à une silhouette sportive. La livrée Daytona Orange apparaît en 1975 ; elle illustre ici la famille avec une réserve explicite pour 1973.",
+          "reviewed_at": "2026-12-24",
+          "source_ids": [
+            "source-1a6a9836"
+          ]
+        },
+        {
+          "reference": "002",
+          "name": "Yamaha RD350 — famille routière à air",
+          "requested_year": "1973",
+          "region": "Japon",
+          "decision": "added",
+          "assessment": "confirmed",
+          "vehicle_id": "1973-yamaha-rd350",
+          "group": "motorcycle",
+          "note": "La Yamaha RD350 est documentée dans la gamme de 1973 par le constructeur. Cette routière deux-temps à deux cylindres adopte une admission à clapets, connue sous le nom Torque Induction. Elle reste distincte des RD350LC refroidies par liquide et des versions Rajdoot produites ultérieurement en Inde.",
+          "reviewed_at": "2026-12-24",
+          "source_ids": [
+            "source-bf3bce20"
+          ]
+        },
+        {
+          "reference": "003",
+          "name": "Honda Elsinore CR250M",
+          "requested_year": "1973",
+          "region": "Japon",
+          "decision": "added",
+          "assessment": "confirmed",
+          "vehicle_id": "1973-honda-cr250m",
+          "group": "motorcycle",
+          "note": "La Honda Elsinore CR250M figure dans la chronologie du constructeur au millésime 1973 comme motocross de série. Sa mise en vente japonaise était déjà annoncée le 26 septembre 1972. La machine de compétition se distingue de la MT250 routière et des CR250R modernes, malgré certaines légendes Commons ambiguës.",
+          "reviewed_at": "2026-12-24",
+          "source_ids": [
+            "source-25c1e913"
+          ]
+        },
+        {
+          "reference": "004",
+          "name": "Yamaha RD250",
+          "requested_year": "1973",
+          "region": "Japon",
+          "decision": "pending",
+          "assessment": "confirmed",
+          "vehicle_id": null,
+          "group": "motorcycle",
+          "note": "Modèle 1973 confirmé : 247 cm³, deux cylindres deux-temps à air, six rapports, 30 PS/22 kW, 28,6 Nm, 154 kg sans qualification inventée. Les candidates Commons inspectées sont LC, préparation de course ou version 1976 dont identification de sous-modèle reste à clarifier ; aucune vue initiale routière fiable validée. Référence conservée hors catalogue, sans substitution.",
+          "reviewed_at": "2026-12-24",
+          "source_ids": [
+            "source-94ca1176"
+          ],
+          "candidate": {
+            "existence_verified": false,
+            "historical_status": "unconfirmed",
+            "manufacturer_id": null,
+            "origin_country": null,
+            "dates": {
+              "design_year": {
+                "year": null,
+                "earliest": null,
+                "latest": null,
+                "precision": "unknown",
+                "source_ids": [],
+                "confidence": "D",
+                "verified": false,
+                "note": ""
+              },
+              "patent_year": {
+                "year": null,
+                "earliest": null,
+                "latest": null,
+                "precision": "unknown",
+                "source_ids": [],
+                "confidence": "D",
+                "verified": false,
+                "note": ""
+              },
+              "prototype_year": {
+                "year": null,
+                "earliest": null,
+                "latest": null,
+                "precision": "unknown",
+                "source_ids": [],
+                "confidence": "D",
+                "verified": false,
+                "note": ""
+              },
+              "production_start_year": {
+                "year": null,
+                "earliest": null,
+                "latest": null,
+                "precision": "unknown",
+                "source_ids": [],
+                "confidence": "D",
+                "verified": false,
+                "note": ""
+              },
+              "production_end_year": {
+                "year": null,
+                "earliest": null,
+                "latest": null,
+                "precision": "unknown",
+                "source_ids": [],
+                "confidence": "D",
+                "verified": false,
+                "note": ""
+              },
+              "commercialization_year": {
+                "year": null,
+                "earliest": null,
+                "latest": null,
+                "precision": "unknown",
+                "source_ids": [],
+                "confidence": "D",
+                "verified": false,
+                "note": ""
+              }
+            },
+            "technical": {
+              "engine_type": null,
+              "cylinders": null,
+              "displacement_cc": null,
+              "power_hp": null,
+              "power_kw": null,
+              "torque_nm": null,
+              "cooling": null,
+              "transmission": null,
+              "gears": null,
+              "starting": null,
+              "top_speed_kmh": null,
+              "weight_kg": null,
+              "chassis": null,
+              "brakes": null,
+              "length_mm": null,
+              "width_mm": null,
+              "height_mm": null,
+              "wheelbase_mm": null
+            }
+          }
+        },
+        {
+          "reference": "005",
+          "name": "Yamaha TX500",
+          "requested_year": "1973",
+          "region": "Japon",
+          "decision": "pending",
+          "assessment": "confirmed",
+          "vehicle_id": null,
+          "group": "motorcycle",
+          "note": "Modèle 1973 confirmé : 498 cm³, bicylindre quatre-temps DOHC à quatre soupapes par cylindre, 48 PS/35,3 kW, 44,1 Nm, 182 kg sans qualification inventée. Aucune photo correspondante validée par recherches Commons/catégories/titres ; XS500 non substituée sans contrôle. Référence conservée hors catalogue.",
+          "reviewed_at": "2026-12-24",
+          "source_ids": [
+            "source-962ebdb0"
+          ],
+          "candidate": {
+            "existence_verified": false,
+            "historical_status": "unconfirmed",
+            "manufacturer_id": null,
+            "origin_country": null,
+            "dates": {
+              "design_year": {
+                "year": null,
+                "earliest": null,
+                "latest": null,
+                "precision": "unknown",
+                "source_ids": [],
+                "confidence": "D",
+                "verified": false,
+                "note": ""
+              },
+              "patent_year": {
+                "year": null,
+                "earliest": null,
+                "latest": null,
+                "precision": "unknown",
+                "source_ids": [],
+                "confidence": "D",
+                "verified": false,
+                "note": ""
+              },
+              "prototype_year": {
+                "year": null,
+                "earliest": null,
+                "latest": null,
+                "precision": "unknown",
+                "source_ids": [],
+                "confidence": "D",
+                "verified": false,
+                "note": ""
+              },
+              "production_start_year": {
+                "year": null,
+                "earliest": null,
+                "latest": null,
+                "precision": "unknown",
+                "source_ids": [],
+                "confidence": "D",
+                "verified": false,
+                "note": ""
+              },
+              "production_end_year": {
+                "year": null,
+                "earliest": null,
+                "latest": null,
+                "precision": "unknown",
+                "source_ids": [],
+                "confidence": "D",
+                "verified": false,
+                "note": ""
+              },
+              "commercialization_year": {
+                "year": null,
+                "earliest": null,
+                "latest": null,
+                "precision": "unknown",
+                "source_ids": [],
+                "confidence": "D",
+                "verified": false,
+                "note": ""
+              }
+            },
+            "technical": {
+              "engine_type": null,
+              "cylinders": null,
+              "displacement_cc": null,
+              "power_hp": null,
+              "power_kw": null,
+              "torque_nm": null,
+              "cooling": null,
+              "transmission": null,
+              "gears": null,
+              "starting": null,
+              "top_speed_kmh": null,
+              "weight_kg": null,
+              "chassis": null,
+              "brakes": null,
+              "length_mm": null,
+              "width_mm": null,
+              "height_mm": null,
+              "wheelbase_mm": null
+            }
+          }
+        },
+        {
+          "reference": "006",
+          "name": "Bonneville T120",
+          "requested_year": "1973",
+          "region": "Royaume-Uni",
+          "decision": "existing",
+          "assessment": "existing",
+          "vehicle_id": "4",
+          "group": "motorcycle",
+          "note": "La période de famille T120 du musée comprend 1973 ; fiche 4 réutilisée sans valider globalement ses anciens chiffres ni transférer ceux de la T140 750.",
+          "reviewed_at": "2026-12-24",
+          "source_ids": [
+            "source-b2e5767f"
+          ]
+        },
+        {
+          "reference": "007",
+          "name": "R 75/5",
+          "requested_year": "1973",
+          "region": "Allemagne",
+          "decision": "existing",
+          "assessment": "existing",
+          "vehicle_id": "1970-bmw-r75-5",
+          "group": "motorcycle",
+          "note": "La période vérifiée 1969–1973 comprend 1973 ; aucune nouvelle fiche ni copie des spécifications initiales.",
+          "reviewed_at": "2026-12-24",
+          "source_ids": [
+            "source-d9546036"
+          ]
+        },
+        {
+          "reference": "008",
+          "name": "R 60/5",
+          "requested_year": "1973",
+          "region": "Allemagne",
+          "decision": "existing",
+          "assessment": "existing",
+          "vehicle_id": "1970-bmw-r60-5",
+          "group": "motorcycle",
+          "note": "La période vérifiée 1969–1973 comprend 1973 ; aucune nouvelle fiche ni copie des spécifications initiales.",
+          "reviewed_at": "2026-12-24",
+          "source_ids": [
+            "source-3f3d3b17"
+          ]
+        }
+      ]
     }
   ],
   "construction_attestations": [
@@ -306698,6 +308768,85 @@
         "road"
       ],
       "note": "La période vérifiée 1969–1973 comprend 1972 ; aucune nouvelle fiche de millésime ni copie des spécifications initiales.",
+      "recorded_at": "2026-12-24"
+    },
+    {
+      "id": "construction-1973-4",
+      "vehicle_id": "4",
+      "verified": true,
+      "date": {
+        "year": 1973,
+        "earliest": null,
+        "latest": null,
+        "precision": "exact",
+        "source_ids": [
+          "source-b2e5767f"
+        ],
+        "confidence": "B",
+        "verified": true,
+        "note": "La période de famille T120 du musée comprend 1973 ; fiche 4 réutilisée sans valider globalement ses anciens chiffres ni transférer ceux de la T140 750."
+      },
+      "source_ids": [
+        "source-b2e5767f"
+      ],
+      "confidence": "B",
+      "historical_status": "production",
+      "specializations": [],
+      "note": "La période de famille T120 du musée comprend 1973 ; fiche 4 réutilisée sans valider globalement ses anciens chiffres ni transférer ceux de la T140 750.",
+      "recorded_at": "2026-12-24"
+    },
+    {
+      "id": "construction-1973-1970-bmw-r75-5",
+      "vehicle_id": "1970-bmw-r75-5",
+      "verified": true,
+      "date": {
+        "year": 1973,
+        "earliest": null,
+        "latest": null,
+        "precision": "exact",
+        "source_ids": [
+          "source-d9546036"
+        ],
+        "confidence": "A",
+        "verified": true,
+        "note": "La période vérifiée 1969–1973 comprend 1973 ; aucune nouvelle fiche ni copie des spécifications initiales."
+      },
+      "source_ids": [
+        "source-d9546036"
+      ],
+      "confidence": "A",
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "La période vérifiée 1969–1973 comprend 1973 ; aucune nouvelle fiche ni copie des spécifications initiales.",
+      "recorded_at": "2026-12-24"
+    },
+    {
+      "id": "construction-1973-1970-bmw-r60-5",
+      "vehicle_id": "1970-bmw-r60-5",
+      "verified": true,
+      "date": {
+        "year": 1973,
+        "earliest": null,
+        "latest": null,
+        "precision": "exact",
+        "source_ids": [
+          "source-3f3d3b17"
+        ],
+        "confidence": "A",
+        "verified": true,
+        "note": "La période vérifiée 1969–1973 comprend 1973 ; aucune nouvelle fiche ni copie des spécifications initiales."
+      },
+      "source_ids": [
+        "source-3f3d3b17"
+      ],
+      "confidence": "A",
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "La période vérifiée 1969–1973 comprend 1973 ; aucune nouvelle fiche ni copie des spécifications initiales.",
       "recorded_at": "2026-12-24"
     }
   ]

@@ -2,6 +2,13 @@
 
 Ce journal décrit les livraisons du dépôt. Les dates sont celles des changements logiciels, pas les années de construction des motos. Les sources, décisions par modèle et validations historiques restent dans [le journal des inventaires](docs/INVENTORY-CHANGES.md), les [rapports annuels](docs/inventories/) et [CONTEXT.md](CONTEXT.md).
 
+## 2026-12-24 — Lot 1973
+
+- Trois fiches : **BMW R90S, Yamaha RD350 à air et Honda Elsinore CR250M**, trois continuités, cinq photos créditées et **370 véhicules**. Vente japonaise CR250M dès septembre 1972 distincte du millésime 1973 ; R90S Daytona Orange de 1975 signalée comme approximative.
+- RD250/TX500 confirmées mais différées faute d’image fiable ; 1 162 références ouvertes, 88 fiches publiées sans photo inchangées. Rejets de LC, moto de course et CR moderne 1996 conservés.
+- Publication locale depuis les aperçus et métadonnées déjà récupérés après refus d’un téléchargement complémentaire pour limite du contrôle automatique d’autorisation. Aucun contournement ; 15 WebP de 960 px maximum sans agrandissement, URL des originaux et licences conservées. Remplacement haute définition à reprendre.
+- Snapshot des 367 véhicules, test 1972 figé et six tests dédiés. **410 tests JavaScript + cinq Python réussis**, build et restitution intégrale de **6 973 240 octets**, quatre parties sous 6 Mio (maximum 2 374 072 octets). Version applicative v1.1.0 conservée. [Rapport, crédits et limites](docs/inventories/1973.md).
+
 ## 2026-12-24 — Fusion GitHub et inventaires 1959–1972
 
 - Intégration de la version applicative v1.1.0 de GitHub avec les inventaires jusqu’à 1972. Conservation du menu, des paramètres, du guide d’installation, de l’onboarding, des huit salles et des nouvelles icônes.

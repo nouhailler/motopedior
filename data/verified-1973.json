@@ -1,0 +1,283 @@
+{
+  "sources": {
+    "r90s": {
+      "url": "https://www.bmwgroup-classic.com/en/models/bmw-motorcycle-classics/product-description-page.md-623-1.bmw-r-90-s.html",
+      "title": "BMW Group Classic — R90S, production 1973–1976 et Daytona Orange à partir de 1975",
+      "organization": "BMW Group",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-24",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "r90s-de": {
+      "url": "https://www.press.bmwgroup.com/deutschland/article/detail/T0446447DE/bmw-motorrad-praesentiert-die-bmw-r-12-s",
+      "title": "BMW PressClub allemand — rappel R90S de 1973, 67 PS et Daytona Orange de 1975",
+      "organization": "BMW Group",
+      "author": null,
+      "published_at": "2024-11-28",
+      "consulted_at": "2026-12-24",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "rd350": {
+      "url": "https://global.yamaha-motor.com/stories/history/products/index_ajax.html",
+      "title": "Yamaha Products History — RD350, release year 1973",
+      "organization": "Yamaha Motor",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-24",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "rd350-wiki": {
+      "url": "https://en.wikipedia.org/wiki/Yamaha_RD350",
+      "title": "Wikipédia — RD350 à air, variantes de marchés et distinction Rajdoot/LC",
+      "organization": "Wikipédia",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-24",
+      "reliability": "C",
+      "type": "secondary"
+    },
+    "cr250": {
+      "url": "https://global.honda/en/CRF/history/timeline/",
+      "title": "Honda CRF Timeline — Elsinore CR250M, modèle de série 1973",
+      "organization": "Honda",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-24",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "cr250-jp": {
+      "url": "https://global.honda/jp/news/1972/2720926.html",
+      "title": "Honda communiqué japonais du 26 septembre 1972 — première Elsinore CR250M mise en vente",
+      "organization": "Honda",
+      "author": null,
+      "published_at": "1972-09-26",
+      "consulted_at": "2026-12-24",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "rd250": {
+      "url": "https://global.yamaha-motor.com/showroom/cp/collection/rd250/",
+      "title": "Yamaha Communication Plaza — RD250 de série 1973",
+      "organization": "Yamaha Motor",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-24",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "tx500": {
+      "url": "https://global.yamaha-motor.com/showroom/cp/collection/tx500/",
+      "title": "Yamaha Communication Plaza — TX500 de série 1973",
+      "organization": "Yamaha Motor",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-24",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "bonneville": {
+      "url": "https://nationalmotormuseum.org.uk/collections/vehicles/triumph-bonneville-t120r/",
+      "title": "National Motor Museum — Bonneville introduite en 1959, objet T120R de 1962",
+      "organization": "National Motor Museum Trust",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-23",
+      "reliability": "B",
+      "type": "museum",
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    "continued-source-d9546036": {
+      "url": "https://www.bmwgroup-classic.com/en/models/bmw-motorcycle-classics/product-description-page.md-619-1.bmw-r-75-5.html",
+      "title": "BMW Group Classic — R75/5, production 1969–1973",
+      "organization": "BMW Group Classic",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-24",
+      "reliability": "A",
+      "type": "archive",
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    "continued-source-3f3d3b17": {
+      "url": "https://www.bmwgroup-classic.com/en/models/bmw-motorcycle-classics/product-description-page.md-618-1.bmw-r-60-5.html",
+      "title": "BMW Group Classic — R60/5, production débutée en septembre 1969 et poursuivie jusqu’en 1973",
+      "organization": "BMW Group Classic",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-24",
+      "reliability": "A",
+      "type": "archive",
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    }
+  },
+  "models": [
+    {
+      "id": "1973-bmw-r90s",
+      "manufacturer": "BMW",
+      "brand": "BMW",
+      "name": "R 90 S",
+      "origin_country": "Allemagne",
+      "status": "production",
+      "description": "La BMW R90S rejoint en 1973 la nouvelle série /6 avec un bicylindre à plat de 898 cm³. Son dessin signé Hans Muth associe un petit carénage de guidon à une silhouette sportive. La livrée Daytona Orange apparaît en 1975 ; elle illustre ici la famille avec une réserve explicite pour 1973.",
+      "construction": {
+        "year": 1973,
+        "precision": "exact",
+        "note": "Modèle de série documenté pour 1973, pas une date de tout premier prototype déduite du millésime."
+      },
+      "sources": [
+        "r90s",
+        "r90s-de"
+      ],
+      "technical": {
+        "displacement_cc": 898,
+        "cylinders": 2,
+        "engine_type": "Bicylindre à plat",
+        "power_kw": 49.3,
+        "power_hp": 67
+      },
+      "aliases": [
+        "R90S",
+        "R 90S"
+      ],
+      "specializations": [
+        "road"
+      ],
+      "technical_notes": "Production 1973–1976 selon BMW Classic. Les 67 PS sont corroborés par le communiqué allemand ; pas de conversion du libellé anglais hp en une autre unité. La notice Classic indique un contenu créé avec IA : corroboration indépendante du communiqué constructeur allemand pour 1973 et 67 PS, sans déduire une première mondiale ni copier les équipements de la R12S moderne. Masse, boîte et refroidissement laissés inconnus dans les notices retenues. Photo Daytona Orange explicitement postérieure à la configuration initiale ; préparation de course distincte.",
+      "technical_sources": {
+        "power_hp": "r90s-de"
+      },
+      "presentation_year": 1973,
+      "dates": {
+        "production_start_year": 1973,
+        "production_end_year": 1976
+      },
+      "date_sources": {
+        "production_start_year": "r90s",
+        "production_end_year": "r90s"
+      }
+    },
+    {
+      "id": "1973-yamaha-rd350",
+      "manufacturer": "Yamaha",
+      "brand": "Yamaha",
+      "name": "RD350 — famille routière à air",
+      "origin_country": "Japon",
+      "status": "production",
+      "description": "La Yamaha RD350 est documentée dans la gamme de 1973 par le constructeur. Cette routière deux-temps à deux cylindres adopte une admission à clapets, connue sous le nom Torque Induction. Elle reste distincte des RD350LC refroidies par liquide et des versions Rajdoot produites ultérieurement en Inde.",
+      "construction": {
+        "year": 1973,
+        "precision": "exact",
+        "note": "Modèle de série documenté pour 1973, pas une date de tout premier prototype déduite du millésime."
+      },
+      "sources": [
+        "rd350",
+        "rd350-wiki"
+      ],
+      "technical": {
+        "displacement_cc": 347,
+        "cylinders": 2,
+        "engine_type": "Bicylindre parallèle deux-temps à clapets",
+        "cooling": "Air"
+      },
+      "aliases": [
+        "RD 350",
+        "RD350 Torque Induction"
+      ],
+      "specializations": [
+        "road"
+      ],
+      "technical_notes": "Année de modèle 1973 attestée par Yamaha ; premier prototype inconnu. Cylindrée et architecture corroborées par Wikipédia en complément, pas par le nom nominal 350. Puissance 39 bhp, masse Wet et boîte cinq/six selon les marchés non généralisées ; laissées inconnues dans les champs. Aucun chiffre de RD350LC, RZ ou Rajdoot indien transféré. Photos de la famille à air, millésime de chaque exemplaire non certifié ; détail réservé à la galerie.",
+      "technical_sources": {
+        "displacement_cc": "rd350-wiki",
+        "cylinders": "rd350-wiki",
+        "engine_type": "rd350-wiki",
+        "cooling": "rd350-wiki"
+      }
+    },
+    {
+      "id": "1973-honda-cr250m",
+      "manufacturer": "Honda",
+      "brand": "Honda",
+      "name": "Elsinore CR250M",
+      "origin_country": "Japon",
+      "status": "production",
+      "description": "La Honda Elsinore CR250M figure dans la chronologie du constructeur au millésime 1973 comme motocross de série. Sa mise en vente japonaise était déjà annoncée le 26 septembre 1972. La machine de compétition se distingue de la MT250 routière et des CR250R modernes, malgré certaines légendes Commons ambiguës.",
+      "construction": {
+        "year": 1973,
+        "precision": "exact",
+        "note": "Modèle de série documenté pour 1973, pas une date de tout premier prototype déduite du millésime."
+      },
+      "sources": [
+        "cr250",
+        "cr250-jp"
+      ],
+      "technical": {
+        "cylinders": 1,
+        "engine_type": "Monocylindre deux-temps à admission par piston"
+      },
+      "aliases": [
+        "CR250M",
+        "CR 250 M",
+        "Elsinore 250"
+      ],
+      "specializations": [
+        "off_road",
+        "competition"
+      ],
+      "technical_notes": "La chronologie Honda est explicitement par millésime et donne 1973 ; le communiqué japonais de lancement fixe la vente au 26 septembre 1972. Événements conservés séparément, pas de faux prototype ni premier lancement mondial 1973. Le tableau initial 1972 donne 248 cm³, 33 PS, 96 kg À SEC et cinq rapports, mais ces chiffres ne sont pas automatiquement attribués à tous les marchés/configurations 1973 ; champs laissés inconnus. RC250M usine, CR125M, MT250 et CR250R 1996 distinctes. Photo du premier type au musée, millésime individuel non certifié.",
+      "technical_sources": {
+        "cylinders": "cr250-jp",
+        "engine_type": "cr250-jp"
+      },
+      "dates": {
+        "commercialization_year": 1972
+      },
+      "date_sources": {
+        "commercialization_year": "cr250-jp"
+      }
+    }
+  ],
+  "attestations": [
+    {
+      "id": "construction-1973-4",
+      "vehicle_id": "4",
+      "year": 1973,
+      "sources": [
+        "bonneville"
+      ],
+      "historical_status": "production",
+      "specializations": [],
+      "note": "La période de famille T120 du musée comprend 1973 ; fiche 4 réutilisée sans valider globalement ses anciens chiffres ni transférer ceux de la T140 750."
+    },
+    {
+      "id": "construction-1973-1970-bmw-r75-5",
+      "vehicle_id": "1970-bmw-r75-5",
+      "year": 1973,
+      "sources": [
+        "continued-source-d9546036"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "La période vérifiée 1969–1973 comprend 1973 ; aucune nouvelle fiche ni copie des spécifications initiales."
+    },
+    {
+      "id": "construction-1973-1970-bmw-r60-5",
+      "vehicle_id": "1970-bmw-r60-5",
+      "year": 1973,
+      "sources": [
+        "continued-source-3f3d3b17"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "La période vérifiée 1969–1973 comprend 1973 ; aucune nouvelle fiche ni copie des spécifications initiales."
+    }
+  ]
+}

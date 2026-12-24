@@ -1,6 +1,6 @@
 # 🧭 CONTEXT — MotoPedia
 
-**État de référence : 24 décembre 2026, Europe/Zurich. Version applicative : v1.1.0. Dernier lot annuel intégré : 1972.** Ce fichier sert à reprendre le projet sans perdre ses choix documentaires, les travaux réalisés ni les tâches restantes. Les détails par modèle restent dans les JSON et rapports liés : les résumer ici ne les remplace pas.
+**État de référence : 24 décembre 2026, Europe/Zurich. Version applicative : v1.1.0. Dernier lot annuel intégré : 1973.** Ce fichier sert à reprendre le projet sans perdre ses choix documentaires, les travaux réalisés ni les tâches restantes. Les détails par modèle restent dans les JSON et rapports liés : les résumer ici ne les remplace pas.
 
 ## 1. 🎯 Demande et direction du produit
 
@@ -15,23 +15,23 @@ Fonctions demandées et conservées : menu hamburger par catégorie, paramètres
 | Indicateur | Valeur et périmètre |
 | --- | --- |
 | Version applicative | **v1.1.0** (`package.json`, `dist/version.json`) |
-| Véhicules historiques | 367, dans `public/inventory.json` |
-| Revue des fiches | 333 `verified`, 7 `in_review`, 27 `unreviewed` |
-| Existence documentée | 347 `existence_verified:true` ; ce champ ne signifie pas revue globale terminée |
+| Véhicules historiques | 370, dans `public/inventory.json` |
+| Revue des fiches | 336 `verified`, 7 `in_review`, 27 `unreviewed` |
+| Existence documentée | 350 `existence_verified:true` ; ce champ ne signifie pas revue globale terminée |
 | Constructeurs / marques | 106 / 107 |
-| Sources | 936 |
-| Lots de recherche | 53 |
-| Attestations annuelles | 368 |
-| Références encore ouvertes | 1 160 lignes `pending`, hors lignes `assessment:rejected` ; elles ne correspondent pas à 1 160 modèles uniques |
-| Catalogue média `public/motos.json` | 367 lignes : 64 photos principales `exact`, 215 `approximate`, 88 `none` |
-| Médias du catalogue photo | 319 utilisations de photos, 316 fichiers sources distincts, 954 chemins WebP distincts |
-| Médias inscrits dans le seul inventaire historique | 245 fiches illustrées, 122 sans photo ; 285 utilisations de photos et 852 chemins WebP |
-| Catalogue historique compacté en production | 6 912 352 octets ; quatre parties précachées, maximum 2 377 040 octets par partie, sous 6 Mio (6 291 456 octets) |
-| Validation courante | 404 tests JavaScript + 5 tests Python réussis ; compilation et vérification du précache réussies |
+| Sources | 949 |
+| Lots de recherche | 54 |
+| Attestations annuelles | 371 |
+| Références encore ouvertes | 1 162 lignes `pending`, hors lignes `assessment:rejected` ; elles ne correspondent pas à 1 162 modèles uniques |
+| Catalogue média `public/motos.json` | 370 lignes : 64 photos principales `exact`, 218 `approximate`, 88 `none` |
+| Médias du catalogue photo | 324 utilisations de photos, 321 fichiers sources distincts, 969 chemins WebP distincts |
+| Médias inscrits dans le seul inventaire historique | 248 fiches illustrées, 122 sans photo ; 290 utilisations de photos et 867 chemins WebP |
+| Catalogue historique compacté en production | 6 973 240 octets ; quatre parties précachées, maximum 2 374 072 octets par partie, sous 6 Mio (6 291 456 octets) |
+| Validation courante | 410 tests JavaScript + 5 tests Python réussis ; compilation et vérification du précache réussies |
 
 La différence entre les deux compteurs photo est attendue dans l’architecture actuelle : `src/main.jsx` complète les fiches historiques sans photo autorisée avec les médias approuvés de `motos.json`. Une photo historique déjà approuvée reste prioritaire. Ne pas supprimer ce raccordement, ne pas annoncer 122 absences dans l’interface à partir du seul inventaire, et ne pas remplacer globalement les fiches locales pour aligner artificiellement les fichiers.
 
-La progression des lots s’arrête à 1972 ; le catalogue conserve des modèles modernes de la démo d’origine, dont les dates et données n’ont pas toutes été validées. Il ne faut donc pas confondre dernière année de recherche intégrée, année portée par un identifiant, année de présentation et première construction prouvée.
+La progression des lots s’arrête à 1973 ; le catalogue conserve des modèles modernes de la démo d’origine, dont les dates et données n’ont pas toutes été validées. Il ne faut donc pas confondre dernière année de recherche intégrée, année portée par un identifiant, année de présentation et première construction prouvée.
 
 ## 3. ✅ Ce qui a été livré
 
@@ -297,6 +297,19 @@ Continuités : Bonneville `4`, R75/5 et R60/5 de période close **1969–1973**.
 
 Snapshot `catalogue-363-before-1972.json`, test 1971 figé, six tests dédiés, sources/candidats/décisions archivés, 363 modèles antérieurs et leurs médias conservés. Publisher isolé `/tmp/mp1972-media`. **404 tests JavaScript + cinq Python**, build et catalogue complet **6 912 352 octets** depuis quatre parties sous 6 Mio chacune. Pas de nouvelle recette navigateur/mobile/Lighthouse. Travaux **1959–1972 locaux**, sans commit/push ni déploiement dans ces intégrations. Prochaine année de recherche : **1973**.
 
+### 3.18 Lot 1973 — 24 décembre 2026
+
+Trois fiches : **BMW R90S, Yamaha RD350 à air et Honda Elsinore CR250M**, cinq photos locales, trois continuités et **370 véhicules**. [Sources, crédits et décisions](docs/inventories/1973.md). Six fiches/familles pour l’année, huit références dont deux différées.
+
+- R90S : production 1973–1976, présentation 1973 séparée, 898 cm³/49,3 kW selon Classic ; notice marquée comme créée avec IA, corroborée par communiqué constructeur allemand pour 1973 et **67 PS**. Pas de chiffres R12S moderne, masse/boîte inconnues. Photo Daytona Orange de **1975** sous CC BY-SA 2.0 DE, réserve explicite ; préparation de course rejetée.
+- RD350 : Yamaha atteste l’année 1973 ; Wikipédia C complète architecture/cylindrée **347 cm³**, bicylindre deux-temps à air. Puissance, masse et boîte non généralisées entre marchés ; LC et Rajdoot distinctes. Trois vues, dont détail réservé à la galerie, millésimes individuels inconnus.
+- CR250M : chronologie Honda par millésime **1973**, vente japonaise **26 septembre 1972** selon communiqué original, dates conservées séparément sans inventer prototype ni lancement mondial 1973. Spécifications initiales 1972 non transférées en bloc à chaque configuration 1973 ; champs inconnus conservés. Tout-terrain/compétition, photo de la première famille au musée, pas la moderne 1996 malgré le titre Commons.
+- Bonneville `4`, BMW R75/5 et R60/5 réutilisées. **Les deux /5 atteignent leur borne de 1973 : pas de report en 1974 sans preuve nouvelle**. T140 750 non fusionnée avec T120. RD250 et TX500 confirmées mais différées faute de photo fiable ; T350/DX250/HX90 restent au registre. Total ouvert **1 162**, 88 fiches publiées sans photo inchangées.
+
+Un téléchargement complémentaire a été refusé par le contrôle automatique pour **limite d’utilisation**, sans conclusion d’insécurité. Cinq aperçus et leurs `extmetadata` étaient déjà téléchargés ; conversion entièrement locale avec requêtes interdites et réévaluation des licences enregistrées. Cinq photos / 15 WebP, **960 px de côté maximal réel**, sans agrandissement, URL haute définition conservée. Remplacer par les originaux quand une collecte autorisée sera disponible. Ne pas présenter les variantes nommées 1600 comme des fichiers effectivement de cette largeur. `publish-1973-media.py --offline-previews` décrit les entrées locales requises ; la PWA ne dépend pas du staging.
+
+Snapshot des 367 véhicules, test 1972 figé, six tests dédiés, anciens modèles et médias conservés. **410 tests JavaScript et cinq Python**, build complet **6 973 240 octets** depuis quatre parties précachées sous 6 Mio. Version applicative v1.1.0 conservée après fusion ; prochaine année demandée : **1974**. Pas de nouvelle recette navigateur/mobile/Lighthouse.
+
 ## 4. 📷 Règles impératives pour les photos
 
 Wikimedia Commons est la source principale ; Wikipédia est complémentaire pour la documentation. L’import utilise l’API Commons, notamment `imageinfo` et `extmetadata`. Pour chaque fichier : miniature, original haute définition, auteur, licence, page originale, description, dimensions et empreinte SHA1 sont conservés.
@@ -373,17 +386,17 @@ Le manifest définit MotoPedia, langue française, mode standalone, couleurs et 
 
 Le budget de précache **par ressource** reste de 6 Mio, distinct du poids total du précache ou des photos. Depuis 1964, `scripts/offline-catalog-build.mjs` partitionne le texte UTF-8 du catalogue en portions de 2 Mio, encodées en chaînes JSON, avec noms dépendant du contenu et index révisionné. `src/offline-catalog.js` reconstitue `/inventory.json` via le seul `matchPrecache` actif, sans mélange d’anciennes versions ni catalogue partiel ; une erreur renvoie 503. `HistoryProvider` et IndexedDB gardent leur format complet. L’installation Workbox doit réussir avant activation de l’ensemble nouveau. [Architecture et procédure](docs/OFFLINE-CATALOG.md).
 
-État 1972 : **6 912 352 octets**, quatre parties, maximum **2 377 040 octets** par partie. Le build compare la restitution complète et la source ; six tests couvrent Unicode, pertes, parties manquantes/tronquées, index invalides et générations différentes. Ce découpage ne réduit pas la mémoire ni ne crée une pagination ; le poids total et les quotas restent à mesurer.
+État 1973 : **6 973 240 octets**, quatre parties, maximum **2 374 072 octets** par partie. Le build compare la restitution complète et la source ; six tests couvrent Unicode, pertes, parties manquantes/tronquées, index invalides et générations différentes. Ce découpage ne réduit pas la mémoire ni ne crée une pagination ; le poids total et les quotas restent à mesurer.
 
 `npm run test:pwa` prépare une recette Chromium avec profil jetable, ancien catalogue de 332 fiches, note et favoris, coupure réseau et partie manquante. **Cette recette réelle n’a pas été exécutée** : le contrôle automatique d’autorisation a signalé une limite d’utilisation, sans conclure à un risque. Ne pas contourner cette étape ni revendiquer un succès navigateur. Son code a seulement été vérifié syntaxiquement.
 
-## 7. 🛠️ Procédure de reprise pour 1973 et les lots suivants
+## 7. 🛠️ Procédure de reprise pour 1974 et les lots suivants
 
 ### Avant de modifier les données
 
 1. Vérifier branche, changements locaux et état distant. Conserver les travaux déjà présents. Ne pas lancer une régénération initiale sur un inventaire enrichi.
 2. Lire le dernier rapport annuel, les tests correspondants et les sources pertinentes. Rechercher les modèles/familles et alias existants avant chaque proposition.
-3. Pour le prochain lot, figer l’inventaire courant dans `data/migrations/catalogue-367-before-1973.json`, puis faire lire cet état au test 1972. Ne pas modifier les snapshots anciens pour faire passer un test.
+3. Pour le prochain lot, figer l’inventaire courant dans `data/migrations/catalogue-370-before-1974.json`, puis faire lire cet état au test 1973. Ne pas modifier les snapshots anciens pour faire passer un test.
 4. Définir une sélection documentée, sans prétendre à l’exhaustivité. Sources de constructeur, archives, musées et littérature spécialisée ; Wikipédia en complément. Consigner aussi les décisions négatives/incertaines.
 5. Séparer années de présentation, de prototype, de production, de vente et de millésime. Vérifier la version et les chiffres au champ.
 
@@ -392,7 +405,7 @@ Le budget de précache **par ressource** reste de 6 Mio, distinct du poids total
 6. Créer les fichiers `verified`, `research`, préparation/import et tests de la nouvelle année, en reprenant le mécanisme existant et en adaptant réellement son périmètre.
 7. Dédupliquer les constructeurs, marques et familles. Ajouter une attestation annuelle aux modèles existants seulement si une preuve explicite couvre l’année. Ne pas prolonger une période ouverte par défaut.
 8. Découvrir les images Commons via API, archiver les candidats, vérifier visuellement chaque finaliste et ses droits, noter tous les écarts de version/millésime.
-9. **Publier dans un répertoire isolé**, par exemple `/tmp/mp1973-media`, puis fusionner avec le catalogue existant. `commons_sync.publish` retire les assets qu’il ne référence plus : l’exécuter directement sur toute la bibliothèque pourrait supprimer des images d’anciens lots.
+9. **Publier dans un répertoire isolé**, par exemple `/tmp/mp1974-media`, puis fusionner avec le catalogue existant. `commons_sync.publish` retire les assets qu’il ne référence plus : l’exécuter directement sur toute la bibliothèque pourrait supprimer des images d’anciens lots.
 10. Le staging temporaire n’est pas une archive : conserver candidats, décisions, sources et scripts dans le dépôt. Prévoir une reprise après échec API/téléchargement.
 11. Fusionner les données médias puis importer l’historique ; vérifier que les anciennes fiches et leurs assets sont intacts, que les galeries sont créditées et qu’aucune substitution de modèle n’a été faite.
 
@@ -417,11 +430,13 @@ npm run build
 npm run preview         # servir le build pour la recette PWA
 ```
 
-Reproduction du dernier lot : voir [1972](docs/inventories/1972.md). Pour les futurs lots, ajouter explicitement les commandes à `package.json`. `npm run migrate:history` correspond à la migration initiale ; ce n’est pas la commande pour ajouter une année. Les collectes éditoriales distantes ne s’exécutent jamais à l’ouverture de l’application.
+Reproduction du dernier lot : voir [1973](docs/inventories/1973.md). Pour les futurs lots, ajouter explicitement les commandes à `package.json`. `npm run migrate:history` correspond à la migration initiale ; ce n’est pas la commande pour ajouter une année. Les collectes éditoriales distantes ne s’exécutent jamais à l’ouverture de l’application.
 
 ## 8. 🧩 Ce qu’il reste à faire
 
 ### Priorité A — photos, identification et dossiers ouverts
+
+- Reprendre les **originaux haute définition des cinq photos 1973**, les trois finitions/millésimes initiaux et les photos routières **RD250/TX500**. Préserver les réserves Daytona Orange 1975 et vente japonaise CR250M 1972. Les deux BMW /5 ne se prolongent pas après 1973 par défaut.
 
 - Rechercher une meilleure photo de **TX750 de série 1972** ; garder la réserve juin 1973/rénovation de l’illustration actuelle. Documenter la cylindrée précise CB350 Four et H2, les masses et variantes au champ avant enrichissement. Ne pas prolonger A7SS en 1973 sans preuve nouvelle.
 
@@ -432,8 +447,8 @@ Reproduction du dernier lot : voir [1972](docs/inventories/1972.md). Pour les fu
 - Rechercher une photo routière réutilisable de **T350 1969** : référence confirmée au registre mais non publiée, candidate de course rejetée. Conserver le tableau initial (141 kg à sec), distinct de GT350 1971.
 
 - Traiter les **88 fiches sans photo validée** listées plus bas. Chercher d’abord Commons, puis musées, archives et contributeurs si leurs droits sont adaptés. Une photo seulement disponible sous restrictions ne clôt pas la tâche.
-- Améliorer les **215 correspondances approximatives** du catalogue média : photo exacte du modèle, millésime/version documentés et meilleure qualité quand possible. Une image techniquement nette peut rester historiquement approximative.
-- Reprendre les **1 160 références ouvertes** par lot, en évitant les doublons et les conclusions tirées de simples listes de constructeurs. Les **108 de 1923** restent ouvertes dans le registre actuel : la demande antérieure n’est pas considérée comme entièrement résolue.
+- Améliorer les **218 correspondances approximatives** du catalogue média : photo exacte du modèle, millésime/version documentés et meilleure qualité quand possible. Une image techniquement nette peut rester historiquement approximative.
+- Reprendre les **1 162 références ouvertes** par lot, en évitant les doublons et les conclusions tirées de simples listes de constructeurs. Les **108 de 1923** restent ouvertes dans le registre actuel : la demande antérieure n’est pas considérée comme entièrement résolue.
 - Revoir les 34 fiches non entièrement vérifiées, leurs assertions et contradictions, dont les références pionnières incertaines et les données modernes de départ. Une existence documentée ne valide pas toutes les dates et spécifications.
 - Améliorer les vues 1964–1966 : obtenir des photos documentées de C50 OHC dans sa configuration japonaise initiale de 1966, de CS90 japonaise initiale, de YA-6/YDS-3 de première série et de Continental GT 250 non carénée de 1965. Reprendre les explorations C65/CT200 avec des fichiers réellement identifiés, sans substituer une Honda 65 ambiguë ou une CT110.
 - Améliorer les vues 1967–1968 : AS1-D de finition exacte, A7SS certifiée 1967, CB250 initiale de 1968 et T500 de configuration initiale documentée. Conserver les réserves D/DX, les autres millésimes et la légende « Scrambler » de la T500 jusqu’à clarification. Une licence autorisée ne démontre pas l’identité exacte.
@@ -444,7 +459,7 @@ Reproduction du dernier lot : voir [1972](docs/inventories/1972.md). Pour les fu
 
 ### Priorité B — couverture historique
 
-- Prochain lot chronologique : **1973**, puis poursuite des décennies suivantes selon les demandes et les sources.
+- Prochain lot chronologique : **1974**, puis poursuite des décennies suivantes selon les demandes et les sources.
 - Auditer les années peu couvertes et les pays sous-représentés ; une petite sélection annuelle n’est pas une liste mondiale complète.
 - **1927** n’a pas de lot dédié dans le registre courant. Des périodes de modèles peuvent croiser l’année sans constituer un inventaire annuel.
 - **1929** possède un importeur inachevé `scripts/add-1929.mjs` et un snapshot, mais pas de lot `verified/research-1929` ni de lot importé enregistré. Le [rapport 1930](docs/inventories/1930.md) le signalait déjà. Certaines familles couvrent 1929 ; ne pas les recréer au moment de compléter l’année.
@@ -452,7 +467,7 @@ Reproduction du dernier lot : voir [1972](docs/inventories/1972.md). Pour les fu
 
 ### Priorité C — expérience et recette mobile
 
-- Étendre les six salles de `HomeView.jsx`, actuellement arrêtées en 1941. Le compteur `undatedCount` y inclut encore les modèles datés à partir de 1942 ; son libellé doit être revu pour séparer après-guerre et absence réelle de date.
+- Étendre les huit salles de `HomeView.jsx` au-delà de 1958. La fusion v1.1.0 distingue les fiches sans date des modèles postérieurs aux salles ; ne pas réintroduire l’ancien regroupement après-guerre/sans date.
 - Réexaminer la demande de découverte immersive par défaut face à l’accueil éditorial actuel ; ne pas annoncer qu’elle est déjà appliquée.
 - Mesurer la part de l’écran occupée par la photo sur les principaux écrans mobiles ; vérifier recadrage, orientation et lisibilité des crédits. Garder la machine comme sujet principal.
 - Recetter le zoom tactile/pinch-to-zoom, le plein écran visuel, le swipe, les gestes de galerie et la navigation clavier. La présence de CSS `touch-action: pinch-zoom` n’est pas une mesure de fonctionnement sur appareil.
@@ -480,7 +495,7 @@ Reproduction du dernier lot : voir [1972](docs/inventories/1972.md). Pour les fu
 
 Dépôt : [nouhailler/motopedior](https://github.com/nouhailler/motopedior). Branche de travail de cette livraison : `main`. Les récupérations distantes sont faites avant la synchronisation ; ne pas employer de push forcé ni écraser des fichiers locaux.
 
-Validation effectuée le 24 décembre 2026 : **404 tests JavaScript et 5 tests Python**, sans échec ; 59 modules JavaScript exécutés en groupes, totaux contrôlés sans doubler le test ciblé. Build PWA et équivalence du catalogue intégral réussis. Les six photos du lot 1972 et leurs WebP ont été inspectés. Les 834 chemins référencés par l’inventaire avant 1972 et les 936 chemins de son catalogue média sont conservés ; anciens véhicules, constructeurs, marques, sources et lignes médias vérifiés identiques (hors enrichissement des champs confirmés des sources). Le catalogue intégral de 6 912 352 octets est restitué depuis quatre parties précachées, sans hausse du budget par ressource. Le test réel Chromium antérieur a été empêché par la limite du contrôle automatique d’autorisation ; aucune mesure navigateur n’est revendiquée. Navigateur interactif, installation mobile et Lighthouse n’ont pas été exécutés pour les derniers lots ; aucun score n’est revendiqué.
+Validation effectuée le 24 décembre 2026 : **410 tests JavaScript et 5 tests Python**, 60 modules JavaScript en groupes, sans double comptage du test ciblé. Build et restitution du catalogue de **6 973 240 octets** depuis quatre parties précachées réussis. Les cinq photos 1973 et leurs WebP sont inspectés, sans agrandissement des aperçus déjà obtenus. Les 852 chemins historiques et 954 chemins média antérieurs restent accessibles, anciens véhicules/marques/constructeurs/sources préservés. Métadonnées applicatives v1.1.0, 370 motos. Aucun nouveau test navigateur, installation mobile ou Lighthouse ; la recette de la version GitHub antérieure reste un résultat historique distinct. Un téléchargement complémentaire 1973 a été refusé pour limite du contrôle automatique ; pas de contournement ni de nouvel original prétendument téléchargé.
 
 Les confirmations d’un commit et d’un push sont à lire dans l’historique Git. Le 24 décembre, le travail 1959–1972 a été commité (`4476de9`) puis fusionné avec le commit GitHub `31149df` (interface v1.1.0). Les conflits documentaires, service worker et configuration ont été résolus en conservant les deux apports. Build, métadonnées 367 motos, précache, quatre tests d’interface et six tests hors ligne revérifiés après fusion. Vérifier l’état distant avant une nouvelle livraison. [CHANGELOG.md](CHANGELOG.md) décrit le contenu livré et [README.md](README.md) fournit l’entrée rapide du projet.
 
@@ -543,10 +558,11 @@ Les confirmations d’un commit et d’un push sont à lire dans l’historique 
 | 1970 | 7 | 1 | [1970](docs/inventories/1970.md) |
 | 1971 | 8 | 1 | [1971](docs/inventories/1971.md) |
 | 1972 | 7 | 0 | [1972](docs/inventories/1972.md) |
+| 1973 | 8 | 2 | [1973](docs/inventories/1973.md) |
 
 ## Annexe B — 📷 Les 88 fiches du catalogue média sans photo validée
 
-Liste calculée depuis `public/motos.json` après 1972, à traiter avec les critères de correspondance et de droits de la section 4. Elle inclut des références incertaines : clarifier l’identité avant de rechercher une image de remplacement. Les anciens chiffres « 43 fiches restantes » de la conversation ne décrivent plus le catalogue agrandi.
+Liste calculée depuis `public/motos.json` après 1973, à traiter avec les critères de correspondance et de droits de la section 4. Elle inclut des références incertaines : clarifier l’identité avant de rechercher une image de remplacement. Les anciens chiffres « 43 fiches restantes » de la conversation ne décrivent plus le catalogue agrandi.
 
 | Identifiant stable | Constructeur | Modèle à documenter |
 | --- | --- | --- |

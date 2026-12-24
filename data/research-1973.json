@@ -1,0 +1,129 @@
+{
+  "id": "historical-1973-v1",
+  "title": "Inventaire annuel 1973",
+  "start": 1973,
+  "end": 1973,
+  "consulted_at": "2026-12-24",
+  "references": [
+    {
+      "reference": "001",
+      "name": "BMW R 90 S",
+      "requested_year": "1973",
+      "region": "Allemagne",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1973-bmw-r90s",
+      "group": "motorcycle",
+      "source_keys": [
+        "r90s"
+      ],
+      "note": "La BMW R90S rejoint en 1973 la nouvelle série /6 avec un bicylindre à plat de 898 cm³. Son dessin signé Hans Muth associe un petit carénage de guidon à une silhouette sportive. La livrée Daytona Orange apparaît en 1975 ; elle illustre ici la famille avec une réserve explicite pour 1973.",
+      "reviewed_at": "2026-12-24"
+    },
+    {
+      "reference": "002",
+      "name": "Yamaha RD350 — famille routière à air",
+      "requested_year": "1973",
+      "region": "Japon",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1973-yamaha-rd350",
+      "group": "motorcycle",
+      "source_keys": [
+        "rd350"
+      ],
+      "note": "La Yamaha RD350 est documentée dans la gamme de 1973 par le constructeur. Cette routière deux-temps à deux cylindres adopte une admission à clapets, connue sous le nom Torque Induction. Elle reste distincte des RD350LC refroidies par liquide et des versions Rajdoot produites ultérieurement en Inde.",
+      "reviewed_at": "2026-12-24"
+    },
+    {
+      "reference": "003",
+      "name": "Honda Elsinore CR250M",
+      "requested_year": "1973",
+      "region": "Japon",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1973-honda-cr250m",
+      "group": "motorcycle",
+      "source_keys": [
+        "cr250"
+      ],
+      "note": "La Honda Elsinore CR250M figure dans la chronologie du constructeur au millésime 1973 comme motocross de série. Sa mise en vente japonaise était déjà annoncée le 26 septembre 1972. La machine de compétition se distingue de la MT250 routière et des CR250R modernes, malgré certaines légendes Commons ambiguës.",
+      "reviewed_at": "2026-12-24"
+    },
+    {
+      "reference": "004",
+      "name": "Yamaha RD250",
+      "requested_year": "1973",
+      "region": "Japon",
+      "decision": "pending",
+      "assessment": "confirmed",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "rd250"
+      ],
+      "note": "Modèle 1973 confirmé : 247 cm³, deux cylindres deux-temps à air, six rapports, 30 PS/22 kW, 28,6 Nm, 154 kg sans qualification inventée. Les candidates Commons inspectées sont LC, préparation de course ou version 1976 dont identification de sous-modèle reste à clarifier ; aucune vue initiale routière fiable validée. Référence conservée hors catalogue, sans substitution.",
+      "reviewed_at": "2026-12-24"
+    },
+    {
+      "reference": "005",
+      "name": "Yamaha TX500",
+      "requested_year": "1973",
+      "region": "Japon",
+      "decision": "pending",
+      "assessment": "confirmed",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "tx500"
+      ],
+      "note": "Modèle 1973 confirmé : 498 cm³, bicylindre quatre-temps DOHC à quatre soupapes par cylindre, 48 PS/35,3 kW, 44,1 Nm, 182 kg sans qualification inventée. Aucune photo correspondante validée par recherches Commons/catégories/titres ; XS500 non substituée sans contrôle. Référence conservée hors catalogue.",
+      "reviewed_at": "2026-12-24"
+    },
+    {
+      "reference": "006",
+      "name": "Bonneville T120",
+      "requested_year": "1973",
+      "region": "Royaume-Uni",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "4",
+      "group": "motorcycle",
+      "source_keys": [
+        "bonneville"
+      ],
+      "note": "La période de famille T120 du musée comprend 1973 ; fiche 4 réutilisée sans valider globalement ses anciens chiffres ni transférer ceux de la T140 750.",
+      "reviewed_at": "2026-12-24"
+    },
+    {
+      "reference": "007",
+      "name": "R 75/5",
+      "requested_year": "1973",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1970-bmw-r75-5",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-d9546036"
+      ],
+      "note": "La période vérifiée 1969–1973 comprend 1973 ; aucune nouvelle fiche ni copie des spécifications initiales.",
+      "reviewed_at": "2026-12-24"
+    },
+    {
+      "reference": "008",
+      "name": "R 60/5",
+      "requested_year": "1973",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1970-bmw-r60-5",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-3f3d3b17"
+      ],
+      "note": "La période vérifiée 1969–1973 comprend 1973 ; aucune nouvelle fiche ni copie des spécifications initiales.",
+      "reviewed_at": "2026-12-24"
+    }
+  ]
+}

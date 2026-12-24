@@ -4621,5 +4621,65 @@
         "note": "Vue sombre de plusieurs motos, TX750 largement masquée et métadonnées 1976 associées à la Kawasaki Z650 voisine. Non retenue comme photo principale ni preuve de millésime de la TX."
       }
     ]
+  },
+  "1973-bmw-r90s": {
+    "reviewedAt": "2026-12-24",
+    "note": "R90S en livrée Daytona Orange documentée à partir de 1975, autre finition/millésime pour la fiche 1973. Photo de Lothar Spurzem en 2018 ; moto entière de trois quarts arrière, casque sur la selle. Pas une R12S moderne ni une préparation de course, authenticité de chaque accessoire non certifiée.",
+    "photos": [
+      {
+        "fileTitle": "File:BMW R 90 S, Bauzeit 1973-76 (2018-06-30 Sp).jpg",
+        "approved": true,
+        "match": "approximate",
+        "note": "R90S en livrée Daytona Orange documentée à partir de 1975, autre finition/millésime pour la fiche 1973. Photo de Lothar Spurzem en 2018 ; moto entière de trois quarts arrière, casque sur la selle. Pas une R12S moderne ni une préparation de course, authenticité de chaque accessoire non certifiée."
+      },
+      {
+        "fileTitle": "File:BMW R 90-S 1973 Würgau-20190922-RM-110754.jpg",
+        "approved": false,
+        "match": "none",
+        "note": "Préparation de course sans carénage et avec plaque de numéro ; le titre 1973 ne certifie pas la configuration routière initiale."
+      }
+    ]
+  },
+  "1973-yamaha-rd350": {
+    "reviewedAt": "2026-12-24",
+    "note": "RD350 routière à air exposée au musée, badge 350 Torque Induction visible, photographiée en 2011. Millésime individuel et marché non certifiés ; pas une RD350LC ni une Rajdoot indienne à tambour avant. Configuration des pièces restaurées non certifiée.",
+    "photos": [
+      {
+        "fileTitle": "File:Yamaha RD 350 2011-01-29.jpg",
+        "approved": true,
+        "match": "approximate",
+        "note": "RD350 routière à air exposée au musée, badge 350 Torque Induction visible, photographiée en 2011. Millésime individuel et marché non certifiés ; pas une RD350LC ni une Rajdoot indienne à tambour avant. Configuration des pièces restaurées non certifiée."
+      },
+      {
+        "fileTitle": "File:Yamaha RD 350 Detail 2011-01-29.jpg",
+        "approved": true,
+        "match": "approximate",
+        "note": "Détail droit du moteur et du badge 350 Torque Induction du même exemplaire. Réservé à la galerie ; millésime et configuration de livraison 1973 non certifiés."
+      },
+      {
+        "fileTitle": "File:Yamaha RD350 01.jpg",
+        "approved": true,
+        "match": "approximate",
+        "note": "Autre RD350 routière à air en rassemblement, photographiée par k.ivoutin. Année individuelle inconnue, public et motos voisines visibles ; illustration de famille, pas preuve de finition initiale 1973."
+      }
+    ]
+  },
+  "1973-honda-cr250m": {
+    "reviewedAt": "2026-12-24",
+    "note": "Première famille Elsinore CR250M au Honda Collection Hall, photo Rainmaker47 de 2014. Millésime individuel non indiqué par la légende Commons ; ne prouve pas une première vente en 1973. Pas la CR moderne de 1996 malgré une autre légende Commons employant aussi CR250M.",
+    "photos": [
+      {
+        "fileTitle": "File:Honda ELSINORE CR250M in the honda collection hall.JPG",
+        "approved": true,
+        "match": "approximate",
+        "note": "Première famille Elsinore CR250M au Honda Collection Hall, photo Rainmaker47 de 2014. Millésime individuel non indiqué par la légende Commons ; ne prouve pas une première vente en 1973. Pas la CR moderne de 1996 malgré une autre légende Commons employant aussi CR250M."
+      },
+      {
+        "fileTitle": "File:Honda 1996 CR250M in the Honda Collection Hall.JPG",
+        "approved": false,
+        "match": "none",
+        "note": "Motocross moderne 1996, pas l’Elsinore initiale malgré le titre CR250M ; aucun équipement moderne transféré."
+      }
+    ]
   }
 }
