@@ -177,3 +177,59 @@ Quatre nouvelles fiches : Honda Super Cub C100, Ariel Leader, BSA C15 Star et Ho
 ## Documentation de reprise — 22 décembre 2026
 
 README enrichi de navigation Markdown, icônes, compteurs à jour et prochaines étapes. Création de `CONTEXT.md` pour les règles documentaires, l’architecture, les travaux livrés, l’état photo, les références ouvertes, les limites et la procédure des prochains lots. Création de `CHANGELOG.md`, distinct de ce journal détaillé des inventaires. Les rapports antérieurs restent conservés et datés.
+
+## 1959 — 23 décembre 2026
+
+Quatre fiches ajoutées : Honda Benly CB92 Super Sports, Yamaha Sports 250S YDS-1, Ducati 200 Elite et Honda RC142 ; douze attestations annuelles sans doublons, dont la Bonneville T120 existante. Sept photos Commons locales avec licences et réserves de millésime/restauration. La validation d’existence par attestation reste limitée à sa période, sans modifier les véhicules antérieurs ni leurs caractéristiques. Total : 316 véhicules ; six tests dédiés. [Sources, crédits et limites](inventories/1959.md).
+
+## 1960 — 23 décembre 2026
+
+Quatre fiches : BMW R69S, BMW R27, Honda Dream CB72 Super Sport et Ariel Arrow ; treize continuités sans doublons et six photos Commons locales. Relations, dates et millésimes préservés ; photo Arrow à sous-version incertaine explicitement signalée. R50S documentée au registre, en attente de photo validée, sans substitution par une R50/R50/2. Snapshot des 316 véhicules, six tests dédiés ; total 320 véhicules. [Sources, crédits et limites](inventories/1960.md).
+
+## 1961 — 23 décembre 2026
+
+Quatre fiches : Honda Monkey Z100 de parc, CB77 Super Hawk 305 dans la gamme américaine, RC162 de Grand Prix et Ariel Golden Arrow ; douze attestations annuelles sans doublons. Huit photos locales, avec phare de CZ100 ajouté sur les Z100, galerie CB77 de 1963 et Golden Arrow carénée signalés. Les années de construction, de vente américaine et d’expédition européenne restent distinctes. Total 324 véhicules ; seize fiches dans le filtre 1961, quinze familles après regroupement Arrow/Super Sports. Snapshot des 320 véhicules et six tests dédiés. [Sources, crédits et limites](inventories/1961.md).
+
+## 1962 — 23 décembre 2026
+
+Quatre fiches : Yamaha YDS-2, Norton 650SS, Honda CL72 Scrambler et CR93 Benly Racing ; dix attestations annuelles sans doublons et six photos locales. La vue de groupe YDS-2 est explicitement partielle ; une galerie Norton de 1965 et les configurations CR93 course/route sont distinguées. Total 328 véhicules ; quatorze modèles documentés pour l’année. Snapshot des 324 véhicules, six tests dédiés, anciens modèles et médias préservés. Validation commune 1961–1962 : 338 tests JavaScript et cinq Python réussis, build PWA et catalogue intégral au précache de 6 202 413 octets sous 6 Mio ; aucun résultat mobile/Lighthouse revendiqué. [Sources, crédits et limites](inventories/1962.md).
+
+## 1963 — 23 décembre 2026
+
+Quatre fiches : Honda CZ100 construite avant série fin 1963, Honda 90 C200, Yamaha YG-1 et Triumph Tiger 90 bicylindre ; dix attestations annuelles sans doublons et six photos Commons locales. Production CZ100 1964 et fabrication T90 dès septembre 1962 restent distinctes du repère 1963 ; les illustrations de versions ou millésimes ultérieurs sont signalées. Total 332 véhicules, quatorze modèles documentés pour l’année ; snapshot des 328 fiches, six tests dédiés et anciens médias conservés. Validation : 344 tests JavaScript et cinq Python réussis, build PWA et catalogue intégral au précache de 6 281 193 octets sous le plafond inchangé de 6 Mio. [Sources, crédits et limites](inventories/1963.md).
+
+## 1964 — 23 décembre 2026
+
+Quatre fiches : Honda CS90/S90, Yamaha YA-6, Yamaha YDS-3 et BSA Lightning Rocket ; dix attestations et six photos locales, avec réserves de millésime et marché. CZ100 réutilisée en production annuelle sans changer sa construction avant série de 1963. Total 336 véhicules ; snapshot des 332 fiches et anciens médias conservés. Catalogue hors ligne partitionné sans perte et restitué sous la même URL, sans hausse du plafond par ressource. Six tests annuels et six de partitionnement ; 356 tests JavaScript et cinq Python réussis, build intégral de 6 359 137 octets en quatre parties validé. Recette réelle Chromium non lancée, contrôle automatique d’autorisation à sa limite d’utilisation. [Sources, crédits et limites](inventories/1964.md).
+
+## 1965 — 23 décembre 2026
+
+Quatre fiches : Honda CB450 première série, Yamaha YM1, Suzuki Colleda T20 et Royal Enfield Continental GT 250 britannique ; dix attestations annuelles et quatre photos locales. T20 Suzuki et Triumph distinctes ; Continental GT historique, lancement promotionnel 1964 et photo 1966 carénée explicités. Total 340 véhicules ; snapshot des 336 fiches, six tests dédiés et anciens modèles/médias conservés. Ensemble des 362 tests JavaScript et cinq Python réussi ; build de 6 428 213 octets restitué intégralement depuis quatre parties précachées, sous 6 Mio chacune. [Sources, crédits et limites](inventories/1965.md).
+
+## 1966 — 23 décembre 2026
+
+Quatre fiches : Honda C50 OHC, Kawasaki W1, Kawasaki A1 Samurai et Yamaha YDS-3C Big Bear Scrambler ; neuf attestations et six photos locales. W1 annoncée en 1965 et lancée en 1966 ; A1 routière distincte de l’A1R, YDS-3C reliée à la YDS-3 routière sans mélange des configurations. Treize fiches dans le filtre annuel pour douze familles. C50 néerlandaise `approximate` ; crédits et réserves de musée/millésime conservés. Total 344 véhicules ; snapshot des 340 fiches, six tests dédiés et anciens modèles/médias conservés. Ensemble des 368 tests JavaScript et cinq Python réussi ; build de 6 505 586 octets restitué intégralement depuis quatre parties précachées sous 6 Mio chacune. [Sources, crédits et limites](inventories/1966.md).
+
+## 1967 — 24 décembre 2026
+
+Quatre fiches : Honda Monkey Z50M, Yamaha DS5-E, Yamaha AS1-D et Kawasaki A7SS Avenger Street Scrambler ; cinq attestations et six photos locales, **348 véhicules**. Finition AS1-DX, variante Z50M F de 1968 et photo Avenger donnée 1968 signalées ; domaine public de la Z50M déclaré par le titulaire. C15 Star attestée par sa ligne 1967, R27/3TA/CZ100 non prolongées après 1966. Snapshot des 344 fiches, six tests dédiés et anciens modèles/médias conservés. [Sources, crédits et limites](inventories/1967.md).
+
+## 1968 — 24 décembre 2026
+
+Quatre fiches : Honda Dream CB250, Yamaha DT-1, Yamaha HS1 et Suzuki T500 ; cinq attestations et six photos locales, **352 véhicules**. Chiffres T500 du seul tableau 1968, réserves de CB250 K3/K4 et de la T500 de musée/galerie 1972 conservées. C15 non prolongée en 1968 ; A7SS réutilisée sans doublon. Snapshot des 348 fiches et six tests dédiés. Validation commune 1967–1968 : **380 tests JavaScript et cinq Python réussis**, build et catalogue intégral de 6 645 184 octets restitué depuis quatre parties sous 6 Mio chacune. Douze nouvelles vues inspectées ; aucun résultat navigateur/mobile/Lighthouse revendiqué. [Sources, crédits et limites](inventories/1968.md).
+
+## 1969 — 24 décembre 2026
+
+Quatre fiches : Kawasaki H1 Mach III, Yamaha DS6 routière, AT-1 et FS-1 ; cinq attestations et cinq photos locales, **356 véhicules**. CB750 Four existante réutilisée, dates prototype/export/vente distinguées ; T500 révisée attestée sans réécrire sa fiche initiale. T350 confirmée au registre mais différée en attente d’une photo routière, candidate de course écartée. Norton 650SS et Tiger 90 non prolongées après 1968. Snapshot des 352 fiches, six tests dédiés, anciens modèles/médias conservés. **386 tests JavaScript et cinq Python réussis**, build et catalogue intégral de 6 712 144 octets restitué depuis quatre parties sous 6 Mio chacune. [Sources, crédits et limites](inventories/1969.md).
+
+## 1970 — 24 décembre 2026
+
+Quatre fiches : Yamaha XS1, RT-1, BMW R75/5 et R60/5 ; deux attestations et six photos locales, **360 véhicules**. Gammes BMW 1969–1973 distinguées de leur présence documentaire en 1970 ; puissance R60/5 incertaine laissée inconnue, réserves de configuration des photos conservées. R69S non prolongée après 1969 ; Bonneville et A7SS réutilisées. DX250 confirmée au registre, différée en attente d’une photo validée. Snapshot des 356 fiches, six tests dédiés, anciens modèles/sources/médias conservés. **392 tests JavaScript et cinq Python réussis**, build et catalogue intégral de 6 780 462 octets restitué depuis quatre parties sous 6 Mio chacune. [Sources, crédits et limites](inventories/1970.md).
+
+## 1971 — 24 décembre 2026
+
+Trois fiches : Honda CB500 Four, Suzuki GT750 et Ducati 750 GT ; six photos locales, quatre continuations de fiches existantes et une attestation de série GT, **363 véhicules**. Prototype Ducati 1970 conservé, série 1971 visible par preuve annuelle sans doublon. Sources japonaises clarifiant les données CB500 et GT750, réserves K2/1972 et équipements modifiés conservés. HX90 confirmée au registre mais différée faute de photo validée ; A7SS à revoir avant 1972. Snapshot des 360 fiches, six tests dédiés, anciens modèles/sources/médias conservés. **398 tests JavaScript et cinq Python réussis**, build et catalogue intégral de 6 844 409 octets restitué depuis quatre parties sous 6 Mio chacune. [Sources, crédits et limites](inventories/1971.md).
+
+## 1972 — 24 décembre 2026
+
+Quatre fiches : Honda Dream CB350 Four, Suzuki GT380, Kawasaki 750 H2 Mach IV et Yamaha TX750 ; trois continuités et six photos locales, **367 véhicules**. CB350 Four lancée en juin 1972, GT380 à disque dès avril 1972, H2 historique séparée de la Ninja H2 moderne ; masses et cylindrées nominales non confondues. TX750 photographiée en 1973 en rénovation explicitement approximative, attributions et licences individuelles conservées. A7SS non prolongée après 1971 ; pistes T350/DX250/HX90 préservées. Snapshot des 363 véhicules, test 1971 figé, six tests dédiés, anciens modèles/sources/médias conservés. **404 tests JavaScript et cinq Python réussis**, build et catalogue intégral de 6 912 352 octets restitué depuis quatre parties sous 6 Mio chacune. [Sources, crédits et limites](inventories/1972.md).

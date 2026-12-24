@@ -1,0 +1,114 @@
+{
+  "id": "historical-1970-v1",
+  "title": "Inventaire annuel 1970",
+  "start": 1970,
+  "end": 1970,
+  "consulted_at": "2026-12-24",
+  "references": [
+    {
+      "reference": "001",
+      "name": "Yamaha XS1 — première série",
+      "requested_year": "1970",
+      "region": "Japon",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1970-yamaha-xs1",
+      "group": "motorcycle",
+      "source_keys": [
+        "xs1"
+      ],
+      "note": "La XS1 de 1970 est la première moto de série Yamaha à moteur quatre-temps. Son bicylindre vertical OHC de 653 cm³ est installé dans un cadre double berceau étroit. Elle ouvre la lignée XS650 sans être confondue avec les XS2, TX650 ou XS650 Special ultérieures.",
+      "reviewed_at": "2026-12-24"
+    },
+    {
+      "reference": "002",
+      "name": "Yamaha RT-1 — Trail 360",
+      "requested_year": "1970",
+      "region": "Japon",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1970-yamaha-rt1",
+      "group": "motorcycle",
+      "source_keys": [
+        "rt1"
+      ],
+      "note": "La Yamaha RT-1 de 1970 prolonge le concept de trail de la DT-1 dans la classe 360. Son monocylindre deux-temps refroidi par air possède une cylindrée de 351 cm³. La version routière et tout-terrain de série reste distincte des machines équipées de kits de motocross.",
+      "reviewed_at": "2026-12-24"
+    },
+    {
+      "reference": "003",
+      "name": "BMW R 75/5",
+      "requested_year": "1970",
+      "region": "Allemagne",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1970-bmw-r75-5",
+      "group": "motorcycle",
+      "source_keys": [
+        "r75-5"
+      ],
+      "note": "La BMW R75/5 appartient à la nouvelle gamme fabriquée à Berlin à partir de 1969. Sa période de production 1969–1973 comprend 1970 ; son bicylindre boxer de 745 cm³ développe 37 kW selon BMW Classic. Elle reste distincte de la R75 militaire, des R75/6 et R75/7 ultérieures.",
+      "reviewed_at": "2026-12-24"
+    },
+    {
+      "reference": "004",
+      "name": "BMW R 60/5",
+      "requested_year": "1970",
+      "region": "Allemagne",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1970-bmw-r60-5",
+      "group": "motorcycle",
+      "source_keys": [
+        "r60-5"
+      ],
+      "note": "La BMW R60/5 entre en production à Berlin en septembre 1969 et sa gamme se poursuit jusqu’en 1973. Documentée pour 1970, elle utilise un bicylindre boxer de 599 cm³. Elle reste distincte de la R60 initiale des années 1950, de la R60/2 et des R60/6 ou /7.",
+      "reviewed_at": "2026-12-24"
+    },
+    {
+      "reference": "005",
+      "name": "Yamaha DX250",
+      "requested_year": "1970",
+      "region": "Japon",
+      "decision": "pending",
+      "assessment": "confirmed",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "dx250"
+      ],
+      "note": "Modèle confirmé par Yamaha pour 1970 : 247 cm³, bicylindre deux-temps à air Autolube, 30 PS/22,0 kW, 28,6 Nm, 138 kg sans qualification inventée. Aucune photo réutilisable correspondante validée dans les recherches Commons inspectées ; DX100, DS6, RX350 et synthétiseurs DX ne sont pas substitués. Intégration différée dans cette sélection visuelle, référence conservée hors du catalogue.",
+      "reviewed_at": "2026-12-24"
+    },
+    {
+      "reference": "006",
+      "name": "Bonneville T120",
+      "requested_year": "1970",
+      "region": "Royaume-Uni",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "4",
+      "group": "motorcycle",
+      "source_keys": [
+        "bonneville"
+      ],
+      "note": "La période de famille T120 du musée comprend 1970 ; fiche 4 réutilisée sans valider globalement ses anciens chiffres ni créer un nouveau millésime.",
+      "reviewed_at": "2026-12-24"
+    },
+    {
+      "reference": "007",
+      "name": "350 A7SS Avenger — Street Scrambler",
+      "requested_year": "1970",
+      "region": "Japon",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1967-kawasaki-a7ss",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-3413b0e2"
+      ],
+      "note": "La période vérifiée 1967–1971 comprend 1970 ; pas de duplication ni de copie des chiffres d’un autre millésime.",
+      "reviewed_at": "2026-12-24"
+    }
+  ]
+}

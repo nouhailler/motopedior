@@ -4,27 +4,55 @@
 
 [📦 Dépôt GitHub](https://github.com/nouhailler/motopedior) · [🧭 Contexte et prochaines étapes](CONTEXT.md) · [📝 Changelog](CHANGELOG.md) · [📚 Rapports historiques](docs/INVENTORY-CHANGES.md)
 
-## 📊 État actuel — 22 décembre 2026
+## 📊 État actuel — 24 décembre 2026
 
 | Indicateur | État |
 | --- | --- |
-| Catalogue | **312 fiches**, dont **278 vérifiées** ; 27 non revues et 7 en cours de revue |
-| Références | **106 constructeurs**, 107 marques et **768 sources** |
-| Historique | **39 lots de recherche**, **257 attestations annuelles** ; dernier lot intégré : **1958** |
-| Catalogue photo | **224 fiches illustrées**, **88 sans photo validée**, selon `public/motos.json` |
-| Médias publiés | 235 utilisations de photos, 232 fichiers sources distincts ; versions WebP locales avec crédits |
-| Recherche restante | **1 156 références en attente** dans les lots ; ce sont des pistes, pas autant de modèles distincts |
-| Validation | 314 tests JavaScript + 5 tests Python réussis ; build PWA et contrôle du précache réussis |
+| Catalogue | **367 fiches**, dont **333 vérifiées** ; 27 non revues et 7 en cours de revue |
+| Références | **106 constructeurs**, 107 marques et **936 sources** |
+| Historique | **53 lots de recherche**, **368 attestations annuelles** ; dernier lot intégré : **1972** |
+| Catalogue photo | **279 fiches illustrées**, **88 sans photo validée**, selon `public/motos.json` |
+| Médias publiés | 319 utilisations de photos, 316 fichiers sources distincts ; versions WebP locales avec crédits |
+| Recherche restante | **1 160 références en attente** dans les lots ; ce sont des pistes, pas autant de modèles distincts |
+| Validation | 404 tests JavaScript + 5 tests Python réussis ; build PWA et contrôle du précache réussis |
 
-Le catalogue est une sélection documentée, pas encore un inventaire mondial exhaustif. Les fiches modernes de départ sont conservées : « dernier lot 1958 » décrit la progression des recherches historiques et non la date maximale de tous les modèles présents. Les compteurs photo décrivent le catalogue média ; l’inventaire historique conserve aussi ses propres médias, complétés à l’affichage lorsque nécessaire.
+Le catalogue est une sélection documentée, pas encore un inventaire mondial exhaustif. Les fiches modernes de départ sont conservées : « dernier lot 1972 » décrit la progression des recherches historiques et non la date maximale de tous les modèles présents. Les compteurs photo décrivent le catalogue média ; l’inventaire historique conserve aussi ses propres médias, complétés à l’affichage lorsque nécessaire.
 
-### 🆕 Livraisons 1956–1958
+### 🆕 Livraisons 1956–1972
 
 - **1956** : BMW R26, BMW R60, Norton Dominator 99, NSU Supermax et Yamaha YC-1 ; huit continuités, quatre photos principales et deux vues de galerie. La YC-1 reste sans photo validée.
 - **1957** : Harley-Davidson XL Sportster initiale, Honda Dream C70, Yamaha YD-1, Ducati 175 Sport et Triumph Twenty One ; neuf continuités, quatre photos principales et trois vues de galerie. La Dream C70 reste sans photo validée.
 - **1958** : Honda Super Cub C100, Ariel Leader, BSA C15 Star et Honda Dream CS71 ; neuf continuités, quatre photos principales et deux vues de galerie. La C15 distingue vente en 1958 et millésime catalogue 1959 ; les autres millésimes photographiés sont signalés.
 
-Rapports détaillés : [1956](docs/inventories/1956.md), [1957](docs/inventories/1957.md), [1958](docs/inventories/1958.md). Le [CONTEXT](CONTEXT.md) conserve les règles, les limites, les commandes de reprise et le travail restant.
+- **1959** : Honda Benly CB92, Yamaha YDS-1, Ducati 200 Elite et Honda RC142 de compétition ; douze attestations sur les modèles existants, dont la Bonneville T120 réutilisée sans doublon. Quatre photos principales et trois vues de galerie.
+
+- **1960** : BMW R69S, BMW R27, Honda Dream CB72 et Ariel Arrow ; treize continuités, six photos locales. Les réserves de millésime et de sous-version sont affichées ; la R50S reste au registre en attente d’une photo validée.
+
+- **1961** : Honda Monkey Z100 de parc, CB77 dans la gamme américaine, RC162 de Grand Prix et Ariel Golden Arrow ; douze continuités, huit photos locales. Les envois européens de Z100 de 1962 ne sont pas une production 1961 ; la CB77 existait déjà en 1960.
+
+- **1962** : Yamaha YDS-2, Norton 650SS, Honda CL72 Scrambler et CR93 Benly Racing ; dix continuités, six photos locales. La YDS-2 apparaît partiellement masquée dans une vue de groupe explicitement signalée.
+
+- **1963** : Honda CZ100 achevée avant la série 1964, Honda 90 C200, Yamaha YG-1 et Triumph Tiger 90 bicylindre du millésime 1963 ; dix continuités, six photos locales. La fabrication de la T90 commence dès septembre 1962.
+
+- **1964** : Honda Benly CS90/S90, Yamaha YA-6, Yamaha YDS-3 et BSA Lightning Rocket ; dix continuités, six photos locales. Le catalogue hors ligne est désormais réparti en parties puis restitué intégralement.
+
+- **1965** : Honda Dream CB450, Yamaha YM1, Suzuki Colleda T20 et Royal Enfield Continental GT 250 britannique ; dix continuités et quatre photos locales. La promotion GT de 1964 reste distincte de la présence du modèle en 1965.
+
+- **1966** : Honda Super Cub C50 OHC, Kawasaki W1, Kawasaki A1 Samurai et Yamaha YDS-3C Big Bear ; neuf continuités et six photos locales. W1 annoncée en 1965, lancée en 1966 ; scrambler YDS-3C et routière YDS-3 distinguées.
+
+- **1967** : Honda Monkey Z50M, Yamaha DS5-E et AS1-D, Kawasaki A7SS Avenger ; cinq continuités et six photos locales. Les réserves de finition D/DX et de millésime sont conservées.
+
+- **1968** : Honda Dream CB250, Yamaha DT-1 et HS1, Suzuki T500 ; cinq continuités et six photos locales. CB250 K3/K4 et T500 photographiées sont signalées comme approximatives pour la configuration initiale.
+
+- **1969** : Kawasaki H1 Mach III, Yamaha DS6, AT-1 et FS-1 ; cinq attestations, dont la CB750 Four déjà présente, et cinq photos locales. T350 documentée au registre, intégration différée en attente d’une photo routière fiable.
+
+- **1970** : Yamaha XS1, RT-1, BMW R75/5 et R60/5 ; deux continuités et six photos locales. Les BMW conservent leur début de production en 1969 ; photos signalées comme approximatives pour la configuration 1970. DX250 confirmée au registre, en attente de photo.
+
+- **1971** : Honda CB500 Four, Suzuki GT750 et Ducati 750 GT ; six photos locales, quatre continuités et une preuve de production GT en 1971 distincte de son prototype 1970. HX90 confirmée au registre en attente de photo.
+
+- **1972** : Honda Dream CB350 Four, Suzuki GT380, Kawasaki 750 H2 Mach IV et Yamaha TX750 ; trois continuités et six photos locales. Disque GT380 disponible dès avril 1972 ; TX750 photographiée en 1973 signalée comme approximative, H2 historique distincte de la Ninja moderne.
+
+Rapports détaillés : [1956](docs/inventories/1956.md), [1957](docs/inventories/1957.md), [1958](docs/inventories/1958.md), [1959](docs/inventories/1959.md), [1960](docs/inventories/1960.md), [1961](docs/inventories/1961.md), [1962](docs/inventories/1962.md), [1963](docs/inventories/1963.md), [1964](docs/inventories/1964.md), [1965](docs/inventories/1965.md), [1966](docs/inventories/1966.md), [1967](docs/inventories/1967.md), [1968](docs/inventories/1968.md), [1969](docs/inventories/1969.md), [1970](docs/inventories/1970.md), [1971](docs/inventories/1971.md), [1972](docs/inventories/1972.md). Le [CONTEXT](CONTEXT.md) conserve les règles, les limites, les commandes de reprise et le travail restant.
 
 PWA mobile-first en français, avec React 19, Vite, Tailwind CSS 4, IndexedDB (`idb`), Fuse.js et Workbox via `vite-plugin-pwa`.
 
@@ -49,9 +77,9 @@ L’interface suit une présentation muséale double thème (**Noir Musée** par
 
 ## 🗃️ Données et extension
 
-`public/inventory.json` contient 312 fiches normalisées (dont 278 vérifiées, 106 constructeurs, 768 sources, 39 lots de recherche et 257 attestations annuelles), ainsi que les anciennes fiches non validées conservées pour compatibilité. Les 54 nouvelles candidates du lot 1901–1910 sont séparées dans `research_batches`, hors de la liste des véhicules. C’est la source historique chargée par `HistoryProvider`, puis conservée dans IndexedDB. `data/models.json` et le catalogue généré `public/motos.json` alimentent le pipeline iconographique ; ils ne remplacent pas les assertions documentaires de l’inventaire. Pour plusieurs milliers d’entrées, prévoir une API paginée, déplacer les filtres et la recherche côté API et charger les pages avec le même IntersectionObserver. Les collections référencent les identifiants techniques stables.
+`public/inventory.json` contient 320 fiches normalisées (dont 286 vérifiées, 106 constructeurs, 799 sources, 41 lots de recherche et 282 attestations annuelles), ainsi que les anciennes fiches non validées conservées pour compatibilité. Les 54 nouvelles candidates du lot 1901–1910 sont séparées dans `research_batches`, hors de la liste des véhicules. C’est la source historique chargée par `HistoryProvider`, puis conservée dans IndexedDB. `data/models.json` et le catalogue généré `public/motos.json` alimentent le pipeline iconographique ; ils ne remplacent pas les assertions documentaires de l’inventaire. Pour plusieurs milliers d’entrées, prévoir une API paginée, déplacer les filtres et la recherche côté API et charger les pages avec le même IntersectionObserver. Les collections référencent les identifiants techniques stables.
 
-IndexedDB conserve les collections et les 20 dernières consultations. Workbox précache l’interface et le catalogue ; les images locales optimisées sont distribuées en trois tailles et mises en cache à la consultation. Un visuel de secours local remplace les photos absentes ou non validées. Les favoris restent propres à l’appareil ; pas de synchronisation serveur.
+IndexedDB conserve les collections et les 20 dernières consultations. Workbox précache l’interface et les parties du catalogue, puis restitue un inventaire complet ; les images locales optimisées sont distribuées en trois tailles et mises en cache à la consultation. Un visuel de secours local remplace les photos absentes ou non validées. Les favoris restent propres à l’appareil ; pas de synchronisation serveur.
 
 ## ✅ Vérification
 
@@ -255,13 +283,65 @@ Cinq nouvelles fiches : Harley-Davidson XL Sportster, Honda Dream C70, Yamaha YD
 
 Quatre fiches : Honda Super Cub C100, Ariel Leader, BSA C15 Star et Honda Dream CS71 ; neuf continuités de modèles existants, soit **312 véhicules**. Les quatre fiches sont illustrées ; deux vues de galerie complètent les photos principales. Le millésime catalogue 1959 de la C15 ne remplace pas son année de vente 1958. [Sources, crédits et limites](docs/inventories/1958.md).
 
+## Lot 1959
+
+Quatre nouvelles fiches : Honda Benly CB92 Super Sports, Yamaha Sports 250S YDS-1, Ducati 200 Elite et Honda RC142 ; douze attestations annuelles sans doublons, dont la Bonneville T120 existante. Les quatre nouvelles fiches sont illustrées avec trois vues de galerie, soit sept photos Commons locales. Le catalogue atteint **316 véhicules**. [Sources, droits et réserves](docs/inventories/1959.md).
+
+## Lot 1960
+
+Quatre nouvelles fiches : BMW R69S, BMW R27, Honda Dream CB72 Super Sport et Ariel Arrow ; treize continuités sans doublons, six photos Commons locales. R50S documentée au registre de recherche, sans photo substituée. La photo Arrow est une illustration de famille dont la sous-version n’est pas certifiée. Total : **320 véhicules**. [Sources, crédits et limites](docs/inventories/1960.md).
+
 ## 🧭 Prochaines étapes
 
 1. Compléter les **88 fiches sans photo validée** et améliorer les correspondances approximatives, avec contrôle de chaque fichier et de chaque licence.
 2. Reprendre les pistes documentaires ouvertes, en particulier les lots anciens ; ne pas recréer les familles existantes. Les **108 pistes de 1923** font encore partie de ce registre.
-3. Préparer le lot **1959** selon le processus documenté, puis poursuivre les décennies suivantes ; vérifier aussi les lacunes de couverture de 1927 et 1929.
+3. Préparer le lot **1961** selon le processus documenté, puis poursuivre les décennies suivantes ; vérifier aussi les lacunes de couverture de 1927 et 1929.
 4. Actualiser les salles éditoriales de l’accueil au-delà de 1941 et distinguer les modèles datés d’après-guerre des fiches réellement sans date.
 5. Recetter le build sur mobile : installation, mises à jour, hors ligne, favoris, galeries, gestes, accessibilité et Lighthouse. Le score 90+ reste un objectif à mesurer.
 6. Préparer le chargement par lots/API pour plusieurs milliers de modèles, en conservant une consultation hors ligne cohérente et les sauvegardes des utilisateurs.
 
 La liste complète, les fichiers concernés et les critères de validation figurent dans [CONTEXT.md](CONTEXT.md). Un push GitHub ne constitue pas un déploiement du site ; l’ancienne URL de démonstration n’est pas une preuve de publication de cette version.
+
+## Lot 1961
+
+Quatre nouvelles fiches : Honda Monkey Z100, CB77 Super Hawk 305 (gamme américaine), RC162 et Ariel Arrow Super Sports/Golden Arrow ; douze attestations, huit photos Commons locales. Total après ce lot : **324 véhicules**. Le filtre annuel retourne seize fiches et le compteur de familles quinze, Arrow standard et Super Sports étant liées. [Sources, crédits et réserves](docs/inventories/1961.md).
+
+## Lot 1962
+
+Quatre nouvelles fiches : Yamaha Sports YDS-2, Norton Dominator 650SS, Honda Dream CL72 Scrambler et CR93 Benly Racing ; dix attestations annuelles sans doublons, six photos Commons locales. Total : **328 véhicules**. La vue de groupe YDS-2, le millésime 1965 de la galerie Norton et les configurations course/route de CR93 sont explicités. [Sources, crédits et limites](docs/inventories/1962.md).
+
+## Lot 1963
+
+Quatre nouvelles fiches : Honda Monkey CZ100, Honda 90 C200, Yamaha YG-1 et Triumph Tiger 90 bicylindre ; dix attestations annuelles sans doublons et six photos Commons locales. Total : **332 véhicules**. Construction CZ100 fin 1963 et production 1964, gamme T90 1963 et début de fabrication 1962 restent distincts ; les autres versions ou millésimes photographiés sont signalés. [Sources, crédits et limites](docs/inventories/1963.md).
+
+## Lot 1964
+
+Quatre fiches : Honda CS90/S90, Yamaha YA-6, Yamaha YDS-3 et BSA A65L Lightning Rocket ; dix attestations et six photos locales. Total après ce lot : **336 véhicules**. Les réserves de marché et millésime sont affichées ; CZ100 attestée en production sans doublonner sa construction avant série de 1963. [Rapport, sources et crédits](docs/inventories/1964.md).
+
+## Lot 1965
+
+Quatre fiches : Honda Dream CB450, Yamaha YM1, Suzuki Colleda 250 T20 et Royal Enfield Continental GT 250 ; dix attestations, quatre photos locales, **340 véhicules**. La T20 Suzuki reste distincte de la Triumph T20 ; la GT historique britannique reste distincte des modernes 535/650. [Rapport, sources et crédits](docs/inventories/1965.md).
+
+## Lot 1966
+
+Quatre fiches : Honda Super Cub C50 OHC, Kawasaki 650-W1, Kawasaki A1 Samurai et Yamaha YDS-3C Big Bear Scrambler ; neuf attestations, six photos locales et **344 véhicules**. Le filtre retourne treize fiches pour douze familles, la scrambler étant une variante de la YDS-3. La C50 photographiée aux Pays-Bas reste `approximate` pour la configuration japonaise initiale. [Rapport, sources et crédits](docs/inventories/1966.md).
+
+## Lots 1967–1968
+
+Huit fiches ajoutées et dix attestations annuelles sans doublons, avec **douze photos Commons locales créditées**. Total : **352 véhicules**. Les années de vente, périodes de gamme et configurations photographiées restent distinguées. [Rapport 1967](docs/inventories/1967.md) · [Rapport 1968](docs/inventories/1968.md).
+
+## Lot 1969
+
+Quatre fiches illustrées ajoutées, cinq attestations sans doublons et **356 véhicules**. Cinq photos Commons créditées ; la CB750 existante est documentée pour 1969 et la T350 de course n’est pas utilisée pour représenter une routière de série. [Rapport, sources et crédits](docs/inventories/1969.md).
+
+## Lot 1970
+
+Quatre fiches illustrées, deux attestations sans doublons et **360 véhicules**. Six photos Commons créditées ; dates de gamme BMW 1969–1973 et présence documentaire en 1970 distinguées. La DX250 attend une photo réutilisable validée. [Rapport, sources et crédits](docs/inventories/1970.md).
+
+## Lot 1971
+
+Trois fiches illustrées et **363 véhicules**. Six photos Commons créditées, avec réserves K2 Honda et Ducati 1972 ; cinq attestations dont la production GT 1971, sans doubler son prototype connu en 1970. La HX90 attend une photo validée. [Rapport, sources et crédits](docs/inventories/1971.md).
+
+## 📡 Catalogue hors ligne depuis 1964
+
+Le catalogue intégral de **6 844 409 octets** est conservé et servi sous la même URL. Workbox précache **quatre parties**, chacune sous le plafond inchangé de 6 Mio ; la restitution est contrôlée sans perte. Ce découpage ne remplace pas une future pagination ni les mesures de mémoire et de démarrage. [Architecture, tests et recette réelle à lancer](docs/OFFLINE-CATALOG.md). Le test Chromium n’a pas été exécuté, son lancement ayant été bloqué par la limite du contrôle automatique d’autorisation ; aucun score Lighthouse n’est revendiqué.

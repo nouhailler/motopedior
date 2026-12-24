@@ -1,0 +1,250 @@
+{
+  "id": "historical-1959-v1",
+  "title": "Inventaire annuel 1959",
+  "start": 1959,
+  "end": 1959,
+  "consulted_at": "2026-12-23",
+  "references": [
+    {
+      "reference": "001",
+      "name": "Honda Benly CB92 Super Sports",
+      "requested_year": "1959",
+      "region": "Japon",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1959-honda-cb92",
+      "group": "motorcycle",
+      "source_keys": [
+        "cb92"
+      ],
+      "note": "La Benly CB92 Super Sports apparaît en 1959 et inaugure la lignée CB de Honda. Son bicylindre quatre-temps de 124 cm³ à arbre à cames en tête équipe une petite sportive routière également engagée en compétition. Elle reste distincte des Benly C92 utilitaires et de la RC142 d’usine.",
+      "reviewed_at": "2026-12-23"
+    },
+    {
+      "reference": "002",
+      "name": "Yamaha Sports 250S YDS-1",
+      "requested_year": "1959",
+      "region": "Japon",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1959-yamaha-yds1",
+      "group": "motorcycle",
+      "source_keys": [
+        "yds1"
+      ],
+      "note": "La Yamaha YDS-1 de série est documentée en 1959 au Communication Plaza. Son bicylindre deux-temps de 246 cm³ et sa boîte à cinq rapports renforcent l’orientation sportive de la marque. La version de course Asama et les YDS-2 ou YDS-3 ultérieures restent distinctes.",
+      "reviewed_at": "2026-12-23"
+    },
+    {
+      "reference": "003",
+      "name": "Ducati 200 Elite — premières séries",
+      "requested_year": "1959",
+      "region": "Italie",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1959-ducati-200elite",
+      "group": "motorcycle",
+      "source_keys": [
+        "elite"
+      ],
+      "note": "La Ducati 200 Elite appartient à la gamme documentée à partir de 1959. Son monocylindre quatre-temps de 204 cm³ à arbre à cames en tête et son réservoir sculpté prolongent la famille 175 Sport. Les variantes Super Sport, Americano, Mototrans et les évolutions de moteur ultérieures ne sont pas assimilées à cette première série.",
+      "reviewed_at": "2026-12-23"
+    },
+    {
+      "reference": "004",
+      "name": "Honda RC142 — machine d’usine du TT",
+      "requested_year": "1959",
+      "region": "Japon",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1959-honda-rc142",
+      "group": "motorcycle",
+      "source_keys": [
+        "rc142-history"
+      ],
+      "note": "Honda engage la RC142 au Tourist Trophy de l’île de Man en 1959. Cette machine d’usine à bicylindre quatre-temps accompagne la première participation de la marque et son prix d’équipe constructeur. Elle est conservée comme moto de compétition, sans la confondre avec la RC141 initiale, la RC143 ultérieure ou la CB92 routière.",
+      "reviewed_at": "2026-12-23"
+    },
+    {
+      "reference": "005",
+      "name": "Birmingham Small Arms Company B31 — première série à cadre rigide",
+      "requested_year": "1959",
+      "region": "Royaume-Uni",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1945-bsa-b31",
+      "group": "motorcycle",
+      "source_keys": [
+        "bsa1959"
+      ],
+      "note": "La gamme BSA 1959 documente la B31, sans création d’une nouvelle fiche de millésime.",
+      "reviewed_at": "2026-12-23"
+    },
+    {
+      "reference": "006",
+      "name": "Birmingham Small Arms Company Bantam D1 — première série à cadre rigide",
+      "requested_year": "1959",
+      "region": "Royaume-Uni",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1948-bsa-bantam-d1",
+      "group": "motorcycle",
+      "source_keys": [
+        "bsa1959"
+      ],
+      "note": "La gamme BSA 1959 documente la Bantam D1. La famille existante est réutilisée sans créer une fiche par année ni lui attribuer les équipements de la D3.",
+      "reviewed_at": "2026-12-23"
+    },
+    {
+      "reference": "007",
+      "name": "Birmingham Small Arms Company A10 Golden Flash — premières séries",
+      "requested_year": "1959",
+      "region": "Royaume-Uni",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1950-bsa-a10-golden-flash",
+      "group": "motorcycle",
+      "source_keys": [
+        "bsa1959"
+      ],
+      "note": "La gamme BSA 1959 documente l’A10 Golden Flash ; la famille existante est réutilisée sans créer une fiche par année.",
+      "reviewed_at": "2026-12-23"
+    },
+    {
+      "reference": "008",
+      "name": "Birmingham Small Arms Company C15 Star — premières séries",
+      "requested_year": "1959",
+      "region": "Royaume-Uni",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1958-bsa-c15",
+      "group": "motorcycle",
+      "source_keys": [
+        "bsa1959"
+      ],
+      "note": "La gamme BSA 1959 distingue C15 Star, OHV et Scrambles. Continuité de la routière Star déjà vendue en 1958 ; les équipements de la Scrambles ne sont pas copiés.",
+      "reviewed_at": "2026-12-23"
+    },
+    {
+      "reference": "009",
+      "name": "Triumph Bonneville T120",
+      "requested_year": "1959",
+      "region": "Royaume-Uni",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "4",
+      "group": "motorcycle",
+      "source_keys": [
+        "bonneville-museum",
+        "bonneville-catalogue"
+      ],
+      "note": "La T120 Bonneville est documentée dans la gamme 1959 par son catalogue constructeur et l’historique muséal. La fiche 4 déjà présente est réutilisée sans doublon ni écrasement. Cette preuve annuelle ne valide pas les chiffres anciens ni les équipements de la T120R de 1962 ; la photo existante d’un autre millésime reste signalée.",
+      "reviewed_at": "2026-12-23"
+    },
+    {
+      "reference": "010",
+      "name": "Honda Super Cub C100 — première génération",
+      "requested_year": "1959",
+      "region": "Japon",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1958-honda-supercub-c100",
+      "group": "motorcycle",
+      "source_keys": [
+        "cub-us-1959"
+      ],
+      "note": "La chronologie Honda atteste le début des exportations de la Super Cub C100 aux États-Unis en 1959. Continuité du modèle, sans déplacer le début de fabrication et les premières ventes japonaises de 1958 ni copier les caractéristiques des variantes ultérieures.",
+      "reviewed_at": "2026-12-23"
+    },
+    {
+      "reference": "011",
+      "name": "Norton Dominator Model 99 — premières séries",
+      "requested_year": "1959",
+      "region": "Royaume-Uni",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1956-norton-dominator99",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-range-source-2bbfcbda"
+      ],
+      "note": "La période de fabrication de cette famille, explicitement décrite dans la source déjà vérifiée, comprend 1959. Continuité annuelle sans réécriture de la première série ni copie de ses équipements.",
+      "reviewed_at": "2026-12-23"
+    },
+    {
+      "reference": "012",
+      "name": "NSU Supermax 250",
+      "requested_year": "1959",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1956-nsu-supermax",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-range-source-9caf2977"
+      ],
+      "note": "La période de fabrication de cette famille, explicitement décrite dans la source déjà vérifiée, comprend 1959. Continuité annuelle sans réécriture de la première série ni copie de ses équipements.",
+      "reviewed_at": "2026-12-23"
+    },
+    {
+      "reference": "013",
+      "name": "BMW R 50 — série initiale",
+      "requested_year": "1959",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1955-bmw-r50",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-2c2de859"
+      ],
+      "note": "La période de fabrication déjà documentée 1955–1960 comprend 1959. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-23"
+    },
+    {
+      "reference": "014",
+      "name": "BMW R 69",
+      "requested_year": "1959",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1955-bmw-r69",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-5a1a9538"
+      ],
+      "note": "La période de fabrication déjà documentée 1955–1960 comprend 1959. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-23"
+    },
+    {
+      "reference": "015",
+      "name": "BMW R 26",
+      "requested_year": "1959",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1956-bmw-r26",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-683935ef"
+      ],
+      "note": "La période de fabrication déjà documentée 1956–1960 comprend 1959. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-23"
+    },
+    {
+      "reference": "016",
+      "name": "BMW R 60 — série initiale",
+      "requested_year": "1959",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1956-bmw-r60",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-240fc5ef"
+      ],
+      "note": "La période de fabrication déjà documentée 1956–1960 comprend 1959. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-23"
+    }
+  ]
+}

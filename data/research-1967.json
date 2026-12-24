@@ -1,0 +1,145 @@
+{
+  "id": "historical-1967-v1",
+  "title": "Inventaire annuel 1967",
+  "start": 1967,
+  "end": 1967,
+  "consulted_at": "2026-12-24",
+  "references": [
+    {
+      "reference": "001",
+      "name": "Honda Monkey Z50M",
+      "requested_year": "1967",
+      "region": "Japon",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1967-honda-z50m",
+      "group": "motorcycle",
+      "source_keys": [
+        "z50m"
+      ],
+      "note": "La Monkey Z50M est commercialisée au Japon en 1967 pour la route et les loisirs. Son guidon et sa selle repliables facilitent son transport dans une automobile. Elle succède à la CZ100 export et reste distincte de la Z100 de parc, des Z50A/J et de la Monkey 125 moderne.",
+      "reviewed_at": "2026-12-24"
+    },
+    {
+      "reference": "002",
+      "name": "Yamaha DS5-E",
+      "requested_year": "1967",
+      "region": "Japon",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1967-yamaha-ds5e",
+      "group": "motorcycle",
+      "source_keys": [
+        "ds5e"
+      ],
+      "note": "La DS5-E de 1967 renouvelle la lignée sportive deux-temps YDS de Yamaha. Son bicylindre de 247 cm³ associe deux carburateurs, le graissage séparé Autolube et un démarreur électrique. Cette génération reste distincte des YDS-3, DS6 et modèles RD ultérieurs.",
+      "reviewed_at": "2026-12-24"
+    },
+    {
+      "reference": "003",
+      "name": "Yamaha AS1-D — bicylindre 125",
+      "requested_year": "1967",
+      "region": "Japon",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1967-yamaha-as1d",
+      "group": "motorcycle",
+      "source_keys": [
+        "as1d"
+      ],
+      "note": "L’AS1-D est une sportive Yamaha de 1967 à bicylindre deux-temps de 124 cm³. Elle utilise deux carburateurs, le graissage Autolube et une boîte à cinq rapports. Les versions utilitaires, scrambler et machines de course demeurent distinctes.",
+      "reviewed_at": "2026-12-24"
+    },
+    {
+      "reference": "004",
+      "name": "Kawasaki 350 A7SS Avenger — Street Scrambler",
+      "requested_year": "1967",
+      "region": "Japon",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1967-kawasaki-a7ss",
+      "group": "motorcycle",
+      "source_keys": [
+        "a7ss",
+        "a7"
+      ],
+      "note": "La gamme A7 Avenger apparaît en versions route et Street Scrambler en 1967. L’A7SS à échappements relevés emploie un bicylindre deux-temps de 338 cm³ à refroidissement par air et une boîte à cinq rapports. Elle reste distincte de l’A7 routière, de l’A7RS de compétition et des triples S2 ultérieures.",
+      "reviewed_at": "2026-12-24"
+    },
+    {
+      "reference": "005",
+      "name": "C15 Star — premières séries",
+      "requested_year": "1967",
+      "region": "Royaume-Uni",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1958-bsa-c15",
+      "group": "motorcycle",
+      "source_keys": [
+        "bsa1967"
+      ],
+      "note": "Ligne explicite C15 Star 1967 C15G.101 ; ni C25 Barracuda, Police ou Sportsman assimilées. Aucune prolongation automatique en 1968.",
+      "reviewed_at": "2026-12-24"
+    },
+    {
+      "reference": "006",
+      "name": "Bonneville T120",
+      "requested_year": "1967",
+      "region": "Royaume-Uni",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "4",
+      "group": "motorcycle",
+      "source_keys": [
+        "bonneville"
+      ],
+      "note": "La période de famille T120 décrite par le musée comprend 1967 ; fiche 4 réutilisée sans valider globalement ses anciens chiffres.",
+      "reviewed_at": "2026-12-24"
+    },
+    {
+      "reference": "007",
+      "name": "R 69 S",
+      "requested_year": "1967",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1960-bmw-r69s",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-e4248b16"
+      ],
+      "note": "La période vérifiée 1960–1969 comprend 1967 ; pas de copie des chiffres d’un autre millésime.",
+      "reviewed_at": "2026-12-24"
+    },
+    {
+      "reference": "008",
+      "name": "Dominator 650SS",
+      "requested_year": "1967",
+      "region": "Royaume-Uni",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1962-norton-650ss",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-2bbfcbda"
+      ],
+      "note": "La période vérifiée 1962–1968 comprend 1967 ; pas de copie des chiffres d’un autre millésime.",
+      "reviewed_at": "2026-12-24"
+    },
+    {
+      "reference": "009",
+      "name": "Tiger 90 — T90 bicylindre",
+      "requested_year": "1967",
+      "region": "Royaume-Uni",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1963-triumph-tiger90",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-dbfb4a05"
+      ],
+      "note": "La période vérifiée 1962–1968 comprend 1967 ; pas de copie des chiffres d’un autre millésime.",
+      "reviewed_at": "2026-12-24"
+    }
+  ]
+}

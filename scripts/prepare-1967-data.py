@@ -1,0 +1,46 @@
+#!/usr/bin/env python3
+"""Document 1967 models and bounded continuities, preserving earlier families."""
+import json
+from pathlib import Path
+R=Path(__file__).resolve().parents[1]
+before=json.loads((R/'data/migrations/catalogue-344-before-1967.json').read_text())
+c=dict(sources={},models=[],attestations=[]);refs=[]
+def source(key,url,title,org,grade='A'):
+ c['sources'][key]=dict(url=url,title=title,organization=org,author=None,published_at=None,consulted_at='2026-12-24',reliability=grade,type='archive')
+ return key
+def add(mid,brand,name,key,description,technical,aliases,notes,dates=None):
+ c['models'].append(dict(id=mid,manufacturer=brand,brand=brand,name=name,origin_country='Japon',status='production',description=description,construction=dict(year=1967,precision='exact',note='Modèle de série documenté pour 1967 ; ne date pas la toute première fabrication.'),sources=[key],technical=technical,aliases=aliases,specializations=['road'],technical_notes=notes,**({'dates':dates} if dates else {})))
+ refs.append(dict(reference=f'{len(refs)+1:03}',name=brand+' '+name,requested_year='1967',region='Japon',decision='added',assessment='confirmed',vehicle_id=mid,group='motorcycle',source_keys=[key],note=description,reviewed_at='2026-12-24'))
+k=source('z50m','https://global.honda/en/Monkey/models/1967_monkey-z50m/','Honda — Monkey Z50M de 1967, première commercialisation japonaise','Honda')
+add('1967-honda-z50m','Honda','Monkey Z50M',k,'La Monkey Z50M est commercialisée au Japon en 1967 pour la route et les loisirs. Son guidon et sa selle repliables facilitent son transport dans une automobile. Elle succède à la CZ100 export et reste distincte de la Z100 de parc, des Z50A/J et de la Monkey 125 moderne.',dict(engine_type='Monocylindre quatre-temps OHC',cylinders=1,gears=3),['Z50M','Fold-up 50'],'Classe nominale 50, cylindrée précise et puissance non copiées d’une autre Monkey. La commercialisation japonaise de 1967 ne date ni le tout premier prototype ni toutes les productions export.',dict(commercialization_year=1967))
+k2=source('z50m-history','https://global.honda/en/Monkey/history/stories/1967/','Honda — conception Z50M, embrayage centrifuge et trois rapports','Honda');c['models'][-1]['sources'].append(k2);c['models'][-1]['technical_sources']={'cylinders':k2,'gears':k2}
+c['models'][-1]['relationships']=[dict(type='related_to',target_id='1963-honda-cz100',sources=[k2],note='Succession documentaire sans fusion des modèles ou des dates de série.')]
+k=source('ds5e','https://global.yamaha-motor.com/showroom/cp/collection/ds5-e/','Yamaha Communication Plaza — DS5-E, modèle de série 1967','Yamaha Motor')
+add('1967-yamaha-ds5e','Yamaha','DS5-E',k,'La DS5-E de 1967 renouvelle la lignée sportive deux-temps YDS de Yamaha. Son bicylindre de 247 cm³ associe deux carburateurs, le graissage séparé Autolube et un démarreur électrique. Cette génération reste distincte des YDS-3, DS6 et modèles RD ultérieurs.',dict(displacement_cc=247,cylinders=2,engine_type='Bicylindre en ligne deux-temps, Autolube',cooling='Air',starting='Démarreur électrique',power_hp=29.5,power_kw=21.7,torque_nm=27,weight_kg=145,brakes='Tambours avant et arrière'),['DS5E','DS5-E'],'Tableau du modèle 1967 : masse sans qualification sèche ou en ordre de marche inventée ; boîte et vitesse laissées inconnues. Les valeurs des YDS/DS6 ne sont pas transférées.')
+c['models'][-1]['relationships']=[dict(type='related_to',target_id='1964-yamaha-yds3',sources=[k],note='Succède à la lignée YDS ; nouvelle fiche de génération, pas une duplication de millésime.')]
+k=source('as1d','https://global.yamaha-motor.com/showroom/cp/collection/as1-d/','Yamaha Communication Plaza — AS1-D de 1967','Yamaha Motor')
+add('1967-yamaha-as1d','Yamaha','AS1-D — bicylindre 125',k,'L’AS1-D est une sportive Yamaha de 1967 à bicylindre deux-temps de 124 cm³. Elle utilise deux carburateurs, le graissage Autolube et une boîte à cinq rapports. Les versions utilitaires, scrambler et machines de course demeurent distinctes.',dict(displacement_cc=124,cylinders=2,engine_type='Bicylindre en ligne deux-temps, Autolube',cooling='Air',gears=5,power_hp=15,power_kw=11,torque_nm=12.7,weight_kg=98),['AS1-D','AS1D'],'La notice constructeur est intitulée AS1-D ; les photos Commons sont légendées AS1-DX et restent approximate tant que l’équivalence exacte de finition n’est pas démontrée. Masse sans qualification inventée, aucune configuration Racing ou scrambler transférée.')
+k=source('a7','https://content2.kawasaki.com/contentstorage/kmc/newsarticles/media/a72c3b2c-7056-4fe7-9296-0507d66cbede.pdf','Kawasaki — The Legend of the Samurai, tableau A7 Avenger 1967','Kawasaki Motors Corp., U.S.A.');c['sources'][k]['published_at']='2016-03-04'
+add('1967-kawasaki-a7ss','Kawasaki','350 A7SS Avenger — Street Scrambler',k,'La gamme A7 Avenger apparaît en versions route et Street Scrambler en 1967. L’A7SS à échappements relevés emploie un bicylindre deux-temps de 338 cm³ à refroidissement par air et une boîte à cinq rapports. Elle reste distincte de l’A7 routière, de l’A7RS de compétition et des triples S2 ultérieures.',dict(displacement_cc=338,cylinders=2,engine_type='Bicylindre parallèle deux-temps',cooling='Air',gears=5,starting='Kick-starter',brakes='Tambours avant et arrière'),['A7SS','A7 SS','Avenger Street Scrambler'],'Seule la colonne A7 1967 du document est retenue ; aucune valeur A1 247 cm³ ou Ninja 300 transférée. Puissance, vitesse et masse métrique inconnues ; pas de 42 ch de version ultérieure copiés. Photo de musée donnée 1968 explicitement approximate, sans dater le premier assemblage ni la première vente.')
+k2=source('a7ss','https://www.moto-collection.org/moto-collection/fmd-moto-Kawasaki-2407.htm','François-Marie Dumas — A7SS Avenger, gamme 1967–1971','Moto Collection — François-Marie Dumas','B')
+m=c['models'][-1];m['sources']=[k2,k];m['dates']={'production_start_year':1967,'production_end_year':1971};m['date_sources']={'production_start_year':k2,'production_end_year':k2};m['specializations']=['road','off_road'];m['technical_notes']='La période de gamme 1967–1971 concerne l’A7SS selon Dumas ; elle ne date pas le tout premier exemplaire. Le tableau Kawasaki concerne la famille A7 : cylindrée, boîte et refroidissement sont corroborés par la notice A7SS. Pas de 42 ch de 1969, de performances ou de masse d’une autre version transférés. La photo Commons est donnée comme A7 de 1968 ; les échappements relevés correspondent à une Street Scrambler, sans certification des numéros ou de chaque pièce. Correspondance approximate signalée.'
+refs[-1]['source_keys']=[k2,k];refs[-1]['name']='Kawasaki '+m['name'];refs[-1]['note']=m['description']
+c['models'][-1]['relationships']=[dict(type='related_to',target_id='1966-kawasaki-a1',sources=[k],note='Parenté A1/A7 décrite par Kawasaki ; cylindrées et versions distinctes.')]
+handled=set()
+def annual(v,keys,note):
+ c['attestations'].append(dict(id='construction-1967-'+v['id'],vehicle_id=v['id'],year=1967,sources=keys,historical_status='production',specializations=list(v.get('specializations',[])),note=note));handled.add(v['id'])
+ refs.append(dict(reference=f'{len(refs)+1:03}',name=v['name'],requested_year='1967',region=v['origin_country'],decision='existing',assessment='existing',vehicle_id=v['id'],group='motorcycle',source_keys=keys,note=note,reviewed_at='2026-12-24'))
+k=source('bsa1967','https://www.bsaownersclub.co.uk/number-display/6','BSA Owners Club — C15 Star, ligne 1967 C15G.101','BSA Owners Club','B')
+annual(next(v for v in before['vehicles'] if v['id']=='1958-bsa-c15'),[k],'Ligne explicite C15 Star 1967 C15G.101 ; ni C25 Barracuda, Police ou Sportsman assimilées. Aucune prolongation automatique en 1968.')
+v=next(v for v in before['vehicles'] if v['id']=='4');s=next(s for s in before['sources'] if s['url']=='https://nationalmotormuseum.org.uk/collections/vehicles/triumph-bonneville-t120r/');k='bonneville';c['sources'][k]={f:x for f,x in s.items() if f not in ['id','confirmed_fields']};annual(v,[k],'La période de famille T120 décrite par le musée comprend 1967 ; fiche 4 réutilisée sans valider globalement ses anciens chiffres.')
+for v in before['vehicles']:
+ a=v['dates']['production_start_year'];z=v['dates']['production_end_year']
+ if v['id'] in handled or not v['existence_verified'] or v['review']['status']!='verified' or not(a.get('verified') and z.get('verified')) or a.get('year') is None or z.get('year') is None or not(a['year']<=1967<=z['year']):continue
+ ss=[next((s for s in before['sources'] if s['id']==sid),None) for sid in dict.fromkeys(a['source_ids']+z['source_ids'])]
+ if not ss or any(not s or s['reliability']not in ['A','B'] or s['type']in ['patent','iconographic'] for s in ss):continue
+ keys=[]
+ for s in ss:
+  k='continued-'+s['id'];c['sources'][k]={f:x for f,x in s.items() if f not in ['id','confirmed_fields']};keys.append(k)
+ annual(v,keys,f"La période vérifiée {a['year']}–{z['year']} comprend 1967 ; pas de copie des chiffres d’un autre millésime.")
+for p,d in [('data/verified-1967.json',c),('data/research-1967.json',dict(id='historical-1967-v1',title='Inventaire annuel 1967',start=1967,end=1967,consulted_at='2026-12-24',references=refs))]:(R/p).write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n')
+print('1967 :',len(c['models']),'fiches et',len(c['attestations']),'attestations')

@@ -1,0 +1,219 @@
+{
+  "id": "historical-1962-v1",
+  "title": "Inventaire annuel 1962",
+  "start": 1962,
+  "end": 1962,
+  "consulted_at": "2026-12-23",
+  "references": [
+    {
+      "reference": "001",
+      "name": "Yamaha Sports YDS-2",
+      "requested_year": "1962",
+      "region": "Japon",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1962-yamaha-yds2",
+      "group": "motorcycle",
+      "source_keys": [
+        "yds2"
+      ],
+      "note": "La Yamaha YDS-2 figure dans la collection du constructeur comme un modèle de série de 1962, successeur de la YDS-1. Son bicylindre deux-temps de 246 cm³ gagne en puissance et reçoit notamment un frein avant à double came. La TD-1 de compétition et les YDS-3 ultérieures restent des modèles distincts.",
+      "reviewed_at": "2026-12-23"
+    },
+    {
+      "reference": "002",
+      "name": "Norton Dominator 650SS",
+      "requested_year": "1962",
+      "region": "Royaume-Uni",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1962-norton-650ss",
+      "group": "motorcycle",
+      "source_keys": [
+        "650ss"
+      ],
+      "note": "La Norton 650SS est documentée par le Norton Owners Club dans la gamme produite de 1962 à 1968. Cette sportive de la classe 650 se distingue par ses deux carburateurs et sa culasse spécifique. La Manxman, les 650 Standard et De Luxe, l’Atlas et la Mercury ne sont pas assimilées à cette version.",
+      "reviewed_at": "2026-12-23"
+    },
+    {
+      "reference": "003",
+      "name": "Honda Dream CL72 Scrambler",
+      "requested_year": "1962",
+      "region": "Japon",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1962-honda-cl72",
+      "group": "motorcycle",
+      "source_keys": [
+        "cl72"
+      ],
+      "note": "Honda introduit la Dream CL72 Scrambler en 1962 pour la pratique hors route. Le constructeur décrit un moteur issu de la CB72 de la classe 250, associé à un nouveau cadre semi-double berceau et à des suspensions adaptées. Elle reste distincte de la CL77 de plus grosse cylindrée et des scramblers ultérieurs.",
+      "reviewed_at": "2026-12-23"
+    },
+    {
+      "reference": "004",
+      "name": "Honda CR93 Benly Racing",
+      "requested_year": "1962",
+      "region": "Japon",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1962-honda-cr93",
+      "group": "motorcycle",
+      "source_keys": [
+        "cr93"
+      ],
+      "note": "La chronologie Honda recense la CR93 Benly Racing parmi les produits lancés en 1962, en version de course et en version munie d’équipements de sécurité. Cette famille de machines de compétition reste distincte des racers d’usine RC et de la CB92 routière. La photo retenue montre la configuration de compétition ; ses équipements ne sont pas ceux de la variante routière.",
+      "reviewed_at": "2026-12-23"
+    },
+    {
+      "reference": "005",
+      "name": "Birmingham Small Arms Company Bantam D1 — première série à cadre rigide",
+      "requested_year": "1962",
+      "region": "Royaume-Uni",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1948-bsa-bantam-d1",
+      "group": "motorcycle",
+      "source_keys": [
+        "bsa1962"
+      ],
+      "note": "Le registre du BSA Owners Club documente cette famille pour 1962. Pas de doublon ni transfert des équipements SS80, Scrambles ou Trials ; les anciennes spécifications ne sont pas certifiées pour ce millésime.",
+      "reviewed_at": "2026-12-23"
+    },
+    {
+      "reference": "006",
+      "name": "Birmingham Small Arms Company A10 Golden Flash — premières séries",
+      "requested_year": "1962",
+      "region": "Royaume-Uni",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1950-bsa-a10-golden-flash",
+      "group": "motorcycle",
+      "source_keys": [
+        "bsa1962"
+      ],
+      "note": "Le registre du BSA Owners Club documente cette famille pour 1962. Pas de doublon ni transfert des équipements SS80, Scrambles ou Trials ; les anciennes spécifications ne sont pas certifiées pour ce millésime.",
+      "reviewed_at": "2026-12-23"
+    },
+    {
+      "reference": "007",
+      "name": "Birmingham Small Arms Company C15 Star — premières séries",
+      "requested_year": "1962",
+      "region": "Royaume-Uni",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1958-bsa-c15",
+      "group": "motorcycle",
+      "source_keys": [
+        "bsa1962"
+      ],
+      "note": "Le registre du BSA Owners Club documente cette famille pour 1962. Pas de doublon ni transfert des équipements SS80, Scrambles ou Trials ; les anciennes spécifications ne sont pas certifiées pour ce millésime.",
+      "reviewed_at": "2026-12-23"
+    },
+    {
+      "reference": "008",
+      "name": "Triumph Bonneville T120",
+      "requested_year": "1962",
+      "region": "Royaume-Uni",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "4",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-range-source-b2e5767f"
+      ],
+      "note": "Le National Motor Museum conserve une T120R de 1962 et documente la continuité de la famille Bonneville. La fiche 4 est réutilisée sans valider sa revue globale ou généraliser les performances et équipements de l’objet T120R.",
+      "reviewed_at": "2026-12-23"
+    },
+    {
+      "reference": "009",
+      "name": "Ducati 200 Elite — premières séries",
+      "requested_year": "1962",
+      "region": "Italie",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1959-ducati-200elite",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-range-source-19520304"
+      ],
+      "note": "La période explicite 1959–1965 de la famille Elite comprend 1962. Continuité sans attribuer à toute la série la configuration d’un objet restauré.",
+      "reviewed_at": "2026-12-23"
+    },
+    {
+      "reference": "010",
+      "name": "Norton Dominator Model 99 — premières séries",
+      "requested_year": "1962",
+      "region": "Royaume-Uni",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1956-norton-dominator99",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-range-source-2bbfcbda"
+      ],
+      "note": "La période explicite 1956–1962 de la Dominator 99 comprend 1962. La 99SS, la Manxman et la nouvelle 650SS restent distinctes ; aucun transfert de leurs caractéristiques.",
+      "reviewed_at": "2026-12-23"
+    },
+    {
+      "reference": "011",
+      "name": "NSU Supermax 250",
+      "requested_year": "1962",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1956-nsu-supermax",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-range-source-9caf2977"
+      ],
+      "note": "La période explicite de fabrication 1956–1963 de la Supermax comprend 1962. Aucun nouveau millésime ni équipement ajouté sans preuve.",
+      "reviewed_at": "2026-12-23"
+    },
+    {
+      "reference": "012",
+      "name": "Honda Super Cub C100 — première génération",
+      "requested_year": "1962",
+      "region": "Japon",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1958-honda-supercub-c100",
+      "group": "motorcycle",
+      "source_keys": [
+        "c1001962"
+      ],
+      "note": "L’historique Honda documente la production de la génération Super Cub C100 et ses ventes en 1962, avant la C65 OHC de 1964 et la C50 de 1966. La classe C100 reste distincte des CA100, C240 et générations OHC ; aucun chiffre global de ventes n’est traité comme quantité de C100 d’une configuration donnée.",
+      "reviewed_at": "2026-12-23"
+    },
+    {
+      "reference": "013",
+      "name": "BMW R 69 S",
+      "requested_year": "1962",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1960-bmw-r69s",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-e4248b16"
+      ],
+      "note": "La période de fabrication déjà documentée 1960–1969 comprend 1962. Continuité de famille, sans copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-23"
+    },
+    {
+      "reference": "014",
+      "name": "BMW R 27",
+      "requested_year": "1962",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1960-bmw-r27",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-4348afed"
+      ],
+      "note": "La période de fabrication déjà documentée 1960–1966 comprend 1962. Continuité de famille, sans copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-23"
+    }
+  ]
+}

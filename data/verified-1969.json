@@ -1,0 +1,331 @@
+{
+  "sources": {
+    "h1": {
+      "url": "https://www.kawasaki.co.uk/en/about-kawasaki/heritage.html",
+      "title": "Kawasaki Heritage — H1 500 Mach III de 1969",
+      "organization": "Kawasaki",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-24",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "ds6": {
+      "url": "https://global.yamaha-motor.com/showroom/cp/collection/ds6/",
+      "title": "Yamaha Communication Plaza — DS6, modèle de série 1969",
+      "organization": "Yamaha Motor",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-24",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "at1": {
+      "url": "https://global.yamaha-motor.com/showroom/cp/collection/at-1/",
+      "title": "Yamaha Communication Plaza — AT-1, modèle de série 1969",
+      "organization": "Yamaha Motor",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-24",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "t350": {
+      "url": "https://www.globalsuzuki.com/motorcycle/smgs/digital-archive/2_bike/ss2_006.php",
+      "title": "Suzuki Digital Library — rubrique et tableau T350 de 1969",
+      "organization": "Suzuki Motor Corporation",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-24",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "fs1": {
+      "url": "https://global.yamaha-motor.com/showroom/cp/collection/fs-1/",
+      "title": "Yamaha Communication Plaza — FS-1, modèle de série 1969",
+      "organization": "Yamaha Motor",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-24",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "cb750": {
+      "url": "https://global.honda/en/CB/history/stories/1969/",
+      "title": "Honda — CB750 Four, prototype exposé en 1968 et export/vente en 1969",
+      "organization": "Honda",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-24",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "t500-revision": {
+      "url": "https://www.globalsuzuki.com/motorcycle/smgs/digital-archive/2_bike/ss2_004.php",
+      "title": "Suzuki Digital Library — rubrique T500 révisée de 1969",
+      "organization": "Suzuki Motor Corporation",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-24",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "bonneville": {
+      "url": "https://nationalmotormuseum.org.uk/collections/vehicles/triumph-bonneville-t120r/",
+      "title": "National Motor Museum — Bonneville introduite en 1959, objet T120R de 1962",
+      "organization": "National Motor Museum Trust",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-23",
+      "reliability": "B",
+      "type": "museum",
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    "continued-source-e4248b16": {
+      "url": "https://www.bmwgroup-classic.com/de/modelle/bmw-motorrad-klassiker/product-description-page.md-613-1.bmw-r-69-s.html",
+      "title": "BMW Group Classic — R 69 S, fabrication 1960–1969",
+      "organization": "BMW Group Archive",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-23",
+      "reliability": "A",
+      "type": "archive",
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    "continued-source-3413b0e2": {
+      "url": "https://www.moto-collection.org/moto-collection/fmd-moto-Kawasaki-2407.htm",
+      "title": "François-Marie Dumas — A7SS Avenger, gamme 1967–1971",
+      "organization": "Moto Collection — François-Marie Dumas",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-24",
+      "reliability": "B",
+      "type": "archive",
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    }
+  },
+  "models": [
+    {
+      "id": "1969-kawasaki-h1",
+      "manufacturer": "Kawasaki",
+      "brand": "Kawasaki",
+      "name": "500 H1 Mach III — première génération",
+      "origin_country": "Japon",
+      "status": "production",
+      "description": "La Kawasaki H1 Mach III est documentée en 1969 comme une sportive de la classe 500 à trois cylindres deux-temps. Son allumage électronique accompagne une conception orientée vers les performances. Elle reste distincte de la H1R de compétition, des H1 à frein avant à disque ultérieures, de la KH500 et de la H2 750.",
+      "construction": {
+        "year": 1969,
+        "precision": "exact",
+        "note": "Modèle de série documenté pour 1969 ; ne date pas le tout premier prototype."
+      },
+      "sources": [
+        "h1"
+      ],
+      "technical": {
+        "cylinders": 3,
+        "engine_type": "Trois cylindres deux-temps, allumage électronique",
+        "cooling": "Air"
+      },
+      "aliases": [
+        "H1",
+        "500 Mach III",
+        "Mach 3"
+      ],
+      "specializations": [
+        "road"
+      ],
+      "technical_notes": "Classe nominale 500 : cylindrée précise inconnue dans ce lot. Les 60 bhp annoncés ne sont pas inscrits comme 60 PS dans le champ ch ; puissance métrique, boîte et masse non transférées d’un autre millésime. Le disque avant des versions ultérieures et les caractéristiques de H1R ne sont pas copiés. Pas de première fabrication ou de record mondial déduits de la notice rétrospective."
+    },
+    {
+      "id": "1969-yamaha-ds6",
+      "manufacturer": "Yamaha",
+      "brand": "Yamaha",
+      "name": "DS6 — routière",
+      "origin_country": "Japon",
+      "status": "production",
+      "description": "La Yamaha DS6 de 1969 poursuit la lignée sportive deux-temps YDS avec un bicylindre de 246 cm³ à cylindres à cinq lumières. Son réservoir en goutte d’eau et ses instruments séparés renouvellent la présentation. La routière reste distincte de la DS6-C scrambler à échappements relevés.",
+      "construction": {
+        "year": 1969,
+        "precision": "exact",
+        "note": "Modèle de série documenté pour 1969 ; ne date pas le tout premier prototype."
+      },
+      "sources": [
+        "ds6"
+      ],
+      "technical": {
+        "displacement_cc": 246,
+        "cylinders": 2,
+        "engine_type": "Bicylindre en ligne deux-temps",
+        "cooling": "Air",
+        "power_hp": 30,
+        "power_kw": 22.1,
+        "torque_nm": 28.6,
+        "weight_kg": 145
+      },
+      "aliases": [
+        "DS-6",
+        "DS6"
+      ],
+      "specializations": [
+        "road"
+      ],
+      "technical_notes": "Valeurs du tableau constructeur 1969 : masse 145 kg sans qualification inventée ; boîte et vitesse inconnues dans le lot. Les 247 cm³, 29,5 PS et le démarreur électrique documentés pour DS5-E ne sont pas automatiquement copiés. Photos d’exemplaires données 1969 ; aucune DS6-C substituée.",
+      "relationships": [
+        {
+          "type": "related_to",
+          "target_id": "1967-yamaha-ds5e",
+          "sources": [
+            "ds6"
+          ],
+          "note": "Nouvelle génération de la lignée sportive YDS ; pas de duplication de millésime ou de fusion de spécifications."
+        }
+      ]
+    },
+    {
+      "id": "1969-yamaha-at1",
+      "manufacturer": "Yamaha",
+      "brand": "Yamaha",
+      "name": "AT-1 — Trail 125",
+      "origin_country": "Japon",
+      "status": "production",
+      "description": "La Yamaha AT-1 est un trail de série documenté pour 1969. Elle reprend l’esprit de la DT-1 dans la classe 125, avec un monocylindre deux-temps de 123 cm³ et une boîte à cinq rapports. Elle reste distincte de la DT-1 250 et des AT ultérieures.",
+      "construction": {
+        "year": 1969,
+        "precision": "exact",
+        "note": "Modèle de série documenté pour 1969 ; ne date pas le tout premier prototype."
+      },
+      "sources": [
+        "at1"
+      ],
+      "technical": {
+        "displacement_cc": 123,
+        "cylinders": 1,
+        "engine_type": "Monocylindre deux-temps",
+        "cooling": "Air",
+        "gears": 5,
+        "power_hp": 11.5,
+        "power_kw": 8.5,
+        "torque_nm": 11.5,
+        "weight_kg": 95
+      },
+      "aliases": [
+        "AT1",
+        "AT-1"
+      ],
+      "specializations": [
+        "road",
+        "off_road"
+      ],
+      "technical_notes": "Tableau constructeur 1969 : 123 cm³ et 11,5 PS, pas les chiffres de la DT-1 ou d’un kit de course. Masse 95 kg sans qualification inventée ; aucune performance extrapolée.",
+      "relationships": [
+        {
+          "type": "related_to",
+          "target_id": "1968-yamaha-dt1",
+          "sources": [
+            "at1"
+          ],
+          "note": "Même concept de trail, classes 125 et 250 distinctes ; relation sans fusion des familles."
+        }
+      ]
+    },
+    {
+      "id": "1969-yamaha-fs1",
+      "manufacturer": "Yamaha",
+      "brand": "Yamaha",
+      "name": "FS-1 — sportive 50",
+      "origin_country": "Japon",
+      "status": "production",
+      "description": "La Yamaha FS-1 de 1969 est une petite sportive routière à monocylindre deux-temps de 49 cm³. Son cadre à poutre en acier embouti, son réservoir allongé et sa selle sportive lui donnent une silhouette de petite moto. Cette version reste distincte des FS1-E et variantes de marchés ultérieures.",
+      "construction": {
+        "year": 1969,
+        "precision": "exact",
+        "note": "Modèle de série documenté pour 1969 ; ne date pas le tout premier prototype."
+      },
+      "sources": [
+        "fs1"
+      ],
+      "technical": {
+        "displacement_cc": 49,
+        "cylinders": 1,
+        "engine_type": "Monocylindre deux-temps",
+        "cooling": "Air",
+        "power_hp": 6,
+        "power_kw": 4.4,
+        "torque_nm": 4.9,
+        "weight_kg": 70
+      },
+      "aliases": [
+        "FS1",
+        "FS-1"
+      ],
+      "specializations": [
+        "road"
+      ],
+      "technical_notes": "Tableau du modèle de collection 1969 : 6 PS, masse 70 kg sans qualification inventée. Boîte et vitesse inconnues dans le lot ; aucune puissance bridée, équipement à pédales ou classification administrative d’une FS1-E export ultérieure transférés."
+    }
+  ],
+  "attestations": [
+    {
+      "id": "construction-1969-2",
+      "vehicle_id": "2",
+      "year": 1969,
+      "sources": [
+        "cb750"
+      ],
+      "historical_status": "production",
+      "specializations": [],
+      "note": "Honda documente les exportations États-Unis/Canada en avril 1969 et la vente japonaise en août. La fiche CB750 Four 2 est réutilisée ; le prototype exposé en octobre 1968 n’est pas une vente 1968 ni une date de toute première construction. Les anciens chiffres restent à revoir globalement."
+    },
+    {
+      "id": "construction-1969-1968-suzuki-t500",
+      "vehicle_id": "1968-suzuki-t500",
+      "year": 1969,
+      "sources": [
+        "t500-revision"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "Révision T500 explicitement documentée en 1969 sur la page constructeur : modifications de géométrie et équipements. Famille 1968 réutilisée sans fiche de millésime supplémentaire ; ses 193 kg restent inchangés, les 190 kg de 1969 ne sont pas copiés dans la vue annuelle."
+    },
+    {
+      "id": "construction-1969-4",
+      "vehicle_id": "4",
+      "year": 1969,
+      "sources": [
+        "bonneville"
+      ],
+      "historical_status": "production",
+      "specializations": [],
+      "note": "La période de famille T120 du musée comprend 1969 ; fiche 4 réutilisée sans valider globalement les anciens chiffres."
+    },
+    {
+      "id": "construction-1969-1960-bmw-r69s",
+      "vehicle_id": "1960-bmw-r69s",
+      "year": 1969,
+      "sources": [
+        "continued-source-e4248b16"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "La période vérifiée 1960–1969 comprend 1969 ; pas de duplication ni de copie des chiffres d’un autre millésime."
+    },
+    {
+      "id": "construction-1969-1967-kawasaki-a7ss",
+      "vehicle_id": "1967-kawasaki-a7ss",
+      "year": 1969,
+      "sources": [
+        "continued-source-3413b0e2"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road",
+        "off_road"
+      ],
+      "note": "La période vérifiée 1967–1971 comprend 1969 ; pas de duplication ni de copie des chiffres d’un autre millésime."
+    }
+  ]
+}

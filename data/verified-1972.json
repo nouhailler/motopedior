@@ -1,0 +1,274 @@
+{
+  "sources": {
+    "cb350": {
+      "url": "https://global.honda/en/CB/history/stories/1972/",
+      "title": "Honda — Dream CB350 Four lancée en juin 1972",
+      "organization": "Honda",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-24",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "gt380": {
+      "url": "https://www.globalsuzuki.com/motorcycle/smgs/digital-archive/2_bike/ss2_005.php",
+      "title": "Suzuki Digital Archive — GT380 de 1972, Ram Air et passage au disque avant en avril",
+      "organization": "Suzuki Motor Corporation",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-24",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "h2": {
+      "url": "https://www.kawasaki.co.uk/en/about-kawasaki/heritage.html",
+      "title": "Kawasaki Heritage — 750 H2 Mach IV commercialisée en 1972",
+      "organization": "Kawasaki Motors",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-24",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "tx750": {
+      "url": "https://global.yamaha-motor.com/showroom/cp/collection/tx750/",
+      "title": "Yamaha Communication Plaza — TX750, modèle de série 1972 à balancier",
+      "organization": "Yamaha Motor",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-24",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "bonneville": {
+      "url": "https://nationalmotormuseum.org.uk/collections/vehicles/triumph-bonneville-t120r/",
+      "title": "National Motor Museum — Bonneville introduite en 1959, objet T120R de 1962",
+      "organization": "National Motor Museum Trust",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-23",
+      "reliability": "B",
+      "type": "museum",
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    "continued-source-d9546036": {
+      "url": "https://www.bmwgroup-classic.com/en/models/bmw-motorcycle-classics/product-description-page.md-619-1.bmw-r-75-5.html",
+      "title": "BMW Group Classic — R75/5, production 1969–1973",
+      "organization": "BMW Group Classic",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-24",
+      "reliability": "A",
+      "type": "archive",
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    "continued-source-3f3d3b17": {
+      "url": "https://www.bmwgroup-classic.com/en/models/bmw-motorcycle-classics/product-description-page.md-618-1.bmw-r-60-5.html",
+      "title": "BMW Group Classic — R60/5, production débutée en septembre 1969 et poursuivie jusqu’en 1973",
+      "organization": "BMW Group Classic",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-24",
+      "reliability": "A",
+      "type": "archive",
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    }
+  },
+  "models": [
+    {
+      "id": "1972-honda-cb350four",
+      "manufacturer": "Honda",
+      "brand": "Honda",
+      "name": "Dream CB350 Four",
+      "origin_country": "Japon",
+      "status": "production",
+      "description": "La Honda Dream CB350 Four est commercialisée en juin 1972. Cette routière adopte un quatre-cylindres en ligne quatre-temps OHC refroidi par air, plus compact que celui de la CB500 Four. Elle reste distincte de la CB350 bicylindre et des modèles CB350 monocylindres modernes.",
+      "construction": {
+        "year": 1972,
+        "precision": "exact",
+        "note": "Modèle de série documenté pour 1972 ; le millésime ne fixe pas la date du premier prototype."
+      },
+      "sources": [
+        "cb350"
+      ],
+      "technical": {
+        "cylinders": 4,
+        "engine_type": "Quatre cylindres en ligne quatre-temps OHC",
+        "cooling": "Air",
+        "power_hp": 34,
+        "weight_kg": 184
+      },
+      "aliases": [
+        "CB350F",
+        "CB 350 Four",
+        "CB350 Four"
+      ],
+      "specializations": [
+        "road"
+      ],
+      "technical_notes": "Classe 350 nominale, cylindrée précise non renseignée par la source retenue. Puissance 34 PS et masse 184 kg sans qualification sèche/équipée dans ce texte, à ne pas confondre avec les 184 kg À SEC de la CB500 Four. Commercialisation en juin 1972 distincte du premier prototype et du début de fabrication, laissés inconnus. Les deux vues Commons identifient une CB350F donnée 1972 ; aucune pièce restaurée individuellement certifiée.",
+      "dates": {
+        "commercialization_year": 1972
+      },
+      "date_sources": {
+        "commercialization_year": "cb350"
+      },
+      "relationships": [
+        {
+          "type": "related_to",
+          "target_id": "1971-honda-cb500four",
+          "sources": [
+            "cb350"
+          ],
+          "note": "Extension de la gamme Four ; CB350 et CB500 conservées comme modèles distincts."
+        }
+      ]
+    },
+    {
+      "id": "1972-suzuki-gt380",
+      "manufacturer": "Suzuki",
+      "brand": "Suzuki",
+      "name": "GT380",
+      "origin_country": "Japon",
+      "status": "production",
+      "description": "La Suzuki GT380 de 1972 est une routière à trois cylindres deux-temps de 371 cm³. Son système Ram Air dirige l’air sur la culasse et accompagne une boîte à six rapports. Un frein avant hydraulique à disque remplace le tambour initial en avril 1972 ; les deux configurations appartiennent donc à cette première année.",
+      "construction": {
+        "year": 1972,
+        "precision": "exact",
+        "note": "Modèle de série documenté pour 1972 ; le millésime ne fixe pas la date du premier prototype."
+      },
+      "sources": [
+        "gt380"
+      ],
+      "technical": {
+        "displacement_cc": 371,
+        "cylinders": 3,
+        "engine_type": "Trois cylindres en ligne deux-temps",
+        "cooling": "Air — système Ram Air",
+        "gears": 6,
+        "power_hp": 38,
+        "power_kw": 27.9,
+        "torque_nm": 37.3,
+        "weight_kg": 183
+      },
+      "aliases": [
+        "GT 380",
+        "GT380 Ram Air"
+      ],
+      "specializations": [
+        "road"
+      ],
+      "technical_notes": "Masse 183 kg Wet, pas une masse sèche. Ram Air demeure un refroidissement par air, distinct du liquide de la GT750. Frein avant initial à tambour de 180 mm à double came remplacé par un disque hydraulique en avril 1972 selon Suzuki ; une photo avec disque n’est donc pas rejetée comme forcément postérieure. Freinage chiffré, vitesse maximale et consommation non généralisés ; aucun chiffre nominal 380 cm³ substitué à la cylindrée réelle 371 cm³."
+    },
+    {
+      "id": "1972-kawasaki-h2",
+      "manufacturer": "Kawasaki",
+      "brand": "Kawasaki",
+      "name": "750 H2 Mach IV",
+      "origin_country": "Japon",
+      "status": "production",
+      "description": "La Kawasaki 750 H2 Mach IV arrive sur la route en 1972 avec un trois-cylindres deux-temps refroidi par air. Kawasaki met en avant son disque avant, son allumage électronique et son amortisseur de direction de série. Cette H2 historique est distincte de la H2R de compétition et de la Ninja H2 moderne suralimentée.",
+      "construction": {
+        "year": 1972,
+        "precision": "exact",
+        "note": "Modèle de série documenté pour 1972 ; le millésime ne fixe pas la date du premier prototype."
+      },
+      "sources": [
+        "h2"
+      ],
+      "technical": {
+        "cylinders": 3,
+        "engine_type": "Trois cylindres en ligne deux-temps",
+        "cooling": "Air"
+      },
+      "aliases": [
+        "750 H2",
+        "H2 Mach IV",
+        "Mach IV"
+      ],
+      "specializations": [
+        "road"
+      ],
+      "technical_notes": "Classe 750 nominale : aucune cylindrée précise, puissance, masse ou boîte déduite du nom du modèle dans la notice retenue. Disque avant, allumage électronique et amortisseur de direction documentés ; pas de caractéristiques de H2R ni de Ninja H2 moderne transférées. La commercialisation 1972 est explicitement attestée, sans inventer une année de prototype. La fiche moderne id 7 reste inchangée.",
+      "dates": {
+        "commercialization_year": 1972
+      },
+      "date_sources": {
+        "commercialization_year": "h2"
+      }
+    },
+    {
+      "id": "1972-yamaha-tx750",
+      "manufacturer": "Yamaha",
+      "brand": "Yamaha",
+      "name": "TX750",
+      "origin_country": "Japon",
+      "status": "production",
+      "description": "La Yamaha TX750 est documentée par le constructeur comme modèle de série de 1972. Son bicylindre en ligne quatre-temps de 743 cm³ reçoit un balancier d’équilibrage et une lubrification à carter sec. Cette grande routière reste distincte de la TX650 et de la future XS750 à trois cylindres.",
+      "construction": {
+        "year": 1972,
+        "precision": "exact",
+        "note": "Modèle de série documenté pour 1972 ; le millésime ne fixe pas la date du premier prototype."
+      },
+      "sources": [
+        "tx750"
+      ],
+      "technical": {
+        "displacement_cc": 743,
+        "cylinders": 2,
+        "engine_type": "Bicylindre en ligne quatre-temps SOHC à deux soupapes",
+        "cooling": "Air",
+        "power_hp": 63,
+        "power_kw": 46.3,
+        "torque_nm": 68.6,
+        "weight_kg": 210
+      },
+      "aliases": [
+        "TX 750"
+      ],
+      "specializations": [
+        "road"
+      ],
+      "technical_notes": "Masse 210 kg sans qualification sèche/équipée dans la notice, puissance 63 PS/46,3 kW. Carter sec et balancier documentés, mais pas de date du premier prototype, début de production, premier marché, boîte ou détail du frein arrière déduits. Photo d’un exemplaire donné juin 1973 en cours de rénovation : illustration approximative du modèle 1972, état de livraison initial non certifié. Aucun transfert de données de TX650/XS750 ni affirmation de fiabilité non sourcée."
+    }
+  ],
+  "attestations": [
+    {
+      "id": "construction-1972-4",
+      "vehicle_id": "4",
+      "year": 1972,
+      "sources": [
+        "bonneville"
+      ],
+      "historical_status": "production",
+      "specializations": [],
+      "note": "La période de famille T120 du musée comprend 1972 ; fiche 4 réutilisée sans valider globalement ses anciens chiffres."
+    },
+    {
+      "id": "construction-1972-1970-bmw-r75-5",
+      "vehicle_id": "1970-bmw-r75-5",
+      "year": 1972,
+      "sources": [
+        "continued-source-d9546036"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "La période vérifiée 1969–1973 comprend 1972 ; aucune nouvelle fiche de millésime ni copie des spécifications initiales."
+    },
+    {
+      "id": "construction-1972-1970-bmw-r60-5",
+      "vehicle_id": "1970-bmw-r60-5",
+      "year": 1972,
+      "sources": [
+        "continued-source-3f3d3b17"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "La période vérifiée 1969–1973 comprend 1972 ; aucune nouvelle fiche de millésime ni copie des spécifications initiales."
+    }
+  ]
+}

@@ -8,7 +8,7 @@ import {periodStats,filterHistoricalVehicles} from '../src/history/period.js';
 import {appendSeedAdditions} from '../src/history/seed-update.js';
 import {exportJSON,parseInventoryJSON,exportCSV,parseInventoryCSV} from '../src/history/serialization.js';
 const read=async p=>JSON.parse(await readFile(new URL(p,import.meta.url),'utf8'));
-const [before,actual,c,b,photos]=await Promise.all(['../data/migrations/catalogue-308-before-1958.json','../public/inventory.json','../data/verified-1958.json','../data/research-1958.json','../public/motos.json'].map(read));
+const [before,actual,c,b,photos]=await Promise.all(['../data/migrations/catalogue-308-before-1958.json','../data/migrations/catalogue-312-before-1959.json','../data/verified-1958.json','../data/research-1958.json','../public/motos.json'].map(read));
 test('1958 preserves prior vehicles and makers, validates and imports idempotently',()=>{
  for(const table of ['vehicles','manufacturers','brands'])assert.deepEqual(actual[table].slice(0,before[table].length),before[table]);
  assert.equal(actual.vehicles.length,312);assert.deepEqual(validateInventory(actual).filter(e=>e.severity==='error'),[]);

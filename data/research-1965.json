@@ -1,0 +1,219 @@
+{
+  "id": "historical-1965-v1",
+  "title": "Inventaire annuel 1965",
+  "start": 1965,
+  "end": 1965,
+  "consulted_at": "2026-12-23",
+  "references": [
+    {
+      "reference": "001",
+      "name": "Honda Dream CB450 — première série",
+      "requested_year": "1965",
+      "region": "Japon",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1965-honda-cb450",
+      "group": "motorcycle",
+      "source_keys": [
+        "cb450"
+      ],
+      "note": "La Honda Dream CB450 est lancée en 1965 avec un bicylindre quatre-temps à double arbre à cames en tête. Honda annonce 43 PS pour cette routière de la classe 450, destinée à concurrencer des machines de plus grosse cylindrée. La première série reste distincte de la refonte de 1968, des CB450 ultérieures et de la Nighthawk.",
+      "reviewed_at": "2026-12-23"
+    },
+    {
+      "reference": "002",
+      "name": "Yamaha YM1",
+      "requested_year": "1965",
+      "region": "Japon",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1965-yamaha-ym1",
+      "group": "motorcycle",
+      "source_keys": [
+        "ym1"
+      ],
+      "note": "La Yamaha YM1 figure dans la collection du constructeur comme un modèle de série de 1965. Son bicylindre deux-temps de 305 cm³ reçoit le graissage séparé Autolube, deux carburateurs et une boîte à cinq rapports. Elle élargit la gamme sportive sans être assimilée aux YDS de la classe 250 ou à la YM2 ultérieure.",
+      "reviewed_at": "2026-12-23"
+    },
+    {
+      "reference": "003",
+      "name": "Suzuki Colleda 250 T20",
+      "requested_year": "1965",
+      "region": "Japon",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1965-suzuki-t20",
+      "group": "motorcycle",
+      "source_keys": [
+        "t20"
+      ],
+      "note": "La Suzuki Colleda 250 T20 est documentée dans les archives du constructeur pour 1965. Son bicylindre deux-temps de 247 cm³ est associé à une boîte à six rapports, un élément marquant de cette sportive. Les Colleda T10 précédentes, les appellations commerciales selon les marchés et la GT250 ultérieure ne sont pas confondues avec sa configuration japonaise.",
+      "reviewed_at": "2026-12-23"
+    },
+    {
+      "reference": "004",
+      "name": "Royal Enfield Continental GT 250 — gamme britannique",
+      "requested_year": "1965",
+      "region": "Royaume-Uni",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1965-royalenfield-continentalgt",
+      "group": "motorcycle",
+      "source_keys": [
+        "gt250"
+      ],
+      "note": "Royal Enfield documente la Continental GT de la classe 250 du modèle 1965, héritière du mouvement café racer britannique. Cette machine de l’époque de Redditch reste distincte des Continental GT modernes de 535 et 650 cm³. Le repère 1965 désigne ici sa présence dans la gamme : le constructeur décrit aussi un lancement promotionnel en 1964.",
+      "reviewed_at": "2026-12-23"
+    },
+    {
+      "reference": "005",
+      "name": "Birmingham Small Arms Company Bantam D1 — première série à cadre rigide",
+      "requested_year": "1965",
+      "region": "Royaume-Uni",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1948-bsa-bantam-d1",
+      "group": "motorcycle",
+      "source_keys": [
+        "bsa1965"
+      ],
+      "note": "Le registre BSA documente cette famille pour 1965. Les configurations GPO, Police, Starfire, Trials et Scrambles ne sont pas transférées à la première fiche.",
+      "reviewed_at": "2026-12-23"
+    },
+    {
+      "reference": "006",
+      "name": "Birmingham Small Arms Company C15 Star — premières séries",
+      "requested_year": "1965",
+      "region": "Royaume-Uni",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1958-bsa-c15",
+      "group": "motorcycle",
+      "source_keys": [
+        "bsa1965"
+      ],
+      "note": "Le registre BSA documente cette famille pour 1965. Les configurations GPO, Police, Starfire, Trials et Scrambles ne sont pas transférées à la première fiche.",
+      "reviewed_at": "2026-12-23"
+    },
+    {
+      "reference": "007",
+      "name": "Ducati 200 Elite — premières séries",
+      "requested_year": "1965",
+      "region": "Italie",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1959-ducati-200elite",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-range-source-19520304"
+      ],
+      "note": "La période explicite 1959–1965 de l’Elite comprend 1965. La borne retenue n’est pas prolongée en 1966 sans nouvelle preuve.",
+      "reviewed_at": "2026-12-23"
+    },
+    {
+      "reference": "008",
+      "name": "Triumph Bonneville T120",
+      "requested_year": "1965",
+      "region": "Royaume-Uni",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "4",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-range-source-b2e5767f"
+      ],
+      "note": "La période continue documentée de la T120 comprend 1965. Réutilisation de la fiche 4 sans valider ses anciens chiffres ni reprendre les équipements de l’objet 1962.",
+      "reviewed_at": "2026-12-23"
+    },
+    {
+      "reference": "009",
+      "name": "Triumph Twenty One — T21, premières séries",
+      "requested_year": "1965",
+      "region": "Royaume-Uni",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1957-triumph-twentyone",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-range-source-b7f881c0"
+      ],
+      "note": "La période 1957–1966 de la Twenty-one/3TA décrite par le club comprend 1965. Les carénages et réglages des premières séries ne sont pas projetés sur cette année.",
+      "reviewed_at": "2026-12-23"
+    },
+    {
+      "reference": "010",
+      "name": "Honda Monkey CZ100 — construction avant série",
+      "requested_year": "1965",
+      "region": "Japon",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1963-honda-cz100",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-range-source-8224c7f7"
+      ],
+      "note": "Honda décrit une production commençant en 1964 et durant trois ans, période comprenant 1965. La fiche de construction avant série 1963 est réutilisée avec un statut annuel de production ; ni quantité exacte de 1965 ni équipement de Mk2 inventés.",
+      "reviewed_at": "2026-12-23"
+    },
+    {
+      "reference": "011",
+      "name": "BMW R 69 S",
+      "requested_year": "1965",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1960-bmw-r69s",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-e4248b16"
+      ],
+      "note": "La période de fabrication déjà documentée 1960–1969 comprend 1965. Continuité sans duplication du modèle ni copie des équipements d’un autre exemplaire.",
+      "reviewed_at": "2026-12-23"
+    },
+    {
+      "reference": "012",
+      "name": "BMW R 27",
+      "requested_year": "1965",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1960-bmw-r27",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-4348afed"
+      ],
+      "note": "La période de fabrication déjà documentée 1960–1966 comprend 1965. Continuité sans duplication du modèle ni copie des équipements d’un autre exemplaire.",
+      "reviewed_at": "2026-12-23"
+    },
+    {
+      "reference": "013",
+      "name": "Norton Dominator 650SS",
+      "requested_year": "1965",
+      "region": "Royaume-Uni",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1962-norton-650ss",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-2bbfcbda"
+      ],
+      "note": "La période de fabrication déjà documentée 1962–1968 comprend 1965. Continuité sans duplication du modèle ni copie des équipements d’un autre exemplaire.",
+      "reviewed_at": "2026-12-23"
+    },
+    {
+      "reference": "014",
+      "name": "Triumph Tiger 90 — T90 bicylindre",
+      "requested_year": "1965",
+      "region": "Royaume-Uni",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1963-triumph-tiger90",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-dbfb4a05"
+      ],
+      "note": "La période de fabrication déjà documentée 1962–1968 comprend 1965. Continuité sans duplication du modèle ni copie des équipements d’un autre exemplaire.",
+      "reviewed_at": "2026-12-23"
+    }
+  ]
+}

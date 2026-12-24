@@ -1,0 +1,329 @@
+{
+  "sources": {
+    "cb250": {
+      "url": "https://global.honda/en/CB/history/stories/1968/",
+      "title": "Honda — Dream CB250, nouvelle génération lancée en 1968",
+      "organization": "Honda",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-24",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "cb250-export": {
+      "url": "https://global.honda/en/CB/history/stories/1968_2/",
+      "title": "Honda — CB250 Export 1968 et évolutions ultérieures",
+      "organization": "Honda",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-24",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "dt1": {
+      "url": "https://global.yamaha-motor.com/showroom/cp/collection/dt-1/",
+      "title": "Yamaha Communication Plaza — DT-1, modèle de série 1968",
+      "organization": "Yamaha Motor",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-24",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "hs1": {
+      "url": "https://global.yamaha-motor.com/showroom/cp/collection/hs1/",
+      "title": "Yamaha Communication Plaza — HS1, modèle de série 1968",
+      "organization": "Yamaha Motor",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-24",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "t500": {
+      "url": "https://www.globalsuzuki.com/motorcycle/smgs/digital-archive/2_bike/ss2_004.php",
+      "title": "Suzuki Digital Library — rubrique 1968 T500 et tableau initial",
+      "organization": "Suzuki Motor Corporation",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-24",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "bonneville": {
+      "url": "https://nationalmotormuseum.org.uk/collections/vehicles/triumph-bonneville-t120r/",
+      "title": "National Motor Museum — Bonneville introduite en 1959, objet T120R de 1962",
+      "organization": "National Motor Museum Trust",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-23",
+      "reliability": "B",
+      "type": "museum",
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    "continued-source-e4248b16": {
+      "url": "https://www.bmwgroup-classic.com/de/modelle/bmw-motorrad-klassiker/product-description-page.md-613-1.bmw-r-69-s.html",
+      "title": "BMW Group Classic — R 69 S, fabrication 1960–1969",
+      "organization": "BMW Group Archive",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-23",
+      "reliability": "A",
+      "type": "archive",
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    "continued-source-2bbfcbda": {
+      "url": "https://www.nortonownersclub.org/models/heavy-twins",
+      "title": "Norton Model7 — production dès 1949, présentation en 1948",
+      "organization": "Norton Owners Club",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-21",
+      "reliability": "B",
+      "type": "archive",
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    "continued-source-dbfb4a05": {
+      "url": "https://www.tomcc.org/Triumph/Model/18",
+      "title": "Triumph Owners Motor Cycle Club — T90 : fabrication septembre 1962, millésime 1963",
+      "organization": "Triumph Owners Motor Cycle Club",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-23",
+      "reliability": "B",
+      "type": "archive",
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    "continued-source-3413b0e2": {
+      "url": "https://www.moto-collection.org/moto-collection/fmd-moto-Kawasaki-2407.htm",
+      "title": "François-Marie Dumas — A7SS Avenger, gamme 1967–1971",
+      "organization": "Moto Collection — François-Marie Dumas",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-24",
+      "reliability": "B",
+      "type": "archive",
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    }
+  },
+  "models": [
+    {
+      "id": "1968-honda-cb250",
+      "manufacturer": "Honda",
+      "brand": "Honda",
+      "name": "Dream CB250 — génération 1968",
+      "origin_country": "Japon",
+      "status": "production",
+      "description": "La Honda Dream CB250 lancée en 1968 succède à la CB72 avec un moteur redressé et un nouveau cadre semi-double berceau. La marque annonce 30 PS pour cette routière de la classe 250. Les CB350 visuellement proches, CB250T de 1973, Super Dream, RS et Nighthawk restent distinctes.",
+      "construction": {
+        "year": 1968,
+        "precision": "exact",
+        "note": "Modèle de série documenté pour 1968 ; ne date pas le premier prototype."
+      },
+      "sources": [
+        "cb250",
+        "cb250-export"
+      ],
+      "technical": {
+        "cylinders": 2,
+        "engine_type": "Bicylindre vertical",
+        "power_hp": 30
+      },
+      "aliases": [
+        "Dream CB250",
+        "CB250K"
+      ],
+      "specializations": [
+        "road"
+      ],
+      "technical_notes": "Classe 250 nominale ; cylindrée précise, boîte, masse et puissance en kW non déduites d’un autre modèle. Les détails et chiffres de la version Export diffèrent légèrement selon Honda. La photo K3/K4 illustre une évolution ultérieure de la famille, pas la configuration japonaise initiale.",
+      "dates": {
+        "commercialization_year": 1968
+      },
+      "relationships": [
+        {
+          "type": "related_to",
+          "target_id": "1960-honda-cb72",
+          "sources": [
+            "cb250"
+          ],
+          "note": "Succession CB72/CB250 explicitée par Honda ; pas de fusion des modèles."
+        }
+      ]
+    },
+    {
+      "id": "1968-yamaha-dt1",
+      "manufacturer": "Yamaha",
+      "brand": "Yamaha",
+      "name": "DT-1 — première génération",
+      "origin_country": "Japon",
+      "status": "production",
+      "description": "La Yamaha DT-1 de 1968 est conçue pour les chemins tout en conservant une utilisation routière. Son monocylindre deux-temps de 246 cm³ accompagne un équipement adapté au tout-terrain. Elle participe à l’essor du trail et reste distincte des DT ultérieures et des préparations de motocross.",
+      "construction": {
+        "year": 1968,
+        "precision": "exact",
+        "note": "Modèle de série documenté pour 1968 ; ne date pas le premier prototype."
+      },
+      "sources": [
+        "dt1"
+      ],
+      "technical": {
+        "displacement_cc": 246,
+        "cylinders": 1,
+        "engine_type": "Monocylindre deux-temps",
+        "cooling": "Air",
+        "power_hp": 18.5,
+        "power_kw": 13.6,
+        "torque_nm": 22.6,
+        "weight_kg": 112
+      },
+      "aliases": [
+        "DT1",
+        "DT-1"
+      ],
+      "specializations": [
+        "road",
+        "off_road"
+      ],
+      "technical_notes": "Tableau de la collection pour le modèle 1968 : 18,5 PS et 22,6 Nm, sans mélange avec les valeurs de publications export ou de kits course. Masse sans qualification sèche ou en ordre de marche inventée ; boîte et vitesse inconnues dans le lot. Pas de revendication absolue de première moto tout-terrain mondiale."
+    },
+    {
+      "id": "1968-yamaha-hs1",
+      "manufacturer": "Yamaha",
+      "brand": "Yamaha",
+      "name": "HS1 — bicylindre 90",
+      "origin_country": "Japon",
+      "status": "production",
+      "description": "La HS1 est une petite sportive Yamaha de 1968 issue de la lignée AT90. Son bicylindre deux-temps de 89 cm³ utilise le graissage séparé Autolube, deux carburateurs et une boîte à cinq rapports. Elle reste distincte de la 125 AS1 et des HS ultérieures.",
+      "construction": {
+        "year": 1968,
+        "precision": "exact",
+        "note": "Modèle de série documenté pour 1968 ; ne date pas le premier prototype."
+      },
+      "sources": [
+        "hs1"
+      ],
+      "technical": {
+        "displacement_cc": 89,
+        "cylinders": 2,
+        "engine_type": "Bicylindre en ligne deux-temps, Autolube",
+        "cooling": "Air",
+        "gears": 5,
+        "power_hp": 10.5,
+        "power_kw": 7.7,
+        "torque_nm": 5.9,
+        "weight_kg": 89
+      },
+      "aliases": [
+        "HS-1",
+        "HS1"
+      ],
+      "specializations": [
+        "road"
+      ],
+      "technical_notes": "La classe commerciale 90 correspond ici à 89 cm³ selon le tableau Yamaha. Masse sans qualification inventée ; pas de valeurs AS1 124 cm³ ou de performances extrapolées."
+    },
+    {
+      "id": "1968-suzuki-t500",
+      "manufacturer": "Suzuki",
+      "brand": "Suzuki",
+      "name": "T500 — génération 1968",
+      "origin_country": "Japon",
+      "status": "production",
+      "description": "La Suzuki T500 documentée en 1968 est une routière à bicylindre deux-temps de 492 cm³ refroidi par air. Sa boîte à cinq rapports accompagne les 47 PS annoncés dans l’archive constructeur. Elle reste distincte de la révision de 1969, de la GT500 et de la TR500 de compétition.",
+      "construction": {
+        "year": 1968,
+        "precision": "exact",
+        "note": "Modèle de série documenté pour 1968 ; ne date pas le premier prototype."
+      },
+      "sources": [
+        "t500"
+      ],
+      "technical": {
+        "displacement_cc": 492,
+        "cylinders": 2,
+        "engine_type": "Bicylindre deux-temps",
+        "cooling": "Air",
+        "gears": 5,
+        "power_hp": 47,
+        "power_kw": 34.6,
+        "torque_nm": 53.9,
+        "weight_kg": 193
+      },
+      "aliases": [
+        "T500",
+        "T-500"
+      ],
+      "specializations": [
+        "road"
+      ],
+      "technical_notes": "Seuls le texte et le tableau 1968 sont retenus : masse 193 kg sans qualification inventée, couple arrondi du tableau 53,9 Nm. Les 190 kg de 1969, GT500 et GT550 figurant sur la même page ne sont pas copiés. Pas de première construction mondiale ou de première vente datées à partir du seul millésime ; photo d’une évolution 1972 explicitement approximate."
+    }
+  ],
+  "attestations": [
+    {
+      "id": "construction-1968-4",
+      "vehicle_id": "4",
+      "year": 1968,
+      "sources": [
+        "bonneville"
+      ],
+      "historical_status": "production",
+      "specializations": [],
+      "note": "La période de famille T120 décrite par le musée comprend 1968 ; fiche 4 réutilisée sans valider globalement ses anciens chiffres."
+    },
+    {
+      "id": "construction-1968-1960-bmw-r69s",
+      "vehicle_id": "1960-bmw-r69s",
+      "year": 1968,
+      "sources": [
+        "continued-source-e4248b16"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "La période vérifiée 1960–1969 comprend 1968 ; aucune duplication ni copie des spécifications initiales dans la vue annuelle."
+    },
+    {
+      "id": "construction-1968-1962-norton-650ss",
+      "vehicle_id": "1962-norton-650ss",
+      "year": 1968,
+      "sources": [
+        "continued-source-2bbfcbda"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "La période vérifiée 1962–1968 comprend 1968 ; aucune duplication ni copie des spécifications initiales dans la vue annuelle."
+    },
+    {
+      "id": "construction-1968-1963-triumph-tiger90",
+      "vehicle_id": "1963-triumph-tiger90",
+      "year": 1968,
+      "sources": [
+        "continued-source-dbfb4a05"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "La période vérifiée 1962–1968 comprend 1968 ; aucune duplication ni copie des spécifications initiales dans la vue annuelle."
+    },
+    {
+      "id": "construction-1968-1967-kawasaki-a7ss",
+      "vehicle_id": "1967-kawasaki-a7ss",
+      "year": 1968,
+      "sources": [
+        "continued-source-3413b0e2"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road",
+        "off_road"
+      ],
+      "note": "La période vérifiée 1967–1971 comprend 1968 ; aucune duplication ni copie des spécifications initiales dans la vue annuelle."
+    }
+  ]
+}

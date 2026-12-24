@@ -6,7 +6,7 @@ export function annualAttestations(inventory,vehicleId,start,end){
 export function attestedVehicle(inventory,v,start,end){
  const b=constructionBounds(v);if(b&&b.start>=start&&b.end<=end)return v;
  const a=annualAttestations(inventory,v.id,start,end)[0];if(!a)return v;
- return {...v,dates:{...v.dates,prototype_year:emptyDate()},documented_construction:clone(a.date),technical:clone(a.technical||emptyTechnical()),mechanical_details:undefined,historical_status:a.historical_status,specializations:clone(a.specializations||[]),confidence:{global:a.confidence,dates:a.confidence,technical:a.confidence,production:a.confidence},review:{...v.review,status:'verified'}};
+ return {...v,existence_verified:true,dates:{...v.dates,prototype_year:emptyDate()},documented_construction:clone(a.date),technical:clone(a.technical||emptyTechnical()),mechanical_details:undefined,historical_status:a.historical_status,specializations:clone(a.specializations||[]),confidence:{global:a.confidence,dates:a.confidence,technical:a.confidence,production:a.confidence},review:{...v.review,status:'verified'}};
 }
 export function appendAttestations(current,incoming){
  let changed=false;const skipped=[];

@@ -1,0 +1,423 @@
+{
+  "sources": {
+    "yds2": {
+      "url": "https://global.yamaha-motor.com/showroom/cp/collection/yds-2/",
+      "title": "Yamaha Communication Plaza — YDS-2, modèle de série 1962",
+      "organization": "Yamaha Motor",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-23",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "650ss": {
+      "url": "https://www.nortonownersclub.org/models/heavy-twins",
+      "title": "Norton Owners Club — 650SS, période de production 1962–1968",
+      "organization": "Norton Owners Club",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-23",
+      "reliability": "B",
+      "type": "archive"
+    },
+    "cl72": {
+      "url": "https://global.honda/en/Monkey/history/stories/1991/",
+      "title": "Honda — lancement de la Dream CL72 Scrambler en 1962",
+      "organization": "Honda",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-23",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "cr93": {
+      "url": "https://global.honda/en/about/history-digest/75years-history/pdf/chapter4.pdf#page=4",
+      "title": "Honda — chronologie des produits lancés en 1962 : CR93 Benly Racing, course et version équipée sécurité",
+      "organization": "Honda",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-23",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "cr93-road": {
+      "url": "https://global.honda/jp/pressroom/products/motor/benlycs_sportscub/benly-cr_1962-03-01/",
+      "title": "Honda — archive produit CR93 Benly Racing, version routière annoncée en mars 1962",
+      "organization": "Honda",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-23",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "bsa1962": {
+      "url": "https://www.bsaownersclub.co.uk/number-display/6",
+      "title": "BSA Owners Club — registres 1962 : D1 Bantam, A10 Golden Flash et C15 Star",
+      "organization": "BSA Owners Club",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-23",
+      "reliability": "B",
+      "type": "archive"
+    },
+    "continued-range-source-b2e5767f": {
+      "url": "https://nationalmotormuseum.org.uk/collections/vehicles/triumph-bonneville-t120r/",
+      "title": "National Motor Museum — Bonneville introduite en 1959, objet T120R de 1962",
+      "organization": "National Motor Museum Trust",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-23",
+      "reliability": "B",
+      "type": "museum",
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    "continued-range-source-19520304": {
+      "url": "https://www.moto-collection.org/moto-collection/fmd-moto-Ducati-10363.htm",
+      "title": "Moto Collection — Ducati 200 Elite, gamme 1959–1965 et versions",
+      "organization": "Hugues Desceliers / Moto Collection François-Marie Dumas",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-23",
+      "reliability": "B",
+      "type": "specialist_press",
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    "continued-range-source-2bbfcbda": {
+      "url": "https://www.nortonownersclub.org/models/heavy-twins",
+      "title": "Norton Model7 — production dès 1949, présentation en 1948",
+      "organization": "Norton Owners Club",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-21",
+      "reliability": "B",
+      "type": "archive",
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    "continued-range-source-9caf2977": {
+      "url": "https://cybermotorcycle.com/gallery/nsu-supermax/NSU-1956-Supermax-Cat-02.htm",
+      "title": "NSU Supermax — brochure de 1956 et fabrication de fin 1956 à 1963",
+      "organization": "Archives Sheldons EMU / Cybermotorcycle",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-22",
+      "reliability": "B",
+      "type": "archive",
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    "c1001962": {
+      "url": "https://global.honda/en/about/history-digest/75years-history/chapter3/section1_1/",
+      "title": "Honda — Super Cub C100, production à Suzuka et ventes de 1962 avant les modèles OHC",
+      "organization": "Honda",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-23",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "continued-source-e4248b16": {
+      "url": "https://www.bmwgroup-classic.com/de/modelle/bmw-motorrad-klassiker/product-description-page.md-613-1.bmw-r-69-s.html",
+      "title": "BMW Group Classic — R 69 S, fabrication 1960–1969",
+      "organization": "BMW Group Archive",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-23",
+      "reliability": "A",
+      "type": "archive",
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    "continued-source-4348afed": {
+      "url": "https://www.bmwgroup-classic.com/de/modelle/bmw-motorrad-klassiker/product-description-page.md-610-1.bmw-r-27.html",
+      "title": "BMW Group Classic — R 27, fabrication 1960–1966",
+      "organization": "BMW Group Archive",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-23",
+      "reliability": "A",
+      "type": "archive",
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    }
+  },
+  "models": [
+    {
+      "id": "1962-yamaha-yds2",
+      "manufacturer": "Yamaha",
+      "brand": "Yamaha",
+      "name": "Sports YDS-2",
+      "origin_country": "Japon",
+      "status": "production",
+      "description": "La Yamaha YDS-2 figure dans la collection du constructeur comme un modèle de série de 1962, successeur de la YDS-1. Son bicylindre deux-temps de 246 cm³ gagne en puissance et reçoit notamment un frein avant à double came. La TD-1 de compétition et les YDS-3 ultérieures restent des modèles distincts.",
+      "construction": {
+        "year": 1962,
+        "precision": "exact",
+        "note": "La Yamaha YDS-2 figure dans la collection du constructeur comme un modèle de série de 1962, successeur de la YDS-1. Son bicylindre deux-temps de 246 cm³ gagne en puissance et reçoit notamment un frein avant à double came. La TD-1 de compétition et les YDS-3 ultérieures restent des modèles distincts."
+      },
+      "sources": [
+        "yds2"
+      ],
+      "technical": {
+        "displacement_cc": 246,
+        "cylinders": 2,
+        "engine_type": "Bicylindre parallèle deux-temps",
+        "cooling": "Air",
+        "power_hp": 23,
+        "power_kw": 16.9,
+        "torque_nm": 21,
+        "weight_kg": 156,
+        "brakes": "Tambour avant à double came"
+      },
+      "dates": {
+        "commercialization_year": 1962
+      },
+      "aliases": [
+        "YDS2",
+        "YDS-2"
+      ],
+      "specializations": [
+        "road"
+      ],
+      "relationships": [
+        {
+          "type": "successor_of",
+          "target_id": "1959-yamaha-yds1",
+          "sources": [
+            "yds2"
+          ],
+          "note": "Succession explicitement décrite par Yamaha ; la YDS-1 reste une fiche indépendante."
+        }
+      ],
+      "technical_notes": "Chiffres du tableau Yamaha pour le modèle présenté à sa sortie ; la masse est donnée sans qualification à sec ou en ordre de marche. Les PS sont des chevaux métriques. Ne pas transférer les cylindres, échappements ou réglages de la TD-1 ni les équipements des YDS-3."
+    },
+    {
+      "id": "1962-norton-650ss",
+      "manufacturer": "Norton",
+      "brand": "Norton",
+      "name": "Dominator 650SS",
+      "origin_country": "Royaume-Uni",
+      "status": "production",
+      "description": "La Norton 650SS est documentée par le Norton Owners Club dans la gamme produite de 1962 à 1968. Cette sportive de la classe 650 se distingue par ses deux carburateurs et sa culasse spécifique. La Manxman, les 650 Standard et De Luxe, l’Atlas et la Mercury ne sont pas assimilées à cette version.",
+      "construction": {
+        "year": 1962,
+        "precision": "exact",
+        "note": "La Norton 650SS est documentée par le Norton Owners Club dans la gamme produite de 1962 à 1968. Cette sportive de la classe 650 se distingue par ses deux carburateurs et sa culasse spécifique. La Manxman, les 650 Standard et De Luxe, l’Atlas et la Mercury ne sont pas assimilées à cette version."
+      },
+      "sources": [
+        "650ss"
+      ],
+      "technical": {
+        "engine_type": "Bicylindre quatre-temps à soupapes en tête",
+        "cylinders": 2
+      },
+      "dates": {
+        "production_start_year": 1962,
+        "production_end_year": 1968
+      },
+      "aliases": [
+        "650 SS",
+        "650 Sports Special"
+      ],
+      "specializations": [
+        "road"
+      ],
+      "technical_notes": "La période 1962–1968 est celle de la gamme selon le club, pas la date certaine du tout premier assemblage : des témoignages de propriétaires évoquent des machines assemblées en 1961. La classe nominale 650 ne devient pas une cylindrée numérique précise sans preuve retenue. Pas de puissance en chevaux métriques déduite de bhp ; les versions 99SS ou Manxman ne sont pas copiées."
+    },
+    {
+      "id": "1962-honda-cl72",
+      "manufacturer": "Honda",
+      "brand": "Honda",
+      "name": "Dream CL72 Scrambler",
+      "origin_country": "Japon",
+      "status": "production",
+      "description": "Honda introduit la Dream CL72 Scrambler en 1962 pour la pratique hors route. Le constructeur décrit un moteur issu de la CB72 de la classe 250, associé à un nouveau cadre semi-double berceau et à des suspensions adaptées. Elle reste distincte de la CL77 de plus grosse cylindrée et des scramblers ultérieurs.",
+      "construction": {
+        "year": 1962,
+        "precision": "exact",
+        "note": "Honda introduit la Dream CL72 Scrambler en 1962 pour la pratique hors route. Le constructeur décrit un moteur issu de la CB72 de la classe 250, associé à un nouveau cadre semi-double berceau et à des suspensions adaptées. Elle reste distincte de la CL77 de plus grosse cylindrée et des scramblers ultérieurs."
+      },
+      "sources": [
+        "cl72"
+      ],
+      "technical": {
+        "chassis": "Cadre semi-double berceau et suspensions adaptés au hors-route"
+      },
+      "dates": {
+        "commercialization_year": 1962
+      },
+      "aliases": [
+        "CL72"
+      ],
+      "specializations": [
+        "off_road"
+      ],
+      "relationships": [
+        {
+          "type": "related_to",
+          "target_id": "1960-honda-cb72",
+          "sources": [
+            "cl72"
+          ],
+          "note": "Honda décrit un moteur issu de la CB72, mais un cadre et des suspensions spécifiques ; pas de fusion des fiches."
+        }
+      ],
+      "technical_notes": "La classe 250 n’est pas une cylindrée précise. Les valeurs de puissance, masse, cylindrée exacte ou distribution de la CB72 ne sont pas recopiées sans preuve propre à cette configuration. La traversée de la Basse-Californie en 1962 précède la course Baja 1000 créée en 1967 ; ces événements restent distincts."
+    },
+    {
+      "id": "1962-honda-cr93",
+      "manufacturer": "Honda",
+      "brand": "Honda",
+      "name": "CR93 Benly Racing",
+      "origin_country": "Japon",
+      "status": "production",
+      "description": "La chronologie Honda recense la CR93 Benly Racing parmi les produits lancés en 1962, en version de course et en version munie d’équipements de sécurité. Cette famille de machines de compétition reste distincte des racers d’usine RC et de la CB92 routière. La photo retenue montre la configuration de compétition ; ses équipements ne sont pas ceux de la variante routière.",
+      "construction": {
+        "year": 1962,
+        "precision": "exact",
+        "note": "La chronologie Honda recense la CR93 Benly Racing parmi les produits lancés en 1962, en version de course et en version munie d’équipements de sécurité. Cette famille de machines de compétition reste distincte des racers d’usine RC et de la CB92 routière. La photo retenue montre la configuration de compétition ; ses équipements ne sont pas ceux de la variante routière."
+      },
+      "sources": [
+        "cr93",
+        "cr93-road"
+      ],
+      "technical": {},
+      "dates": {
+        "commercialization_year": 1962
+      },
+      "aliases": [
+        "Benly Racing CR93"
+      ],
+      "specializations": [
+        "competition"
+      ],
+      "technical_notes": "Une seule fiche de famille, sans fusion avec CB92 ou RC143. L’annonce de mars concerne explicitement la version routière ; elle ne date pas le premier prototype de course. La chronologie officielle classe les deux configurations parmi les produits lancés en 1962. Cylindrée, puissance, boîte et quantité totale restent inconnues dans ce lot plutôt que de mélanger course et route."
+    }
+  ],
+  "attestations": [
+    {
+      "id": "construction-1962-1948-bsa-bantam-d1",
+      "vehicle_id": "1948-bsa-bantam-d1",
+      "year": 1962,
+      "sources": [
+        "bsa1962"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "Le registre du BSA Owners Club documente cette famille pour 1962. Pas de doublon ni transfert des équipements SS80, Scrambles ou Trials ; les anciennes spécifications ne sont pas certifiées pour ce millésime."
+    },
+    {
+      "id": "construction-1962-1950-bsa-a10-golden-flash",
+      "vehicle_id": "1950-bsa-a10-golden-flash",
+      "year": 1962,
+      "sources": [
+        "bsa1962"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "Le registre du BSA Owners Club documente cette famille pour 1962. Pas de doublon ni transfert des équipements SS80, Scrambles ou Trials ; les anciennes spécifications ne sont pas certifiées pour ce millésime."
+    },
+    {
+      "id": "construction-1962-1958-bsa-c15",
+      "vehicle_id": "1958-bsa-c15",
+      "year": 1962,
+      "sources": [
+        "bsa1962"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "Le registre du BSA Owners Club documente cette famille pour 1962. Pas de doublon ni transfert des équipements SS80, Scrambles ou Trials ; les anciennes spécifications ne sont pas certifiées pour ce millésime."
+    },
+    {
+      "id": "construction-1962-4",
+      "vehicle_id": "4",
+      "year": 1962,
+      "sources": [
+        "continued-range-source-b2e5767f"
+      ],
+      "historical_status": "production",
+      "specializations": [],
+      "note": "Le National Motor Museum conserve une T120R de 1962 et documente la continuité de la famille Bonneville. La fiche 4 est réutilisée sans valider sa revue globale ou généraliser les performances et équipements de l’objet T120R."
+    },
+    {
+      "id": "construction-1962-1959-ducati-200elite",
+      "vehicle_id": "1959-ducati-200elite",
+      "year": 1962,
+      "sources": [
+        "continued-range-source-19520304"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "La période explicite 1959–1965 de la famille Elite comprend 1962. Continuité sans attribuer à toute la série la configuration d’un objet restauré."
+    },
+    {
+      "id": "construction-1962-1956-norton-dominator99",
+      "vehicle_id": "1956-norton-dominator99",
+      "year": 1962,
+      "sources": [
+        "continued-range-source-2bbfcbda"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "La période explicite 1956–1962 de la Dominator 99 comprend 1962. La 99SS, la Manxman et la nouvelle 650SS restent distinctes ; aucun transfert de leurs caractéristiques."
+    },
+    {
+      "id": "construction-1962-1956-nsu-supermax",
+      "vehicle_id": "1956-nsu-supermax",
+      "year": 1962,
+      "sources": [
+        "continued-range-source-9caf2977"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "La période explicite de fabrication 1956–1963 de la Supermax comprend 1962. Aucun nouveau millésime ni équipement ajouté sans preuve."
+    },
+    {
+      "id": "construction-1962-1958-honda-supercub-c100",
+      "vehicle_id": "1958-honda-supercub-c100",
+      "year": 1962,
+      "sources": [
+        "c1001962"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "L’historique Honda documente la production de la génération Super Cub C100 et ses ventes en 1962, avant la C65 OHC de 1964 et la C50 de 1966. La classe C100 reste distincte des CA100, C240 et générations OHC ; aucun chiffre global de ventes n’est traité comme quantité de C100 d’une configuration donnée."
+    },
+    {
+      "id": "construction-1962-1960-bmw-r69s",
+      "vehicle_id": "1960-bmw-r69s",
+      "year": 1962,
+      "sources": [
+        "continued-source-e4248b16"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "La période de fabrication déjà documentée 1960–1969 comprend 1962. Continuité de famille, sans copie des caractéristiques d’un autre exemplaire."
+    },
+    {
+      "id": "construction-1962-1960-bmw-r27",
+      "vehicle_id": "1960-bmw-r27",
+      "year": 1962,
+      "sources": [
+        "continued-source-4348afed"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "La période de fabrication déjà documentée 1960–1966 comprend 1962. Continuité de famille, sans copie des caractéristiques d’un autre exemplaire."
+    }
+  ]
+}

@@ -1,0 +1,285 @@
+{
+  "sources": {
+    "xs1": {
+      "url": "https://global.yamaha-motor.com/showroom/cp/collection/xs-1/",
+      "title": "Yamaha Communication Plaza — XS1, modèle de série 1970",
+      "organization": "Yamaha Motor",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-24",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "rt1": {
+      "url": "https://global.yamaha-motor.com/showroom/cp/collection/rt-1/",
+      "title": "Yamaha Communication Plaza — RT-1, modèle de série 1970",
+      "organization": "Yamaha Motor",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-24",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "bmw-berlin": {
+      "url": "https://www.press.bmwgroup.com/united-kingdom/article/detail/T0022916EN/forty-years-of-bmw-motorcycle-production-in-berlin-spandau",
+      "title": "BMW PressClub — début de la gamme /5 en 1969, remplacement à l’automne 1973",
+      "organization": "BMW Group",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-24",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "r75-5": {
+      "url": "https://www.bmwgroup-classic.com/en/models/bmw-motorcycle-classics/product-description-page.md-619-1.bmw-r-75-5.html",
+      "title": "BMW Group Classic — R75/5, production 1969–1973",
+      "organization": "BMW Group Classic",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-24",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "r60-5": {
+      "url": "https://www.bmwgroup-classic.com/en/models/bmw-motorcycle-classics/product-description-page.md-618-1.bmw-r-60-5.html",
+      "title": "BMW Group Classic — R60/5, production débutée en septembre 1969 et poursuivie jusqu’en 1973",
+      "organization": "BMW Group Classic",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-24",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "dx250": {
+      "url": "https://global.yamaha-motor.com/showroom/cp/collection/dx250/",
+      "title": "Yamaha Communication Plaza — DX250, modèle de série 1970",
+      "organization": "Yamaha Motor",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-24",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "bonneville": {
+      "url": "https://nationalmotormuseum.org.uk/collections/vehicles/triumph-bonneville-t120r/",
+      "title": "National Motor Museum — Bonneville introduite en 1959, objet T120R de 1962",
+      "organization": "National Motor Museum Trust",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-23",
+      "reliability": "B",
+      "type": "museum",
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    "continued-source-3413b0e2": {
+      "url": "https://www.moto-collection.org/moto-collection/fmd-moto-Kawasaki-2407.htm",
+      "title": "François-Marie Dumas — A7SS Avenger, gamme 1967–1971",
+      "organization": "Moto Collection — François-Marie Dumas",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-24",
+      "reliability": "B",
+      "type": "archive",
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    }
+  },
+  "models": [
+    {
+      "id": "1970-yamaha-xs1",
+      "manufacturer": "Yamaha",
+      "brand": "Yamaha",
+      "name": "XS1 — première série",
+      "origin_country": "Japon",
+      "status": "production",
+      "description": "La XS1 de 1970 est la première moto de série Yamaha à moteur quatre-temps. Son bicylindre vertical OHC de 653 cm³ est installé dans un cadre double berceau étroit. Elle ouvre la lignée XS650 sans être confondue avec les XS2, TX650 ou XS650 Special ultérieures.",
+      "construction": {
+        "year": 1970,
+        "precision": "exact",
+        "note": "Modèle de série documenté pour 1970 ; ne date pas la toute première fabrication."
+      },
+      "sources": [
+        "xs1"
+      ],
+      "technical": {
+        "displacement_cc": 653,
+        "cylinders": 2,
+        "engine_type": "Bicylindre vertical quatre-temps OHC, deux soupapes par cylindre",
+        "cooling": "Air",
+        "power_hp": 53,
+        "power_kw": 39,
+        "torque_nm": 53.9,
+        "weight_kg": 185
+      },
+      "aliases": [
+        "XS-1",
+        "XS1"
+      ],
+      "specializations": [
+        "road"
+      ],
+      "technical_notes": "Tableau de la XS1 japonaise de 1970 : masse 185 kg sans qualification inventée. Boîte, démarrage et freins laissés inconnus dans le lot ; le démarreur électrique et le disque avant des versions ultérieures ne sont pas transférés. Première quatre-temps de série Yamaha, pas première quatre-temps mondiale."
+    },
+    {
+      "id": "1970-yamaha-rt1",
+      "manufacturer": "Yamaha",
+      "brand": "Yamaha",
+      "name": "RT-1 — Trail 360",
+      "origin_country": "Japon",
+      "status": "production",
+      "description": "La Yamaha RT-1 de 1970 prolonge le concept de trail de la DT-1 dans la classe 360. Son monocylindre deux-temps refroidi par air possède une cylindrée de 351 cm³. La version routière et tout-terrain de série reste distincte des machines équipées de kits de motocross.",
+      "construction": {
+        "year": 1970,
+        "precision": "exact",
+        "note": "Modèle de série documenté pour 1970 ; ne date pas la toute première fabrication."
+      },
+      "sources": [
+        "rt1"
+      ],
+      "technical": {
+        "displacement_cc": 351,
+        "cylinders": 1,
+        "engine_type": "Monocylindre deux-temps",
+        "cooling": "Air",
+        "power_hp": 30,
+        "power_kw": 22.1,
+        "torque_nm": 35.3,
+        "weight_kg": 119
+      },
+      "aliases": [
+        "RT1",
+        "RT-1"
+      ],
+      "specializations": [
+        "road",
+        "off_road"
+      ],
+      "technical_notes": "Classe 360 nominale, cylindrée précise 351 cm³. Tableau de série 1970, masse 119 kg sans qualification inventée. Les équipements, chiffres et classe de course 500 des machines à kit motocross ne deviennent pas ceux de la série ; boîte et vitesse inconnues.",
+      "relationships": [
+        {
+          "type": "related_to",
+          "target_id": "1968-yamaha-dt1",
+          "sources": [
+            "rt1"
+          ],
+          "note": "Même concept de trail, modèles et cylindrées distincts ; aucune fusion avec DT-1 ou AT-1."
+        }
+      ]
+    },
+    {
+      "id": "1970-bmw-r75-5",
+      "manufacturer": "BMW",
+      "brand": "BMW",
+      "name": "R 75/5",
+      "origin_country": "Allemagne",
+      "status": "production",
+      "description": "La BMW R75/5 appartient à la nouvelle gamme fabriquée à Berlin à partir de 1969. Sa période de production 1969–1973 comprend 1970 ; son bicylindre boxer de 745 cm³ développe 37 kW selon BMW Classic. Elle reste distincte de la R75 militaire, des R75/6 et R75/7 ultérieures.",
+      "construction": {
+        "year": 1970,
+        "precision": "exact",
+        "note": "Modèle de série documenté pour 1970 ; ne date pas la toute première fabrication."
+      },
+      "sources": [
+        "r75-5",
+        "bmw-berlin"
+      ],
+      "technical": {
+        "displacement_cc": 745,
+        "cylinders": 2,
+        "engine_type": "Bicylindre boxer",
+        "power_kw": 37
+      },
+      "aliases": [
+        "R75/5",
+        "R 75-5"
+      ],
+      "specializations": [
+        "road"
+      ],
+      "technical_notes": "1970 est une année de construction documentée à l’intérieur de la gamme 1969–1973, pas un lancement en 1970. Cylindrée et 37 kW selon BMW Classic ; puissance ch non transposée du champ anglais hp. Masse, boîte et autres équipements inconnus dans le lot. Photos de modèles /5 au millésime individuel non certifié, réservoirs et accessoires non généralisés à la livraison 1970.",
+      "dates": {
+        "production_start_year": 1969,
+        "production_end_year": 1973
+      },
+      "date_sources": {
+        "production_start_year": "r75-5",
+        "production_end_year": "r75-5"
+      }
+    },
+    {
+      "id": "1970-bmw-r60-5",
+      "manufacturer": "BMW",
+      "brand": "BMW",
+      "name": "R 60/5",
+      "origin_country": "Allemagne",
+      "status": "production",
+      "description": "La BMW R60/5 entre en production à Berlin en septembre 1969 et sa gamme se poursuit jusqu’en 1973. Documentée pour 1970, elle utilise un bicylindre boxer de 599 cm³. Elle reste distincte de la R60 initiale des années 1950, de la R60/2 et des R60/6 ou /7.",
+      "construction": {
+        "year": 1970,
+        "precision": "exact",
+        "note": "Modèle de série documenté pour 1970 ; ne date pas la toute première fabrication."
+      },
+      "sources": [
+        "r60-5",
+        "bmw-berlin"
+      ],
+      "technical": {
+        "displacement_cc": 599,
+        "cylinders": 2,
+        "engine_type": "Bicylindre boxer"
+      },
+      "aliases": [
+        "R60/5",
+        "R 60-5"
+      ],
+      "specializations": [
+        "road"
+      ],
+      "technical_notes": "Date de début 1969 conservée, sans inventer un lancement 1970 ou un premier prototype. BMW Classic indique 40 hp/29,5 kW, tandis que le communiqué rétrospectif de 2009 mentionne 42 hp : puissance laissée inconnue dans les champs techniques en attente de clarification de configuration et d’unité. Pas de spécifications de R60/2 ou /6 transférées ; les photos ne certifient pas chaque pièce de livraison 1970.",
+      "dates": {
+        "production_start_year": 1969,
+        "production_end_year": 1973
+      },
+      "date_sources": {
+        "production_start_year": "r60-5",
+        "production_end_year": "r60-5"
+      },
+      "relationships": [
+        {
+          "type": "related_to",
+          "target_id": "1956-bmw-r60",
+          "sources": [
+            "r60-5"
+          ],
+          "note": "Nom de gamme apparenté, nouvelle génération /5 distincte de la R60 initiale ; aucune fusion des modèles ni des spécifications."
+        }
+      ]
+    }
+  ],
+  "attestations": [
+    {
+      "id": "construction-1970-4",
+      "vehicle_id": "4",
+      "year": 1970,
+      "sources": [
+        "bonneville"
+      ],
+      "historical_status": "production",
+      "specializations": [],
+      "note": "La période de famille T120 du musée comprend 1970 ; fiche 4 réutilisée sans valider globalement ses anciens chiffres ni créer un nouveau millésime."
+    },
+    {
+      "id": "construction-1970-1967-kawasaki-a7ss",
+      "vehicle_id": "1967-kawasaki-a7ss",
+      "year": 1970,
+      "sources": [
+        "continued-source-3413b0e2"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road",
+        "off_road"
+      ],
+      "note": "La période vérifiée 1967–1971 comprend 1970 ; pas de duplication ni de copie des chiffres d’un autre millésime."
+    }
+  ]
+}

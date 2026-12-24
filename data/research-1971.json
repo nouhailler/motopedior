@@ -1,0 +1,129 @@
+{
+  "id": "historical-1971-v1",
+  "title": "Inventaire annuel 1971",
+  "start": 1971,
+  "end": 1971,
+  "consulted_at": "2026-12-24",
+  "references": [
+    {
+      "reference": "001",
+      "name": "Honda Dream CB500 Four",
+      "requested_year": "1971",
+      "region": "Japon",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1971-honda-cb500four",
+      "group": "motorcycle",
+      "source_keys": [
+        "cb500"
+      ],
+      "note": "La Honda Dream CB500 Four élargit en 1971 la gamme de routières à quatre cylindres de la marque. Son moteur quatre-temps OHC privilégie une conduite plus douce que la CB750 Four. La CB500 Four reste distincte de la CB550, de la CB500 Twin et des CB500 bicylindres modernes.",
+      "reviewed_at": "2026-12-24"
+    },
+    {
+      "reference": "002",
+      "name": "Suzuki GT750 — première génération",
+      "requested_year": "1971",
+      "region": "Japon",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1971-suzuki-gt750",
+      "group": "motorcycle",
+      "source_keys": [
+        "gt750-jp"
+      ],
+      "note": "La Suzuki GT750 documentée pour 1971 emploie un trois-cylindres deux-temps de 738 cm³ refroidi par liquide. Cette grande routière, surnommée Water Buffalo, associe une boîte à cinq rapports à un moteur de 67 PS. Les versions ultérieures et préparations de course restent distinctes de cette première génération.",
+      "reviewed_at": "2026-12-24"
+    },
+    {
+      "reference": "003",
+      "name": "Ducati 750 GT",
+      "requested_year": "1971",
+      "region": "Italie",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1971-ducati-750gt",
+      "group": "motorcycle",
+      "source_keys": [
+        "ducati"
+      ],
+      "note": "La Ducati 750 GT entre en production en 1971 avec un bicylindre en L de 748 cm³ dessiné par Fabio Taglioni. Sa distribution à couples coniques accompagne le passage de la marque aux grands bicylindres routiers. La GT reste distincte des machines de course d’Imola et des 750 SS Desmo.",
+      "reviewed_at": "2026-12-24"
+    },
+    {
+      "reference": "004",
+      "name": "Yamaha HX90",
+      "requested_year": "1971",
+      "region": "Japon",
+      "decision": "pending",
+      "assessment": "confirmed",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "hx90"
+      ],
+      "note": "Modèle 1971 confirmé par Yamaha, produit jusqu’en 1974 : bicylindre deux-temps à air 89 cm³, 10,5 PS/7,72 kW, 9,41 Nm, 95 kg sans qualification inventée. Aucune photo réutilisable correspondante validée dans les recherches Commons inspectées ; HS1 et AT90 non substituées. Intégration différée dans la sélection visuelle, référence conservée hors du catalogue.",
+      "reviewed_at": "2026-12-24"
+    },
+    {
+      "reference": "005",
+      "name": "Bonneville T120",
+      "requested_year": "1971",
+      "region": "Royaume-Uni",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "4",
+      "group": "motorcycle",
+      "source_keys": [
+        "bonneville"
+      ],
+      "note": "La période de famille T120 du musée comprend 1971 ; fiche 4 réutilisée sans valider globalement ses anciens chiffres.",
+      "reviewed_at": "2026-12-24"
+    },
+    {
+      "reference": "006",
+      "name": "350 A7SS Avenger — Street Scrambler",
+      "requested_year": "1971",
+      "region": "Japon",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1967-kawasaki-a7ss",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-3413b0e2"
+      ],
+      "note": "La période vérifiée 1967–1971 comprend 1971 ; aucune nouvelle fiche de millésime ni copie des spécifications initiales.",
+      "reviewed_at": "2026-12-24"
+    },
+    {
+      "reference": "007",
+      "name": "R 75/5",
+      "requested_year": "1971",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1970-bmw-r75-5",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-d9546036"
+      ],
+      "note": "La période vérifiée 1969–1973 comprend 1971 ; aucune nouvelle fiche de millésime ni copie des spécifications initiales.",
+      "reviewed_at": "2026-12-24"
+    },
+    {
+      "reference": "008",
+      "name": "R 60/5",
+      "requested_year": "1971",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1970-bmw-r60-5",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-3f3d3b17"
+      ],
+      "note": "La période vérifiée 1969–1973 comprend 1971 ; aucune nouvelle fiche de millésime ni copie des spécifications initiales.",
+      "reviewed_at": "2026-12-24"
+    }
+  ]
+}

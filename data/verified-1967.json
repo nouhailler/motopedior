@@ -1,0 +1,371 @@
+{
+  "sources": {
+    "z50m": {
+      "url": "https://global.honda/en/Monkey/models/1967_monkey-z50m/",
+      "title": "Honda — Monkey Z50M de 1967, première commercialisation japonaise",
+      "organization": "Honda",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-24",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "z50m-history": {
+      "url": "https://global.honda/en/Monkey/history/stories/1967/",
+      "title": "Honda — conception Z50M, embrayage centrifuge et trois rapports",
+      "organization": "Honda",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-24",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "ds5e": {
+      "url": "https://global.yamaha-motor.com/showroom/cp/collection/ds5-e/",
+      "title": "Yamaha Communication Plaza — DS5-E, modèle de série 1967",
+      "organization": "Yamaha Motor",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-24",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "as1d": {
+      "url": "https://global.yamaha-motor.com/showroom/cp/collection/as1-d/",
+      "title": "Yamaha Communication Plaza — AS1-D de 1967",
+      "organization": "Yamaha Motor",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-24",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "a7": {
+      "url": "https://content2.kawasaki.com/contentstorage/kmc/newsarticles/media/a72c3b2c-7056-4fe7-9296-0507d66cbede.pdf",
+      "title": "Kawasaki — The Legend of the Samurai, tableau A7 Avenger 1967",
+      "organization": "Kawasaki Motors Corp., U.S.A.",
+      "author": null,
+      "published_at": "2016-03-04",
+      "consulted_at": "2026-12-24",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "a7ss": {
+      "url": "https://www.moto-collection.org/moto-collection/fmd-moto-Kawasaki-2407.htm",
+      "title": "François-Marie Dumas — A7SS Avenger, gamme 1967–1971",
+      "organization": "Moto Collection — François-Marie Dumas",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-24",
+      "reliability": "B",
+      "type": "archive"
+    },
+    "bsa1967": {
+      "url": "https://www.bsaownersclub.co.uk/number-display/6",
+      "title": "BSA Owners Club — C15 Star, ligne 1967 C15G.101",
+      "organization": "BSA Owners Club",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-24",
+      "reliability": "B",
+      "type": "archive"
+    },
+    "bonneville": {
+      "url": "https://nationalmotormuseum.org.uk/collections/vehicles/triumph-bonneville-t120r/",
+      "title": "National Motor Museum — Bonneville introduite en 1959, objet T120R de 1962",
+      "organization": "National Motor Museum Trust",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-23",
+      "reliability": "B",
+      "type": "museum",
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    "continued-source-e4248b16": {
+      "url": "https://www.bmwgroup-classic.com/de/modelle/bmw-motorrad-klassiker/product-description-page.md-613-1.bmw-r-69-s.html",
+      "title": "BMW Group Classic — R 69 S, fabrication 1960–1969",
+      "organization": "BMW Group Archive",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-23",
+      "reliability": "A",
+      "type": "archive",
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    "continued-source-2bbfcbda": {
+      "url": "https://www.nortonownersclub.org/models/heavy-twins",
+      "title": "Norton Model7 — production dès 1949, présentation en 1948",
+      "organization": "Norton Owners Club",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-21",
+      "reliability": "B",
+      "type": "archive",
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    "continued-source-dbfb4a05": {
+      "url": "https://www.tomcc.org/Triumph/Model/18",
+      "title": "Triumph Owners Motor Cycle Club — T90 : fabrication septembre 1962, millésime 1963",
+      "organization": "Triumph Owners Motor Cycle Club",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-23",
+      "reliability": "B",
+      "type": "archive",
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    }
+  },
+  "models": [
+    {
+      "id": "1967-honda-z50m",
+      "manufacturer": "Honda",
+      "brand": "Honda",
+      "name": "Monkey Z50M",
+      "origin_country": "Japon",
+      "status": "production",
+      "description": "La Monkey Z50M est commercialisée au Japon en 1967 pour la route et les loisirs. Son guidon et sa selle repliables facilitent son transport dans une automobile. Elle succède à la CZ100 export et reste distincte de la Z100 de parc, des Z50A/J et de la Monkey 125 moderne.",
+      "construction": {
+        "year": 1967,
+        "precision": "exact",
+        "note": "Modèle de série documenté pour 1967 ; ne date pas la toute première fabrication."
+      },
+      "sources": [
+        "z50m",
+        "z50m-history"
+      ],
+      "technical": {
+        "engine_type": "Monocylindre quatre-temps OHC",
+        "cylinders": 1,
+        "gears": 3
+      },
+      "aliases": [
+        "Z50M",
+        "Fold-up 50"
+      ],
+      "specializations": [
+        "road"
+      ],
+      "technical_notes": "Classe nominale 50, cylindrée précise et puissance non copiées d’une autre Monkey. La commercialisation japonaise de 1967 ne date ni le tout premier prototype ni toutes les productions export.",
+      "dates": {
+        "commercialization_year": 1967
+      },
+      "technical_sources": {
+        "cylinders": "z50m-history",
+        "gears": "z50m-history"
+      },
+      "relationships": [
+        {
+          "type": "related_to",
+          "target_id": "1963-honda-cz100",
+          "sources": [
+            "z50m-history"
+          ],
+          "note": "Succession documentaire sans fusion des modèles ou des dates de série."
+        }
+      ]
+    },
+    {
+      "id": "1967-yamaha-ds5e",
+      "manufacturer": "Yamaha",
+      "brand": "Yamaha",
+      "name": "DS5-E",
+      "origin_country": "Japon",
+      "status": "production",
+      "description": "La DS5-E de 1967 renouvelle la lignée sportive deux-temps YDS de Yamaha. Son bicylindre de 247 cm³ associe deux carburateurs, le graissage séparé Autolube et un démarreur électrique. Cette génération reste distincte des YDS-3, DS6 et modèles RD ultérieurs.",
+      "construction": {
+        "year": 1967,
+        "precision": "exact",
+        "note": "Modèle de série documenté pour 1967 ; ne date pas la toute première fabrication."
+      },
+      "sources": [
+        "ds5e"
+      ],
+      "technical": {
+        "displacement_cc": 247,
+        "cylinders": 2,
+        "engine_type": "Bicylindre en ligne deux-temps, Autolube",
+        "cooling": "Air",
+        "starting": "Démarreur électrique",
+        "power_hp": 29.5,
+        "power_kw": 21.7,
+        "torque_nm": 27,
+        "weight_kg": 145,
+        "brakes": "Tambours avant et arrière"
+      },
+      "aliases": [
+        "DS5E",
+        "DS5-E"
+      ],
+      "specializations": [
+        "road"
+      ],
+      "technical_notes": "Tableau du modèle 1967 : masse sans qualification sèche ou en ordre de marche inventée ; boîte et vitesse laissées inconnues. Les valeurs des YDS/DS6 ne sont pas transférées.",
+      "relationships": [
+        {
+          "type": "related_to",
+          "target_id": "1964-yamaha-yds3",
+          "sources": [
+            "ds5e"
+          ],
+          "note": "Succède à la lignée YDS ; nouvelle fiche de génération, pas une duplication de millésime."
+        }
+      ]
+    },
+    {
+      "id": "1967-yamaha-as1d",
+      "manufacturer": "Yamaha",
+      "brand": "Yamaha",
+      "name": "AS1-D — bicylindre 125",
+      "origin_country": "Japon",
+      "status": "production",
+      "description": "L’AS1-D est une sportive Yamaha de 1967 à bicylindre deux-temps de 124 cm³. Elle utilise deux carburateurs, le graissage Autolube et une boîte à cinq rapports. Les versions utilitaires, scrambler et machines de course demeurent distinctes.",
+      "construction": {
+        "year": 1967,
+        "precision": "exact",
+        "note": "Modèle de série documenté pour 1967 ; ne date pas la toute première fabrication."
+      },
+      "sources": [
+        "as1d"
+      ],
+      "technical": {
+        "displacement_cc": 124,
+        "cylinders": 2,
+        "engine_type": "Bicylindre en ligne deux-temps, Autolube",
+        "cooling": "Air",
+        "gears": 5,
+        "power_hp": 15,
+        "power_kw": 11,
+        "torque_nm": 12.7,
+        "weight_kg": 98
+      },
+      "aliases": [
+        "AS1-D",
+        "AS1D"
+      ],
+      "specializations": [
+        "road"
+      ],
+      "technical_notes": "La notice constructeur est intitulée AS1-D ; les photos Commons sont légendées AS1-DX et restent approximate tant que l’équivalence exacte de finition n’est pas démontrée. Masse sans qualification inventée, aucune configuration Racing ou scrambler transférée."
+    },
+    {
+      "id": "1967-kawasaki-a7ss",
+      "manufacturer": "Kawasaki",
+      "brand": "Kawasaki",
+      "name": "350 A7SS Avenger — Street Scrambler",
+      "origin_country": "Japon",
+      "status": "production",
+      "description": "La gamme A7 Avenger apparaît en versions route et Street Scrambler en 1967. L’A7SS à échappements relevés emploie un bicylindre deux-temps de 338 cm³ à refroidissement par air et une boîte à cinq rapports. Elle reste distincte de l’A7 routière, de l’A7RS de compétition et des triples S2 ultérieures.",
+      "construction": {
+        "year": 1967,
+        "precision": "exact",
+        "note": "Modèle de série documenté pour 1967 ; ne date pas la toute première fabrication."
+      },
+      "sources": [
+        "a7ss",
+        "a7"
+      ],
+      "technical": {
+        "displacement_cc": 338,
+        "cylinders": 2,
+        "engine_type": "Bicylindre parallèle deux-temps",
+        "cooling": "Air",
+        "gears": 5,
+        "starting": "Kick-starter",
+        "brakes": "Tambours avant et arrière"
+      },
+      "aliases": [
+        "A7SS",
+        "A7 SS",
+        "Avenger Street Scrambler"
+      ],
+      "specializations": [
+        "road",
+        "off_road"
+      ],
+      "technical_notes": "La période de gamme 1967–1971 concerne l’A7SS selon Dumas ; elle ne date pas le tout premier exemplaire. Le tableau Kawasaki concerne la famille A7 : cylindrée, boîte et refroidissement sont corroborés par la notice A7SS. Pas de 42 ch de 1969, de performances ou de masse d’une autre version transférés. La photo Commons est donnée comme A7 de 1968 ; les échappements relevés correspondent à une Street Scrambler, sans certification des numéros ou de chaque pièce. Correspondance approximate signalée.",
+      "dates": {
+        "production_start_year": 1967,
+        "production_end_year": 1971
+      },
+      "date_sources": {
+        "production_start_year": "a7ss",
+        "production_end_year": "a7ss"
+      },
+      "relationships": [
+        {
+          "type": "related_to",
+          "target_id": "1966-kawasaki-a1",
+          "sources": [
+            "a7"
+          ],
+          "note": "Parenté A1/A7 décrite par Kawasaki ; cylindrées et versions distinctes."
+        }
+      ]
+    }
+  ],
+  "attestations": [
+    {
+      "id": "construction-1967-1958-bsa-c15",
+      "vehicle_id": "1958-bsa-c15",
+      "year": 1967,
+      "sources": [
+        "bsa1967"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "Ligne explicite C15 Star 1967 C15G.101 ; ni C25 Barracuda, Police ou Sportsman assimilées. Aucune prolongation automatique en 1968."
+    },
+    {
+      "id": "construction-1967-4",
+      "vehicle_id": "4",
+      "year": 1967,
+      "sources": [
+        "bonneville"
+      ],
+      "historical_status": "production",
+      "specializations": [],
+      "note": "La période de famille T120 décrite par le musée comprend 1967 ; fiche 4 réutilisée sans valider globalement ses anciens chiffres."
+    },
+    {
+      "id": "construction-1967-1960-bmw-r69s",
+      "vehicle_id": "1960-bmw-r69s",
+      "year": 1967,
+      "sources": [
+        "continued-source-e4248b16"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "La période vérifiée 1960–1969 comprend 1967 ; pas de copie des chiffres d’un autre millésime."
+    },
+    {
+      "id": "construction-1967-1962-norton-650ss",
+      "vehicle_id": "1962-norton-650ss",
+      "year": 1967,
+      "sources": [
+        "continued-source-2bbfcbda"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "La période vérifiée 1962–1968 comprend 1967 ; pas de copie des chiffres d’un autre millésime."
+    },
+    {
+      "id": "construction-1967-1963-triumph-tiger90",
+      "vehicle_id": "1963-triumph-tiger90",
+      "year": 1967,
+      "sources": [
+        "continued-source-dbfb4a05"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "La période vérifiée 1962–1968 comprend 1967 ; pas de copie des chiffres d’un autre millésime."
+    }
+  ]
+}

@@ -1,0 +1,462 @@
+{
+  "sources": {
+    "c50": {
+      "url": "https://global.honda/en/Cub/models/1966_super-cub-c50/",
+      "title": "Honda — Super Cub C50, modèle 1966 à moteur OHC",
+      "organization": "Honda",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-23",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "c50-history": {
+      "url": "https://global.honda/en/about/history-digest/75years-history/chapter3/section1_1/",
+      "title": "Honda — C50 OHC de 49 cm³ deux ans après la C65 de 1964",
+      "organization": "Honda",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-23",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "c50-sales": {
+      "url": "https://global.honda/en/newsroom/news/2017/c171019aeng.html",
+      "title": "Honda — chronologie des ventes, Super Cub C50 en 1966",
+      "organization": "Honda",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-23",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "w1": {
+      "url": "https://www.kawasaki.co.uk/en/about-kawasaki/heritage.html",
+      "title": "Kawasaki — W1, lancement 1966, bicylindre parallèle refroidi par air",
+      "organization": "Kawasaki",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-23",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "w1-announcement": {
+      "url": "https://global.kawasaki.com/en/corp/profile/division/motorcycle_engine/history.html",
+      "title": "Kawasaki — chronologie officielle : annonce W1 en 1965",
+      "organization": "Kawasaki Heavy Industries",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-23",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "a1": {
+      "url": "https://content2.kawasaki.com/contentstorage/kmc/newsarticles/media/a72c3b2c-7056-4fe7-9296-0507d66cbede.pdf",
+      "title": "Kawasaki — The Legend of the Samurai, A1 de 1966 et tableau comparatif",
+      "organization": "Kawasaki Motors Corp., U.S.A.",
+      "author": null,
+      "published_at": "2016-03-04",
+      "consulted_at": "2026-12-23",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "yds3c": {
+      "url": "https://global.yamaha-motor.com/showroom/cp/collection/yds-3c/",
+      "title": "Yamaha Communication Plaza — YDS-3C, Big Bear Scrambler de 1966",
+      "organization": "Yamaha Motor",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-23",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "bsa1966": {
+      "url": "https://www.bsaownersclub.co.uk/number-display/6",
+      "title": "BSA Owners Club — C15 Star documentée au registre 1966",
+      "organization": "BSA Owners Club",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-23",
+      "reliability": "B",
+      "type": "archive"
+    },
+    "continued-range-source-b2e5767f": {
+      "url": "https://nationalmotormuseum.org.uk/collections/vehicles/triumph-bonneville-t120r/",
+      "title": "National Motor Museum — Bonneville introduite en 1959, objet T120R de 1962",
+      "organization": "National Motor Museum Trust",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-23",
+      "reliability": "B",
+      "type": "museum",
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    "continued-range-source-b7f881c0": {
+      "url": "https://www.tomcc.org/Triumph/Models",
+      "title": "Profiles of Triumph motorcycles",
+      "organization": "Triumph Owners’ Motor Cycle Club",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-11-25",
+      "reliability": "B",
+      "type": "historical_book",
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    "continued-range-source-8224c7f7": {
+      "url": "https://global.honda/en/Monkey/history/stories/1963/",
+      "title": "Honda — CZ100 achevée fin 1963, production à partir de 1964",
+      "organization": "Honda",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-23",
+      "reliability": "A",
+      "type": "archive",
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    "yds3-1966": {
+      "url": "https://global.yamaha-motor.com/showroom/cp/collection/yds-3_2/",
+      "title": "Yamaha — révision routière YDS-3 de 1966, famille existante",
+      "organization": "Yamaha Motor",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-23",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "continued-source-e4248b16": {
+      "url": "https://www.bmwgroup-classic.com/de/modelle/bmw-motorrad-klassiker/product-description-page.md-613-1.bmw-r-69-s.html",
+      "title": "BMW Group Classic — R 69 S, fabrication 1960–1969",
+      "organization": "BMW Group Archive",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-23",
+      "reliability": "A",
+      "type": "archive",
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    "continued-source-4348afed": {
+      "url": "https://www.bmwgroup-classic.com/de/modelle/bmw-motorrad-klassiker/product-description-page.md-610-1.bmw-r-27.html",
+      "title": "BMW Group Classic — R 27, fabrication 1960–1966",
+      "organization": "BMW Group Archive",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-23",
+      "reliability": "A",
+      "type": "archive",
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    "continued-source-2bbfcbda": {
+      "url": "https://www.nortonownersclub.org/models/heavy-twins",
+      "title": "Norton Model7 — production dès 1949, présentation en 1948",
+      "organization": "Norton Owners Club",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-21",
+      "reliability": "B",
+      "type": "archive",
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    "continued-source-dbfb4a05": {
+      "url": "https://www.tomcc.org/Triumph/Model/18",
+      "title": "Triumph Owners Motor Cycle Club — T90 : fabrication septembre 1962, millésime 1963",
+      "organization": "Triumph Owners Motor Cycle Club",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-23",
+      "reliability": "B",
+      "type": "archive",
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    }
+  },
+  "models": [
+    {
+      "id": "1966-honda-c50",
+      "manufacturer": "Honda",
+      "brand": "Honda",
+      "name": "Super Cub C50 — génération OHC",
+      "origin_country": "Japon",
+      "status": "production",
+      "description": "Honda renouvelle sa petite Super Cub avec la C50 à moteur OHC en 1966. Cette génération conserve l’esprit de la C100 tout en faisant évoluer le dessin et la signalisation. La C50 reste distincte de la C100 à moteur OHV, de la C65 et des Super Cub modernes de plus grosse cylindrée.",
+      "construction": {
+        "year": 1966,
+        "precision": "exact",
+        "note": "Honda renouvelle sa petite Super Cub avec la C50 à moteur OHC en 1966. Cette génération conserve l’esprit de la C100 tout en faisant évoluer le dessin et la signalisation. La C50 reste distincte de la C100 à moteur OHV, de la C65 et des Super Cub modernes de plus grosse cylindrée."
+      },
+      "sources": [
+        "c50",
+        "c50-history",
+        "c50-sales"
+      ],
+      "technical": {
+        "engine_type": "Moteur à arbre à cames en tête (OHC)",
+        "displacement_cc": 49
+      },
+      "dates": {
+        "commercialization_year": 1966
+      },
+      "aliases": [
+        "C50",
+        "Super Cub 50"
+      ],
+      "specializations": [
+        "road"
+      ],
+      "technical_sources": {
+        "displacement_cc": "c50-history"
+      },
+      "date_sources": {
+        "commercialization_year": "c50-sales"
+      },
+      "relationships": [
+        {
+          "type": "related_to",
+          "target_id": "1958-honda-supercub-c100",
+          "sources": [
+            "c50"
+          ],
+          "note": "Nouvelle génération OHC conservant la filiation C100, sans fusion des modèles ni copie de ses chiffres OHV."
+        }
+      ],
+      "technical_notes": "Ventes de C50 en 1966 et cylindrée précise 49 cm³ documentées par Honda. Pas de puissance, boîte, masse ou premier prototype déduits des C100/C65 ou d’une C50 ultérieure. La photo néerlandaise illustre la famille C50 : marché, millésime individuel, pièces et éventuelles modifications ne certifient pas la configuration japonaise de 1966."
+    },
+    {
+      "id": "1966-kawasaki-w1",
+      "manufacturer": "Kawasaki",
+      "brand": "Kawasaki",
+      "name": "650-W1 — routière",
+      "origin_country": "Japon",
+      "status": "production",
+      "description": "Kawasaki documente le lancement de la W1 en 1966, après une annonce déjà portée à sa chronologie en 1965. Cette routière de la classe 650 utilise un bicylindre parallèle refroidi par air. La première W1 reste distincte des W1SS, W1SA et des W175, W230, W650 ou W800 plus récentes.",
+      "construction": {
+        "year": 1966,
+        "precision": "exact",
+        "note": "Kawasaki documente le lancement de la W1 en 1966, après une annonce déjà portée à sa chronologie en 1965. Cette routière de la classe 650 utilise un bicylindre parallèle refroidi par air. La première W1 reste distincte des W1SS, W1SA et des W175, W230, W650 ou W800 plus récentes."
+      },
+      "sources": [
+        "w1",
+        "w1-announcement"
+      ],
+      "technical": {
+        "cylinders": 2,
+        "engine_type": "Bicylindre parallèle",
+        "cooling": "Air"
+      },
+      "dates": {
+        "commercialization_year": 1966
+      },
+      "aliases": [
+        "W1",
+        "650W1",
+        "Kawasaki 650-W1"
+      ],
+      "specializations": [
+        "road"
+      ],
+      "technical_notes": "Annonce 1965 et lancement 1966 sont distingués, sans dater le tout premier prototype ni imposer une première fabrication mondiale. La classe nominale 650 ne devient pas une cylindrée numérique de 650 cm³. Ni performances, freins à disque ou équipements des versions postérieures ni ceux de la W230 exposée à proximité ne sont transférés. La photo prise en 2025 n’est pas datée comme une photo d’époque 1966."
+    },
+    {
+      "id": "1966-kawasaki-a1",
+      "manufacturer": "Kawasaki",
+      "brand": "Kawasaki",
+      "name": "250 A1 Samurai — routière",
+      "origin_country": "Japon",
+      "status": "production",
+      "description": "Kawasaki décrit un prototype Samurai essayé aux États-Unis en février 1966, suivi quelques mois plus tard de machines de série livrées aux concessionnaires. L’A1 routière possède un bicylindre deux-temps de 247 cm³ à admission par distributeurs rotatifs et une boîte à cinq rapports. L’A1R de course, l’A1SS et la plus grosse A7 Avenger demeurent des versions distinctes.",
+      "construction": {
+        "year": 1966,
+        "precision": "exact",
+        "note": "Kawasaki décrit un prototype Samurai essayé aux États-Unis en février 1966, suivi quelques mois plus tard de machines de série livrées aux concessionnaires. L’A1 routière possède un bicylindre deux-temps de 247 cm³ à admission par distributeurs rotatifs et une boîte à cinq rapports. L’A1R de course, l’A1SS et la plus grosse A7 Avenger demeurent des versions distinctes."
+      },
+      "sources": [
+        "a1"
+      ],
+      "technical": {
+        "displacement_cc": 247,
+        "cylinders": 2,
+        "engine_type": "Bicylindre parallèle deux-temps à distributeurs rotatifs",
+        "cooling": "Air",
+        "gears": 5,
+        "starting": "Kick-starter",
+        "brakes": "Tambours avant et arrière"
+      },
+      "dates": {
+        "commercialization_year": 1966
+      },
+      "aliases": [
+        "A1",
+        "250A1",
+        "Samurai 250"
+      ],
+      "specializations": [
+        "road"
+      ],
+      "technical_notes": "Le document distingue le prototype essayé en février 1966 des livraisons de série la même année aux États-Unis ; il ne date pas le tout premier prototype mondial. Seule la colonne A1 Samurai 1966 est retenue : 247 cm³ et cinq rapports. A7 de 338 cm³, Ninja 300 de 2016 et A1R ne sont pas copiées. Masse en livres et puissance non transférées dans des champs métriques sans conversion documentée. Le PDF a été rendu et inspecté ; ses photos protégées ne sont pas reprises dans la galerie."
+    },
+    {
+      "id": "1966-yamaha-yds3c",
+      "manufacturer": "Yamaha",
+      "brand": "Yamaha",
+      "name": "YDS-3C — Big Bear Scrambler",
+      "origin_country": "Japon",
+      "status": "production",
+      "description": "La Yamaha YDS-3C est un scrambler de 1966 développé à partir de la YDS-3 pour les marchés d’exportation. Son bicylindre deux-temps Autolube de 246 cm³ reçoit notamment des échappements latéraux relevés et des protections adaptées aux chemins. Cette version Big Bear reste distincte de la YDS-3 routière et des variantes de compétition.",
+      "construction": {
+        "year": 1966,
+        "precision": "exact",
+        "note": "La Yamaha YDS-3C est un scrambler de 1966 développé à partir de la YDS-3 pour les marchés d’exportation. Son bicylindre deux-temps Autolube de 246 cm³ reçoit notamment des échappements latéraux relevés et des protections adaptées aux chemins. Cette version Big Bear reste distincte de la YDS-3 routière et des variantes de compétition."
+      },
+      "sources": [
+        "yds3c"
+      ],
+      "technical": {
+        "displacement_cc": 246,
+        "cylinders": 2,
+        "engine_type": "Bicylindre en ligne deux-temps, graissage séparé Autolube",
+        "cooling": "Air",
+        "power_hp": 28.8,
+        "power_kw": 21.2,
+        "torque_nm": 24.5,
+        "weight_kg": 159
+      },
+      "dates": {
+        "commercialization_year": 1966
+      },
+      "aliases": [
+        "YDS3C",
+        "Big Bear Scrambler"
+      ],
+      "specializations": [
+        "road",
+        "off_road"
+      ],
+      "relationships": [
+        {
+          "type": "variant_of",
+          "target_id": "1964-yamaha-yds3",
+          "sources": [
+            "yds3c"
+          ],
+          "note": "Version scrambler export explicitement dérivée de la famille routière YDS-3 ; ne pas compter deux familles lorsque le parent est présent."
+        }
+      ],
+      "technical_notes": "Tableau constructeur de la version export : 28,8 PS/21,2 kW, pas les 24 PS de la routière initiale ou les chiffres de sa révision 1966. Masse 159 kg sans qualification inventée. Boîte, vitesse et performances non documentées ici restent inconnues. Les données de cette variante ne sont pas recopiées dans la vue annuelle du parent."
+    }
+  ],
+  "attestations": [
+    {
+      "id": "construction-1966-1958-bsa-c15",
+      "vehicle_id": "1958-bsa-c15",
+      "year": 1966,
+      "sources": [
+        "bsa1966"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "Le registre BSA documente la C15 Star pour 1966 ; la Sportsman et ses équipements ne sont pas copiés. Les D7 de cette année ne sont pas assimilées à la D1 Bantam antérieure."
+    },
+    {
+      "id": "construction-1966-4",
+      "vehicle_id": "4",
+      "year": 1966,
+      "sources": [
+        "continued-range-source-b2e5767f"
+      ],
+      "historical_status": "production",
+      "specializations": [],
+      "note": "La période continue de la T120 décrite par le musée comprend 1966. La fiche 4 est réutilisée sans valider ses anciens chiffres ni reprendre ceux de l’objet 1962."
+    },
+    {
+      "id": "construction-1966-1957-triumph-twentyone",
+      "vehicle_id": "1957-triumph-twentyone",
+      "year": 1966,
+      "sources": [
+        "continued-range-source-b7f881c0"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "La période explicite 1957–1966 de la Twenty-one/3TA comprend 1966 ; cette borne ne sera pas prolongée en 1967 sans nouvelle preuve."
+    },
+    {
+      "id": "construction-1966-1963-honda-cz100",
+      "vehicle_id": "1963-honda-cz100",
+      "year": 1966,
+      "sources": [
+        "continued-range-source-8224c7f7"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "Honda situe le début de la production en 1964 avec une durée de trois ans comprenant 1966. Le statut annuel est production ; la fiche de construction avant série de 1963 reste intacte. Aucun total de production propre à 1966 n’est inventé."
+    },
+    {
+      "id": "construction-1966-1964-yamaha-yds3",
+      "vehicle_id": "1964-yamaha-yds3",
+      "year": 1966,
+      "sources": [
+        "yds3-1966"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "Yamaha documente une révision de la YDS-3 routière en 1966. Une attestation réutilise la famille existante sans fiche de millésime supplémentaire ; ni les 24 PS initiaux ni les 28,8 PS de la YDS-3C ne sont copiés dans cette vue annuelle."
+    },
+    {
+      "id": "construction-1966-1960-bmw-r69s",
+      "vehicle_id": "1960-bmw-r69s",
+      "year": 1966,
+      "sources": [
+        "continued-source-e4248b16"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "La période déjà documentée 1960–1969 comprend 1966. Continuité sans duplication de famille ni copie des équipements d’un autre exemplaire."
+    },
+    {
+      "id": "construction-1966-1960-bmw-r27",
+      "vehicle_id": "1960-bmw-r27",
+      "year": 1966,
+      "sources": [
+        "continued-source-4348afed"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "La période déjà documentée 1960–1966 comprend 1966. Continuité sans duplication de famille ni copie des équipements d’un autre exemplaire."
+    },
+    {
+      "id": "construction-1966-1962-norton-650ss",
+      "vehicle_id": "1962-norton-650ss",
+      "year": 1966,
+      "sources": [
+        "continued-source-2bbfcbda"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "La période déjà documentée 1962–1968 comprend 1966. Continuité sans duplication de famille ni copie des équipements d’un autre exemplaire."
+    },
+    {
+      "id": "construction-1966-1963-triumph-tiger90",
+      "vehicle_id": "1963-triumph-tiger90",
+      "year": 1966,
+      "sources": [
+        "continued-source-dbfb4a05"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "La période déjà documentée 1962–1968 comprend 1966. Continuité sans duplication de famille ni copie des équipements d’un autre exemplaire."
+    }
+  ]
+}

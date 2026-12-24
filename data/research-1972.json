@@ -1,0 +1,114 @@
+{
+  "id": "historical-1972-v1",
+  "title": "Inventaire annuel 1972",
+  "start": 1972,
+  "end": 1972,
+  "consulted_at": "2026-12-24",
+  "references": [
+    {
+      "reference": "001",
+      "name": "Honda Dream CB350 Four",
+      "requested_year": "1972",
+      "region": "Japon",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1972-honda-cb350four",
+      "group": "motorcycle",
+      "source_keys": [
+        "cb350"
+      ],
+      "note": "La Honda Dream CB350 Four est commercialisée en juin 1972. Cette routière adopte un quatre-cylindres en ligne quatre-temps OHC refroidi par air, plus compact que celui de la CB500 Four. Elle reste distincte de la CB350 bicylindre et des modèles CB350 monocylindres modernes.",
+      "reviewed_at": "2026-12-24"
+    },
+    {
+      "reference": "002",
+      "name": "Suzuki GT380",
+      "requested_year": "1972",
+      "region": "Japon",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1972-suzuki-gt380",
+      "group": "motorcycle",
+      "source_keys": [
+        "gt380"
+      ],
+      "note": "La Suzuki GT380 de 1972 est une routière à trois cylindres deux-temps de 371 cm³. Son système Ram Air dirige l’air sur la culasse et accompagne une boîte à six rapports. Un frein avant hydraulique à disque remplace le tambour initial en avril 1972 ; les deux configurations appartiennent donc à cette première année.",
+      "reviewed_at": "2026-12-24"
+    },
+    {
+      "reference": "003",
+      "name": "Kawasaki 750 H2 Mach IV",
+      "requested_year": "1972",
+      "region": "Japon",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1972-kawasaki-h2",
+      "group": "motorcycle",
+      "source_keys": [
+        "h2"
+      ],
+      "note": "La Kawasaki 750 H2 Mach IV arrive sur la route en 1972 avec un trois-cylindres deux-temps refroidi par air. Kawasaki met en avant son disque avant, son allumage électronique et son amortisseur de direction de série. Cette H2 historique est distincte de la H2R de compétition et de la Ninja H2 moderne suralimentée.",
+      "reviewed_at": "2026-12-24"
+    },
+    {
+      "reference": "004",
+      "name": "Yamaha TX750",
+      "requested_year": "1972",
+      "region": "Japon",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1972-yamaha-tx750",
+      "group": "motorcycle",
+      "source_keys": [
+        "tx750"
+      ],
+      "note": "La Yamaha TX750 est documentée par le constructeur comme modèle de série de 1972. Son bicylindre en ligne quatre-temps de 743 cm³ reçoit un balancier d’équilibrage et une lubrification à carter sec. Cette grande routière reste distincte de la TX650 et de la future XS750 à trois cylindres.",
+      "reviewed_at": "2026-12-24"
+    },
+    {
+      "reference": "005",
+      "name": "Bonneville T120",
+      "requested_year": "1972",
+      "region": "Royaume-Uni",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "4",
+      "group": "motorcycle",
+      "source_keys": [
+        "bonneville"
+      ],
+      "note": "La période de famille T120 du musée comprend 1972 ; fiche 4 réutilisée sans valider globalement ses anciens chiffres.",
+      "reviewed_at": "2026-12-24"
+    },
+    {
+      "reference": "006",
+      "name": "R 75/5",
+      "requested_year": "1972",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1970-bmw-r75-5",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-d9546036"
+      ],
+      "note": "La période vérifiée 1969–1973 comprend 1972 ; aucune nouvelle fiche de millésime ni copie des spécifications initiales.",
+      "reviewed_at": "2026-12-24"
+    },
+    {
+      "reference": "007",
+      "name": "R 60/5",
+      "requested_year": "1972",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1970-bmw-r60-5",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-3f3d3b17"
+      ],
+      "note": "La période vérifiée 1969–1973 comprend 1972 ; aucune nouvelle fiche de millésime ni copie des spécifications initiales.",
+      "reviewed_at": "2026-12-24"
+    }
+  ]
+}

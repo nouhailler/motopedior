@@ -1,0 +1,204 @@
+{
+  "id": "historical-1966-v1",
+  "title": "Inventaire annuel 1966",
+  "start": 1966,
+  "end": 1966,
+  "consulted_at": "2026-12-23",
+  "references": [
+    {
+      "reference": "001",
+      "name": "Honda Super Cub C50 — génération OHC",
+      "requested_year": "1966",
+      "region": "Japon",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1966-honda-c50",
+      "group": "motorcycle",
+      "source_keys": [
+        "c50"
+      ],
+      "note": "Honda renouvelle sa petite Super Cub avec la C50 à moteur OHC en 1966. Cette génération conserve l’esprit de la C100 tout en faisant évoluer le dessin et la signalisation. La C50 reste distincte de la C100 à moteur OHV, de la C65 et des Super Cub modernes de plus grosse cylindrée.",
+      "reviewed_at": "2026-12-23"
+    },
+    {
+      "reference": "002",
+      "name": "Kawasaki 650-W1 — routière",
+      "requested_year": "1966",
+      "region": "Japon",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1966-kawasaki-w1",
+      "group": "motorcycle",
+      "source_keys": [
+        "w1"
+      ],
+      "note": "Kawasaki documente le lancement de la W1 en 1966, après une annonce déjà portée à sa chronologie en 1965. Cette routière de la classe 650 utilise un bicylindre parallèle refroidi par air. La première W1 reste distincte des W1SS, W1SA et des W175, W230, W650 ou W800 plus récentes.",
+      "reviewed_at": "2026-12-23"
+    },
+    {
+      "reference": "003",
+      "name": "Kawasaki 250 A1 Samurai — routière",
+      "requested_year": "1966",
+      "region": "Japon",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1966-kawasaki-a1",
+      "group": "motorcycle",
+      "source_keys": [
+        "a1"
+      ],
+      "note": "Kawasaki décrit un prototype Samurai essayé aux États-Unis en février 1966, suivi quelques mois plus tard de machines de série livrées aux concessionnaires. L’A1 routière possède un bicylindre deux-temps de 247 cm³ à admission par distributeurs rotatifs et une boîte à cinq rapports. L’A1R de course, l’A1SS et la plus grosse A7 Avenger demeurent des versions distinctes.",
+      "reviewed_at": "2026-12-23"
+    },
+    {
+      "reference": "004",
+      "name": "Yamaha YDS-3C — Big Bear Scrambler",
+      "requested_year": "1966",
+      "region": "Japon",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1966-yamaha-yds3c",
+      "group": "motorcycle",
+      "source_keys": [
+        "yds3c"
+      ],
+      "note": "La Yamaha YDS-3C est un scrambler de 1966 développé à partir de la YDS-3 pour les marchés d’exportation. Son bicylindre deux-temps Autolube de 246 cm³ reçoit notamment des échappements latéraux relevés et des protections adaptées aux chemins. Cette version Big Bear reste distincte de la YDS-3 routière et des variantes de compétition.",
+      "reviewed_at": "2026-12-23"
+    },
+    {
+      "reference": "005",
+      "name": "Birmingham Small Arms Company C15 Star — premières séries",
+      "requested_year": "1966",
+      "region": "Royaume-Uni",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1958-bsa-c15",
+      "group": "motorcycle",
+      "source_keys": [
+        "bsa1966"
+      ],
+      "note": "Le registre BSA documente la C15 Star pour 1966 ; la Sportsman et ses équipements ne sont pas copiés. Les D7 de cette année ne sont pas assimilées à la D1 Bantam antérieure.",
+      "reviewed_at": "2026-12-23"
+    },
+    {
+      "reference": "006",
+      "name": "Triumph Bonneville T120",
+      "requested_year": "1966",
+      "region": "Royaume-Uni",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "4",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-range-source-b2e5767f"
+      ],
+      "note": "La période continue de la T120 décrite par le musée comprend 1966. La fiche 4 est réutilisée sans valider ses anciens chiffres ni reprendre ceux de l’objet 1962.",
+      "reviewed_at": "2026-12-23"
+    },
+    {
+      "reference": "007",
+      "name": "Triumph Twenty One — T21, premières séries",
+      "requested_year": "1966",
+      "region": "Royaume-Uni",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1957-triumph-twentyone",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-range-source-b7f881c0"
+      ],
+      "note": "La période explicite 1957–1966 de la Twenty-one/3TA comprend 1966 ; cette borne ne sera pas prolongée en 1967 sans nouvelle preuve.",
+      "reviewed_at": "2026-12-23"
+    },
+    {
+      "reference": "008",
+      "name": "Honda Monkey CZ100 — construction avant série",
+      "requested_year": "1966",
+      "region": "Japon",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1963-honda-cz100",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-range-source-8224c7f7"
+      ],
+      "note": "Honda situe le début de la production en 1964 avec une durée de trois ans comprenant 1966. Le statut annuel est production ; la fiche de construction avant série de 1963 reste intacte. Aucun total de production propre à 1966 n’est inventé.",
+      "reviewed_at": "2026-12-23"
+    },
+    {
+      "reference": "009",
+      "name": "Yamaha Sports YDS-3",
+      "requested_year": "1966",
+      "region": "Japon",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1964-yamaha-yds3",
+      "group": "motorcycle",
+      "source_keys": [
+        "yds3-1966"
+      ],
+      "note": "Yamaha documente une révision de la YDS-3 routière en 1966. Une attestation réutilise la famille existante sans fiche de millésime supplémentaire ; ni les 24 PS initiaux ni les 28,8 PS de la YDS-3C ne sont copiés dans cette vue annuelle.",
+      "reviewed_at": "2026-12-23"
+    },
+    {
+      "reference": "010",
+      "name": "BMW R 69 S",
+      "requested_year": "1966",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1960-bmw-r69s",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-e4248b16"
+      ],
+      "note": "La période déjà documentée 1960–1969 comprend 1966. Continuité sans duplication de famille ni copie des équipements d’un autre exemplaire.",
+      "reviewed_at": "2026-12-23"
+    },
+    {
+      "reference": "011",
+      "name": "BMW R 27",
+      "requested_year": "1966",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1960-bmw-r27",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-4348afed"
+      ],
+      "note": "La période déjà documentée 1960–1966 comprend 1966. Continuité sans duplication de famille ni copie des équipements d’un autre exemplaire.",
+      "reviewed_at": "2026-12-23"
+    },
+    {
+      "reference": "012",
+      "name": "Norton Dominator 650SS",
+      "requested_year": "1966",
+      "region": "Royaume-Uni",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1962-norton-650ss",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-2bbfcbda"
+      ],
+      "note": "La période déjà documentée 1962–1968 comprend 1966. Continuité sans duplication de famille ni copie des équipements d’un autre exemplaire.",
+      "reviewed_at": "2026-12-23"
+    },
+    {
+      "reference": "013",
+      "name": "Triumph Tiger 90 — T90 bicylindre",
+      "requested_year": "1966",
+      "region": "Royaume-Uni",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1963-triumph-tiger90",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-dbfb4a05"
+      ],
+      "note": "La période déjà documentée 1962–1968 comprend 1966. Continuité sans duplication de famille ni copie des équipements d’un autre exemplaire.",
+      "reviewed_at": "2026-12-23"
+    }
+  ]
+}

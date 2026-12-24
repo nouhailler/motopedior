@@ -1,0 +1,280 @@
+{
+  "id": "historical-1960-v1",
+  "title": "Inventaire annuel 1960",
+  "start": 1960,
+  "end": 1960,
+  "consulted_at": "2026-12-23",
+  "references": [
+    {
+      "reference": "001",
+      "name": "BMW R 69 S",
+      "requested_year": "1960",
+      "region": "Allemagne",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1960-bmw-r69s",
+      "group": "motorcycle",
+      "source_keys": [
+        "r69s"
+      ],
+      "note": "BMW lance la R 69 S en 1960, avec un bicylindre à plat de 594 cm³ donné pour 42 ch dans son tableau d’archives. Cette sportive reste distincte de la R 69 déjà cataloguée et des versions américaines à fourche télescopique ultérieures. La fiche documente le modèle, sans attribuer à toutes les années les accessoires d’un exemplaire restauré.",
+      "reviewed_at": "2026-12-23"
+    },
+    {
+      "reference": "002",
+      "name": "BMW R 27",
+      "requested_year": "1960",
+      "region": "Allemagne",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1960-bmw-r27",
+      "group": "motorcycle",
+      "source_keys": [
+        "r27"
+      ],
+      "note": "La BMW R 27 est présentée en 1960 comme la remplaçante de la R 26. Son moteur monocylindre est monté sur supports élastiques pour limiter les vibrations transmises au cadre. Le tableau constructeur donne une cylindrée de 247 cm³ et une puissance de 18 ch ; la classe 250 ne remplace pas cette valeur documentaire.",
+      "reviewed_at": "2026-12-23"
+    },
+    {
+      "reference": "003",
+      "name": "Honda Dream CB72 Super Sport",
+      "requested_year": "1960",
+      "region": "Japon",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1960-honda-cb72",
+      "group": "motorcycle",
+      "source_keys": [
+        "cb72"
+      ],
+      "note": "La Honda Dream CB72 Super Sport est présentée au salon japonais en octobre 1960, puis entre en fabrication de série en novembre. Son bicylindre quatre-temps à arbre à cames en tête et son nouveau cadre renforcent l’orientation sportive de Honda. Elle reste distincte de la C72 utilitaire, de la CB77 de 305 cm³ et des préparations de course.",
+      "reviewed_at": "2026-12-23"
+    },
+    {
+      "reference": "004",
+      "name": "Ariel Arrow — première série",
+      "requested_year": "1960",
+      "region": "Royaume-Uni",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1960-ariel-arrow",
+      "group": "motorcycle",
+      "source_keys": [
+        "arrow-museum"
+      ],
+      "note": "L’Ariel Arrow est commercialisée en 1960 selon l’historique du Science Museum Group. Dérivée de la Leader, elle découvre son bicylindre deux-temps et abandonne une partie de la protection enveloppante. L’Arrow initiale reste distincte de la Super Sports Golden Arrow et des révisions de culasses ultérieures.",
+      "reviewed_at": "2026-12-23"
+    },
+    {
+      "reference": "005",
+      "name": "Birmingham Small Arms Company B31 — première série à cadre rigide",
+      "requested_year": "1960",
+      "region": "Royaume-Uni",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1945-bsa-b31",
+      "group": "motorcycle",
+      "source_keys": [
+        "bsa1960"
+      ],
+      "note": "Les registres du BSA Owners Club donnent une ligne de fabrication pour ce modèle en 1960. La famille existante est réutilisée sans copier les chiffres de classe nominale ou les équipements d’une autre variante.",
+      "reviewed_at": "2026-12-23"
+    },
+    {
+      "reference": "006",
+      "name": "Birmingham Small Arms Company Bantam D1 — première série à cadre rigide",
+      "requested_year": "1960",
+      "region": "Royaume-Uni",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1948-bsa-bantam-d1",
+      "group": "motorcycle",
+      "source_keys": [
+        "bsa1960"
+      ],
+      "note": "Les registres du BSA Owners Club donnent une ligne de fabrication pour ce modèle en 1960. La famille existante est réutilisée sans copier les chiffres de classe nominale ou les équipements d’une autre variante.",
+      "reviewed_at": "2026-12-23"
+    },
+    {
+      "reference": "007",
+      "name": "Birmingham Small Arms Company A10 Golden Flash — premières séries",
+      "requested_year": "1960",
+      "region": "Royaume-Uni",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1950-bsa-a10-golden-flash",
+      "group": "motorcycle",
+      "source_keys": [
+        "bsa1960"
+      ],
+      "note": "Les registres du BSA Owners Club donnent une ligne de fabrication pour ce modèle en 1960. La famille existante est réutilisée sans copier les chiffres de classe nominale ou les équipements d’une autre variante.",
+      "reviewed_at": "2026-12-23"
+    },
+    {
+      "reference": "008",
+      "name": "Birmingham Small Arms Company C15 Star — premières séries",
+      "requested_year": "1960",
+      "region": "Royaume-Uni",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1958-bsa-c15",
+      "group": "motorcycle",
+      "source_keys": [
+        "bsa1960"
+      ],
+      "note": "Les registres du BSA Owners Club donnent une ligne de fabrication pour ce modèle en 1960. La famille existante est réutilisée sans copier les chiffres de classe nominale ou les équipements d’une autre variante.",
+      "reviewed_at": "2026-12-23"
+    },
+    {
+      "reference": "009",
+      "name": "Triumph Bonneville T120",
+      "requested_year": "1960",
+      "region": "Royaume-Uni",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "4",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-range-source-b2e5767f"
+      ],
+      "note": "L’historique du musée décrit la période de production continue de la T120 depuis son introduction en 1959 jusqu’au début des années 1970. La fiche 4 est réutilisée pour 1960, sans recopier les spécifications de l’objet 1962 ni les anciennes valeurs non vérifiées.",
+      "reviewed_at": "2026-12-23"
+    },
+    {
+      "reference": "010",
+      "name": "Honda Super Cub C100 — première génération",
+      "requested_year": "1960",
+      "region": "Japon",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1958-honda-supercub-c100",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-range-source-5d8fbfe6"
+      ],
+      "note": "La chronologie Honda situe la fabrication de la C100 à l’usine de Suzuka à partir de 1960. Cette preuve ne déplace ni les premières ventes ni la première fabrication de 1958.",
+      "reviewed_at": "2026-12-23"
+    },
+    {
+      "reference": "011",
+      "name": "Ducati 200 Elite — premières séries",
+      "requested_year": "1960",
+      "region": "Italie",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1959-ducati-200elite",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-range-source-19520304"
+      ],
+      "note": "La période explicitement documentée de la famille Elite comprend 1960 ; la notice décrit aussi un objet de cette année. Continuité sans nouvelle fiche ni transfert des équipements ultérieurs.",
+      "reviewed_at": "2026-12-23"
+    },
+    {
+      "reference": "012",
+      "name": "Norton Dominator Model 99 — premières séries",
+      "requested_year": "1960",
+      "region": "Royaume-Uni",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1956-norton-dominator99",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-range-source-2bbfcbda"
+      ],
+      "note": "La période explicite 1956–1962 de la Dominator 99 couvre 1960. Continuité de famille, sans copie de la configuration d’un autre millésime.",
+      "reviewed_at": "2026-12-23"
+    },
+    {
+      "reference": "013",
+      "name": "NSU Supermax 250",
+      "requested_year": "1960",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1956-nsu-supermax",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-range-source-9caf2977"
+      ],
+      "note": "La période de fabrication explicitement décrite de la Supermax comprend 1960. Continuité sans modifier la première fiche ni lui attribuer les équipements d’un autre exemplaire.",
+      "reviewed_at": "2026-12-23"
+    },
+    {
+      "reference": "014",
+      "name": "BMW R 50 — série initiale",
+      "requested_year": "1960",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1955-bmw-r50",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-2c2de859"
+      ],
+      "note": "La période de fabrication déjà documentée 1955–1960 comprend 1960. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-23"
+    },
+    {
+      "reference": "015",
+      "name": "BMW R 69",
+      "requested_year": "1960",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1955-bmw-r69",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-5a1a9538"
+      ],
+      "note": "La période de fabrication déjà documentée 1955–1960 comprend 1960. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-23"
+    },
+    {
+      "reference": "016",
+      "name": "BMW R 26",
+      "requested_year": "1960",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1956-bmw-r26",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-683935ef"
+      ],
+      "note": "La période de fabrication déjà documentée 1956–1960 comprend 1960. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-23"
+    },
+    {
+      "reference": "017",
+      "name": "BMW R 60 — série initiale",
+      "requested_year": "1960",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1956-bmw-r60",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-240fc5ef"
+      ],
+      "note": "La période de fabrication déjà documentée 1956–1960 comprend 1960. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-23"
+    },
+    {
+      "reference": "018",
+      "name": "BMW R 50 S",
+      "requested_year": "1960",
+      "region": "Allemagne",
+      "decision": "pending",
+      "assessment": "confirmed",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "r50s",
+        "r50s-object"
+      ],
+      "note": "Modèle identifié et daté par BMW et la collection Bald. Intégration différée dans cette sélection visuelle faute de photo réutilisable identifiée avec certitude : les catégories et préfixes Commons ne fournissent pas de R50S validée. Les photos R50 et R50/2 ne sont pas substituées. La candidate reste hors du catalogue des véhicules.",
+      "reviewed_at": "2026-12-23"
+    }
+  ]
+}

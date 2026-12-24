@@ -1,0 +1,159 @@
+{
+  "id": "historical-1969-v1",
+  "title": "Inventaire annuel 1969",
+  "start": 1969,
+  "end": 1969,
+  "consulted_at": "2026-12-24",
+  "references": [
+    {
+      "reference": "001",
+      "name": "Kawasaki 500 H1 Mach III — première génération",
+      "requested_year": "1969",
+      "region": "Japon",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1969-kawasaki-h1",
+      "group": "motorcycle",
+      "source_keys": [
+        "h1"
+      ],
+      "note": "La Kawasaki H1 Mach III est documentée en 1969 comme une sportive de la classe 500 à trois cylindres deux-temps. Son allumage électronique accompagne une conception orientée vers les performances. Elle reste distincte de la H1R de compétition, des H1 à frein avant à disque ultérieures, de la KH500 et de la H2 750.",
+      "reviewed_at": "2026-12-24"
+    },
+    {
+      "reference": "002",
+      "name": "Yamaha DS6 — routière",
+      "requested_year": "1969",
+      "region": "Japon",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1969-yamaha-ds6",
+      "group": "motorcycle",
+      "source_keys": [
+        "ds6"
+      ],
+      "note": "La Yamaha DS6 de 1969 poursuit la lignée sportive deux-temps YDS avec un bicylindre de 246 cm³ à cylindres à cinq lumières. Son réservoir en goutte d’eau et ses instruments séparés renouvellent la présentation. La routière reste distincte de la DS6-C scrambler à échappements relevés.",
+      "reviewed_at": "2026-12-24"
+    },
+    {
+      "reference": "003",
+      "name": "Yamaha AT-1 — Trail 125",
+      "requested_year": "1969",
+      "region": "Japon",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1969-yamaha-at1",
+      "group": "motorcycle",
+      "source_keys": [
+        "at1"
+      ],
+      "note": "La Yamaha AT-1 est un trail de série documenté pour 1969. Elle reprend l’esprit de la DT-1 dans la classe 125, avec un monocylindre deux-temps de 123 cm³ et une boîte à cinq rapports. Elle reste distincte de la DT-1 250 et des AT ultérieures.",
+      "reviewed_at": "2026-12-24"
+    },
+    {
+      "reference": "004",
+      "name": "Suzuki T350",
+      "requested_year": "1969",
+      "region": "Japon",
+      "decision": "pending",
+      "assessment": "confirmed",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "t350"
+      ],
+      "note": "Modèle et tableau 1969 confirmés : 315 cm³, six rapports, 33,5 PS/24,6 kW, 30,7 Nm, 141 kg explicitement à sec. GT350 1971 et ses 154 kg restent distinctes. Intégration différée faute de photo routière réutilisable validée ; le fichier Commons 19. Suzuki T350 -36 (these were fast in their day).jpg montre une préparation de course et est écarté pour la configuration routière. La référence reste hors du catalogue des véhicules.",
+      "reviewed_at": "2026-12-24"
+    },
+    {
+      "reference": "005",
+      "name": "Yamaha FS-1 — sportive 50",
+      "requested_year": "1969",
+      "region": "Japon",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1969-yamaha-fs1",
+      "group": "motorcycle",
+      "source_keys": [
+        "fs1"
+      ],
+      "note": "La Yamaha FS-1 de 1969 est une petite sportive routière à monocylindre deux-temps de 49 cm³. Son cadre à poutre en acier embouti, son réservoir allongé et sa selle sportive lui donnent une silhouette de petite moto. Cette version reste distincte des FS1-E et variantes de marchés ultérieures.",
+      "reviewed_at": "2026-12-24"
+    },
+    {
+      "reference": "006",
+      "name": "CB750 Four",
+      "requested_year": "1969",
+      "region": "Japon",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "2",
+      "group": "motorcycle",
+      "source_keys": [
+        "cb750"
+      ],
+      "note": "Honda documente les exportations États-Unis/Canada en avril 1969 et la vente japonaise en août. La fiche CB750 Four 2 est réutilisée ; le prototype exposé en octobre 1968 n’est pas une vente 1968 ni une date de toute première construction. Les anciens chiffres restent à revoir globalement.",
+      "reviewed_at": "2026-12-24"
+    },
+    {
+      "reference": "007",
+      "name": "T500 — génération 1968",
+      "requested_year": "1969",
+      "region": "Japon",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1968-suzuki-t500",
+      "group": "motorcycle",
+      "source_keys": [
+        "t500-revision"
+      ],
+      "note": "Révision T500 explicitement documentée en 1969 sur la page constructeur : modifications de géométrie et équipements. Famille 1968 réutilisée sans fiche de millésime supplémentaire ; ses 193 kg restent inchangés, les 190 kg de 1969 ne sont pas copiés dans la vue annuelle.",
+      "reviewed_at": "2026-12-24"
+    },
+    {
+      "reference": "008",
+      "name": "Bonneville T120",
+      "requested_year": "1969",
+      "region": "Royaume-Uni",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "4",
+      "group": "motorcycle",
+      "source_keys": [
+        "bonneville"
+      ],
+      "note": "La période de famille T120 du musée comprend 1969 ; fiche 4 réutilisée sans valider globalement les anciens chiffres.",
+      "reviewed_at": "2026-12-24"
+    },
+    {
+      "reference": "009",
+      "name": "R 69 S",
+      "requested_year": "1969",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1960-bmw-r69s",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-e4248b16"
+      ],
+      "note": "La période vérifiée 1960–1969 comprend 1969 ; pas de duplication ni de copie des chiffres d’un autre millésime.",
+      "reviewed_at": "2026-12-24"
+    },
+    {
+      "reference": "010",
+      "name": "350 A7SS Avenger — Street Scrambler",
+      "requested_year": "1969",
+      "region": "Japon",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1967-kawasaki-a7ss",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-3413b0e2"
+      ],
+      "note": "La période vérifiée 1967–1971 comprend 1969 ; pas de duplication ni de copie des chiffres d’un autre millésime.",
+      "reviewed_at": "2026-12-24"
+    }
+  ]
+}

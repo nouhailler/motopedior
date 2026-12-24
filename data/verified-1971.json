@@ -1,0 +1,326 @@
+{
+  "sources": {
+    "cb500": {
+      "url": "https://global.honda/en/CB/history/stories/1971_2/",
+      "title": "Honda — Dream CB500 Four de 1971, première série à Hamamatsu vers mars",
+      "organization": "Honda",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-24",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "cb500-jp": {
+      "url": "https://global.honda/jp/CB/history/stories/1971_2/",
+      "title": "Honda japonais — CB500 Four, 48 PS et masse sèche 184 kg",
+      "organization": "Honda",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-24",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "gt750-jp": {
+      "url": "https://www.suzuki.co.jp/suzuki_digital_library/2_moto/ss2_003.html",
+      "title": "Suzuki Digital Library japonais — GT750 1971 à refroidissement liquide",
+      "organization": "Suzuki Motor Corporation",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-24",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "gt750-en": {
+      "url": "https://www.globalsuzuki.com/motorcycle/smgs/digital-archive/2_bike/ss2_003.php",
+      "title": "Suzuki Digital Library anglais — GT750 1971, tableau et unités de puissance/couple",
+      "organization": "Suzuki Motor Corporation",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-24",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "ducati": {
+      "url": "https://www.ducati.com/ww/en/heritage/1962-1989/750-gt",
+      "title": "Ducati Heritage — 750 GT, entrée en production en 1971",
+      "organization": "Ducati",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-24",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "ducati-fr": {
+      "url": "https://www.ducati.com/fr/fr/heritage/1962-1989/750-gt",
+      "title": "Ducati Héritage français — premier prototype hiver 1970, 60 cv et GT routière sans Desmo",
+      "organization": "Ducati",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-24",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "hx90": {
+      "url": "https://global.yamaha-motor.com/showroom/cp/collection/hx90/",
+      "title": "Yamaha Communication Plaza — HX90 de 1971, production jusqu’en 1974",
+      "organization": "Yamaha Motor",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-24",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "bonneville": {
+      "url": "https://nationalmotormuseum.org.uk/collections/vehicles/triumph-bonneville-t120r/",
+      "title": "National Motor Museum — Bonneville introduite en 1959, objet T120R de 1962",
+      "organization": "National Motor Museum Trust",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-23",
+      "reliability": "B",
+      "type": "museum",
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    "continued-source-3413b0e2": {
+      "url": "https://www.moto-collection.org/moto-collection/fmd-moto-Kawasaki-2407.htm",
+      "title": "François-Marie Dumas — A7SS Avenger, gamme 1967–1971",
+      "organization": "Moto Collection — François-Marie Dumas",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-24",
+      "reliability": "B",
+      "type": "archive",
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    "continued-source-d9546036": {
+      "url": "https://www.bmwgroup-classic.com/en/models/bmw-motorcycle-classics/product-description-page.md-619-1.bmw-r-75-5.html",
+      "title": "BMW Group Classic — R75/5, production 1969–1973",
+      "organization": "BMW Group Classic",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-24",
+      "reliability": "A",
+      "type": "archive",
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    "continued-source-3f3d3b17": {
+      "url": "https://www.bmwgroup-classic.com/en/models/bmw-motorcycle-classics/product-description-page.md-618-1.bmw-r-60-5.html",
+      "title": "BMW Group Classic — R60/5, production débutée en septembre 1969 et poursuivie jusqu’en 1973",
+      "organization": "BMW Group Classic",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-24",
+      "reliability": "A",
+      "type": "archive",
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    }
+  },
+  "models": [
+    {
+      "id": "1971-honda-cb500four",
+      "manufacturer": "Honda",
+      "brand": "Honda",
+      "name": "Dream CB500 Four",
+      "origin_country": "Japon",
+      "status": "production",
+      "description": "La Honda Dream CB500 Four élargit en 1971 la gamme de routières à quatre cylindres de la marque. Son moteur quatre-temps OHC privilégie une conduite plus douce que la CB750 Four. La CB500 Four reste distincte de la CB550, de la CB500 Twin et des CB500 bicylindres modernes.",
+      "construction": {
+        "year": 1971,
+        "precision": "exact",
+        "note": "Modèle de série documenté pour 1971, distinct de la date d’un prototype antérieur."
+      },
+      "sources": [
+        "cb500",
+        "cb500-jp"
+      ],
+      "technical": {
+        "cylinders": 4,
+        "engine_type": "Quatre cylindres en ligne quatre-temps OHC",
+        "cooling": "Air",
+        "power_hp": 48,
+        "weight_kg": 184
+      },
+      "aliases": [
+        "CB500 Four",
+        "CB 500 Four"
+      ],
+      "specializations": [
+        "road"
+      ],
+      "technical_notes": "Classe 500 nominale, cylindrée précise inconnue dans le lot ; aucun chiffre de CB750/CB550 transféré. Puissance 48 PS et masse À SEC 184 kg confirmées par le texte japonais : la version anglaise répète CB750 dans la phrase comparative par erreur. Première série montrée vers mars 1971, pas une date de tout premier prototype. Photo K2 d’une évolution ultérieure explicitement approximative.",
+      "technical_sources": {
+        "power_hp": "cb500-jp",
+        "weight_kg": "cb500-jp"
+      },
+      "dates": {
+        "production_start_year": 1971
+      },
+      "date_sources": {
+        "production_start_year": "cb500"
+      },
+      "relationships": [
+        {
+          "type": "related_to",
+          "target_id": "2",
+          "sources": [
+            "cb500"
+          ],
+          "note": "Extension de la gamme quatre-cylindres, modèles CB500 et CB750 distincts sans fusion des fiches."
+        }
+      ]
+    },
+    {
+      "id": "1971-suzuki-gt750",
+      "manufacturer": "Suzuki",
+      "brand": "Suzuki",
+      "name": "GT750 — première génération",
+      "origin_country": "Japon",
+      "status": "production",
+      "description": "La Suzuki GT750 documentée pour 1971 emploie un trois-cylindres deux-temps de 738 cm³ refroidi par liquide. Cette grande routière, surnommée Water Buffalo, associe une boîte à cinq rapports à un moteur de 67 PS. Les versions ultérieures et préparations de course restent distinctes de cette première génération.",
+      "construction": {
+        "year": 1971,
+        "precision": "exact",
+        "note": "Modèle de série documenté pour 1971, distinct de la date d’un prototype antérieur."
+      },
+      "sources": [
+        "gt750-jp",
+        "gt750-en"
+      ],
+      "technical": {
+        "displacement_cc": 738,
+        "cylinders": 3,
+        "engine_type": "Trois cylindres en ligne deux-temps",
+        "cooling": "Liquide",
+        "gears": 5,
+        "power_hp": 67,
+        "power_kw": 49.3,
+        "torque_nm": 75.5,
+        "weight_kg": 235
+      },
+      "aliases": [
+        "GT 750",
+        "Water Buffalo"
+      ],
+      "specializations": [
+        "road"
+      ],
+      "technical_notes": "Masse 235 kg indiquée Wet en anglais et équipée en japonais, pas une masse sèche. La ligne air-cooled du tableau anglais contredit son texte et la notice japonaise, qui confirment le refroidissement liquide ; la coquille n’est pas copiée. Les 49,3 kW et 75,5 Nm proviennent des unités de la page anglaise. Pas de disques avant ou chiffres d’une évolution ultérieure transférés ; ni première construction ni vente mondiale déduites du seul millésime.",
+      "technical_sources": {
+        "cooling": "gt750-jp",
+        "power_kw": "gt750-en",
+        "torque_nm": "gt750-en"
+      }
+    },
+    {
+      "id": "1971-ducati-750gt",
+      "manufacturer": "Ducati",
+      "brand": "Ducati",
+      "name": "750 GT",
+      "origin_country": "Italie",
+      "status": "production",
+      "description": "La Ducati 750 GT entre en production en 1971 avec un bicylindre en L de 748 cm³ dessiné par Fabio Taglioni. Sa distribution à couples coniques accompagne le passage de la marque aux grands bicylindres routiers. La GT reste distincte des machines de course d’Imola et des 750 SS Desmo.",
+      "construction": {
+        "year": 1971,
+        "precision": "exact",
+        "note": "Modèle de série documenté pour 1971, distinct de la date d’un prototype antérieur."
+      },
+      "sources": [
+        "ducati",
+        "ducati-fr"
+      ],
+      "technical": {
+        "displacement_cc": 748,
+        "cylinders": 2,
+        "engine_type": "Bicylindre en L à distribution par couples coniques",
+        "power_hp": 60,
+        "weight_kg": 185
+      },
+      "aliases": [
+        "750GT",
+        "GT 750"
+      ],
+      "specializations": [
+        "road"
+      ],
+      "technical_notes": "Masse À SEC 185 kg et 60 cv selon Ducati en français. Prototype prêt à l’hiver 1970 et série en 1971 distingués ; la distribution desmodromique des machines de course n’est pas transférée à la GT routière. Photos données comme 1972, explicitement approximatives pour la livraison initiale 1971 ; boîte, puissance kW et autres chiffres non déduits d’une autre version.",
+      "technical_sources": {
+        "power_hp": "ducati-fr"
+      },
+      "dates": {
+        "prototype_year": 1970,
+        "production_start_year": 1971
+      },
+      "date_sources": {
+        "prototype_year": "ducati-fr",
+        "production_start_year": "ducati"
+      }
+    }
+  ],
+  "attestations": [
+    {
+      "id": "construction-1971-1971-ducati-750gt",
+      "vehicle_id": "1971-ducati-750gt",
+      "year": 1971,
+      "sources": [
+        "ducati",
+        "ducati-fr"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "Production de série en 1971 distincte du prototype de l’hiver 1970. Les caractéristiques de la GT de série restent sur la fiche globale sourcée ; la vue annuelle ne les recopie pas."
+    },
+    {
+      "id": "construction-1971-4",
+      "vehicle_id": "4",
+      "year": 1971,
+      "sources": [
+        "bonneville"
+      ],
+      "historical_status": "production",
+      "specializations": [],
+      "note": "La période de famille T120 du musée comprend 1971 ; fiche 4 réutilisée sans valider globalement ses anciens chiffres."
+    },
+    {
+      "id": "construction-1971-1967-kawasaki-a7ss",
+      "vehicle_id": "1967-kawasaki-a7ss",
+      "year": 1971,
+      "sources": [
+        "continued-source-3413b0e2"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road",
+        "off_road"
+      ],
+      "note": "La période vérifiée 1967–1971 comprend 1971 ; aucune nouvelle fiche de millésime ni copie des spécifications initiales."
+    },
+    {
+      "id": "construction-1971-1970-bmw-r75-5",
+      "vehicle_id": "1970-bmw-r75-5",
+      "year": 1971,
+      "sources": [
+        "continued-source-d9546036"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "La période vérifiée 1969–1973 comprend 1971 ; aucune nouvelle fiche de millésime ni copie des spécifications initiales."
+    },
+    {
+      "id": "construction-1971-1970-bmw-r60-5",
+      "vehicle_id": "1970-bmw-r60-5",
+      "year": 1971,
+      "sources": [
+        "continued-source-3f3d3b17"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "La période vérifiée 1969–1973 comprend 1971 ; aucune nouvelle fiche de millésime ni copie des spécifications initiales."
+    }
+  ]
+}

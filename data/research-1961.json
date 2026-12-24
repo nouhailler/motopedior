@@ -1,0 +1,249 @@
+{
+  "id": "historical-1961-v1",
+  "title": "Inventaire annuel 1961",
+  "start": 1961,
+  "end": 1961,
+  "consulted_at": "2026-12-23",
+  "references": [
+    {
+      "reference": "001",
+      "name": "Honda Monkey Z100 — machine de parc",
+      "requested_year": "1961",
+      "region": "Japon",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1961-honda-monkey-z100",
+      "group": "motorcycle",
+      "source_keys": [
+        "monkey-model"
+      ],
+      "note": "La Honda Monkey Z100 est construite pour les attractions motorisées des parcs Tama Tech et Ikoma Tech ouverts en 1961. Son moteur quatre-temps OHV de la classe 50, ses petites roues et ses trois rapports à embrayage centrifuge lui donnent une silhouette singulière. Cette machine de parc précède la CZ100 et les Monkey routières ultérieures ; elle n’est pas présentée comme une moto déjà commercialisée au grand public.",
+      "reviewed_at": "2026-12-23"
+    },
+    {
+      "reference": "002",
+      "name": "Honda CB77 Super Hawk 305 — gamme américaine",
+      "requested_year": "1961",
+      "region": "Japon",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1961-honda-cb77",
+      "group": "motorcycle",
+      "source_keys": [
+        "cb77-us"
+      ],
+      "note": "Honda documente le début des ventes américaines de la CB77 Super Hawk en 1961. La sportive de 305 cm³ reste distincte de la CB72 de la classe 250. Le repère 1961 concerne ici sa présence dans la gamme américaine : le même historique montre une Dream CB77 dès 1960, sans faire de 1961 la toute première construction mondiale.",
+      "reviewed_at": "2026-12-23"
+    },
+    {
+      "reference": "003",
+      "name": "Honda RC162 — Grand Prix 250",
+      "requested_year": "1961",
+      "region": "Japon",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1961-honda-rc162",
+      "group": "motorcycle",
+      "source_keys": [
+        "rc162"
+      ],
+      "note": "La Honda RC162 est engagée en Grand Prix 250 en 1961 et participe aux premiers titres mondiaux de la marque dans cette catégorie. Son quatre-cylindres quatre-temps de 249 cm³ à double arbre à cames en tête distingue cette machine d’usine des routières de la famille CB. Les RC160, RC161, RC163 et les six-cylindres ultérieures ne sont pas assimilées à la RC162.",
+      "reviewed_at": "2026-12-23"
+    },
+    {
+      "reference": "004",
+      "name": "Ariel Arrow Super Sports — Golden Arrow",
+      "requested_year": "1961",
+      "region": "Royaume-Uni",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1961-ariel-supersports",
+      "group": "motorcycle",
+      "source_keys": [
+        "ariel-ss"
+      ],
+      "note": "L’Arrow Super Sports, surnommée Golden Arrow, apparaît en 1961 comme une version plus sportive de l’Ariel Arrow. Son bicylindre deux-temps de 247 cm³ et sa présentation spécifique la distinguent de la version standard déjà cataloguée. Les préparations de course et les carénages ajoutés par les propriétaires ne deviennent pas des équipements de livraison.",
+      "reviewed_at": "2026-12-23"
+    },
+    {
+      "reference": "005",
+      "name": "Birmingham Small Arms Company Bantam D1 — première série à cadre rigide",
+      "requested_year": "1961",
+      "region": "Royaume-Uni",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1948-bsa-bantam-d1",
+      "group": "motorcycle",
+      "source_keys": [
+        "bsa1961"
+      ],
+      "note": "Le registre du BSA Owners Club documente ce modèle pour 1961. Continuité de la famille existante ; les variantes SS80, Scrambles, Trials et leurs équipements ne sont pas copiés.",
+      "reviewed_at": "2026-12-23"
+    },
+    {
+      "reference": "006",
+      "name": "Birmingham Small Arms Company A10 Golden Flash — premières séries",
+      "requested_year": "1961",
+      "region": "Royaume-Uni",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1950-bsa-a10-golden-flash",
+      "group": "motorcycle",
+      "source_keys": [
+        "bsa1961"
+      ],
+      "note": "Le registre du BSA Owners Club documente ce modèle pour 1961. Continuité de la famille existante ; les variantes SS80, Scrambles, Trials et leurs équipements ne sont pas copiés.",
+      "reviewed_at": "2026-12-23"
+    },
+    {
+      "reference": "007",
+      "name": "Birmingham Small Arms Company C15 Star — premières séries",
+      "requested_year": "1961",
+      "region": "Royaume-Uni",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1958-bsa-c15",
+      "group": "motorcycle",
+      "source_keys": [
+        "bsa1961"
+      ],
+      "note": "Le registre du BSA Owners Club documente ce modèle pour 1961. Continuité de la famille existante ; les variantes SS80, Scrambles, Trials et leurs équipements ne sont pas copiés.",
+      "reviewed_at": "2026-12-23"
+    },
+    {
+      "reference": "008",
+      "name": "Triumph Bonneville T120",
+      "requested_year": "1961",
+      "region": "Royaume-Uni",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "4",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-range-source-b2e5767f"
+      ],
+      "note": "La période de production de la T120 décrite par le musée comprend 1961. La fiche 4 est réutilisée sans recopier les chiffres de l’objet 1962 ou les anciennes valeurs non vérifiées.",
+      "reviewed_at": "2026-12-23"
+    },
+    {
+      "reference": "009",
+      "name": "Honda Super Cub C100 — première génération",
+      "requested_year": "1961",
+      "region": "Japon",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1958-honda-supercub-c100",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-range-source-5d8fbfe6"
+      ],
+      "note": "La chronologie Honda documente la production de C100 par composants à Taïwan en 1961, distincte du lancement japonais de 1958 et des générations OHC ultérieures.",
+      "reviewed_at": "2026-12-23"
+    },
+    {
+      "reference": "010",
+      "name": "Ducati 200 Elite — premières séries",
+      "requested_year": "1961",
+      "region": "Italie",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1959-ducati-200elite",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-range-source-19520304"
+      ],
+      "note": "La période explicite 1959–1965 de la famille Elite comprend 1961. Continuité annuelle sans supposer que tous les millésimes ont la configuration de la première série.",
+      "reviewed_at": "2026-12-23"
+    },
+    {
+      "reference": "011",
+      "name": "Norton Dominator Model 99 — premières séries",
+      "requested_year": "1961",
+      "region": "Royaume-Uni",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1956-norton-dominator99",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-range-source-2bbfcbda"
+      ],
+      "note": "La période explicite 1956–1962 de la Dominator 99 comprend 1961. Les versions SS et leurs modifications de culasse ne sont pas copiées sur la fiche initiale.",
+      "reviewed_at": "2026-12-23"
+    },
+    {
+      "reference": "012",
+      "name": "NSU Supermax 250",
+      "requested_year": "1961",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1956-nsu-supermax",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-range-source-9caf2977"
+      ],
+      "note": "La période de fabrication explicitement décrite de la Supermax comprend 1961. Continuité sans nouvelle fiche ni transfert de spécifications d’un autre exemplaire.",
+      "reviewed_at": "2026-12-23"
+    },
+    {
+      "reference": "013",
+      "name": "Ariel Motors Ltd Arrow — première série",
+      "requested_year": "1961",
+      "region": "Royaume-Uni",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1960-ariel-arrow",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-range-source-be3185c9"
+      ],
+      "note": "L’historique distingue la révision de l’Arrow standard pour 1961 et l’ajout de la Super Sports. Une attestation conserve l’Arrow standard sans lui attribuer les caractéristiques de la Golden Arrow.",
+      "reviewed_at": "2026-12-23"
+    },
+    {
+      "reference": "014",
+      "name": "Honda Dream CB72 Super Sport",
+      "requested_year": "1961",
+      "region": "Japon",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1960-honda-cb72",
+      "group": "motorcycle",
+      "source_keys": [
+        "hawk-us"
+      ],
+      "note": "Honda documente la CB72 HAWK250 dans la gamme américaine de 1961. Continuité de la famille présentée et fabriquée au Japon en 1960 ; les spécifications japonaises et américaines ne sont pas automatiquement assimilées.",
+      "reviewed_at": "2026-12-23"
+    },
+    {
+      "reference": "015",
+      "name": "BMW R 69 S",
+      "requested_year": "1961",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1960-bmw-r69s",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-e4248b16"
+      ],
+      "note": "La période de fabrication déjà documentée 1960–1969 comprend 1961. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-23"
+    },
+    {
+      "reference": "016",
+      "name": "BMW R 27",
+      "requested_year": "1961",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1960-bmw-r27",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-4348afed"
+      ],
+      "note": "La période de fabrication déjà documentée 1960–1966 comprend 1961. Continuité de famille, sans création d’un millésime ni copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,424 @@
+{
+  "sources": {
+    "cb450": {
+      "url": "https://global.honda/en/CB/history/stories/1965/",
+      "title": "Honda — lancement de la Dream CB450 en 1965",
+      "organization": "Honda",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-23",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "ym1": {
+      "url": "https://global.yamaha-motor.com/showroom/cp/collection/ym1/",
+      "title": "Yamaha Communication Plaza — YM1, modèle de série 1965",
+      "organization": "Yamaha Motor",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-23",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "t20": {
+      "url": "https://www.globalsuzuki.com/motorcycle/smgs/digital-archive/2_bike/ss2_008.php",
+      "title": "Suzuki Digital Library — Colleda 250T20, rubrique 1965",
+      "organization": "Suzuki",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-23",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "gt250": {
+      "url": "https://www.royalenfield.com/us/en/goodwoodrevival/blog/goodwood-revival-2015-on-day-two/",
+      "title": "Royal Enfield — Continental GT britannique 250 du modèle 1965 exposée à Goodwood",
+      "organization": "Royal Enfield",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-23",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "enfield-history": {
+      "url": "https://www.royalenfield.com/uk/en/our-world/since-1901/",
+      "title": "Royal Enfield — chronologie, lancement Continental GT en 1964 et histoire de Redditch",
+      "organization": "Royal Enfield",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-23",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "bsa1965": {
+      "url": "https://www.bsaownersclub.co.uk/number-display/6",
+      "title": "BSA Owners Club — registre 1965 : D1 Bantam et C15 Star",
+      "organization": "BSA Owners Club",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-23",
+      "reliability": "B",
+      "type": "archive"
+    },
+    "continued-range-source-19520304": {
+      "url": "https://www.moto-collection.org/moto-collection/fmd-moto-Ducati-10363.htm",
+      "title": "Moto Collection — Ducati 200 Elite, gamme 1959–1965 et versions",
+      "organization": "Hugues Desceliers / Moto Collection François-Marie Dumas",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-23",
+      "reliability": "B",
+      "type": "specialist_press",
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    "continued-range-source-b2e5767f": {
+      "url": "https://nationalmotormuseum.org.uk/collections/vehicles/triumph-bonneville-t120r/",
+      "title": "National Motor Museum — Bonneville introduite en 1959, objet T120R de 1962",
+      "organization": "National Motor Museum Trust",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-23",
+      "reliability": "B",
+      "type": "museum",
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    "continued-range-source-b7f881c0": {
+      "url": "https://www.tomcc.org/Triumph/Models",
+      "title": "Profiles of Triumph motorcycles",
+      "organization": "Triumph Owners’ Motor Cycle Club",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-11-25",
+      "reliability": "B",
+      "type": "historical_book",
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    "continued-range-source-8224c7f7": {
+      "url": "https://global.honda/en/Monkey/history/stories/1963/",
+      "title": "Honda — CZ100 achevée fin 1963, production à partir de 1964",
+      "organization": "Honda",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-23",
+      "reliability": "A",
+      "type": "archive",
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    "continued-source-e4248b16": {
+      "url": "https://www.bmwgroup-classic.com/de/modelle/bmw-motorrad-klassiker/product-description-page.md-613-1.bmw-r-69-s.html",
+      "title": "BMW Group Classic — R 69 S, fabrication 1960–1969",
+      "organization": "BMW Group Archive",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-23",
+      "reliability": "A",
+      "type": "archive",
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    "continued-source-4348afed": {
+      "url": "https://www.bmwgroup-classic.com/de/modelle/bmw-motorrad-klassiker/product-description-page.md-610-1.bmw-r-27.html",
+      "title": "BMW Group Classic — R 27, fabrication 1960–1966",
+      "organization": "BMW Group Archive",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-23",
+      "reliability": "A",
+      "type": "archive",
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    "continued-source-2bbfcbda": {
+      "url": "https://www.nortonownersclub.org/models/heavy-twins",
+      "title": "Norton Model7 — production dès 1949, présentation en 1948",
+      "organization": "Norton Owners Club",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-21",
+      "reliability": "B",
+      "type": "archive",
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    "continued-source-dbfb4a05": {
+      "url": "https://www.tomcc.org/Triumph/Model/18",
+      "title": "Triumph Owners Motor Cycle Club — T90 : fabrication septembre 1962, millésime 1963",
+      "organization": "Triumph Owners Motor Cycle Club",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-23",
+      "reliability": "B",
+      "type": "archive",
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    }
+  },
+  "models": [
+    {
+      "id": "1965-honda-cb450",
+      "manufacturer": "Honda",
+      "brand": "Honda",
+      "name": "Dream CB450 — première série",
+      "origin_country": "Japon",
+      "status": "production",
+      "description": "La Honda Dream CB450 est lancée en 1965 avec un bicylindre quatre-temps à double arbre à cames en tête. Honda annonce 43 PS pour cette routière de la classe 450, destinée à concurrencer des machines de plus grosse cylindrée. La première série reste distincte de la refonte de 1968, des CB450 ultérieures et de la Nighthawk.",
+      "construction": {
+        "year": 1965,
+        "precision": "exact",
+        "note": "La Honda Dream CB450 est lancée en 1965 avec un bicylindre quatre-temps à double arbre à cames en tête. Honda annonce 43 PS pour cette routière de la classe 450, destinée à concurrencer des machines de plus grosse cylindrée. La première série reste distincte de la refonte de 1968, des CB450 ultérieures et de la Nighthawk."
+      },
+      "sources": [
+        "cb450"
+      ],
+      "technical": {
+        "cylinders": 2,
+        "engine_type": "Bicylindre quatre-temps à double arbre à cames en tête",
+        "cooling": "Air",
+        "power_hp": 43
+      },
+      "dates": {
+        "commercialization_year": 1965
+      },
+      "aliases": [
+        "CB450 première série",
+        "CB450 K0",
+        "Black Bomber"
+      ],
+      "specializations": [
+        "road"
+      ],
+      "technical_notes": "Le récit constructeur documente 1965 et 43 PS, en chevaux métriques. La classe commerciale 450 ne devient pas une cylindrée précise de 450 cm³. Les chiffres de versions postérieures, de la CB77 ou de la Nighthawk ne sont pas copiés. Pas de premier prototype ou de quantité totale inventée ; aucune prétention de première moto DOHC mondiale."
+    },
+    {
+      "id": "1965-yamaha-ym1",
+      "manufacturer": "Yamaha",
+      "brand": "Yamaha",
+      "name": "YM1",
+      "origin_country": "Japon",
+      "status": "production",
+      "description": "La Yamaha YM1 figure dans la collection du constructeur comme un modèle de série de 1965. Son bicylindre deux-temps de 305 cm³ reçoit le graissage séparé Autolube, deux carburateurs et une boîte à cinq rapports. Elle élargit la gamme sportive sans être assimilée aux YDS de la classe 250 ou à la YM2 ultérieure.",
+      "construction": {
+        "year": 1965,
+        "precision": "exact",
+        "note": "La Yamaha YM1 figure dans la collection du constructeur comme un modèle de série de 1965. Son bicylindre deux-temps de 305 cm³ reçoit le graissage séparé Autolube, deux carburateurs et une boîte à cinq rapports. Elle élargit la gamme sportive sans être assimilée aux YDS de la classe 250 ou à la YM2 ultérieure."
+      },
+      "sources": [
+        "ym1"
+      ],
+      "technical": {
+        "displacement_cc": 305,
+        "cylinders": 2,
+        "engine_type": "Bicylindre en ligne deux-temps, graissage séparé Autolube",
+        "cooling": "Air",
+        "gears": 5,
+        "power_hp": 27,
+        "power_kw": 19.9,
+        "torque_nm": 27.5,
+        "weight_kg": 163
+      },
+      "dates": {
+        "commercialization_year": 1965
+      },
+      "aliases": [
+        "YM-1"
+      ],
+      "specializations": [
+        "road"
+      ],
+      "technical_notes": "Chiffres du tableau constructeur à la sortie du modèle : 27 PS/19,9 kW, cinq rapports. La masse de 163 kg n’est pas qualifiée à sec ou en ordre de marche. Les records, essais de vitesse et valeurs de la YM2 ne sont pas généralisés aux exemplaires de 1965."
+    },
+    {
+      "id": "1965-suzuki-t20",
+      "manufacturer": "Suzuki",
+      "brand": "Suzuki",
+      "name": "Colleda 250 T20",
+      "origin_country": "Japon",
+      "status": "production",
+      "description": "La Suzuki Colleda 250 T20 est documentée dans les archives du constructeur pour 1965. Son bicylindre deux-temps de 247 cm³ est associé à une boîte à six rapports, un élément marquant de cette sportive. Les Colleda T10 précédentes, les appellations commerciales selon les marchés et la GT250 ultérieure ne sont pas confondues avec sa configuration japonaise.",
+      "construction": {
+        "year": 1965,
+        "precision": "exact",
+        "note": "La Suzuki Colleda 250 T20 est documentée dans les archives du constructeur pour 1965. Son bicylindre deux-temps de 247 cm³ est associé à une boîte à six rapports, un élément marquant de cette sportive. Les Colleda T10 précédentes, les appellations commerciales selon les marchés et la GT250 ultérieure ne sont pas confondues avec sa configuration japonaise."
+      },
+      "sources": [
+        "t20"
+      ],
+      "technical": {
+        "displacement_cc": 247,
+        "cylinders": 2,
+        "engine_type": "Bicylindre deux-temps",
+        "cooling": "Air",
+        "gears": 6,
+        "power_hp": 25,
+        "power_kw": 18.4,
+        "torque_nm": 23.7,
+        "weight_kg": 145
+      },
+      "dates": {
+        "commercialization_year": 1965
+      },
+      "aliases": [
+        "T20",
+        "250T20"
+      ],
+      "specializations": [
+        "road"
+      ],
+      "technical_notes": "Seule la rubrique Colleda 250T20 de 1965 est utilisée : 247 cm³, 25 PS/18,4 kW et six rapports. Les tableaux T10, TA, TB et GT250 de la même page ne sont pas mélangés ; les 30,5 PS de GT250 ne sont pas transférés. La masse de 145 kg reste sans qualification non donnée. Les revendications publicitaires de records ou de première mondiale ne sont pas reprises comme faits universels."
+    },
+    {
+      "id": "1965-royalenfield-continentalgt",
+      "manufacturer": "Royal Enfield",
+      "brand": "Royal Enfield",
+      "name": "Continental GT 250 — gamme britannique",
+      "origin_country": "Royaume-Uni",
+      "status": "production",
+      "description": "Royal Enfield documente la Continental GT de la classe 250 du modèle 1965, héritière du mouvement café racer britannique. Cette machine de l’époque de Redditch reste distincte des Continental GT modernes de 535 et 650 cm³. Le repère 1965 désigne ici sa présence dans la gamme : le constructeur décrit aussi un lancement promotionnel en 1964.",
+      "construction": {
+        "year": 1965,
+        "precision": "exact",
+        "note": "Royal Enfield documente la Continental GT de la classe 250 du modèle 1965, héritière du mouvement café racer britannique. Cette machine de l’époque de Redditch reste distincte des Continental GT modernes de 535 et 650 cm³. Le repère 1965 désigne ici sa présence dans la gamme : le constructeur décrit aussi un lancement promotionnel en 1964."
+      },
+      "sources": [
+        "gt250",
+        "enfield-history"
+      ],
+      "technical": {},
+      "aliases": [
+        "Continental GT 250",
+        "Cafe Racer 250"
+      ],
+      "specializations": [
+        "road"
+      ],
+      "historical_manufacturer": "The Enfield Cycle Co. Ltd., Redditch, Royaume-Uni",
+      "technical_notes": "Lancement promotionnel en 1964 et modèle documenté en 1965 sont distingués ; pas de première construction mondiale ou de commercialisation 1965 inventée. La classe 250 n’est pas une cylindrée précise. Le constructeur historique britannique est indiqué au niveau de cette fiche, sans réécrire le constructeur Royal Enfield de la démo, attribué à l’Inde. Les moteurs, freins, cadre et puissance des modernes 535/650 ne sont pas copiés ; la photo de 1966 avec carénage ajouté ne certifie pas la livraison 1965."
+    }
+  ],
+  "attestations": [
+    {
+      "id": "construction-1965-1948-bsa-bantam-d1",
+      "vehicle_id": "1948-bsa-bantam-d1",
+      "year": 1965,
+      "sources": [
+        "bsa1965"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "Le registre BSA documente cette famille pour 1965. Les configurations GPO, Police, Starfire, Trials et Scrambles ne sont pas transférées à la première fiche."
+    },
+    {
+      "id": "construction-1965-1958-bsa-c15",
+      "vehicle_id": "1958-bsa-c15",
+      "year": 1965,
+      "sources": [
+        "bsa1965"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "Le registre BSA documente cette famille pour 1965. Les configurations GPO, Police, Starfire, Trials et Scrambles ne sont pas transférées à la première fiche."
+    },
+    {
+      "id": "construction-1965-1959-ducati-200elite",
+      "vehicle_id": "1959-ducati-200elite",
+      "year": 1965,
+      "sources": [
+        "continued-range-source-19520304"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "La période explicite 1959–1965 de l’Elite comprend 1965. La borne retenue n’est pas prolongée en 1966 sans nouvelle preuve."
+    },
+    {
+      "id": "construction-1965-4",
+      "vehicle_id": "4",
+      "year": 1965,
+      "sources": [
+        "continued-range-source-b2e5767f"
+      ],
+      "historical_status": "production",
+      "specializations": [],
+      "note": "La période continue documentée de la T120 comprend 1965. Réutilisation de la fiche 4 sans valider ses anciens chiffres ni reprendre les équipements de l’objet 1962."
+    },
+    {
+      "id": "construction-1965-1957-triumph-twentyone",
+      "vehicle_id": "1957-triumph-twentyone",
+      "year": 1965,
+      "sources": [
+        "continued-range-source-b7f881c0"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "La période 1957–1966 de la Twenty-one/3TA décrite par le club comprend 1965. Les carénages et réglages des premières séries ne sont pas projetés sur cette année."
+    },
+    {
+      "id": "construction-1965-1963-honda-cz100",
+      "vehicle_id": "1963-honda-cz100",
+      "year": 1965,
+      "sources": [
+        "continued-range-source-8224c7f7"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "Honda décrit une production commençant en 1964 et durant trois ans, période comprenant 1965. La fiche de construction avant série 1963 est réutilisée avec un statut annuel de production ; ni quantité exacte de 1965 ni équipement de Mk2 inventés."
+    },
+    {
+      "id": "construction-1965-1960-bmw-r69s",
+      "vehicle_id": "1960-bmw-r69s",
+      "year": 1965,
+      "sources": [
+        "continued-source-e4248b16"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "La période de fabrication déjà documentée 1960–1969 comprend 1965. Continuité sans duplication du modèle ni copie des équipements d’un autre exemplaire."
+    },
+    {
+      "id": "construction-1965-1960-bmw-r27",
+      "vehicle_id": "1960-bmw-r27",
+      "year": 1965,
+      "sources": [
+        "continued-source-4348afed"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "La période de fabrication déjà documentée 1960–1966 comprend 1965. Continuité sans duplication du modèle ni copie des équipements d’un autre exemplaire."
+    },
+    {
+      "id": "construction-1965-1962-norton-650ss",
+      "vehicle_id": "1962-norton-650ss",
+      "year": 1965,
+      "sources": [
+        "continued-source-2bbfcbda"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "La période de fabrication déjà documentée 1962–1968 comprend 1965. Continuité sans duplication du modèle ni copie des équipements d’un autre exemplaire."
+    },
+    {
+      "id": "construction-1965-1963-triumph-tiger90",
+      "vehicle_id": "1963-triumph-tiger90",
+      "year": 1965,
+      "sources": [
+        "continued-source-dbfb4a05"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "La période de fabrication déjà documentée 1962–1968 comprend 1965. Continuité sans duplication du modèle ni copie des équipements d’un autre exemplaire."
+    }
+  ]
+}

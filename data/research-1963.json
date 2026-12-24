@@ -1,0 +1,219 @@
+{
+  "id": "historical-1963-v1",
+  "title": "Inventaire annuel 1963",
+  "start": 1963,
+  "end": 1963,
+  "consulted_at": "2026-12-23",
+  "references": [
+    {
+      "reference": "001",
+      "name": "Honda Monkey CZ100 — construction avant série",
+      "requested_year": "1963",
+      "region": "Japon",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1963-honda-cz100",
+      "group": "motorcycle",
+      "source_keys": [
+        "cz100"
+      ],
+      "note": "Honda situe l’achèvement de la CZ100 vers décembre 1963, avant sa mise en production en 1964. Succédant à la Z100 de parc, cette Monkey reçoit un cadre renforcé et un nouveau réservoir pour son développement à l’exportation. Sa construction de 1963 et la production des années suivantes restent deux repères distincts.",
+      "reviewed_at": "2026-12-23"
+    },
+    {
+      "reference": "002",
+      "name": "Honda 90 C200",
+      "requested_year": "1963",
+      "region": "Japon",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1963-honda-c200",
+      "group": "motorcycle",
+      "source_keys": [
+        "c200"
+      ],
+      "note": "La 90 C200 apparaît dans les archives produit Honda avec une annonce datée du 20 mai 1963. Cette petite moto utilitaire à réservoir sur le cadre reste distincte de la Super Cub et de la CT200 Trail. La photographie retenue montre un exemplaire de 1965, signalé comme illustration d’un autre millésime.",
+      "reviewed_at": "2026-12-23"
+    },
+    {
+      "reference": "003",
+      "name": "Yamaha YG-1",
+      "requested_year": "1963",
+      "region": "Japon",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1963-yamaha-yg1",
+      "group": "motorcycle",
+      "source_keys": [
+        "yg1"
+      ],
+      "note": "Yamaha présente la YG-1 comme un modèle de série de 1963, associant usage pratique et caractère sportif. Son monocylindre deux-temps de 75 cm³ adopte une admission par distributeur rotatif et un cadre monocoque à épine dorsale. Les évolutions YG ultérieures ne sont pas confondues avec cette version.",
+      "reviewed_at": "2026-12-23"
+    },
+    {
+      "reference": "004",
+      "name": "Triumph Tiger 90 — T90 bicylindre",
+      "requested_year": "1963",
+      "region": "Royaume-Uni",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1963-triumph-tiger90",
+      "group": "motorcycle",
+      "source_keys": [
+        "triumph1963"
+      ],
+      "note": "La Tiger 90 bicylindre figure dans la gamme Triumph du millésime 1963, dont la fabrication a commencé dès septembre 1962. Cette sportive de 349 cm³ dérive de la Twenty One/3TA et demeure distincte de la Tiger 90 monocylindre d’avant-guerre. Le repère 1963 documente sa présence dans la gamme, sans déplacer le début réel de production.",
+      "reviewed_at": "2026-12-23"
+    },
+    {
+      "reference": "005",
+      "name": "Birmingham Small Arms Company Bantam D1 — première série à cadre rigide",
+      "requested_year": "1963",
+      "region": "Royaume-Uni",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1948-bsa-bantam-d1",
+      "group": "motorcycle",
+      "source_keys": [
+        "bsa1963"
+      ],
+      "note": "Registre 1963 du BSA Owners Club. Continuité de la famille existante, sans copie des configurations SS80, Trials, Scrambles ou Rocket Gold Star.",
+      "reviewed_at": "2026-12-23"
+    },
+    {
+      "reference": "006",
+      "name": "Birmingham Small Arms Company A10 Golden Flash — premières séries",
+      "requested_year": "1963",
+      "region": "Royaume-Uni",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1950-bsa-a10-golden-flash",
+      "group": "motorcycle",
+      "source_keys": [
+        "bsa1963"
+      ],
+      "note": "Registre 1963 du BSA Owners Club. Continuité de la famille existante, sans copie des configurations SS80, Trials, Scrambles ou Rocket Gold Star.",
+      "reviewed_at": "2026-12-23"
+    },
+    {
+      "reference": "007",
+      "name": "Birmingham Small Arms Company C15 Star — premières séries",
+      "requested_year": "1963",
+      "region": "Royaume-Uni",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1958-bsa-c15",
+      "group": "motorcycle",
+      "source_keys": [
+        "bsa1963"
+      ],
+      "note": "Registre 1963 du BSA Owners Club. Continuité de la famille existante, sans copie des configurations SS80, Trials, Scrambles ou Rocket Gold Star.",
+      "reviewed_at": "2026-12-23"
+    },
+    {
+      "reference": "008",
+      "name": "Ducati 200 Elite — premières séries",
+      "requested_year": "1963",
+      "region": "Italie",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1959-ducati-200elite",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-range-source-19520304"
+      ],
+      "note": "La période explicite 1959–1965 de la famille Elite comprend 1963 ; aucun équipement d’un exemplaire n’est généralisé.",
+      "reviewed_at": "2026-12-23"
+    },
+    {
+      "reference": "009",
+      "name": "NSU Supermax 250",
+      "requested_year": "1963",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1956-nsu-supermax",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-range-source-9caf2977"
+      ],
+      "note": "La période explicite 1956–1963 de la Supermax comprend 1963 ; cette borne ne sera pas prolongée automatiquement.",
+      "reviewed_at": "2026-12-23"
+    },
+    {
+      "reference": "010",
+      "name": "Triumph Bonneville T120",
+      "requested_year": "1963",
+      "region": "Royaume-Uni",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "4",
+      "group": "motorcycle",
+      "source_keys": [
+        "triumph1963"
+      ],
+      "note": "La gamme Triumph 1963 recense cette famille. La fiche existante est réutilisée, sans valider ses anciens chiffres ni attribuer au millésime 1963 les équipements des premières séries. La présence de T120 et 3TA dans le catalogue ne certifie pas toutes leurs variantes.",
+      "reviewed_at": "2026-12-23"
+    },
+    {
+      "reference": "011",
+      "name": "Triumph Twenty One — T21, premières séries",
+      "requested_year": "1963",
+      "region": "Royaume-Uni",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1957-triumph-twentyone",
+      "group": "motorcycle",
+      "source_keys": [
+        "triumph1963"
+      ],
+      "note": "La gamme Triumph 1963 recense cette famille. La fiche existante est réutilisée, sans valider ses anciens chiffres ni attribuer au millésime 1963 les équipements des premières séries. La présence de T120 et 3TA dans le catalogue ne certifie pas toutes leurs variantes.",
+      "reviewed_at": "2026-12-23"
+    },
+    {
+      "reference": "012",
+      "name": "BMW R 69 S",
+      "requested_year": "1963",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1960-bmw-r69s",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-e4248b16"
+      ],
+      "note": "La période de fabrication déjà documentée 1960–1969 comprend 1963. Continuité de famille, sans copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-23"
+    },
+    {
+      "reference": "013",
+      "name": "BMW R 27",
+      "requested_year": "1963",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1960-bmw-r27",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-4348afed"
+      ],
+      "note": "La période de fabrication déjà documentée 1960–1966 comprend 1963. Continuité de famille, sans copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-23"
+    },
+    {
+      "reference": "014",
+      "name": "Norton Dominator 650SS",
+      "requested_year": "1963",
+      "region": "Royaume-Uni",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1962-norton-650ss",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-2bbfcbda"
+      ],
+      "note": "La période de fabrication déjà documentée 1962–1968 comprend 1963. Continuité de famille, sans copie des caractéristiques d’un autre exemplaire.",
+      "reviewed_at": "2026-12-23"
+    }
+  ]
+}
