@@ -4,6 +4,7 @@ import {Photo} from '../photos.jsx';
 import {Reliability} from '../history/context.jsx';
 import {constructionBounds} from '../history/domain.js';
 import {EmptyState,VehicleStatusLine} from './ui.jsx';
+import {ContextualGuide,HelpTooltip} from './HelpTooltip.jsx';
 
 const PERIODS=[
  {id:'all',label:'Toutes les périodes',start:1867,end:9999},
@@ -12,7 +13,9 @@ const PERIODS=[
  {id:'1911-1920',label:'1911–1920',start:1911,end:1920},
  {id:'1921-1930',label:'1921–1930',start:1921,end:1930},
  {id:'1931-1936',label:'1931–1936',start:1931,end:1936},
- {id:'1937-1941',label:'1937–1941',start:1937,end:1941},
+ {id:'1937-1945',label:'1937–1945',start:1937,end:1945},
+ {id:'1946-1952',label:'1946–1952',start:1946,end:1952},
+ {id:'1953-1958',label:'1953–1958',start:1953,end:1958},
  {id:'unknown',label:'Construction non datée',start:null,end:null}
 ];
 
@@ -73,6 +76,16 @@ export function ChronologyView({data,inventory,initialPeriod='all',onOpenVehicle
 
  return (
   <section className="chronology-shell" aria-label="Exploration chronologique">
+   <ContextualGuide
+    id="chronology"
+    title="Parcourir la chronologie"
+    description="Chaque machine est classée à l’année de son premier prototype ou exemplaire construit documenté. Les continuités ultérieures apparaissent sous le libellé « Attestation »."
+    tips={[
+     'Utilisez la barre de périodes pour isoler une époque (ex. 1946–1952 ou 1953–1958).',
+     'Cliquez sur une décennie pour sauter directement à la première année correspondante.'
+    ]}
+   />
+
    <div className="chronology-period-bar" role="group" aria-label="Filtrer par grande période">
     {PERIODS.map(p=>(
      <button
@@ -84,11 +97,15 @@ export function ChronologyView({data,inventory,initialPeriod='all',onOpenVehicle
       {p.label}
      </button>
     ))}
+    <HelpTooltip text="Filtrez la frise sur une grande tranche historique ou isolez les fiches dont la date de construction reste à confirmer."/>
    </div>
 
    {periodId!=='unknown'&&decades.length>0&&(
     <div className="decade-rail" aria-label="Accès rapide par décennie">
-     <span className="decade-rail-label">Décennies</span>
+     <span className="decade-rail-label">
+      Décennies
+      <HelpTooltip text="Raccourcis pour faire défiler rapidement la frise jusqu’à la décennie choisie."/>
+     </span>
      {decades.map(dec=>{
       const targetYear=yearGroups.find(g=>Math.floor(g.year/10)*10===dec&&visibleGroups.includes(g))?.year;
       if(!targetYear)return null;

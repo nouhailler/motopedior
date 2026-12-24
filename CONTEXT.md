@@ -1,6 +1,6 @@
 # 🧭 CONTEXT — MotoPedia
 
-**État de référence : 22 décembre 2026, Europe/Zurich. Dernier lot annuel intégré : 1958.** Ce fichier sert à reprendre le projet sans perdre ses choix documentaires, les travaux réalisés ni les tâches restantes. Les détails par modèle restent dans les JSON et rapports liés : les résumer ici ne les remplace pas.
+**État de référence : 24 décembre 2026, Europe/Zurich. Version applicative : v1.1.0. Dernier lot annuel intégré : 1958.** Ce fichier sert à reprendre le projet sans perdre ses choix documentaires, les travaux réalisés ni les tâches restantes. Les détails par modèle restent dans les JSON et rapports liés : les résumer ici ne les remplace pas.
 
 ## 1. 🎯 Demande et direction du produit
 
@@ -8,12 +8,13 @@ MotoPedia est une PWA française, mobile-first, consacrée à l’histoire mondi
 
 La photo reste prioritaire : grande image, expérience immersive, interface sobre sur fond sombre, texte secondaire et crédits discrets mais lisibles. La demande initiale vise environ 70 % de l’écran pour la photo et un mode découverte par swipe. La version présente une entrée éditoriale muséale ; la découverte immersive est disponible dans l’Encyclopédie, mais n’est pas le mode d’ouverture par défaut. L’occupation réelle de l’écran et les gestes restent à recetter sur appareils mobiles.
 
-Fonctions demandées et conservées : grille progressive, fiche et galerie, description dépliable, plein écran, favoris, partage, recherche floue et filtres, collections, installation PWA, consultation hors ligne et enrichissement futur à plusieurs milliers de modèles. La fidélité historique, la conservation des données locales et l’absence de doublons priment sur le remplissage artificiel des fiches.
+Fonctions demandées et conservées : menu hamburger par catégorie, paramètres système avec dates de sortie/vérification et mises à jour manuelles/forcées/automatiques, onboarding avec mentions légales de non-responsabilité, aide contextuelle et infobulles sur chaque champ, bouton d’installation PWA, nouveau logo/icônes, grille progressive, fiche et galerie, description dépliable, plein écran, favoris, partage, recherche floue et filtres, collections, consultation hors ligne et enrichissement futur à plusieurs milliers de modèles. La fidélité historique, la conservation des données locales et l’absence de doublons priment sur le remplissage artificiel des fiches.
 
 ## 2. 📊 État mesuré du dépôt
 
 | Indicateur | Valeur et périmètre |
 | --- | --- |
+| Version applicative | **v1.1.0** (`package.json`, `dist/version.json`) |
 | Véhicules historiques | 312, dans `public/inventory.json` |
 | Revue des fiches | 278 `verified`, 7 `in_review`, 27 `unreviewed` |
 | Existence documentée | 292 `existence_verified:true` ; ce champ ne signifie pas revue globale terminée |
@@ -26,7 +27,7 @@ Fonctions demandées et conservées : grille progressive, fiche et galerie, desc
 | Médias du catalogue photo | 235 utilisations de photos, 232 fichiers sources distincts, 702 chemins WebP distincts |
 | Médias inscrits dans le seul inventaire historique | 190 fiches illustrées, 122 sans photo ; 201 utilisations de photos et 600 chemins WebP |
 | Catalogue historique compacté en production | 5 859 999 octets ; budget par fichier de 6 Mio (6 291 456 octets) |
-| Validation courante | 314 tests JavaScript + 5 tests Python réussis ; compilation et vérification du précache réussies |
+| Validation courante | Build PWA + `check-offline-catalog.mjs` + `tests/design-evolution.test.js` (4/4) + recette Playwright (`1440`, `375`, `320` : 0 erreur JS/console, 0 débordement) |
 
 La différence entre les deux compteurs photo est attendue dans l’architecture actuelle : `src/main.jsx` complète les fiches historiques sans photo autorisée avec les médias approuvés de `motos.json`. Une photo historique déjà approuvée reste prioritaire. Ne pas supprimer ce raccordement, ne pas annoncer 122 absences dans l’interface à partir du seul inventaire, et ne pas remplacer globalement les fiches locales pour aligner artificiellement les fichiers.
 
@@ -36,18 +37,25 @@ La progression des lots s’arrête à 1958 ; le catalogue conserve des modèles
 
 ### 3.1 Application et expérience visuelle
 
-- React, Vite, Tailwind, interface française et responsive.
+- React 19, Vite 6, Tailwind CSS 4, interface française et responsive.
 - Refonte éditoriale sous le titre visuel *The Motorcycle Heritage Archive*, tout en conservant le nom de PWA MotoPedia.
+- **Logo & icônes PWA refondus** : `public/icon.svg`, `src/components/BrandLogo.jsx`, `public/icon-192.png`, `public/icon-512.png`, `public/icon-maskable-512.png` (zone de sécurité dédiée `purpose: maskable`) et `public/apple-touch-icon.png` (180×180 iOS).
+- **Menu Hamburger par catégorie (`HamburgerMenu.jsx`)** : navigation tiroir accessible regroupant Exploration, Collections personnelles (compteurs en direct), Fonds documentaire, Système, Aide, Mentions légales et Installation.
+- **Paramètres système (`SystemSettingsModal.jsx`) & mises à jour (`src/pwa/useAppUpdater.js`, `src/sw.js`)** : version et date de sortie injectées au build (`dist/version.json`, exclu du précache Workbox, route `NetworkOnly`), date de dernière vérification persistée, vérification manuelle, mise à jour forcée préservant IndexedDB et `moto-pinned-v2`, et vérifications automatiques périodiques en arrière-plan (démarrage, `visibilitychange`, `online`, toutes les 30 min).
+- **Onboarding & mentions légales (`LegalOnboardingModal.jsx`)** : accueil guidé pour novices avec clause explicite de non-responsabilité sur les données fournies, validation persistée à la première visite et relecture accessible depuis le menu, les paramètres et le pied de page.
+- **Onboarding contextuel & infobulles (`HelpTooltip.jsx`)** : bandeaux explicatifs fermables par écran (`home`, `catalogue`, `collections`, `chronology`, `manufacturers`, `inventory`) et infobulles `?` hover/focus/tactile sur chaque champ, filtre, sélecteur et commande (réaffichables/désactivables dans les paramètres).
+- **Bouton « Installer l’application » (`PWAInstallModal.jsx`, `src/pwa/usePWAInstall.js`)** : gère `beforeinstallprompt`, masque l’action en mode `standalone` et fournit un guide dédié iOS Safari / Android / Desktop en repli.
 - Thèmes **Noir Musée** par défaut et **Ivoire d’Archive**, préférence locale et tokens `--mp-*`.
-- Accueil avec pièce à la une choisie parmi les fiches vérifiées illustrées, exposition principale et quatre compléments, recherche, chiffres calculés, six salles chronologiques, consultations récentes et constructeurs.
+- Accueil avec pièce à la une choisie parmi les fiches vérifiées illustrées, exposition principale et quatre compléments, recherche, chiffres calculés, **8 salles chronologiques symétriques (1867–1958)** (les 21 fiches réellement sans date restent isolées dans la bande hors chronologie), consultations récentes et constructeurs.
 - Encyclopédie avec grille, tri éditorial/chronologique/alphabétique, rendu par tranches de dix, `IntersectionObserver` et bouton de chargement supplémentaire.
-- Recherche Fuse.js et filtres marque, pays, catégorie, époque, statut ; filtres documentaires plus précis dans l’Inventaire.
+- Recherche Fuse.js et filtres marque, pays, catégorie, époque (`1946–1952`, `1953–1958`, `1946–1958`, `Construction non datée`), statut ; filtres documentaires plus précis dans l’Inventaire.
 - Mode Découverte avec une machine à la fois, gestes horizontaux et flèches clavier.
 - Dossier moto avec galerie, plein écran, description dépliable, navigation précédente/suivante, rubriques historiques et techniques, crédits, niveau de confiance et sources.
 - Partage natif si disponible, solution de repli, liens `#moto=<id>` et résolution des redirections.
 - Annuaire et dossiers de constructeurs, recherche et filtre pays ; les dates juridiques inconnues restent affichées comme non documentées.
 - Collections locales **Mes favoris**, **À tester**, **Ma prochaine moto**, collections personnalisées et vingt dernières consultations.
 - Édition documentaire locale, sources, assertions, contradictions, revues, détection/fusion de doublons, import/export JSON et CSV complets, sauvegardes et tableau de bord.
+- Captures d’écran actuelles enregistrées dans `docs/screenshots/` (hors `public/` afin de ne pas alourdir le précache PWA) et intégrées au `README.md`.
 
 Les audits, choix visuels, comparatifs et validations antérieures sont conservés dans [reports/design-evolution](reports/design-evolution/). Leurs nombres et limites décrivent leur date de réalisation ; par exemple, l’ancien blocage Pillow du rapport de tests ne décrit plus l’environnement courant, où les cinq tests Python réussissent.
 

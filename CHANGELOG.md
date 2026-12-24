@@ -2,6 +2,35 @@
 
 Ce journal décrit les livraisons du dépôt. Les dates sont celles des changements logiciels, pas les années de construction des motos. Les sources, décisions par modèle et validations historiques restent dans [le journal des inventaires](docs/INVENTORY-CHANGES.md), les [rapports annuels](docs/inventories/) et [CONTEXT.md](CONTEXT.md).
 
+## 2026-12-24 — v1.1.0 : Menu Hamburger, Paramètres système, Mises à jour auto, Onboarding légal, Aide contextuelle & Sync 1946–1958
+
+### ✨ Ajouté
+
+- **Menu Hamburger par catégorie** (`src/components/HamburgerMenu.jsx`) : tiroir latéral accessible regroupant *Explorer le catalogue*, *Collections personnelles* (compteurs en direct), *Fonds documentaire* et *Système, aide & installation*.
+- **Paramètres système & gestion des mises à jour** (`src/components/SystemSettingsModal.jsx`, `src/pwa/useAppUpdater.js`, `vite.config.js`, `src/sw.js`) :
+  - Version (`v1.1.0`), **date de sortie** injectée à la compilation (`dist/version.json`, exclu du précache Workbox et servi via `NetworkOnly`) et **date de la dernière vérification** persistée dans `localStorage`.
+  - Bouton **« Vérifier les mises à jour »** interrogeant `/version.json` et le service worker avec retour d’état en direct.
+  - Bouton **« Forcer la mise à jour »** vidant le cache de navigation tout en préservant intégralement IndexedDB et le cache des favoris (`moto-pinned-v2`).
+  - **Mises à jour automatiques en arrière-plan** (activables/désactivables) : vérification silencieuse au démarrage, au retour sur l’onglet, au retour réseau et toutes les 30 minutes.
+- **Onboarding avec mentions légales** (`src/components/LegalOnboardingModal.jsx`) : guide de première visite avec case d’acceptation persistée et **clause explicite de non-responsabilité** indiquant que l’auteur n’est pas responsable des données fournies dans l’application ; relecture possible depuis le menu, les paramètres et le pied de page.
+- **Onboarding contextuel & infobulles sur chaque écran** (`src/components/HelpTooltip.jsx`) : bandeaux explicatifs fermables/réaffichables par écran et infobulles `?` hover/focus/tactile sur chaque champ, filtre, sélecteur et bouton (correction incluse du double basculement focus+clic).
+- **Logo & icônes PWA refondus** (`public/icon.svg`, `src/components/BrandLogo.jsx`, `public/icon-192.png`, `public/icon-512.png`, `public/icon-maskable-512.png` et `public/apple-touch-icon.png` 180×180 iOS). Manifest mis à jour (`id`, `scope`, icônes `any` et `maskable` séparées).
+- **Bouton « Installer l’application »** (`src/components/PWAInstallModal.jsx`, `src/pwa/usePWAInstall.js`) : invite native `beforeinstallprompt` sur Chromium/Android/Desktop, masquage en mode `standalone`, et guide pas-à-pas dédié sur iOS Safari, Android et Desktop.
+- **Synchronisation UI 1946–1958** : `HomeView.jsx` passe à **8 salles chronologiques symétriques (4 × 2)** en ajoutant *Salle VII (1946–1952)* et *Salle VIII (1953–1958)* ; `CatalogueView.jsx` et `ChronologyView.jsx` ajoutent les filtres `1946–1952`, `1953–1958` et `1946–1958`, en isolant strictement les **21 fiches sans date**.
+
+### 📚 Documentation & captures
+
+- Ajout de 8 captures d’écran réelles dans `docs/screenshots/` (hors `public/` pour préserver le budget de précache Workbox).
+- Refonte de `README.md` avec logo, badges, sommaire, galerie de captures, guide d’installation/mises à jour et note légale.
+- Mise à jour de `CONTEXT.md` et `CHANGELOG.md`.
+
+### ✅ Vérifié
+
+- Compilation `npm run build` (`vite build` + `check-offline-catalog.mjs`) réussie ; `dist/inventory.json` compacté à `5 859 999` octets (< `6 Mio`), `dist/version.json` et `dist/manifest.webmanifest` conformes, `version.json` exclu du précache Workbox.
+- `tests/design-evolution.test.js` : **4/4 réussis** (aucun `prompt()`, `alert()` ni `location.reload()` dans les 9 fichiers UI surveillés).
+- Vérification Playwright réelle (`1440×900` Noir & Ivoire, `375×812`, `320×568`) : onboarding légal, menu hamburger, paramètres système et vérification `/version.json`, guide d’installation, infobulles au clic, 8 salles chronologiques, chronologie `1953–1958`, **0 erreur JS**, **0 erreur console**, **0 image cassée**, **0 px de débordement horizontal** à `1440`, `375` et `320 px`.
+- Limite honnête : l’invite d’installation native (`beforeinstallprompt`) et l’activation complète du service worker en arrière-plan nécessitent un hébergement de production en HTTPS sur navigateur compatible.
+
 ## 2026-12-22 — Lots 1956–1958 et documentation de reprise
 
 ### 🏍️ Ajouté

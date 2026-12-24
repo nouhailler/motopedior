@@ -1,5 +1,6 @@
 import React from 'react';
-import {Bookmark,Compass,Grid2X2,Layers,Moon,Search,Sun} from 'lucide-react';
+import {Bookmark,Compass,Download,Grid2X2,Layers,Menu,Moon,Search,Sun} from 'lucide-react';
+import {BrandLogo} from './BrandLogo.jsx';
 
 const NAV_ITEMS=[
  {id:'Découvrir',label:'Découvrir',Icon:Compass},
@@ -8,14 +9,38 @@ const NAV_ITEMS=[
  {id:'Inventaire',label:'Inventaire',Icon:Layers}
 ];
 
-export function Header({page,favoritesCount,theme,onToggleTheme,onNavigate,onQuickSearch}){
+export function Header({
+ page,
+ favoritesCount,
+ theme,
+ onToggleTheme,
+ onNavigate,
+ onQuickSearch,
+ onOpenMenu,
+ hasUpdate=false,
+ isInstalled=true,
+ onInstall
+}){
  const isIvory=theme==='ivory';
  return (
   <>
    <header className="mp-header">
-    <a className="logo" href="#top" onClick={e=>{e.preventDefault();onNavigate('Découvrir');}}>
-     Moto<span>Pedia</span>
-    </a>
+    <div className="header-left">
+     <button
+      type="button"
+      className="header-menu-btn"
+      aria-label="Ouvrir le menu principal"
+      aria-haspopup="dialog"
+      onClick={onOpenMenu}
+      title="Menu par catégorie, paramètres et aide"
+     >
+      <Menu size={20} aria-hidden="true"/>
+      {hasUpdate&&<span className="header-update-dot" aria-label="Mise à jour disponible"/>}
+     </button>
+     <a className="logo" href="#top" onClick={e=>{e.preventDefault();onNavigate('Découvrir');}}>
+      <BrandLogo size={26}/>
+     </a>
+    </div>
 
     <nav aria-label="Navigation principale">
      {NAV_ITEMS.map(({id,label})=>(
@@ -33,6 +58,18 @@ export function Header({page,favoritesCount,theme,onToggleTheme,onNavigate,onQui
     </nav>
 
     <div className="header-actions">
+     {!isInstalled&&onInstall&&(
+      <button
+       type="button"
+       className="header-install-btn"
+       onClick={onInstall}
+       aria-label="Installer l’application MotoPedia"
+       title="Ajouter MotoPedia à l’écran d’accueil"
+      >
+       <Download size={14} aria-hidden="true"/>
+       <span>Installer</span>
+      </button>
+     )}
      <button
       type="button"
       className="theme-switch"
@@ -47,6 +84,7 @@ export function Header({page,favoritesCount,theme,onToggleTheme,onNavigate,onQui
       type="button"
       className="header-icon-btn"
       aria-label="Rechercher dans l’encyclopédie"
+      title="Recherche rapide"
       onClick={onQuickSearch}
      >
       <Search size={18}/>
@@ -57,6 +95,7 @@ export function Header({page,favoritesCount,theme,onToggleTheme,onNavigate,onQui
       className="my-garage"
       onClick={()=>onNavigate('Collections')}
       aria-label={`Mon garage (${favoritesCount} favoris)`}
+      title="Ouvrir mes favoris et collections"
      >
       <Bookmark size={14} aria-hidden="true"/>
       <span className="garage-label">Mon garage</span>

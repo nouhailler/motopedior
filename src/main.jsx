@@ -1,6 +1,6 @@
 import React,{useCallback,useEffect,useRef,useState} from 'react';
 import {createRoot} from 'react-dom/client';
-import {Plus,WifiOff} from 'lucide-react';
+import {RefreshCw,WifiOff} from 'lucide-react';
 import {dbPromise} from './history/storage.js';
 import {HistoryProvider,useHistory,galleryVehicle} from './history/context.jsx';
 import {HistoryWorkspace} from './history/Workspace.jsx';
@@ -10,6 +10,14 @@ import {HomeView} from './components/HomeView.jsx';
 import {CatalogueView,CATEGORIES} from './components/CatalogueView.jsx';
 import {VehicleModal} from './components/VehicleModal.jsx';
 import {NoticeToast} from './components/ui.jsx';
+import {BrandLogo} from './components/BrandLogo.jsx';
+import {HelpProvider} from './components/HelpTooltip.jsx';
+import {HamburgerMenu} from './components/HamburgerMenu.jsx';
+import {SystemSettingsModal} from './components/SystemSettingsModal.jsx';
+import {LegalOnboardingModal,ONBOARDING_STORAGE_KEY} from './components/LegalOnboardingModal.jsx';
+import {PWAInstallButton,PWAInstallGuideModal} from './components/PWAInstallModal.jsx';
+import {usePWAInstall} from './pwa/usePWAInstall.js';
+import {useAppUpdater} from './pwa/useAppUpdater.js';
 import './style.css';
 import './history/history.css';
 
@@ -23,6 +31,14 @@ function readInitialTheme(){
   if(saved==='ivory'||saved==='noir')return saved;
  }catch{}
  return 'noir';
+}
+
+function readOnboardingAccepted(){
+ try{
+  return localStorage.getItem(ONBOARDING_STORAGE_KEY)==='true';
+ }catch{
+  return false;
+ }
 }
 
 function App(){
@@ -49,9 +65,14 @@ function App(){
  const [notice,setNotice]=useState('');
  const [online,setOnline]=useState(navigator.onLine);
  const [recent,setRecent]=useState([]);
- const [install,setInstall]=useState(null);
  const [photoCatalog,setPhotoCatalog]=useState(null);
+ const [menuOpen,setMenuOpen]=useState(false);
+ const [settingsOpen,setSettingsOpen]=useState(false);
+ const [onboardingAccepted,setOnboardingAccepted]=useState(readOnboardingAccepted);
+ const [legalModalOpen,setLegalModalOpen]=useState(()=>!readOnboardingAccepted());
  const searchInputRef=useRef(null);
+ const pwaInstall=usePWAInstall();
+ const updater=useAppUpdater();
 
  useEffect(()=>{
   const root=document.documentElement;
@@ -120,14 +141,11 @@ function App(){
     setNotice('Le stockage local est indisponible.');
    });
   const onConnectivity=()=>setOnline(navigator.onLine);
-  const onInstall=e=>{e.preventDefault();setInstall(e);};
   window.addEventListener('online',onConnectivity);
   window.addEventListener('offline',onConnectivity);
-  window.addEventListener('beforeinstallprompt',onInstall);
   return ()=>{
    window.removeEventListener('online',onConnectivity);
    window.removeEventListener('offline',onConnectivity);
-   window.removeEventListener('beforeinstallprompt',onInstall);
   };
  },[]);
 
@@ -246,6 +264,12 @@ function App(){
   openVehicle(sourceList[nextIdx]);
  };
 
+ const handleAcceptOnboarding=()=>{
+  try{localStorage.setItem(ONBOARDING_STORAGE_KEY,'true');}catch{}
+  setOnboardingAccepted(true);
+  setLegalModalOpen(false);
+ };
+
  const favorites=collections['Mes favoris']||[];
 
  return (
@@ -257,7 +281,18 @@ function App(){
     onToggleTheme={()=>setTheme(t=>t==='noir'?'ivory':'noir')}
     onNavigate={handleNavigate}
     onQuickSearch={handleQuickSearch}
+    onOpenMenu={()=>setMenuOpen(true)}
+    hasUpdate={updater.updateReadyToReload}
+    isInstalled={pwaInstall.isInstalled}
+    onInstall={pwaInstall.triggerInstall}
    />
+   {updater.updateReadyToReload&&(
+    <div className="update-banner" role="status" aria-live="polite">
+     <RefreshCw size={14} aria-hidden="true"/>
+     <span>Une nouvelle version de MotoPedia a été préparée en arrière-plan.</span>
+     <button type="button" onClick={updater.reloadNow}>Recharger</button>
+    </div>
+   )}
    {!online&&(
     <div className="offline">
      <WifiOff size={14} aria-hidden="true"/> Vous êtes hors ligne · Votre garage et l’inventaire restent accessibles
@@ -363,15 +398,21 @@ function App(){
 
       <footer className="mp-footer">
        <a className="logo" href="#top" onClick={e=>{e.preventDefault();handleNavigate('Découvrir');}}>
-        Moto<span>Pedia</span>
+        <BrandLogo size={22}/>
        </a>
        <span>THE MOTORCYCLE HERITAGE ARCHIVE · 1867–{new Date().getFullYear()}</span>
-       <span>Inventaire documenté · {data.length} machines</span>
-       {install&&(
-        <button type="button" className="btn-secondary" onClick={()=>{install.prompt();setInstall(null);}}>
-         Installer l’application <Plus size={14}/>
-        </button>
-       )}
+       <span>Inventaire documenté · {data.length} machines · v{updater.version}</span>
+       <PWAInstallButton
+        isInstalled={pwaInstall.isInstalled}
+        onInstall={pwaInstall.triggerInstall}
+        compact
+       />
+       <button type="button" className="inventory-link" onClick={()=>setSettingsOpen(true)}>
+        Paramètres système
+       </button>
+       <button type="button" className="inventory-link" onClick={()=>setLegalModalOpen(true)}>
+        Mentions légales
+       </button>
        <a className="inventory-link" href="/photo-inventory.json" target="_blank" rel="noreferrer">
         Inventaire des photos ↗
        </a>
@@ -380,6 +421,62 @@ function App(){
      </>
     )}
    </main>
+
+   <HamburgerMenu
+    open={menuOpen}
+    onClose={()=>setMenuOpen(false)}
+    page={page}
+    viewMode={viewMode}
+    collections={collections}
+    recentCount={recent.length}
+    theme={theme}
+    onToggleTheme={()=>setTheme(t=>t==='noir'?'ivory':'noir')}
+    onNavigate={handleNavigate}
+    onNavigateCatalogue={mode=>{
+     setPage('Encyclopédie');
+     setViewMode(mode);
+     window.scrollTo({top:0,behavior:'smooth'});
+    }}
+    onNavigateInventoryTab={tab=>{
+     setHistoryTab(tab);
+     setPage('Inventaire');
+     window.scrollTo({top:0,behavior:'smooth'});
+    }}
+    onOpenCollection={name=>{
+     setCollection(name);
+     setPage('Collections');
+     window.scrollTo({top:0,behavior:'smooth'});
+    }}
+    onOpenSettings={()=>setSettingsOpen(true)}
+    onOpenLegal={()=>setLegalModalOpen(true)}
+    updater={updater}
+    pwaInstall={pwaInstall}
+   />
+
+   <SystemSettingsModal
+    open={settingsOpen}
+    onClose={()=>setSettingsOpen(false)}
+    updater={updater}
+    pwaInstall={pwaInstall}
+    catalogCount={data.length}
+    onOpenLegal={()=>setLegalModalOpen(true)}
+   />
+
+   <LegalOnboardingModal
+    open={legalModalOpen}
+    isFirstVisit={!onboardingAccepted}
+    onAccept={handleAcceptOnboarding}
+    onClose={()=>setLegalModalOpen(false)}
+    isInstalled={pwaInstall.isInstalled}
+    onInstall={pwaInstall.triggerInstall}
+   />
+
+   <PWAInstallGuideModal
+    open={pwaInstall.guideOpen}
+    isIOS={pwaInstall.isIOS}
+    isMobile={pwaInstall.isMobile}
+    onClose={pwaInstall.closeGuide}
+   />
 
    <VehicleModal
     vehicle={modal}
@@ -405,7 +502,9 @@ function App(){
 }
 
 createRoot(document.getElementById('root')).render(
- <HistoryProvider>
-  <App/>
- </HistoryProvider>
+ <HelpProvider>
+  <HistoryProvider>
+   <App/>
+  </HistoryProvider>
+ </HelpProvider>
 );

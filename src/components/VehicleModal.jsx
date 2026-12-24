@@ -4,6 +4,7 @@ import {Photo,PhotoCredit} from '../photos.jsx';
 import {HistoricalDetail} from '../history/Detail.jsx';
 import {Reliability} from '../history/context.jsx';
 import {VehicleStatusLine} from './ui.jsx';
+import {HelpTooltip} from './HelpTooltip.jsx';
 
 export function VehicleModal({
  vehicle,
@@ -134,6 +135,7 @@ export function VehicleModal({
        <span aria-hidden="true">·</span>
        <VehicleStatusLine vehicle={vehicle}/>
        {vehicle.historyVehicle&&<Reliability level={vehicle.historyVehicle.confidence.global}/>}
+       <HelpTooltip text="Indice de fiabilité des sources : A (source primaire/musée), B (référence spécialisée solide), C (source secondaire), D (à vérifier sur source primaire)."/>
       </div>
 
       <div className="photo-validation">
@@ -197,7 +199,10 @@ export function VehicleModal({
         </button>
        </div>
        <label className="add-collection">
-        <Plus size={15}/> Enregistrer dans une collection
+        <span className="mp-label-row">
+         <Plus size={15}/> Enregistrer dans une collection
+         <HelpTooltip text="Rangez cette moto dans une de vos listes personnelles (enregistrées uniquement sur votre appareil, accessibles hors ligne)."/>
+        </span>
         <select
          aria-label="Choisir une collection"
          value=""
