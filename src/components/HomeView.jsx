@@ -5,6 +5,7 @@ import {Reliability} from '../history/context.jsx';
 import {constructionBounds} from '../history/domain.js';
 import {SectionHeader,VehicleStatusLine} from './ui.jsx';
 import {BikeCard} from './BikeCard.jsx';
+import {ContextualGuide,HelpTooltip} from './HelpTooltip.jsx';
 
 export const HISTORICAL_ERAS=[
  {id:'1867-1900',room:'Salle I',label:'Pionniers & genèse',years:'1867–1900',start:1867,end:1900,summary:'Vapeur, tricycles motorisés, premiers prototypes et naissance de la motocyclette.',preferredId:'15'},
@@ -12,7 +13,9 @@ export const HISTORICAL_ERAS=[
  {id:'1911-1920',room:'Salle III',label:'Maturation mécanique',years:'1911–1920',start:1911,end:1920,summary:'Boîtes de vitesses, transmissions par chaîne, quatre cylindres et machines militaires.',preferredId:'1914-enfield-tt'},
  {id:'1921-1930',room:'Salle IV',label:'Âge classique',years:'1921–1930',start:1921,end:1930,summary:'Architecture boxer, arbres de transmission, soupapes en tête et standardisation.',preferredId:'1921-guzzi-normale'},
  {id:'1931-1936',room:'Salle V',label:'Diversification technique',years:'1931–1936',start:1931,end:1936,summary:'Quatre-cylindres en carré, moteurs transversaux, suspensions modernes et sportives.',preferredId:'1936-bmw-r5'},
- {id:'1937-1941',room:'Salle VI',label:'Veille & temps de guerre',years:'1937–1941',start:1937,end:1941,summary:'Bicylindres parallèles britanniques, fourches télescopiques, side-cars moteurs et productions militaires.',preferredId:'1938-triumph-speed-twin'}
+ {id:'1937-1945',room:'Salle VI',label:'Veille, guerre & reprise',years:'1937–1945',start:1937,end:1945,summary:'Bicylindres parallèles, machines aéroportées et militaires, prototypes d’après-guerre et premières reprises civiles.',preferredId:'1938-triumph-speed-twin'},
+ {id:'1946-1952',room:'Salle VII',label:'Reconstruction & scooters',years:'1946–1952',start:1946,end:1952,summary:'Essor de la Vespa et de la Lambretta, bicylindres britanniques, renaissance BMW et motos populaires d’après-guerre.',preferredId:'1946-piaggio-vespa98'},
+ {id:'1953-1958',room:'Salle VIII',label:'Âge d’or & essor japonais',years:'1953–1958',start:1953,end:1958,summary:'Premiers succès japonais (Honda, Yamaha, Suzuki), Sportster initiale, Super Cub et grandes routières européennes.',preferredId:'1958-honda-supercub-c100'}
 ];
 
 export function HomeView({
@@ -100,7 +103,7 @@ export function HomeView({
    const hv=m.historyVehicle;
    const b=hv?constructionBounds(hv):null;
    const y=b?.start??m.year;
-   return y===null||y>=1942;
+   return y===null||y>=1959;
   }).length;
   return {eraRooms:rooms,undatedCount:undated};
  },[data]);
@@ -209,11 +212,23 @@ export function HomeView({
        <datalist id="home-suggestions">
         {data.map(m=><option key={m.id} value={`${m.brand} ${m.model}`}/>)}
        </datalist>
+       <HelpTooltip text="Saisissez un nom de modèle, une marque, un pays ou une année pour ouvrir directement la galerie filtrée."/>
        <button type="submit">Explorer →</button>
       </form>
      </div>
     </section>
    )}
+
+   <ContextualGuide
+    id="home"
+    title="Premiers pas dans MotoPedia"
+    description="Cette encyclopédie rassemble des motos documentées depuis 1867 avec leurs dates, sources et photographies créditées."
+    tips={[
+     'Utilisez les flèches sur la photo principale pour changer la pièce à la une.',
+     'Cliquez sur une salle chronologique (I à VIII) pour explorer une époque.',
+     'Appuyez sur le bouton menu (☰) en haut à gauche pour accéder à toutes les catégories, paramètres et installation hors ligne.'
+    ]}
+   />
 
    <section className="archive-ledger" aria-label="Indicateurs du fonds documentaire">
     <div className="archive-ledger-item">
@@ -322,9 +337,9 @@ export function HomeView({
    <section className="home-section">
     <SectionHeader
      eyebrow="Galeries chronologiques"
-     title="Six chapitres de l’histoire mécanique"
+     title="Huit chapitres de l’histoire mécanique"
      count={eraRooms.length}
-     subtitle={`Répartition réelle des ${stats.total} fiches selon leurs dates de construction documentées.`}
+     subtitle={`Répartition réelle des ${stats.total} fiches selon leurs dates de construction documentées (1867–1958).`}
      right={
       <button className="btn-secondary" type="button" onClick={onOpenChronology}>
        <Clock size={15}/> Explorer la chronologie

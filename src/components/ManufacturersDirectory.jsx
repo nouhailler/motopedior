@@ -5,6 +5,7 @@ import {Reliability} from '../history/context.jsx';
 import {constructionBounds} from '../history/domain.js';
 import {EmptyState} from './ui.jsx';
 import {BikeCard} from './BikeCard.jsx';
+import {ContextualGuide,HelpTooltip} from './HelpTooltip.jsx';
 
 export function ManufacturersDirectory({
  inventory,
@@ -68,9 +69,21 @@ export function ManufacturersDirectory({
 
  return (
   <section className="makers-shell" aria-label="Espace constructeurs">
+   <ContextualGuide
+    id="manufacturers"
+    title="Explorer les constructeurs"
+    description="Consultez l’histoire industrielle de chaque marque, ses dates connues de création et l’ensemble des motos associées dans MotoPedia."
+    tips={[
+     'Cliquez sur « Voir les modèles » pour ouvrir le dossier complet du constructeur.',
+     'Les mentions « Non documentée » indiquent qu’aucune source primaire n’a encore été enregistrée.'
+    ]}
+   />
    <div className="filter-panel" style={{marginBottom:0,alignItems:'end'}}>
     <label>
-     Rechercher un constructeur ou une marque
+     <span className="mp-label-row">
+      Rechercher un constructeur ou une marque
+      <HelpTooltip text="Tapez un nom de constructeur, une marque commerciale, une ville ou un ancien nom pour filtrer l’annuaire."/>
+     </span>
      <div style={{background:'var(--mp-surface-2)',padding:'8px 12px',border:'1px solid var(--mp-border-strong)',display:'flex',alignItems:'center',gap:8,minHeight:40}}>
       <Search size={16} aria-hidden="true"/>
       <input
@@ -83,7 +96,10 @@ export function ManufacturersDirectory({
      </div>
     </label>
     <label>
-     Pays d’origine
+     <span className="mp-label-row">
+      Pays d’origine
+      <HelpTooltip text="Affiche uniquement les constructeurs rattachés au pays sélectionné."/>
+     </span>
      <select aria-label="Filtrer les constructeurs par pays" value={country} onChange={e=>setCountry(e.target.value)}>
       <option value="">Tous les pays ({countries.length})</option>
       {countries.map(c=><option key={c} value={c}>{c}</option>)}

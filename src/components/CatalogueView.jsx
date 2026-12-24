@@ -21,6 +21,7 @@ import {BikeCard} from './BikeCard.jsx';
 import {ChronologyView} from './ChronologyView.jsx';
 import {ManufacturersDirectory} from './ManufacturersDirectory.jsx';
 import {EmptyState,SectionHeader} from './ui.jsx';
+import {ContextualGuide,HelpTooltip} from './HelpTooltip.jsx';
 
 export const CATEGORIES=['Toutes les motos','Sportive','Roadster','Néo-rétro','Trail','Custom','Vintage','Pionnière'];
 
@@ -30,8 +31,12 @@ const ERA_OPTIONS=[
  {value:'1911-1920',label:'1911–1920 · Maturation'},
  {value:'1921-1930',label:'1921–1930 · Âge classique'},
  {value:'1931-1936',label:'1931–1936 · Diversification'},
- {value:'1937-1941',label:'1937–1941 · Veille & temps de guerre'},
- {value:'1942-present',label:'Depuis 1942 / non datées'},
+ {value:'1937-1941',label:'1937–1941 · Veille & entrée en guerre'},
+ {value:'1942-1945',label:'1942–1945 · Guerre & reprise'},
+ {value:'1946-1952',label:'1946–1952 · Reconstruction & scooters'},
+ {value:'1953-1958',label:'1953–1958 · Âge d’or & Japon'},
+ {value:'1946-1958',label:'1946–1958 · Après-guerre (complet)'},
+ {value:'unknown',label:'Construction non datée'},
  {value:'Avant 1980',label:'Avant 1980 (toutes)'},
  {value:'1980–1999',label:'1980–1999'},
  {value:'Depuis 2000',label:'Depuis 2000'}
@@ -47,8 +52,10 @@ const STATUS_OPTIONS=[
 
 function matchesEra(year,era){
  if(!era)return true;
+ if(era==='unknown')return year===null;
  if(era==='1937-present')return year===null||year>=1937;
- if(era==='1942-present'||era==='unknown')return year===null||year>=1942;
+ if(era==='1942-present')return year===null||year>=1942;
+ if(era==='1946-present')return year===null||year>=1946;
  if(year===null)return false;
  if(era==='1867-1900')return year>=1867&&year<=1900;
  if(era==='1901-1910')return year>=1901&&year<=1910;
@@ -56,6 +63,11 @@ function matchesEra(year,era){
  if(era==='1921-1930')return year>=1921&&year<=1930;
  if(era==='1931-1936')return year>=1931&&year<=1936;
  if(era==='1937-1941')return year>=1937&&year<=1941;
+ if(era==='1942-1945')return year>=1942&&year<=1945;
+ if(era==='1937-1945')return year>=1937&&year<=1945;
+ if(era==='1946-1952')return year>=1946&&year<=1952;
+ if(era==='1953-1958')return year>=1953&&year<=1958;
+ if(era==='1946-1958')return year>=1946&&year<=1958;
  if(era==='Avant 1980')return year<1980;
  if(era==='1980–1999')return year>=1980&&year<2000;
  if(era==='Depuis 2000')return year>=2000;
@@ -264,6 +276,7 @@ export function CatalogueView({
         aria-label="Nom de la nouvelle collection"
         autoFocus
        />
+       <HelpTooltip text="Donnez un nom court (ex. « Motos anglaises » ou « À voir au musée »). La liste est conservée sur votre appareil."/>
        <button type="submit" className="btn-primary">Enregistrer</button>
        <button type="button" className="btn-secondary" onClick={()=>{setCreatingCol(false);setNewColName('');}}>Annuler</button>
       </form>
@@ -292,10 +305,34 @@ export function CatalogueView({
         <button type="button" className={viewMode==='manufacturers'?'selected':''} onClick={()=>setViewMode('manufacturers')}>
          <Factory size={14}/> Constructeurs
         </button>
+        <HelpTooltip text="Changez la présentation : Galerie (grille photo), Découverte (plein écran au clavier ou balayage), Chronologie (par année) ou Constructeurs (par marque)."/>
        </div>
       )
      }
     />
+
+    {(page==='Collections'||viewMode==='grid'||viewMode==='discovery')&&(
+     <ContextualGuide
+      id={page==='Collections'?'collections':'catalogue'}
+      title={page==='Collections'?'Gérer vos collections personnelles':'Filtrer et explorer le catalogue'}
+      description={
+       page==='Collections'
+        ?'Vos favoris, listes personnalisées et consultations récentes restent stockés localement sur cet appareil, même hors ligne.'
+        :'Utilisez les onglets de catégorie, la recherche instantanée ou le bouton « Filtres » pour croiser marque, pays, époque et statut historique.'
+      }
+      tips={
+       page==='Collections'
+        ?[
+         'Cliquez sur « Créer une collection » pour ranger vos motos par thème.',
+         'Ouvrez une fiche pour l’ajouter ou la retirer d’une liste.'
+        ]
+        :[
+         'En mode Découverte, utilisez les flèches du clavier ou glissez horizontalement sur mobile.',
+         'Le tri par défaut met en avant les fiches vérifiées et illustrées.'
+        ]
+      }
+     />
+    )}
 
     {page==='Encyclopédie'&&viewMode==='chronology'?(
      <ChronologyView
@@ -361,41 +398,57 @@ export function CatalogueView({
          <X size={16}/>
         </button>
        )}
+       <HelpTooltip text="Recherche tolérante aux fautes de frappe dans les marques, modèles, années, motorisations et noms historiques."/>
        <span>1867 — AUJOURD’HUI</span>
       </div>
 
       {filtersOpen&&(
        <div className="filter-panel">
         <label>
-         Marque
+         <span className="mp-label-row">
+          Marque
+          <HelpTooltip text="Limite les résultats au constructeur ou à la marque commerciale choisie."/>
+         </span>
          <select aria-label="Toutes les marques" value={brand} onChange={e=>setBrand(e.target.value)}>
           <option value="">Toutes les marques</option>
           {brandsList.map(o=><option key={o} value={o}>{o}</option>)}
          </select>
         </label>
         <label>
-         Pays
+         <span className="mp-label-row">
+          Pays
+          <HelpTooltip text="Filtre les motos selon leur pays d’origine documenté."/>
+         </span>
          <select aria-label="Tous les pays" value={country} onChange={e=>setCountry(e.target.value)}>
           <option value="">Tous les pays</option>
           {countriesList.map(o=><option key={o} value={o}>{o}</option>)}
          </select>
         </label>
         <label>
-         Époque
+         <span className="mp-label-row">
+          Époque
+          <HelpTooltip text="Sélectionne une période historique précise (1867–1958) ou uniquement les fiches sans date de construction confirmée."/>
+         </span>
          <select aria-label="Toutes les époques" value={era} onChange={e=>setEra(e.target.value)}>
           <option value="">Toutes les époques</option>
           {ERA_OPTIONS.map(o=><option key={o.value} value={o.value}>{o.label}</option>)}
          </select>
         </label>
         <label>
-         Statut historique
+         <span className="mp-label-row">
+          Statut historique
+          <HelpTooltip text="Distingue les motos produites en série, les séries limitées, les prototypes construits et les projets expérimentaux."/>
+         </span>
          <select aria-label="Tous les statuts" value={statusFilter} onChange={e=>setStatusFilter(e.target.value)}>
           <option value="">Tous les statuts</option>
           {STATUS_OPTIONS.map(o=><option key={o.value} value={o.value}>{o.label}</option>)}
          </select>
         </label>
         <label>
-         Tri
+         <span className="mp-label-row">
+          Tri
+          <HelpTooltip text="Choisissez l’ordre d’affichage : sélection vérifiée, ordre chronologique (ancien ou récent), alphabétique ou ordre brut."/>
+         </span>
          <select aria-label="Ordre d’affichage" value={sortBy} onChange={e=>setSortBy(e.target.value)}>
           <option value="curated">Sélection vérifiée &amp; illustrée</option>
           <option value="year-asc">Chronologique croissant</option>

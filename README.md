@@ -1,13 +1,53 @@
-# 🏍️ MotoPedia
+<p align="center">
+  <img src="public/icon.svg" alt="Logo MotoPedia" width="96" height="96" />
+</p>
 
-**Une encyclopédie photographique des motocyclettes, avec des dates documentées et des crédits vérifiables.**
+<h1 align="center">MotoPedia — The Motorcycle Heritage Archive</h1>
 
-[📦 Dépôt GitHub](https://github.com/nouhailler/motopedior) · [🧭 Contexte et prochaines étapes](CONTEXT.md) · [📝 Changelog](CHANGELOG.md) · [📚 Rapports historiques](docs/INVENTORY-CHANGES.md)
+<p align="center">
+  <strong>Encyclopédie historique et photographique des motocyclettes depuis 1867, avec dates documentées, crédits vérifiables et consultation hors ligne.</strong>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Version-1.1.0-c5965b?style=flat-square" alt="Version 1.1.0" />
+  <img src="https://img.shields.io/badge/Fiches-367%20(333%20v%C3%A9rifi%C3%A9es)-75a385?style=flat-square" alt="367 fiches" />
+  <img src="https://img.shields.io/badge/P%C3%A9riode-1867%E2%80%931972-181b1c?style=flat-square" alt="1867-1972" />
+  <img src="https://img.shields.io/badge/PWA-Installable%20%26%20Hors%20ligne-27543e?style=flat-square" alt="PWA hors ligne" />
+  <img src="https://img.shields.io/badge/React-19-61dafb?style=flat-square" alt="React 19" />
+  <img src="https://img.shields.io/badge/Vite-6-646cff?style=flat-square" alt="Vite 6" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/nouhailler/motopedior">📦 Dépôt GitHub</a> ·
+  <a href="#-aperçu-en-images">📸 Captures d’écran</a> ·
+  <a href="#-installation--mises-à-jour">📲 Installer l’application</a> ·
+  <a href="CONTEXT.md">🧭 Contexte</a> ·
+  <a href="CHANGELOG.md">📝 Changelog</a> ·
+  <a href="docs/INVENTORY-CHANGES.md">📚 Rapports historiques</a>
+</p>
+
+---
+
+## 📑 Sommaire
+
+- [📊 État actuel](#-état-actuel--24-décembre-2026)
+- [📸 Aperçu en images](#-aperçu-en-images)
+- [✨ Nouveautés v1.1.0 (Navigation, Aide & PWA)](#-nouveautés-v110--ergonomie-aide-et-mises-à-jour)
+- [📲 Installation & mises à jour](#-installation--mises-à-jour)
+- [🎨 Interface éditoriale](#-interface-éditoriale-the-motorcycle-heritage-archive)
+- [🚀 Développement](#-développement)
+- [🗃️ Données et extension](#️-données-et-extension)
+- [📷 Sources et validation photo](#-sources-et-validation-photo)
+- [⚖️ Mentions légales & responsabilité](#️-mentions-légales--responsabilité)
+- [🧭 Prochaines étapes](#-prochaines-étapes)
+
+---
 
 ## 📊 État actuel — 24 décembre 2026
 
 | Indicateur | État |
 | --- | --- |
+| 🏷️ Version applicative | **v1.1.0** (menu hamburger, paramètres système, auto-mises à jour, onboarding légal, infobulles) |
 | Catalogue | **367 fiches**, dont **333 vérifiées** ; 27 non revues et 7 en cours de revue |
 | Références | **106 constructeurs**, 107 marques et **936 sources** |
 | Historique | **53 lots de recherche**, **368 attestations annuelles** ; dernier lot intégré : **1972** |
@@ -56,6 +96,46 @@ Rapports détaillés : [1956](docs/inventories/1956.md), [1957](docs/inventories
 
 PWA mobile-first en français, avec React 19, Vite, Tailwind CSS 4, IndexedDB (`idb`), Fuse.js et Workbox via `vite-plugin-pwa`.
 
+## 📸 Aperçu en images
+
+> Captures réelles réalisées avec Playwright sur le build courant (`docs/screenshots/`, hors de `public/` pour ne pas alourdir le précache hors ligne).
+
+| Accueil — *Noir Musée* | Accueil — *Ivoire d’Archive* |
+| :---: | :---: |
+| ![Accueil Noir Musée](docs/screenshots/home-noir-desktop.png) | ![Accueil Ivoire d’Archive](docs/screenshots/home-ivory-desktop.png) |
+
+| Les 8 salles chronologiques (1867–1958) | Catalogue, filtres & infobulles |
+| :---: | :---: |
+| ![8 salles chronologiques](docs/screenshots/rooms-1867-1958.png) | ![Catalogue et infobulles](docs/screenshots/catalogue-filters-tooltips.png) |
+
+| Menu Hamburger par catégorie | Paramètres système & mises à jour |
+| :---: | :---: |
+| ![Menu Hamburger](docs/screenshots/hamburger-menu.png) | ![Paramètres système](docs/screenshots/system-settings.png) |
+
+| Onboarding & mentions légales | Version mobile (`375 px`) |
+| :---: | :---: |
+| ![Onboarding légal](docs/screenshots/onboarding-legal.png) | ![Mobile 375px](docs/screenshots/home-mobile-375.png) |
+
+## ✨ Nouveautés v1.1.0 — Ergonomie, aide et mises à jour
+
+- ☰ **Menu Hamburger par catégorie** (`HamburgerMenu.jsx`) : regroupe *Explorer le catalogue* (Accueil, Galerie, Découverte, Chronologie 1867–1958, Constructeurs), *Collections personnelles* (compteurs en direct), *Fonds documentaire* (Inventaire, Documentation & sources, Registre constructeurs, Tableau de bord & export) et *Système, aide & installation*.
+- ⚙️ **Paramètres système** (`SystemSettingsModal.jsx`) : affiche la version installée (`v1.1.0`), la **date de sortie** du build, la **date de la dernière vérification**, l’état du service worker, un bouton **« Vérifier les mises à jour »** et un bouton **« Forcer la mise à jour »** (nettoie le cache de navigation **sans jamais effacer les collections ni les éditions IndexedDB**).
+- 🔄 **Mises à jour automatiques en arrière-plan** (`src/pwa/useAppUpdater.js`, `src/sw.js`) : vérifie périodiquement `version.json` (exclu du précache Workbox, route `NetworkOnly`) au démarrage, au retour sur l’onglet, au retour de la connexion et toutes les 30 minutes, avec option d’activation/désactivation dans les paramètres.
+- ⚖️ **Onboarding avec mentions légales** (`LegalOnboardingModal.jsx`) : affiché à la première visite et consultable à tout moment, incluant une **clause explicite de non-responsabilité** précisant que l’auteur n’est pas responsable des données historiques ou techniques fournies dans l’application.
+- 💡 **Onboarding contextuel & infobulles** (`HelpTooltip.jsx`) : bandeaux d’aide fermables par écran et infobulles `?` accessibles au survol, au focus clavier et au toucher sur chaque champ, filtre, sélecteur et bouton (désactivables ou réaffichables depuis les paramètres).
+- 🏛️ **Logo & icônes PWA refondus** (`public/icon.svg`, `BrandLogo.jsx`) : emblème roue/compas bronze et monogramme *M* assorti au thème *Noir Musée* / *Ivoire d’Archive*, avec icônes PNG dédiées (`icon-192.png`, `icon-512.png`, `icon-maskable-512.png`, `apple-touch-icon.png`).
+- 📅 **Synchronisation 1946–1958** : l’accueil présente désormais **8 salles symétriques (4 × 2)** jusqu’à 1958 ; les fiches d’après-guerre ne sont plus classées avec les 21 repères réellement sans date.
+
+## 📲 Installation & mises à jour
+
+Un bouton **« Installer l’application »** est disponible dans l’en-tête desktop, le menu hamburger, les paramètres système, l’onboarding et le pied de page.
+
+- **Android / Chrome / Edge / Brave** : déclenche l’invite native `beforeinstallprompt` lorsqu’elle est disponible, sinon affiche le guide étape par étape.
+- **iPhone / iPad (Safari)** : affiche les instructions guidées (*Partager → Sur l’écran d’accueil*).
+- **Application déjà installée** : le bouton d’installation est automatiquement masqué en mode `display-mode: standalone`.
+
+> **Note de déploiement** : l’installation native et l’activation complète du service worker nécessitent de servir le build de production (`dist/`) en **HTTPS** (ou `localhost`).
+
 ## 🚀 Développement
 
 ```sh
@@ -64,14 +144,14 @@ npm run dev
 npm run build
 ```
 
-Le build statique se trouve dans `dist`. Servir en HTTPS pour l’installation et le service worker (localhost fonctionne pour le développement). Le service worker est généré uniquement pour le build de production.
+Le build statique se trouve dans `dist`. Le fichier `dist/version.json` est généré automatiquement à chaque compilation pour piloter la vérification des mises à jour.
 
 ## 🎨 Interface éditoriale (*The Motorcycle Heritage Archive*)
 
 L’interface suit une présentation muséale double thème (**Noir Musée** par défaut et **Ivoire d’Archive** via le sélecteur d’en-tête, tokens CSS `--mp-*` dans `src/style.css` et `src/history/history.css`), structurée autour de composants modulaires (`src/components/`) :
 
-- **Accueil éditorial (`HomeView.jsx`)** : couverture magazine asymétrique visible dès le premier écran (desktop et mobile) avec sélection vérifiée et crédits, recherche intégrée, index documentaire calculé depuis `public/inventory.json`, exposition permanente (`1 + 4`), 6 salles chronologiques illustrées, consultations récentes (IndexedDB) et principaux constructeurs.
-- **Encyclopédie & Collections (`CatalogueView.jsx`, `BikeCard.jsx`)** : galerie rythmée (cartes panoramiques périodiques et tri éditorial vérifié par défaut), mode Découverte (clavier/tactile), **Chronologie** (`ChronologyView.jsx` avec rail collant par décennie), **Constructeurs** (`ManufacturersDirectory.jsx` avec vignettes représentatives et monographies) et création inline de collections sans `prompt()` natif.
+- **Accueil éditorial (`HomeView.jsx`)** : couverture magazine asymétrique visible dès le premier écran (desktop et mobile) avec sélection vérifiée et crédits, recherche intégrée, guide contextuel, index documentaire calculé depuis `public/inventory.json`, exposition permanente (`1 + 4`), **8 salles chronologiques illustrées (1867–1958)**, consultations récentes (IndexedDB) et principaux constructeurs.
+- **Encyclopédie & Collections (`CatalogueView.jsx`, `BikeCard.jsx`)** : galerie rythmée (cartes panoramiques périodiques et tri éditorial vérifié par défaut), filtres enrichis avec infobulles (y compris `1946–1952`, `1953–1958`, `1946–1958` et `Construction non datée`), mode Découverte (clavier/tactile), **Chronologie** (`ChronologyView.jsx`), **Constructeurs** (`ManufacturersDirectory.jsx`) et création inline de collections sans `prompt()` natif.
 - **Dossier documentaire en 10 rubriques (`VehicleModal.jsx`, `src/history/Detail.jsx`)** : identité, validation et crédits photo, présentation historique, tableau technique, rail chronologique multi-dates, relations, sources, confiance `A`–`D`, contradictions conservées, collections et partage (`#moto=<id>`).
 - **Rapports d’évolution** : l’audit initial, l’audit visuel correctif, les captures comparatives avant/après et le bilan final sont conservés dans `reports/design-evolution/`.
 
@@ -291,12 +371,16 @@ Quatre nouvelles fiches : Honda Benly CB92 Super Sports, Yamaha Sports 250S YDS-
 
 Quatre nouvelles fiches : BMW R69S, BMW R27, Honda Dream CB72 Super Sport et Ariel Arrow ; treize continuités sans doublons, six photos Commons locales. R50S documentée au registre de recherche, sans photo substituée. La photo Arrow est une illustration de famille dont la sous-version n’est pas certifiée. Total : **320 véhicules**. [Sources, crédits et limites](docs/inventories/1960.md).
 
+## ⚖️ Mentions légales & responsabilité
+
+Les informations historiques, techniques, chronologiques, photographiques et bibliographiques fournies dans MotoPedia le sont **« en l’état »**, à titre informatif et documentaire. L’auteur et éditeur de l’application **n’est pas responsable** des éventuelles erreurs, omissions, imprécisions ou de l’usage des données présentées. Les photographies issues de Wikimedia Commons conservent les licences et attributions de leurs auteurs respectifs.
+
 ## 🧭 Prochaines étapes
 
 1. Compléter les **88 fiches sans photo validée** et améliorer les correspondances approximatives, avec contrôle de chaque fichier et de chaque licence.
 2. Reprendre les pistes documentaires ouvertes, en particulier les lots anciens ; ne pas recréer les familles existantes. Les **108 pistes de 1923** font encore partie de ce registre.
-3. Préparer le lot **1961** selon le processus documenté, puis poursuivre les décennies suivantes ; vérifier aussi les lacunes de couverture de 1927 et 1929.
-4. Actualiser les salles éditoriales de l’accueil au-delà de 1941 et distinguer les modèles datés d’après-guerre des fiches réellement sans date.
+3. Préparer le lot **1973** selon le processus documenté, puis poursuivre les décennies suivantes ; vérifier aussi les lacunes de couverture de 1927 et 1929.
+4. Actualiser les salles éditoriales de l’accueil au-delà de 1958 et distinguer les modèles datés d’après-guerre des fiches réellement sans date.
 5. Recetter le build sur mobile : installation, mises à jour, hors ligne, favoris, galeries, gestes, accessibilité et Lighthouse. Le score 90+ reste un objectif à mesurer.
 6. Préparer le chargement par lots/API pour plusieurs milliers de modèles, en conservant une consultation hors ligne cohérente et les sauvegardes des utilisateurs.
 
