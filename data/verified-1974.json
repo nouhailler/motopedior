@@ -1,0 +1,303 @@
+{
+  "sources": {
+    "cb400-jp": {
+      "url": "https://global.honda/jp/news/1974/2741203f.html",
+      "title": "Honda communiqué japonais du 3 décembre 1974 — CB400 Four, vente le 4 décembre",
+      "organization": "Honda",
+      "author": null,
+      "published_at": "1974-12-03",
+      "consulted_at": "2026-12-24",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "cb400-history": {
+      "url": "https://global.honda/en/CB/history/stories/1974/",
+      "title": "Honda CB Stories — CB400 Four de décembre 1974, évolution de CB350 Four",
+      "organization": "Honda",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-24",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "ducati-1974": {
+      "url": "https://thevintagent.com/1974-ducati-750-ss/",
+      "title": "The Vintagent — Ducati 750 SS de 1974, collection Stuart Parr, série de 401",
+      "organization": "The Vintagent / Stuart Parr Collection",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-24",
+      "reliability": "B",
+      "type": "specialist_press"
+    },
+    "ducati-fr": {
+      "url": "https://www.ducati.com/fr/fr/heritage/1962-1989/750-super-sport-desmo",
+      "title": "Ducati Héritage français — 750 SS, présentation novembre 1973, 72 cv et 187 kg à sec",
+      "organization": "Ducati",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-24",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "tz750": {
+      "url": "https://global.yamaha-motor.com/showroom/cp/collection/racing_tz750/",
+      "title": "Yamaha Communication Plaza — TZ750 de 1974, chiffres du modèle de production client",
+      "organization": "Yamaha Motor",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-24",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "kz400": {
+      "url": "https://www.kawasaki.com/en-us/about/heritage",
+      "title": "Kawasaki Heritage — rubrique 1974 et KZ400 dans l’histoire de production américaine",
+      "organization": "Kawasaki Motors Corp. USA",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-24",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "kz400-parts": {
+      "url": "https://www.kawasaki.com/en-us/owner-center/parts/142689/1974/KZ400",
+      "title": "Kawasaki Owner Center — pièces KZ400, année 1974",
+      "organization": "Kawasaki Motors Corp. USA",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-24",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "kz400-wiki": {
+      "url": "https://en.wikipedia.org/wiki/Kawasaki_KZ400",
+      "title": "Wikipédia — KZ400 Twin 398 cm³ distincte de la Z400J quatre cylindres",
+      "organization": "Wikipédia",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-24",
+      "reliability": "C",
+      "type": "secondary"
+    },
+    "continued-source-1a6a9836": {
+      "url": "https://www.bmwgroup-classic.com/en/models/bmw-motorcycle-classics/product-description-page.md-623-1.bmw-r-90-s.html",
+      "title": "BMW Group Classic — R90S, production 1973–1976 et Daytona Orange à partir de 1975",
+      "organization": "BMW Group",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-24",
+      "reliability": "A",
+      "type": "archive",
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    "bonneville-scope": {
+      "url": "https://nationalmotormuseum.org.uk/collections/vehicles/triumph-bonneville-t120r/",
+      "title": "National Motor Museum — Bonneville introduite en 1959, objet T120R de 1962",
+      "organization": "National Motor Museum Trust",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-23",
+      "reliability": "B",
+      "type": "museum",
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    }
+  },
+  "models": [
+    {
+      "id": "1974-honda-cb400four",
+      "manufacturer": "Honda",
+      "brand": "Honda",
+      "name": "Dream CB400 Four — première série 408",
+      "origin_country": "Japon",
+      "status": "production",
+      "description": "La Honda Dream CB400 Four est mise en vente au Japon le 4 décembre 1974. Son quatre-cylindres OHC de 408 cm³ associe une boîte à six rapports à un échappement quatre-en-un. Cette première série reste distincte des CB400 Four de 398 cm³ apparues ensuite et des CB400 modernes.",
+      "construction": {
+        "year": 1974,
+        "precision": "exact",
+        "note": "Modèle construit documenté pour 1974 ; présentation, vente et prototype restent des événements indépendants."
+      },
+      "sources": [
+        "cb400-jp",
+        "cb400-history"
+      ],
+      "technical": {
+        "displacement_cc": 408,
+        "cylinders": 4,
+        "engine_type": "Quatre cylindres en ligne quatre-temps OHC",
+        "cooling": "Air",
+        "power_hp": 37,
+        "weight_kg": 185,
+        "gears": 6,
+        "starting": "Kick et démarreur électrique",
+        "brakes": "Disque hydraulique avant ; tambour arrière"
+      },
+      "aliases": [
+        "CB400F",
+        "CB 400 Four",
+        "400 Four"
+      ],
+      "specializations": [
+        "road"
+      ],
+      "technical_notes": "Communiqué du 3 décembre, mise en vente japonaise le 4 décembre 1974. Masse 185 kg sous le libellé véhicule sans qualification sèche/équipée inventée. 37 PS, pas les 34 PS de la CB350F ; 408 cm³, pas les 398 des versions japonaises de 1976. Couple en kg-m non converti, consommation de test non généralisée. Sources et photos du modèle initial, pas CB400F2 ni CB400 Super Four moderne.",
+      "dates": {
+        "commercialization_year": 1974
+      },
+      "date_sources": {
+        "commercialization_year": "cb400-jp"
+      },
+      "relationships": [
+        {
+          "type": "related_to",
+          "target_id": "1972-honda-cb350four",
+          "sources": [
+            "cb400-history"
+          ],
+          "note": "CB400 Four développée sur la base de CB350 Four ; deux modèles conservés séparément."
+        }
+      ]
+    },
+    {
+      "id": "1974-ducati-750ss",
+      "manufacturer": "Ducati",
+      "brand": "Ducati",
+      "name": "750 Super Sport Desmo — Green Frame",
+      "origin_country": "Italie",
+      "status": "limited_production",
+      "description": "La Ducati 750 Super Sport Desmo de 1974 est connue pour son cadre vert et son bicylindre à distribution desmodromique. Présentée au salon de Milan en novembre 1973, elle transpose à la route l’héritage de la victoire d’Imola. La série Green Frame reste distincte de la 750 GT, des préparations de compétition et des Supersport modernes.",
+      "construction": {
+        "year": 1974,
+        "precision": "exact",
+        "note": "Modèle construit documenté pour 1974 ; présentation, vente et prototype restent des événements indépendants."
+      },
+      "sources": [
+        "ducati-1974",
+        "ducati-fr"
+      ],
+      "technical": {
+        "displacement_cc": 748,
+        "cylinders": 2,
+        "engine_type": "Bicylindre quatre-temps à distribution desmodromique",
+        "power_hp": 72,
+        "weight_kg": 187
+      },
+      "aliases": [
+        "750 SS",
+        "750SS",
+        "750 Super Sport Green Frame"
+      ],
+      "specializations": [
+        "road"
+      ],
+      "technical_notes": "Construction 1974 documentée par la notice de collection Stuart Parr publiée par The Vintagent ; présentation à Milan en novembre 1973 confirmée par Ducati. 72 cv et 187 kg À SEC de la notice constructeur française, pas de conversion des 70 hp / 397 lbs de la notice de collection ni de chiffres de course transférés. Premier prototype et début exact de production inconnus. Série de 401 mentionnée dans les notes, sans confondre les éditions ultérieures. Photos données 1974, authenticité individuelle des numéros et restaurations non certifiée.",
+      "technical_sources": {
+        "displacement_cc": "ducati-fr",
+        "cylinders": "ducati-fr",
+        "engine_type": "ducati-fr",
+        "power_hp": "ducati-fr",
+        "weight_kg": "ducati-fr"
+      },
+      "presentation_year": 1973,
+      "presentation_source_key": "ducati-fr",
+      "relationships": [
+        {
+          "type": "related_to",
+          "target_id": "1971-ducati-750gt",
+          "sources": [
+            "ducati-fr"
+          ],
+          "note": "Bicylindres routiers Ducati conservés distincts ; distribution Desmo de SS non transférée à la GT."
+        }
+      ]
+    },
+    {
+      "id": "1974-yamaha-tz750",
+      "manufacturer": "Yamaha",
+      "brand": "Yamaha",
+      "name": "TZ750 A — compétition client",
+      "origin_country": "Japon",
+      "status": "production",
+      "description": "La Yamaha TZ750 apparaît en 1974 comme machine de compétition destinée aux courses Formula 750. La première version client emploie un quatre-cylindres deux-temps de 694 cm³ refroidi par liquide, avec une boîte à six rapports. La version usine 0W19 et les évolutions ultérieures ne partagent pas automatiquement toutes ses spécifications.",
+      "construction": {
+        "year": 1974,
+        "precision": "exact",
+        "note": "Modèle construit documenté pour 1974 ; présentation, vente et prototype restent des événements indépendants."
+      },
+      "sources": [
+        "tz750"
+      ],
+      "technical": {
+        "displacement_cc": 694,
+        "cylinders": 4,
+        "engine_type": "Quatre cylindres en ligne deux-temps",
+        "cooling": "Liquide",
+        "gears": 6,
+        "power_hp": 90,
+        "power_kw": 66.2
+      },
+      "aliases": [
+        "TZ 750 A",
+        "TZ750A",
+        "TZ750 1974"
+      ],
+      "specializations": [
+        "competition"
+      ],
+      "technical_notes": "La notice précise que 90 PS/66,2 kW et 694 cm³ concernent le modèle de production client. Le nom nominal 750 ne devient pas sa cylindrée exacte. La 0W19 usine de Daytona et les 748 cm³/Monocross des modèles ultérieurs restent distincts ; aucune puissance usine transférée. Masse et premier prototype inconnus. Les photos TZ750 A de 1974 sont retenues ; 0W19, OW31 et TZ750F 1979 non assimilées à la configuration client initiale."
+    },
+    {
+      "id": "1974-kawasaki-z400",
+      "manufacturer": "Kawasaki",
+      "brand": "Kawasaki",
+      "name": "KZ400 / Z400 — bicylindre initial",
+      "origin_country": "Japon",
+      "status": "production",
+      "description": "La Kawasaki KZ400, également appelée Z400 selon les marchés, est documentée pour 1974. Cette routière bicylindre de 398 cm³ privilégie un usage quotidien. Elle se distingue de la KZ440, de la future Z400J à quatre cylindres et de la Z400 moderne.",
+      "construction": {
+        "year": 1974,
+        "precision": "exact",
+        "note": "Modèle construit documenté pour 1974 ; présentation, vente et prototype restent des événements indépendants."
+      },
+      "sources": [
+        "kz400",
+        "kz400-parts",
+        "kz400-wiki"
+      ],
+      "technical": {
+        "displacement_cc": 398,
+        "cylinders": 2,
+        "engine_type": "Bicylindre"
+      },
+      "aliases": [
+        "KZ400",
+        "KZ 400",
+        "Z400 Twin"
+      ],
+      "specializations": [
+        "road"
+      ],
+      "technical_notes": "Existence en 1974 selon le constructeur et sa documentation de pièces ; le pays d’origine japonais de la marque ne signifie pas que chaque exemplaire a été assemblé au Japon. Le repère de l’usine américaine n’est pas étendu à une date de toute première fabrication mondiale, à un prototype ou au lieu de cet exemplaire. Wikipédia complète seulement les 398 cm³ et deux cylindres ; son tableau à quatre cylindres 399 cm³, DOHC et six rapports décrit Z400J ultérieure : non transféré. Puissance, refroidissement, masse et boîte laissés inconnus. Photo personnelle donnée et prise en 1974, domaine public déclaré par son auteur, pas déduit de son âge.",
+      "technical_sources": {
+        "displacement_cc": "kz400-wiki",
+        "cylinders": "kz400-wiki",
+        "engine_type": "kz400-wiki"
+      }
+    }
+  ],
+  "attestations": [
+    {
+      "id": "construction-1974-1973-bmw-r90s",
+      "vehicle_id": "1973-bmw-r90s",
+      "year": 1974,
+      "sources": [
+        "continued-source-1a6a9836"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "Période vérifiée 1973–1976 comprenant 1974, sans nouvelle fiche de millésime ni copie des caractéristiques initiales."
+    }
+  ]
+}

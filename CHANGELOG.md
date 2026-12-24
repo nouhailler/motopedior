@@ -2,6 +2,13 @@
 
 Ce journal décrit les livraisons du dépôt. Les dates sont celles des changements logiciels, pas les années de construction des motos. Les sources, décisions par modèle et validations historiques restent dans [le journal des inventaires](docs/INVENTORY-CHANGES.md), les [rapports annuels](docs/inventories/) et [CONTEXT.md](CONTEXT.md).
 
+## 2026-12-24 — Lot 1974
+
+- Quatre fiches : **Honda Dream CB400 Four 408, Ducati 750 SS Green Frame, Yamaha TZ750 A et Kawasaki KZ400 Twin** ; six images Commons et une continuité BMW R90S, **374 véhicules**. Les BMW /5 et la T120 ne sont pas prolongées ; les anciens dossiers et pistes sont conservés.
+- CB400 Four lancée le 4 décembre 1974, 408 cm³ distincts des 398 ultérieurs. Présentation Ducati à Milan en 1973 sourcée séparément de sa construction 1974 ; `presentation_source_key` optionnel dans l’importeur commun. TZ750 client 694 cm³/90 PS distincte des versions usine ou ultérieures ; KZ400 Twin 398 cm³ distincte de Z400J quatre cylindres.
+- Originaux et licences individuelles importés, 18 WebP sans agrandissement ; photo historique KZ400 limitée à 499 × 380 px, domaine public déclaré par son auteur, pas déduit de l’âge. Rejets et détails réservés aux galeries archivés.
+- Snapshot des 370 véhicules, test 1973 figé, six tests dédiés, préservation/idempotence vérifiées. **416 tests JavaScript + cinq Python**, build et restitution intégrale de **7 044 506 octets**, quatre parties sous 6 Mio (maximum 2 369 766 octets). Pas de nouvelle recette navigateur/mobile/Lighthouse. Lot 1973 poussé dans `0aaf5b4` avant les ajouts 1974, inclus dans la livraison Git suivante. [Rapport, crédits et limites](docs/inventories/1974.md).
+
 ## 2026-12-24 — Lot 1973
 
 - Trois fiches : **BMW R90S, Yamaha RD350 à air et Honda Elsinore CR250M**, trois continuités, cinq photos créditées et **370 véhicules**. Vente japonaise CR250M dès septembre 1972 distincte du millésime 1973 ; R90S Daytona Orange de 1975 signalée comme approximative.

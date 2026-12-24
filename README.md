@@ -10,8 +10,8 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Version-1.1.0-c5965b?style=flat-square" alt="Version 1.1.0" />
-  <img src="https://img.shields.io/badge/Fiches-370%20(336%20v%C3%A9rifi%C3%A9es)-75a385?style=flat-square" alt="370 fiches" />
-  <img src="https://img.shields.io/badge/P%C3%A9riode-1867%E2%80%931973-181b1c?style=flat-square" alt="1867-1973" />
+  <img src="https://img.shields.io/badge/Fiches-374%20(340%20v%C3%A9rifi%C3%A9es)-75a385?style=flat-square" alt="374 fiches" />
+  <img src="https://img.shields.io/badge/P%C3%A9riode-1867%E2%80%931974-181b1c?style=flat-square" alt="1867-1974" />
   <img src="https://img.shields.io/badge/PWA-Installable%20%26%20Hors%20ligne-27543e?style=flat-square" alt="PWA hors ligne" />
   <img src="https://img.shields.io/badge/React-19-61dafb?style=flat-square" alt="React 19" />
   <img src="https://img.shields.io/badge/Vite-6-646cff?style=flat-square" alt="Vite 6" />
@@ -48,17 +48,17 @@
 | Indicateur | État |
 | --- | --- |
 | 🏷️ Version applicative | **v1.1.0** (menu hamburger, paramètres système, auto-mises à jour, onboarding légal, infobulles) |
-| Catalogue | **370 fiches**, dont **336 vérifiées** ; 27 non revues et 7 en cours de revue |
-| Références | **106 constructeurs**, 107 marques et **949 sources** |
-| Historique | **54 lots de recherche**, **371 attestations annuelles** ; dernier lot intégré : **1973** |
-| Catalogue photo | **282 fiches illustrées**, **88 sans photo validée**, selon `public/motos.json` |
-| Médias publiés | 324 utilisations de photos, 321 fichiers sources distincts ; versions WebP locales avec crédits |
+| Catalogue | **374 fiches**, dont **340 vérifiées** ; 27 non revues et 7 en cours de revue |
+| Références | **106 constructeurs**, 107 marques et **963 sources** |
+| Historique | **55 lots de recherche**, **372 attestations annuelles** ; dernier lot intégré : **1974** |
+| Catalogue photo | **286 fiches illustrées**, **88 sans photo validée**, selon `public/motos.json` |
+| Médias publiés | 330 utilisations de photos, 327 fichiers sources distincts ; versions WebP locales avec crédits |
 | Recherche restante | **1 162 références en attente** dans les lots ; ce sont des pistes, pas autant de modèles distincts |
-| Validation | 410 tests JavaScript + 5 tests Python réussis ; build PWA et contrôle du précache réussis |
+| Validation | 416 tests JavaScript + 5 tests Python réussis ; build PWA et contrôle du précache réussis |
 
-Le catalogue est une sélection documentée, pas encore un inventaire mondial exhaustif. Les fiches modernes de départ sont conservées : « dernier lot 1973 » décrit la progression des recherches historiques et non la date maximale de tous les modèles présents. Les compteurs photo décrivent le catalogue média ; l’inventaire historique conserve aussi ses propres médias, complétés à l’affichage lorsque nécessaire.
+Le catalogue est une sélection documentée, pas encore un inventaire mondial exhaustif. Les fiches modernes de départ sont conservées : « dernier lot 1974 » décrit la progression des recherches historiques et non la date maximale de tous les modèles présents. Les compteurs photo décrivent le catalogue média ; l’inventaire historique conserve aussi ses propres médias, complétés à l’affichage lorsque nécessaire.
 
-### 🆕 Livraisons 1956–1973
+### 🆕 Livraisons 1956–1974
 
 - **1956** : BMW R26, BMW R60, Norton Dominator 99, NSU Supermax et Yamaha YC-1 ; huit continuités, quatre photos principales et deux vues de galerie. La YC-1 reste sans photo validée.
 - **1957** : Harley-Davidson XL Sportster initiale, Honda Dream C70, Yamaha YD-1, Ducati 175 Sport et Triumph Twenty One ; neuf continuités, quatre photos principales et trois vues de galerie. La Dream C70 reste sans photo validée.
@@ -94,7 +94,9 @@ Le catalogue est une sélection documentée, pas encore un inventaire mondial ex
 
 - **1973** : BMW R90S, Yamaha RD350 à air et Honda Elsinore CR250M ; trois continuités et cinq photos Commons locales. Vente japonaise CR250M dès 1972 distinguée du millésime 1973 ; R90S photographiée en livrée 1975 signalée. RD250 et TX500 confirmées au registre, en attente d’une image validée.
 
-Rapports détaillés : [1956](docs/inventories/1956.md), [1957](docs/inventories/1957.md), [1958](docs/inventories/1958.md), [1959](docs/inventories/1959.md), [1960](docs/inventories/1960.md), [1961](docs/inventories/1961.md), [1962](docs/inventories/1962.md), [1963](docs/inventories/1963.md), [1964](docs/inventories/1964.md), [1965](docs/inventories/1965.md), [1966](docs/inventories/1966.md), [1967](docs/inventories/1967.md), [1968](docs/inventories/1968.md), [1969](docs/inventories/1969.md), [1970](docs/inventories/1970.md), [1971](docs/inventories/1971.md), [1972](docs/inventories/1972.md), [1973](docs/inventories/1973.md). Le [CONTEXT](CONTEXT.md) conserve les règles, les limites, les commandes de reprise et le travail restant.
+- **1974** : Honda CB400 Four 408, Ducati 750 SS Green Frame, Yamaha TZ750 A de compétition client et Kawasaki KZ400 Twin ; six photos Commons créditées, une continuité BMW R90S. Présentation Ducati en 1973 et construction 1974 séparées ; T120 et BMW /5 non prolongées.
+
+Rapports détaillés : [1956](docs/inventories/1956.md), [1957](docs/inventories/1957.md), [1958](docs/inventories/1958.md), [1959](docs/inventories/1959.md), [1960](docs/inventories/1960.md), [1961](docs/inventories/1961.md), [1962](docs/inventories/1962.md), [1963](docs/inventories/1963.md), [1964](docs/inventories/1964.md), [1965](docs/inventories/1965.md), [1966](docs/inventories/1966.md), [1967](docs/inventories/1967.md), [1968](docs/inventories/1968.md), [1969](docs/inventories/1969.md), [1970](docs/inventories/1970.md), [1971](docs/inventories/1971.md), [1972](docs/inventories/1972.md), [1973](docs/inventories/1973.md), [1974](docs/inventories/1974.md). Le [CONTEXT](CONTEXT.md) conserve les règles, les limites, les commandes de reprise et le travail restant.
 
 PWA mobile-first en français, avec React 19, Vite, Tailwind CSS 4, IndexedDB (`idb`), Fuse.js et Workbox via `vite-plugin-pwa`.
 
@@ -381,7 +383,7 @@ Les informations historiques, techniques, chronologiques, photographiques et bib
 
 1. Compléter les **88 fiches sans photo validée** et améliorer les correspondances approximatives, avec contrôle de chaque fichier et de chaque licence.
 2. Reprendre les pistes documentaires ouvertes, en particulier les lots anciens ; ne pas recréer les familles existantes. Les **108 pistes de 1923** font encore partie de ce registre.
-3. Préparer le lot **1974** selon le processus documenté, puis poursuivre les décennies suivantes ; vérifier aussi les lacunes de couverture de 1927 et 1929.
+3. Préparer le lot **1975** selon le processus documenté, puis poursuivre les décennies suivantes ; vérifier aussi les lacunes de couverture de 1927 et 1929.
 4. Actualiser les salles éditoriales de l’accueil au-delà de 1958 et distinguer les modèles datés d’après-guerre des fiches réellement sans date.
 5. Recetter le build sur mobile : installation, mises à jour, hors ligne, favoris, galeries, gestes, accessibilité et Lighthouse. Le score 90+ reste un objectif à mesurer.
 6. Préparer le chargement par lots/API pour plusieurs milliers de modèles, en conservant une consultation hors ligne cohérente et les sauvegardes des utilisateurs.

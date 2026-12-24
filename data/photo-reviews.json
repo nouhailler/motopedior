@@ -4681,5 +4681,89 @@
         "note": "Motocross moderne 1996, pas l’Elsinore initiale malgré le titre CR250M ; aucun équipement moderne transféré."
       }
     ]
+  },
+  "1974-honda-cb400four": {
+    "reviewedAt": "2026-12-24",
+    "note": "Dream CB400 Four donnée comme 1974 au musée, vue entière par Rikita. Première famille à échappement quatre-en-un, pas une CB400F2 ni une CB400 Super Four moderne. Authenticité individuelle des pièces et numéros non certifiée.",
+    "photos": [
+      {
+        "fileTitle": "File:Honda Dream CB400 Four.jpg",
+        "approved": true,
+        "match": "exact",
+        "note": "Dream CB400 Four donnée comme 1974 au musée, vue entière par Rikita. Première famille à échappement quatre-en-un, pas une CB400F2 ni une CB400 Super Four moderne. Authenticité individuelle des pièces et numéros non certifiée."
+      },
+      {
+        "fileTitle": "File:Honda Dream CB400 Four honda collection hall.JPG",
+        "approved": true,
+        "match": "approximate",
+        "note": "Autre vue de CB400F au Honda Collection Hall par Rainmaker47. Millésime de l’exemplaire non indiqué dans la légende, panneau d’exposition et motos voisines visibles ; réservée à la galerie, pas une preuve de date exacte."
+      },
+      {
+        "fileTitle": "File:Honda CB Four 400 1971.JPG",
+        "approved": false,
+        "match": "none",
+        "note": "Titre 1971 incompatible avec le lancement documenté de CB400 Four en décembre 1974 ; identification/millésime insuffisants pour la fiche initiale."
+      }
+    ]
+  },
+  "1974-ducati-750ss": {
+    "reviewedAt": "2026-12-24",
+    "note": "750 Super Sport donnée comme 1974, vue extérieure de trois quarts avant par Calreyn88. Cadre vert et carénage de première famille contrôlés visuellement ; pas une 750 GT ni une Formula 750 de course, numéros et restauration non certifiés.",
+    "photos": [
+      {
+        "fileTitle": "File:1974 Ducati 750 Super Sport.jpg",
+        "approved": true,
+        "match": "exact",
+        "note": "750 Super Sport donnée comme 1974, vue extérieure de trois quarts avant par Calreyn88. Cadre vert et carénage de première famille contrôlés visuellement ; pas une 750 GT ni une Formula 750 de course, numéros et restauration non certifiés."
+      },
+      {
+        "fileTitle": "File:Autostadt Wolfsburg - motorrad ikonen - Ducati 750 Super Sport Desmo 1974 2 - Flickr - KlausNahr.jpg",
+        "approved": true,
+        "match": "exact",
+        "note": "Détail du réservoir et du marquage Ducati Desmo de la 750 Super Sport donnée 1974 à l’Autostadt de Wolfsburg. Réservé à la galerie, pas une vue entière ni une preuve autonome des spécifications."
+      },
+      {
+        "fileTitle": "File:Paris - Bonhams 2017 - Ducati Formula 750 SS Course - 1974 - 001.jpg",
+        "approved": false,
+        "match": "none",
+        "note": "Formula 750 SS de compétition préparée, distincte de la Green Frame routière ; aucun équipement de course transféré."
+      }
+    ]
+  },
+  "1974-yamaha-tz750": {
+    "reviewedAt": "2026-12-24",
+    "note": "TZ750 A donnée comme 1974 à la vente Bonhams Paris 2016, vue entière par Thesupermat. Modèle de compétition client distingué de la 0W19 usine et des TZ750F/OW31 ultérieures ; authenticité de chaque pièce de course non certifiée.",
+    "photos": [
+      {
+        "fileTitle": "File:Paris - Bonhams 2016 - Yamaha TZ 750 A course - 1974 - 001.jpg",
+        "approved": true,
+        "match": "exact",
+        "note": "TZ750 A donnée comme 1974 à la vente Bonhams Paris 2016, vue entière par Thesupermat. Modèle de compétition client distingué de la 0W19 usine et des TZ750F/OW31 ultérieures ; authenticité de chaque pièce de course non certifiée."
+      },
+      {
+        "fileTitle": "File:1974 Yamaha TZ750.JPG",
+        "approved": false,
+        "match": "none",
+        "note": "0W19 usine explicitée dans les métadonnées, pas une preuve de la configuration client et de sa puissance de série ; photo TZ750 A privilégiée."
+      }
+    ]
+  },
+  "1974-kawasaki-z400": {
+    "reviewedAt": "2026-12-24",
+    "note": "KZ400 personnelle de Zshutterbug donnée et photographiée en 1974 dans le Michigan. Recadrage du même tirage pour isoler la moto ; domaine public déclaré par l’auteur, pas déduit de l’âge. Lieu de prise de vue sans preuve du lieu d’assemblage ; pas une Z400J quatre cylindres ni une Z400 moderne.",
+    "photos": [
+      {
+        "fileTitle": "File:1974 Kawasaki KZ400 (USA) (cropped).jpg",
+        "approved": true,
+        "match": "exact",
+        "note": "KZ400 personnelle de Zshutterbug donnée et photographiée en 1974 dans le Michigan. Recadrage du même tirage pour isoler la moto ; domaine public déclaré par l’auteur, pas déduit de l’âge. Lieu de prise de vue sans preuve du lieu d’assemblage ; pas une Z400J quatre cylindres ni une Z400 moderne."
+      },
+      {
+        "fileTitle": "File:Kawasaki Z400J.jpg",
+        "approved": false,
+        "match": "none",
+        "note": "Z400J quatre cylindres des années 1980, pas la KZ400 bicylindre de 1974."
+      }
+    ]
   }
 }

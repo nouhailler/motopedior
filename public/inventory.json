@@ -145748,6 +145748,2034 @@
         "verified": true,
         "note": "Modèle de série documenté pour 1973, pas une date de tout premier prototype déduite du millésime."
       }
+    },
+    {
+      "id": "1974-honda-cb400four",
+      "name": "Dream CB400 Four — première série 408",
+      "aliases": [
+        "CB400F",
+        "CB 400 Four",
+        "400 Four",
+        "Honda Dream CB400 Four — première série 408"
+      ],
+      "manufacturer_id": "manufacturer-bb251b59",
+      "brand_id": "brand-bb251b59",
+      "origin_country": "Japon",
+      "category": "motorcycle",
+      "subcategory": "gasoline",
+      "propulsion": "gasoline",
+      "specializations": [
+        "road"
+      ],
+      "historical_status": "production",
+      "existence_verified": true,
+      "variant": null,
+      "edition": null,
+      "description": "La Honda Dream CB400 Four est mise en vente au Japon le 4 décembre 1974. Son quatre-cylindres OHC de 408 cm³ associe une boîte à six rapports à un échappement quatre-en-un. Cette première série reste distincte des CB400 Four de 398 cm³ apparues ensuite et des CB400 modernes.",
+      "dates": {
+        "design_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "patent_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "prototype_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "production_start_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "production_end_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "commercialization_year": {
+          "year": 1974,
+          "earliest": null,
+          "latest": null,
+          "precision": "exact",
+          "source_ids": [
+            "source-411187af"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "Date de commercialisation indépendante de la construction de cet exemplaire."
+        }
+      },
+      "technical": {
+        "engine_type": "Quatre cylindres en ligne quatre-temps OHC",
+        "cylinders": 4,
+        "displacement_cc": 408,
+        "power_hp": 37,
+        "power_kw": null,
+        "torque_nm": null,
+        "cooling": "Air",
+        "transmission": null,
+        "gears": 6,
+        "starting": "Kick et démarreur électrique",
+        "top_speed_kmh": null,
+        "weight_kg": 185,
+        "chassis": null,
+        "brakes": "Disque hydraulique avant ; tambour arrière",
+        "length_mm": null,
+        "width_mm": null,
+        "height_mm": null,
+        "wheelbase_mm": null
+      },
+      "production": {
+        "units_built": null,
+        "manufacturing_countries": [],
+        "type": null,
+        "period_note": null,
+        "notes": null
+      },
+      "source_ids": [
+        "source-411187af",
+        "source-55ba440b",
+        "source-6d708d3a",
+        "source-fb68bb46"
+      ],
+      "evidence": [
+        {
+          "id": "evidence-6713ec4e",
+          "field_path": "documented_construction",
+          "value": {
+            "year": 1974,
+            "earliest": null,
+            "latest": null,
+            "precision": "exact"
+          },
+          "source_ids": [
+            "source-411187af"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-24"
+        },
+        {
+          "id": "evidence-829c4b2f",
+          "field_path": "specializations",
+          "value": [
+            "road"
+          ],
+          "source_ids": [
+            "source-411187af"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-24"
+        },
+        {
+          "id": "evidence-6f2bafe9",
+          "field_path": "dates.commercialization_year",
+          "value": {
+            "year": 1974,
+            "precision": "exact"
+          },
+          "source_ids": [
+            "source-411187af"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-24"
+        },
+        {
+          "id": "evidence-92414476",
+          "field_path": "technical.displacement_cc",
+          "value": 408,
+          "source_ids": [
+            "source-411187af"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-24"
+        },
+        {
+          "id": "evidence-fd5d9c8b",
+          "field_path": "technical.cylinders",
+          "value": 4,
+          "source_ids": [
+            "source-411187af"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-24"
+        },
+        {
+          "id": "evidence-63a526e6",
+          "field_path": "technical.engine_type",
+          "value": "Quatre cylindres en ligne quatre-temps OHC",
+          "source_ids": [
+            "source-411187af"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-24"
+        },
+        {
+          "id": "evidence-1361cb2b",
+          "field_path": "technical.cooling",
+          "value": "Air",
+          "source_ids": [
+            "source-411187af"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-24"
+        },
+        {
+          "id": "evidence-7d58c444",
+          "field_path": "technical.power_hp",
+          "value": 37,
+          "source_ids": [
+            "source-411187af"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-24"
+        },
+        {
+          "id": "evidence-c15e5adf",
+          "field_path": "technical.weight_kg",
+          "value": 185,
+          "source_ids": [
+            "source-411187af"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-24"
+        },
+        {
+          "id": "evidence-bcd9799a",
+          "field_path": "technical.gears",
+          "value": 6,
+          "source_ids": [
+            "source-411187af"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-24"
+        },
+        {
+          "id": "evidence-9eccd269",
+          "field_path": "technical.starting",
+          "value": "Kick et démarreur électrique",
+          "source_ids": [
+            "source-411187af"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-24"
+        },
+        {
+          "id": "evidence-2721cd94",
+          "field_path": "technical.brakes",
+          "value": "Disque hydraulique avant ; tambour arrière",
+          "source_ids": [
+            "source-411187af"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-24"
+        },
+        {
+          "id": "evidence-73c3f5e8",
+          "field_path": "name",
+          "value": "Dream CB400 Four — première série 408",
+          "source_ids": [
+            "source-411187af"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-24"
+        },
+        {
+          "id": "evidence-a8062c6a",
+          "field_path": "manufacturer_id",
+          "value": "manufacturer-bb251b59",
+          "source_ids": [
+            "source-411187af"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-24"
+        },
+        {
+          "id": "evidence-40678256",
+          "field_path": "origin_country",
+          "value": "Japon",
+          "source_ids": [
+            "source-411187af"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-24"
+        },
+        {
+          "id": "evidence-87556d2a",
+          "field_path": "existence_verified",
+          "value": true,
+          "source_ids": [
+            "source-411187af"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-24"
+        },
+        {
+          "id": "evidence-8c06faa3",
+          "field_path": "historical_status",
+          "value": "production",
+          "source_ids": [
+            "source-411187af"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-24"
+        },
+        {
+          "id": "evidence-b87068be",
+          "field_path": "category",
+          "value": "motorcycle",
+          "source_ids": [
+            "source-411187af"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-24"
+        },
+        {
+          "id": "evidence-d0958921",
+          "field_path": "subcategory",
+          "value": "gasoline",
+          "source_ids": [
+            "source-411187af"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-24"
+        },
+        {
+          "id": "evidence-80c5940e",
+          "field_path": "propulsion",
+          "value": "gasoline",
+          "source_ids": [
+            "source-411187af"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-24"
+        }
+      ],
+      "contradictions": [],
+      "justifications": [
+        {
+          "code": "scope_of_specifications",
+          "note": "Communiqué du 3 décembre, mise en vente japonaise le 4 décembre 1974. Masse 185 kg sous le libellé véhicule sans qualification sèche/équipée inventée. 37 PS, pas les 34 PS de la CB350F ; 408 cm³, pas les 398 des versions japonaises de 1976. Couple en kg-m non converti, consommation de test non généralisée. Sources et photos du modèle initial, pas CB400F2 ni CB400 Super Four moderne.",
+          "source_ids": [
+            "source-411187af",
+            "source-55ba440b"
+          ]
+        }
+      ],
+      "relationships": [
+        {
+          "type": "related_to",
+          "target_id": "1972-honda-cb350four",
+          "note": "CB400 Four développée sur la base de CB350 Four ; deux modèles conservés séparément.",
+          "source_ids": [
+            "source-55ba440b"
+          ]
+        }
+      ],
+      "confidence": {
+        "global": "A",
+        "dates": "A",
+        "technical": "A",
+        "production": "A"
+      },
+      "review": {
+        "status": "verified",
+        "reviewed_at": "2026-12-24",
+        "note": "Validation limitée aux faits renseignés et à l’identité de la version ; valeurs inconnues nulles, sources et dates indépendantes conservées."
+      },
+      "history": [
+        {
+          "at": "2026-12-24",
+          "action": "integrate_1974_1974",
+          "note": "Existence et version documentées avant insertion. Les fiches antérieures ne sont pas réécrites."
+        }
+      ],
+      "legacy": {
+        "id": "1974-honda-cb400four",
+        "brand": "Honda",
+        "model": "Dream CB400 Four — première série 408",
+        "year": null,
+        "endYear": null,
+        "country": "Japon",
+        "category": "Vintage",
+        "description": "La Honda Dream CB400 Four est mise en vente au Japon le 4 décembre 1974. Son quatre-cylindres OHC de 408 cm³ associe une boîte à six rapports à un échappement quatre-en-un. Cette première série reste distincte des CB400 Four de 398 cm³ apparues ensuite et des CB400 modernes.",
+        "sourcePage": "https://global.honda/jp/news/1974/2741203f.html",
+        "photo": {
+          "fileTitle": "File:Honda Dream CB400 Four.jpg",
+          "pageId": 23069109,
+          "sourceSha1": "765125bc5ee90b87c2b107b46cff12adeb92d55a",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Honda_Dream_CB400_Four.jpg/960px-Honda_Dream_CB400_Four.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Honda_Dream_CB400_Four.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Honda_Dream_CB400_Four.jpg",
+          "author": "Rikita",
+          "attribution": "",
+          "creditLine": "Own work",
+          "width": 1500,
+          "height": 1263,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "checkedAt": "2026-12-24T21:21:35.877709+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Honda_Dream_CB400_Four.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2026-12-24T21:21:35.877709+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1974-honda-cb400four-17f25a980621-480.webp",
+            "800": "/images/1974-honda-cb400four-17f25a980621-800.webp",
+            "1600": "/images/1974-honda-cb400four-17f25a980621-1600.webp"
+          },
+          "image": "/images/1974-honda-cb400four-17f25a980621-1600.webp",
+          "match": "exact",
+          "reviewNote": "Dream CB400 Four donnée comme 1974 au musée, vue entière par Rikita. Première famille à échappement quatre-en-un, pas une CB400F2 ni une CB400 Super Four moderne. Authenticité individuelle des pièces et numéros non certifiée.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2026-12-24"
+        },
+        "image": "/images/1974-honda-cb400four-17f25a980621-1600.webp",
+        "gallery": [
+          {
+            "fileTitle": "File:Honda Dream CB400 Four honda collection hall.JPG",
+            "pageId": 31950724,
+            "sourceSha1": "5af0f9d1296b05535ac58c17eb96270d5d0fece0",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Honda_Dream_CB400_Four_honda_collection_hall.JPG/960px-Honda_Dream_CB400_Four_honda_collection_hall.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Honda_Dream_CB400_Four_honda_collection_hall.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:Honda_Dream_CB400_Four_honda_collection_hall.JPG",
+            "author": "Rainmaker47",
+            "attribution": "",
+            "creditLine": "Own work",
+            "width": 3872,
+            "height": 2592,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY-SA 3.0",
+              "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+              "shareAlike": true,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "checkedAt": "2026-12-24T21:21:35.877709+00:00",
+            "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Honda_Dream_CB400_Four_honda_collection_hall.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "originalImportedAt": "2026-12-24T21:21:35.877709+00:00",
+            "mediaKind": "photo",
+            "local": {
+              "480": "/images/1974-honda-cb400four-18c8ba9fd972-480.webp",
+              "800": "/images/1974-honda-cb400four-18c8ba9fd972-800.webp",
+              "1600": "/images/1974-honda-cb400four-18c8ba9fd972-1600.webp"
+            },
+            "image": "/images/1974-honda-cb400four-18c8ba9fd972-1600.webp",
+            "match": "approximate",
+            "reviewNote": "Autre vue de CB400F au Honda Collection Hall par Rainmaker47. Millésime de l’exemplaire non indiqué dans la légende, panneau d’exposition et motos voisines visibles ; réservée à la galerie, pas une preuve de date exacte.",
+            "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+            "reviewedAt": "2026-12-24"
+          }
+        ],
+        "photoStatus": "exact",
+        "photoStatusNote": "Dream CB400 Four donnée comme 1974 au musée, vue entière par Rikita. Première famille à échappement quatre-en-un, pas une CB400F2 ni une CB400 Super Four moderne. Authenticité individuelle des pièces et numéros non certifiée."
+      },
+      "media": {
+        "photo": {
+          "fileTitle": "File:Honda Dream CB400 Four.jpg",
+          "pageId": 23069109,
+          "sourceSha1": "765125bc5ee90b87c2b107b46cff12adeb92d55a",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Honda_Dream_CB400_Four.jpg/960px-Honda_Dream_CB400_Four.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Honda_Dream_CB400_Four.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Honda_Dream_CB400_Four.jpg",
+          "author": "Rikita",
+          "attribution": "",
+          "creditLine": "Own work",
+          "width": 1500,
+          "height": 1263,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "checkedAt": "2026-12-24T21:21:35.877709+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Honda_Dream_CB400_Four.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2026-12-24T21:21:35.877709+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1974-honda-cb400four-17f25a980621-480.webp",
+            "800": "/images/1974-honda-cb400four-17f25a980621-800.webp",
+            "1600": "/images/1974-honda-cb400four-17f25a980621-1600.webp"
+          },
+          "image": "/images/1974-honda-cb400four-17f25a980621-1600.webp",
+          "match": "exact",
+          "reviewNote": "Dream CB400 Four donnée comme 1974 au musée, vue entière par Rikita. Première famille à échappement quatre-en-un, pas une CB400F2 ni une CB400 Super Four moderne. Authenticité individuelle des pièces et numéros non certifiée.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2026-12-24"
+        },
+        "gallery": [
+          {
+            "fileTitle": "File:Honda Dream CB400 Four honda collection hall.JPG",
+            "pageId": 31950724,
+            "sourceSha1": "5af0f9d1296b05535ac58c17eb96270d5d0fece0",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Honda_Dream_CB400_Four_honda_collection_hall.JPG/960px-Honda_Dream_CB400_Four_honda_collection_hall.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Honda_Dream_CB400_Four_honda_collection_hall.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:Honda_Dream_CB400_Four_honda_collection_hall.JPG",
+            "author": "Rainmaker47",
+            "attribution": "",
+            "creditLine": "Own work",
+            "width": 3872,
+            "height": 2592,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY-SA 3.0",
+              "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+              "shareAlike": true,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "checkedAt": "2026-12-24T21:21:35.877709+00:00",
+            "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Honda_Dream_CB400_Four_honda_collection_hall.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "originalImportedAt": "2026-12-24T21:21:35.877709+00:00",
+            "mediaKind": "photo",
+            "local": {
+              "480": "/images/1974-honda-cb400four-18c8ba9fd972-480.webp",
+              "800": "/images/1974-honda-cb400four-18c8ba9fd972-800.webp",
+              "1600": "/images/1974-honda-cb400four-18c8ba9fd972-1600.webp"
+            },
+            "image": "/images/1974-honda-cb400four-18c8ba9fd972-1600.webp",
+            "match": "approximate",
+            "reviewNote": "Autre vue de CB400F au Honda Collection Hall par Rainmaker47. Millésime de l’exemplaire non indiqué dans la légende, panneau d’exposition et motos voisines visibles ; réservée à la galerie, pas une preuve de date exacte.",
+            "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+            "reviewedAt": "2026-12-24"
+          }
+        ],
+        "photoStatus": "exact",
+        "photoStatusNote": "Dream CB400 Four donnée comme 1974 au musée, vue entière par Rikita. Première famille à échappement quatre-en-un, pas une CB400F2 ni une CB400 Super Four moderne. Authenticité individuelle des pièces et numéros non certifiée."
+      },
+      "historical_manufacturer": null,
+      "documented_construction": {
+        "year": 1974,
+        "earliest": null,
+        "latest": null,
+        "precision": "exact",
+        "source_ids": [
+          "source-411187af"
+        ],
+        "confidence": "A",
+        "verified": true,
+        "note": "Modèle construit documenté pour 1974 ; présentation, vente et prototype restent des événements indépendants."
+      }
+    },
+    {
+      "id": "1974-ducati-750ss",
+      "name": "750 Super Sport Desmo — Green Frame",
+      "aliases": [
+        "750 SS",
+        "750SS",
+        "750 Super Sport Green Frame",
+        "Ducati 750 Super Sport Desmo — Green Frame"
+      ],
+      "manufacturer_id": "manufacturer-3d4d14ed",
+      "brand_id": "brand-3d4d14ed",
+      "origin_country": "Italie",
+      "category": "motorcycle",
+      "subcategory": "gasoline",
+      "propulsion": "gasoline",
+      "specializations": [
+        "road"
+      ],
+      "historical_status": "limited_production",
+      "existence_verified": true,
+      "variant": null,
+      "edition": null,
+      "description": "La Ducati 750 Super Sport Desmo de 1974 est connue pour son cadre vert et son bicylindre à distribution desmodromique. Présentée au salon de Milan en novembre 1973, elle transpose à la route l’héritage de la victoire d’Imola. La série Green Frame reste distincte de la 750 GT, des préparations de compétition et des Supersport modernes.",
+      "dates": {
+        "design_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "patent_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "prototype_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "production_start_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "production_end_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "commercialization_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        }
+      },
+      "technical": {
+        "engine_type": "Bicylindre quatre-temps à distribution desmodromique",
+        "cylinders": 2,
+        "displacement_cc": 748,
+        "power_hp": 72,
+        "power_kw": null,
+        "torque_nm": null,
+        "cooling": null,
+        "transmission": null,
+        "gears": null,
+        "starting": null,
+        "top_speed_kmh": null,
+        "weight_kg": 187,
+        "chassis": null,
+        "brakes": null,
+        "length_mm": null,
+        "width_mm": null,
+        "height_mm": null,
+        "wheelbase_mm": null
+      },
+      "production": {
+        "units_built": null,
+        "manufacturing_countries": [],
+        "type": null,
+        "period_note": null,
+        "notes": null
+      },
+      "source_ids": [
+        "source-849c31b8",
+        "source-e9029060",
+        "source-23b07ef9",
+        "source-d40f76f7"
+      ],
+      "evidence": [
+        {
+          "id": "evidence-dfa9e093",
+          "field_path": "documented_construction",
+          "value": {
+            "year": 1974,
+            "earliest": null,
+            "latest": null,
+            "precision": "exact"
+          },
+          "source_ids": [
+            "source-849c31b8"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-24"
+        },
+        {
+          "id": "evidence-2e1400f4",
+          "field_path": "specializations",
+          "value": [
+            "road"
+          ],
+          "source_ids": [
+            "source-849c31b8"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-24"
+        },
+        {
+          "id": "evidence-a353d62b",
+          "field_path": "presentation_date",
+          "value": {
+            "year": 1973,
+            "precision": "exact"
+          },
+          "source_ids": [
+            "source-e9029060"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-24"
+        },
+        {
+          "id": "evidence-6eb0656a",
+          "field_path": "technical.displacement_cc",
+          "value": 748,
+          "source_ids": [
+            "source-e9029060"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-24"
+        },
+        {
+          "id": "evidence-61b15744",
+          "field_path": "technical.cylinders",
+          "value": 2,
+          "source_ids": [
+            "source-e9029060"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-24"
+        },
+        {
+          "id": "evidence-aa91941",
+          "field_path": "technical.engine_type",
+          "value": "Bicylindre quatre-temps à distribution desmodromique",
+          "source_ids": [
+            "source-e9029060"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-24"
+        },
+        {
+          "id": "evidence-f0f2c0e",
+          "field_path": "technical.power_hp",
+          "value": 72,
+          "source_ids": [
+            "source-e9029060"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-24"
+        },
+        {
+          "id": "evidence-2c2035d8",
+          "field_path": "technical.weight_kg",
+          "value": 187,
+          "source_ids": [
+            "source-e9029060"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-24"
+        },
+        {
+          "id": "evidence-a73fcc96",
+          "field_path": "name",
+          "value": "750 Super Sport Desmo — Green Frame",
+          "source_ids": [
+            "source-849c31b8"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-24"
+        },
+        {
+          "id": "evidence-60e6ce82",
+          "field_path": "manufacturer_id",
+          "value": "manufacturer-3d4d14ed",
+          "source_ids": [
+            "source-849c31b8"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-24"
+        },
+        {
+          "id": "evidence-4b011e3b",
+          "field_path": "origin_country",
+          "value": "Italie",
+          "source_ids": [
+            "source-849c31b8"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-24"
+        },
+        {
+          "id": "evidence-b610e617",
+          "field_path": "existence_verified",
+          "value": true,
+          "source_ids": [
+            "source-849c31b8"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-24"
+        },
+        {
+          "id": "evidence-3ea658ad",
+          "field_path": "historical_status",
+          "value": "limited_production",
+          "source_ids": [
+            "source-849c31b8"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-24"
+        },
+        {
+          "id": "evidence-65c38d77",
+          "field_path": "category",
+          "value": "motorcycle",
+          "source_ids": [
+            "source-849c31b8"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-24"
+        },
+        {
+          "id": "evidence-ca67437e",
+          "field_path": "subcategory",
+          "value": "gasoline",
+          "source_ids": [
+            "source-849c31b8"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-24"
+        },
+        {
+          "id": "evidence-67e06297",
+          "field_path": "propulsion",
+          "value": "gasoline",
+          "source_ids": [
+            "source-849c31b8"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-24"
+        }
+      ],
+      "contradictions": [],
+      "justifications": [
+        {
+          "code": "scope_of_specifications",
+          "note": "Construction 1974 documentée par la notice de collection Stuart Parr publiée par The Vintagent ; présentation à Milan en novembre 1973 confirmée par Ducati. 72 cv et 187 kg À SEC de la notice constructeur française, pas de conversion des 70 hp / 397 lbs de la notice de collection ni de chiffres de course transférés. Premier prototype et début exact de production inconnus. Série de 401 mentionnée dans les notes, sans confondre les éditions ultérieures. Photos données 1974, authenticité individuelle des numéros et restaurations non certifiée.",
+          "source_ids": [
+            "source-849c31b8",
+            "source-e9029060"
+          ]
+        }
+      ],
+      "relationships": [
+        {
+          "type": "related_to",
+          "target_id": "1971-ducati-750gt",
+          "note": "Bicylindres routiers Ducati conservés distincts ; distribution Desmo de SS non transférée à la GT.",
+          "source_ids": [
+            "source-e9029060"
+          ]
+        }
+      ],
+      "confidence": {
+        "global": "B",
+        "dates": "B",
+        "technical": "B",
+        "production": "B"
+      },
+      "review": {
+        "status": "verified",
+        "reviewed_at": "2026-12-24",
+        "note": "Validation limitée aux faits renseignés et à l’identité de la version ; valeurs inconnues nulles, sources et dates indépendantes conservées."
+      },
+      "history": [
+        {
+          "at": "2026-12-24",
+          "action": "integrate_1974_1974",
+          "note": "Existence et version documentées avant insertion. Les fiches antérieures ne sont pas réécrites."
+        }
+      ],
+      "legacy": {
+        "id": "1974-ducati-750ss",
+        "brand": "Ducati",
+        "model": "750 Super Sport Desmo — Green Frame",
+        "year": null,
+        "endYear": null,
+        "country": "Italie",
+        "category": "Vintage",
+        "description": "La Ducati 750 Super Sport Desmo de 1974 est connue pour son cadre vert et son bicylindre à distribution desmodromique. Présentée au salon de Milan en novembre 1973, elle transpose à la route l’héritage de la victoire d’Imola. La série Green Frame reste distincte de la 750 GT, des préparations de compétition et des Supersport modernes.",
+        "sourcePage": "https://thevintagent.com/1974-ducati-750-ss/",
+        "photo": {
+          "fileTitle": "File:1974 Ducati 750 Super Sport.jpg",
+          "pageId": 166402081,
+          "sourceSha1": "ae88058a320979f41df21c701565b40deaf0c3f4",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/1974_Ducati_750_Super_Sport.jpg/960px-1974_Ducati_750_Super_Sport.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ac/1974_Ducati_750_Super_Sport.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:1974_Ducati_750_Super_Sport.jpg",
+          "author": "Calreyn88",
+          "attribution": "",
+          "creditLine": "Own work",
+          "width": 2843,
+          "height": 3072,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "checkedAt": "2026-12-24T21:21:35.877709+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ac/1974_Ducati_750_Super_Sport.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2026-12-24T21:21:35.877709+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1974-ducati-750ss-480f41c714cb-480.webp",
+            "800": "/images/1974-ducati-750ss-480f41c714cb-800.webp",
+            "1600": "/images/1974-ducati-750ss-480f41c714cb-1600.webp"
+          },
+          "image": "/images/1974-ducati-750ss-480f41c714cb-1600.webp",
+          "match": "exact",
+          "reviewNote": "750 Super Sport donnée comme 1974, vue extérieure de trois quarts avant par Calreyn88. Cadre vert et carénage de première famille contrôlés visuellement ; pas une 750 GT ni une Formula 750 de course, numéros et restauration non certifiés.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2026-12-24"
+        },
+        "image": "/images/1974-ducati-750ss-480f41c714cb-1600.webp",
+        "gallery": [
+          {
+            "fileTitle": "File:Autostadt Wolfsburg - motorrad ikonen - Ducati 750 Super Sport Desmo 1974 2 - Flickr - KlausNahr.jpg",
+            "pageId": 19326717,
+            "sourceSha1": "5fcb48150520e7f3d2ffead9693e0811b4d1553f",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Autostadt_Wolfsburg_-_motorrad_ikonen_-_Ducati_750_Super_Sport_Desmo_1974_2_-_Flickr_-_KlausNahr.jpg/960px-Autostadt_Wolfsburg_-_motorrad_ikonen_-_Ducati_750_Super_Sport_Desmo_1974_2_-_Flickr_-_KlausNahr.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Autostadt_Wolfsburg_-_motorrad_ikonen_-_Ducati_750_Super_Sport_Desmo_1974_2_-_Flickr_-_KlausNahr.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:Autostadt_Wolfsburg_-_motorrad_ikonen_-_Ducati_750_Super_Sport_Desmo_1974_2_-_Flickr_-_KlausNahr.jpg",
+            "author": "Klaus Nahr from Germany",
+            "attribution": "",
+            "creditLine": "Autostadt Wolfsburg - motorrad ikonen - Ducati 750 Super Sport Desmo 1974 2",
+            "width": 3072,
+            "height": 2304,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY-SA 2.0",
+              "url": "https://creativecommons.org/licenses/by-sa/2.0/",
+              "shareAlike": true,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "checkedAt": "2026-12-24T21:21:35.877709+00:00",
+            "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Autostadt_Wolfsburg_-_motorrad_ikonen_-_Ducati_750_Super_Sport_Desmo_1974_2_-_Flickr_-_KlausNahr.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "originalImportedAt": "2026-12-24T21:21:35.877709+00:00",
+            "mediaKind": "photo",
+            "local": {
+              "480": "/images/1974-ducati-750ss-fdafcdfd5d2e-480.webp",
+              "800": "/images/1974-ducati-750ss-fdafcdfd5d2e-800.webp",
+              "1600": "/images/1974-ducati-750ss-fdafcdfd5d2e-1600.webp"
+            },
+            "image": "/images/1974-ducati-750ss-fdafcdfd5d2e-1600.webp",
+            "match": "exact",
+            "reviewNote": "Détail du réservoir et du marquage Ducati Desmo de la 750 Super Sport donnée 1974 à l’Autostadt de Wolfsburg. Réservé à la galerie, pas une vue entière ni une preuve autonome des spécifications.",
+            "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+            "reviewedAt": "2026-12-24"
+          }
+        ],
+        "photoStatus": "exact",
+        "photoStatusNote": "750 Super Sport donnée comme 1974, vue extérieure de trois quarts avant par Calreyn88. Cadre vert et carénage de première famille contrôlés visuellement ; pas une 750 GT ni une Formula 750 de course, numéros et restauration non certifiés."
+      },
+      "media": {
+        "photo": {
+          "fileTitle": "File:1974 Ducati 750 Super Sport.jpg",
+          "pageId": 166402081,
+          "sourceSha1": "ae88058a320979f41df21c701565b40deaf0c3f4",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/1974_Ducati_750_Super_Sport.jpg/960px-1974_Ducati_750_Super_Sport.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ac/1974_Ducati_750_Super_Sport.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:1974_Ducati_750_Super_Sport.jpg",
+          "author": "Calreyn88",
+          "attribution": "",
+          "creditLine": "Own work",
+          "width": 2843,
+          "height": 3072,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "checkedAt": "2026-12-24T21:21:35.877709+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ac/1974_Ducati_750_Super_Sport.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2026-12-24T21:21:35.877709+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1974-ducati-750ss-480f41c714cb-480.webp",
+            "800": "/images/1974-ducati-750ss-480f41c714cb-800.webp",
+            "1600": "/images/1974-ducati-750ss-480f41c714cb-1600.webp"
+          },
+          "image": "/images/1974-ducati-750ss-480f41c714cb-1600.webp",
+          "match": "exact",
+          "reviewNote": "750 Super Sport donnée comme 1974, vue extérieure de trois quarts avant par Calreyn88. Cadre vert et carénage de première famille contrôlés visuellement ; pas une 750 GT ni une Formula 750 de course, numéros et restauration non certifiés.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2026-12-24"
+        },
+        "gallery": [
+          {
+            "fileTitle": "File:Autostadt Wolfsburg - motorrad ikonen - Ducati 750 Super Sport Desmo 1974 2 - Flickr - KlausNahr.jpg",
+            "pageId": 19326717,
+            "sourceSha1": "5fcb48150520e7f3d2ffead9693e0811b4d1553f",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Autostadt_Wolfsburg_-_motorrad_ikonen_-_Ducati_750_Super_Sport_Desmo_1974_2_-_Flickr_-_KlausNahr.jpg/960px-Autostadt_Wolfsburg_-_motorrad_ikonen_-_Ducati_750_Super_Sport_Desmo_1974_2_-_Flickr_-_KlausNahr.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Autostadt_Wolfsburg_-_motorrad_ikonen_-_Ducati_750_Super_Sport_Desmo_1974_2_-_Flickr_-_KlausNahr.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:Autostadt_Wolfsburg_-_motorrad_ikonen_-_Ducati_750_Super_Sport_Desmo_1974_2_-_Flickr_-_KlausNahr.jpg",
+            "author": "Klaus Nahr from Germany",
+            "attribution": "",
+            "creditLine": "Autostadt Wolfsburg - motorrad ikonen - Ducati 750 Super Sport Desmo 1974 2",
+            "width": 3072,
+            "height": 2304,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY-SA 2.0",
+              "url": "https://creativecommons.org/licenses/by-sa/2.0/",
+              "shareAlike": true,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "checkedAt": "2026-12-24T21:21:35.877709+00:00",
+            "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Autostadt_Wolfsburg_-_motorrad_ikonen_-_Ducati_750_Super_Sport_Desmo_1974_2_-_Flickr_-_KlausNahr.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "originalImportedAt": "2026-12-24T21:21:35.877709+00:00",
+            "mediaKind": "photo",
+            "local": {
+              "480": "/images/1974-ducati-750ss-fdafcdfd5d2e-480.webp",
+              "800": "/images/1974-ducati-750ss-fdafcdfd5d2e-800.webp",
+              "1600": "/images/1974-ducati-750ss-fdafcdfd5d2e-1600.webp"
+            },
+            "image": "/images/1974-ducati-750ss-fdafcdfd5d2e-1600.webp",
+            "match": "exact",
+            "reviewNote": "Détail du réservoir et du marquage Ducati Desmo de la 750 Super Sport donnée 1974 à l’Autostadt de Wolfsburg. Réservé à la galerie, pas une vue entière ni une preuve autonome des spécifications.",
+            "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+            "reviewedAt": "2026-12-24"
+          }
+        ],
+        "photoStatus": "exact",
+        "photoStatusNote": "750 Super Sport donnée comme 1974, vue extérieure de trois quarts avant par Calreyn88. Cadre vert et carénage de première famille contrôlés visuellement ; pas une 750 GT ni une Formula 750 de course, numéros et restauration non certifiés."
+      },
+      "historical_manufacturer": null,
+      "documented_construction": {
+        "year": 1974,
+        "earliest": null,
+        "latest": null,
+        "precision": "exact",
+        "source_ids": [
+          "source-849c31b8"
+        ],
+        "confidence": "B",
+        "verified": true,
+        "note": "Modèle construit documenté pour 1974 ; présentation, vente et prototype restent des événements indépendants."
+      },
+      "presentation_date": {
+        "year": 1973,
+        "earliest": null,
+        "latest": null,
+        "precision": "exact",
+        "source_ids": [
+          "source-e9029060"
+        ],
+        "confidence": "A",
+        "verified": true,
+        "note": "Présentation publique distincte de la date de fabrication de l’exemplaire."
+      }
+    },
+    {
+      "id": "1974-yamaha-tz750",
+      "name": "TZ750 A — compétition client",
+      "aliases": [
+        "TZ 750 A",
+        "TZ750A",
+        "TZ750 1974",
+        "Yamaha TZ750 A — compétition client"
+      ],
+      "manufacturer_id": "manufacturer-46c37742",
+      "brand_id": "brand-46c37742",
+      "origin_country": "Japon",
+      "category": "motorcycle",
+      "subcategory": "gasoline",
+      "propulsion": "gasoline",
+      "specializations": [
+        "competition"
+      ],
+      "historical_status": "production",
+      "existence_verified": true,
+      "variant": null,
+      "edition": null,
+      "description": "La Yamaha TZ750 apparaît en 1974 comme machine de compétition destinée aux courses Formula 750. La première version client emploie un quatre-cylindres deux-temps de 694 cm³ refroidi par liquide, avec une boîte à six rapports. La version usine 0W19 et les évolutions ultérieures ne partagent pas automatiquement toutes ses spécifications.",
+      "dates": {
+        "design_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "patent_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "prototype_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "production_start_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "production_end_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "commercialization_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        }
+      },
+      "technical": {
+        "engine_type": "Quatre cylindres en ligne deux-temps",
+        "cylinders": 4,
+        "displacement_cc": 694,
+        "power_hp": 90,
+        "power_kw": 66.2,
+        "torque_nm": null,
+        "cooling": "Liquide",
+        "transmission": null,
+        "gears": 6,
+        "starting": null,
+        "top_speed_kmh": null,
+        "weight_kg": null,
+        "chassis": null,
+        "brakes": null,
+        "length_mm": null,
+        "width_mm": null,
+        "height_mm": null,
+        "wheelbase_mm": null
+      },
+      "production": {
+        "units_built": null,
+        "manufacturing_countries": [],
+        "type": null,
+        "period_note": null,
+        "notes": null
+      },
+      "source_ids": [
+        "source-892c3bf8",
+        "source-a4327c27"
+      ],
+      "evidence": [
+        {
+          "id": "evidence-d7938898",
+          "field_path": "documented_construction",
+          "value": {
+            "year": 1974,
+            "earliest": null,
+            "latest": null,
+            "precision": "exact"
+          },
+          "source_ids": [
+            "source-892c3bf8"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-24"
+        },
+        {
+          "id": "evidence-adc74a88",
+          "field_path": "specializations",
+          "value": [
+            "competition"
+          ],
+          "source_ids": [
+            "source-892c3bf8"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-24"
+        },
+        {
+          "id": "evidence-42e5b50b",
+          "field_path": "technical.displacement_cc",
+          "value": 694,
+          "source_ids": [
+            "source-892c3bf8"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-24"
+        },
+        {
+          "id": "evidence-9803ee35",
+          "field_path": "technical.cylinders",
+          "value": 4,
+          "source_ids": [
+            "source-892c3bf8"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-24"
+        },
+        {
+          "id": "evidence-e95a71f4",
+          "field_path": "technical.engine_type",
+          "value": "Quatre cylindres en ligne deux-temps",
+          "source_ids": [
+            "source-892c3bf8"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-24"
+        },
+        {
+          "id": "evidence-4e8de578",
+          "field_path": "technical.cooling",
+          "value": "Liquide",
+          "source_ids": [
+            "source-892c3bf8"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-24"
+        },
+        {
+          "id": "evidence-1c9bdcf4",
+          "field_path": "technical.gears",
+          "value": 6,
+          "source_ids": [
+            "source-892c3bf8"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-24"
+        },
+        {
+          "id": "evidence-3049f4b5",
+          "field_path": "technical.power_hp",
+          "value": 90,
+          "source_ids": [
+            "source-892c3bf8"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-24"
+        },
+        {
+          "id": "evidence-9175e302",
+          "field_path": "technical.power_kw",
+          "value": 66.2,
+          "source_ids": [
+            "source-892c3bf8"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-24"
+        },
+        {
+          "id": "evidence-c58afcb9",
+          "field_path": "name",
+          "value": "TZ750 A — compétition client",
+          "source_ids": [
+            "source-892c3bf8"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-24"
+        },
+        {
+          "id": "evidence-9fba7a44",
+          "field_path": "manufacturer_id",
+          "value": "manufacturer-46c37742",
+          "source_ids": [
+            "source-892c3bf8"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-24"
+        },
+        {
+          "id": "evidence-edac2064",
+          "field_path": "origin_country",
+          "value": "Japon",
+          "source_ids": [
+            "source-892c3bf8"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-24"
+        },
+        {
+          "id": "evidence-134e81ec",
+          "field_path": "existence_verified",
+          "value": true,
+          "source_ids": [
+            "source-892c3bf8"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-24"
+        },
+        {
+          "id": "evidence-689dfcb9",
+          "field_path": "historical_status",
+          "value": "production",
+          "source_ids": [
+            "source-892c3bf8"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-24"
+        },
+        {
+          "id": "evidence-3a647c4",
+          "field_path": "category",
+          "value": "motorcycle",
+          "source_ids": [
+            "source-892c3bf8"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-24"
+        },
+        {
+          "id": "evidence-ae3e8ff",
+          "field_path": "subcategory",
+          "value": "gasoline",
+          "source_ids": [
+            "source-892c3bf8"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-24"
+        },
+        {
+          "id": "evidence-cb12e75c",
+          "field_path": "propulsion",
+          "value": "gasoline",
+          "source_ids": [
+            "source-892c3bf8"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-24"
+        }
+      ],
+      "contradictions": [],
+      "justifications": [
+        {
+          "code": "scope_of_specifications",
+          "note": "La notice précise que 90 PS/66,2 kW et 694 cm³ concernent le modèle de production client. Le nom nominal 750 ne devient pas sa cylindrée exacte. La 0W19 usine de Daytona et les 748 cm³/Monocross des modèles ultérieurs restent distincts ; aucune puissance usine transférée. Masse et premier prototype inconnus. Les photos TZ750 A de 1974 sont retenues ; 0W19, OW31 et TZ750F 1979 non assimilées à la configuration client initiale.",
+          "source_ids": [
+            "source-892c3bf8"
+          ]
+        }
+      ],
+      "relationships": [],
+      "confidence": {
+        "global": "A",
+        "dates": "A",
+        "technical": "A",
+        "production": "A"
+      },
+      "review": {
+        "status": "verified",
+        "reviewed_at": "2026-12-24",
+        "note": "Validation limitée aux faits renseignés et à l’identité de la version ; valeurs inconnues nulles, sources et dates indépendantes conservées."
+      },
+      "history": [
+        {
+          "at": "2026-12-24",
+          "action": "integrate_1974_1974",
+          "note": "Existence et version documentées avant insertion. Les fiches antérieures ne sont pas réécrites."
+        }
+      ],
+      "legacy": {
+        "id": "1974-yamaha-tz750",
+        "brand": "Yamaha",
+        "model": "TZ750 A — compétition client",
+        "year": null,
+        "endYear": null,
+        "country": "Japon",
+        "category": "Vintage",
+        "description": "La Yamaha TZ750 apparaît en 1974 comme machine de compétition destinée aux courses Formula 750. La première version client emploie un quatre-cylindres deux-temps de 694 cm³ refroidi par liquide, avec une boîte à six rapports. La version usine 0W19 et les évolutions ultérieures ne partagent pas automatiquement toutes ses spécifications.",
+        "sourcePage": "https://global.yamaha-motor.com/showroom/cp/collection/racing_tz750/",
+        "photo": {
+          "fileTitle": "File:Paris - Bonhams 2016 - Yamaha TZ 750 A course - 1974 - 001.jpg",
+          "pageId": 60427270,
+          "sourceSha1": "e73b65b7f8a2c97dbc3d987fc0f6f55272b7f3cd",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Paris_-_Bonhams_2016_-_Yamaha_TZ_750_A_course_-_1974_-_001.jpg/960px-Paris_-_Bonhams_2016_-_Yamaha_TZ_750_A_course_-_1974_-_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/20/Paris_-_Bonhams_2016_-_Yamaha_TZ_750_A_course_-_1974_-_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Paris_-_Bonhams_2016_-_Yamaha_TZ_750_A_course_-_1974_-_001.jpg",
+          "author": "Thesupermat",
+          "attribution": "",
+          "creditLine": "Own work",
+          "width": 5472,
+          "height": 3648,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "checkedAt": "2026-12-24T21:21:35.877709+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/2/20/Paris_-_Bonhams_2016_-_Yamaha_TZ_750_A_course_-_1974_-_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2026-12-24T21:21:35.877709+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1974-yamaha-tz750-3a550feb48aa-480.webp",
+            "800": "/images/1974-yamaha-tz750-3a550feb48aa-800.webp",
+            "1600": "/images/1974-yamaha-tz750-3a550feb48aa-1600.webp"
+          },
+          "image": "/images/1974-yamaha-tz750-3a550feb48aa-1600.webp",
+          "match": "exact",
+          "reviewNote": "TZ750 A donnée comme 1974 à la vente Bonhams Paris 2016, vue entière par Thesupermat. Modèle de compétition client distingué de la 0W19 usine et des TZ750F/OW31 ultérieures ; authenticité de chaque pièce de course non certifiée.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2026-12-24"
+        },
+        "image": "/images/1974-yamaha-tz750-3a550feb48aa-1600.webp",
+        "gallery": [],
+        "photoStatus": "exact",
+        "photoStatusNote": "TZ750 A donnée comme 1974 à la vente Bonhams Paris 2016, vue entière par Thesupermat. Modèle de compétition client distingué de la 0W19 usine et des TZ750F/OW31 ultérieures ; authenticité de chaque pièce de course non certifiée."
+      },
+      "media": {
+        "photo": {
+          "fileTitle": "File:Paris - Bonhams 2016 - Yamaha TZ 750 A course - 1974 - 001.jpg",
+          "pageId": 60427270,
+          "sourceSha1": "e73b65b7f8a2c97dbc3d987fc0f6f55272b7f3cd",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Paris_-_Bonhams_2016_-_Yamaha_TZ_750_A_course_-_1974_-_001.jpg/960px-Paris_-_Bonhams_2016_-_Yamaha_TZ_750_A_course_-_1974_-_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/20/Paris_-_Bonhams_2016_-_Yamaha_TZ_750_A_course_-_1974_-_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Paris_-_Bonhams_2016_-_Yamaha_TZ_750_A_course_-_1974_-_001.jpg",
+          "author": "Thesupermat",
+          "attribution": "",
+          "creditLine": "Own work",
+          "width": 5472,
+          "height": 3648,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "checkedAt": "2026-12-24T21:21:35.877709+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/2/20/Paris_-_Bonhams_2016_-_Yamaha_TZ_750_A_course_-_1974_-_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2026-12-24T21:21:35.877709+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1974-yamaha-tz750-3a550feb48aa-480.webp",
+            "800": "/images/1974-yamaha-tz750-3a550feb48aa-800.webp",
+            "1600": "/images/1974-yamaha-tz750-3a550feb48aa-1600.webp"
+          },
+          "image": "/images/1974-yamaha-tz750-3a550feb48aa-1600.webp",
+          "match": "exact",
+          "reviewNote": "TZ750 A donnée comme 1974 à la vente Bonhams Paris 2016, vue entière par Thesupermat. Modèle de compétition client distingué de la 0W19 usine et des TZ750F/OW31 ultérieures ; authenticité de chaque pièce de course non certifiée.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2026-12-24"
+        },
+        "gallery": [],
+        "photoStatus": "exact",
+        "photoStatusNote": "TZ750 A donnée comme 1974 à la vente Bonhams Paris 2016, vue entière par Thesupermat. Modèle de compétition client distingué de la 0W19 usine et des TZ750F/OW31 ultérieures ; authenticité de chaque pièce de course non certifiée."
+      },
+      "historical_manufacturer": null,
+      "documented_construction": {
+        "year": 1974,
+        "earliest": null,
+        "latest": null,
+        "precision": "exact",
+        "source_ids": [
+          "source-892c3bf8"
+        ],
+        "confidence": "A",
+        "verified": true,
+        "note": "Modèle construit documenté pour 1974 ; présentation, vente et prototype restent des événements indépendants."
+      }
+    },
+    {
+      "id": "1974-kawasaki-z400",
+      "name": "KZ400 / Z400 — bicylindre initial",
+      "aliases": [
+        "KZ400",
+        "KZ 400",
+        "Z400 Twin",
+        "Kawasaki KZ400 / Z400 — bicylindre initial"
+      ],
+      "manufacturer_id": "manufacturer-bae46131",
+      "brand_id": "brand-bae46131",
+      "origin_country": "Japon",
+      "category": "motorcycle",
+      "subcategory": "gasoline",
+      "propulsion": "gasoline",
+      "specializations": [
+        "road"
+      ],
+      "historical_status": "production",
+      "existence_verified": true,
+      "variant": null,
+      "edition": null,
+      "description": "La Kawasaki KZ400, également appelée Z400 selon les marchés, est documentée pour 1974. Cette routière bicylindre de 398 cm³ privilégie un usage quotidien. Elle se distingue de la KZ440, de la future Z400J à quatre cylindres et de la Z400 moderne.",
+      "dates": {
+        "design_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "patent_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "prototype_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "production_start_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "production_end_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "commercialization_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        }
+      },
+      "technical": {
+        "engine_type": "Bicylindre",
+        "cylinders": 2,
+        "displacement_cc": 398,
+        "power_hp": null,
+        "power_kw": null,
+        "torque_nm": null,
+        "cooling": null,
+        "transmission": null,
+        "gears": null,
+        "starting": null,
+        "top_speed_kmh": null,
+        "weight_kg": null,
+        "chassis": null,
+        "brakes": null,
+        "length_mm": null,
+        "width_mm": null,
+        "height_mm": null,
+        "wheelbase_mm": null
+      },
+      "production": {
+        "units_built": null,
+        "manufacturing_countries": [],
+        "type": null,
+        "period_note": null,
+        "notes": null
+      },
+      "source_ids": [
+        "source-6b50aaf",
+        "source-f7045f7",
+        "source-44895f9a",
+        "source-d7b8779b"
+      ],
+      "evidence": [
+        {
+          "id": "evidence-b991e59f",
+          "field_path": "documented_construction",
+          "value": {
+            "year": 1974,
+            "earliest": null,
+            "latest": null,
+            "precision": "exact"
+          },
+          "source_ids": [
+            "source-6b50aaf"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-24"
+        },
+        {
+          "id": "evidence-d5630e40",
+          "field_path": "specializations",
+          "value": [
+            "road"
+          ],
+          "source_ids": [
+            "source-6b50aaf"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-24"
+        },
+        {
+          "id": "evidence-2a9d91e7",
+          "field_path": "technical.displacement_cc",
+          "value": 398,
+          "source_ids": [
+            "source-44895f9a"
+          ],
+          "confidence": "C",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-24"
+        },
+        {
+          "id": "evidence-ddce4140",
+          "field_path": "technical.cylinders",
+          "value": 2,
+          "source_ids": [
+            "source-44895f9a"
+          ],
+          "confidence": "C",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-24"
+        },
+        {
+          "id": "evidence-c48e91b1",
+          "field_path": "technical.engine_type",
+          "value": "Bicylindre",
+          "source_ids": [
+            "source-44895f9a"
+          ],
+          "confidence": "C",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-24"
+        },
+        {
+          "id": "evidence-b0f11380",
+          "field_path": "name",
+          "value": "KZ400 / Z400 — bicylindre initial",
+          "source_ids": [
+            "source-6b50aaf"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-24"
+        },
+        {
+          "id": "evidence-f424bb28",
+          "field_path": "manufacturer_id",
+          "value": "manufacturer-bae46131",
+          "source_ids": [
+            "source-6b50aaf"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-24"
+        },
+        {
+          "id": "evidence-c2251911",
+          "field_path": "origin_country",
+          "value": "Japon",
+          "source_ids": [
+            "source-6b50aaf"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-24"
+        },
+        {
+          "id": "evidence-3a533f3b",
+          "field_path": "existence_verified",
+          "value": true,
+          "source_ids": [
+            "source-6b50aaf"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-24"
+        },
+        {
+          "id": "evidence-70056a9c",
+          "field_path": "historical_status",
+          "value": "production",
+          "source_ids": [
+            "source-6b50aaf"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-24"
+        },
+        {
+          "id": "evidence-c134f05b",
+          "field_path": "category",
+          "value": "motorcycle",
+          "source_ids": [
+            "source-6b50aaf"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-24"
+        },
+        {
+          "id": "evidence-30ce0b0a",
+          "field_path": "subcategory",
+          "value": "gasoline",
+          "source_ids": [
+            "source-6b50aaf"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-24"
+        },
+        {
+          "id": "evidence-8faf848b",
+          "field_path": "propulsion",
+          "value": "gasoline",
+          "source_ids": [
+            "source-6b50aaf"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-24"
+        }
+      ],
+      "contradictions": [],
+      "justifications": [
+        {
+          "code": "scope_of_specifications",
+          "note": "Existence en 1974 selon le constructeur et sa documentation de pièces ; le pays d’origine japonais de la marque ne signifie pas que chaque exemplaire a été assemblé au Japon. Le repère de l’usine américaine n’est pas étendu à une date de toute première fabrication mondiale, à un prototype ou au lieu de cet exemplaire. Wikipédia complète seulement les 398 cm³ et deux cylindres ; son tableau à quatre cylindres 399 cm³, DOHC et six rapports décrit Z400J ultérieure : non transféré. Puissance, refroidissement, masse et boîte laissés inconnus. Photo personnelle donnée et prise en 1974, domaine public déclaré par son auteur, pas déduit de son âge.",
+          "source_ids": [
+            "source-6b50aaf",
+            "source-f7045f7",
+            "source-44895f9a"
+          ]
+        }
+      ],
+      "relationships": [],
+      "confidence": {
+        "global": "C",
+        "dates": "A",
+        "technical": "C",
+        "production": "A"
+      },
+      "review": {
+        "status": "verified",
+        "reviewed_at": "2026-12-24",
+        "note": "Validation limitée aux faits renseignés et à l’identité de la version ; valeurs inconnues nulles, sources et dates indépendantes conservées."
+      },
+      "history": [
+        {
+          "at": "2026-12-24",
+          "action": "integrate_1974_1974",
+          "note": "Existence et version documentées avant insertion. Les fiches antérieures ne sont pas réécrites."
+        }
+      ],
+      "legacy": {
+        "id": "1974-kawasaki-z400",
+        "brand": "Kawasaki",
+        "model": "KZ400 / Z400 — bicylindre initial",
+        "year": null,
+        "endYear": null,
+        "country": "Japon",
+        "category": "Vintage",
+        "description": "La Kawasaki KZ400, également appelée Z400 selon les marchés, est documentée pour 1974. Cette routière bicylindre de 398 cm³ privilégie un usage quotidien. Elle se distingue de la KZ440, de la future Z400J à quatre cylindres et de la Z400 moderne.",
+        "sourcePage": "https://www.kawasaki.com/en-us/about/heritage",
+        "photo": {
+          "fileTitle": "File:1974 Kawasaki KZ400 (USA) (cropped).jpg",
+          "pageId": 118345647,
+          "sourceSha1": "c37f1e61c8034f9a8a7991591e579411ff01165c",
+          "thumbnailUrl": "https://upload.wikimedia.org/wikipedia/commons/a/af/1974_Kawasaki_KZ400_%28USA%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/af/1974_Kawasaki_KZ400_%28USA%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:1974_Kawasaki_KZ400_(USA)_(cropped).jpg",
+          "author": "Zshutterbug",
+          "attribution": "",
+          "creditLine": "Own work",
+          "width": 499,
+          "height": 380,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "Public domain",
+            "url": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "shareAlike": false,
+            "attributionRequired": false,
+            "reason": "Domaine public ou CC0 identifié dans extmetadata"
+          },
+          "checkedAt": "2026-12-24T21:21:35.877709+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/a/af/1974_Kawasaki_KZ400_%28USA%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2026-12-24T21:21:35.877709+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1974-kawasaki-z400-5062039cd734-480.webp",
+            "800": "/images/1974-kawasaki-z400-5062039cd734-800.webp",
+            "1600": "/images/1974-kawasaki-z400-5062039cd734-1600.webp"
+          },
+          "image": "/images/1974-kawasaki-z400-5062039cd734-1600.webp",
+          "match": "exact",
+          "reviewNote": "KZ400 personnelle de Zshutterbug donnée et photographiée en 1974 dans le Michigan. Recadrage du même tirage pour isoler la moto ; domaine public déclaré par l’auteur, pas déduit de l’âge. Lieu de prise de vue sans preuve du lieu d’assemblage ; pas une Z400J quatre cylindres ni une Z400 moderne.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2026-12-24"
+        },
+        "image": "/images/1974-kawasaki-z400-5062039cd734-1600.webp",
+        "gallery": [],
+        "photoStatus": "exact",
+        "photoStatusNote": "KZ400 personnelle de Zshutterbug donnée et photographiée en 1974 dans le Michigan. Recadrage du même tirage pour isoler la moto ; domaine public déclaré par l’auteur, pas déduit de l’âge. Lieu de prise de vue sans preuve du lieu d’assemblage ; pas une Z400J quatre cylindres ni une Z400 moderne."
+      },
+      "media": {
+        "photo": {
+          "fileTitle": "File:1974 Kawasaki KZ400 (USA) (cropped).jpg",
+          "pageId": 118345647,
+          "sourceSha1": "c37f1e61c8034f9a8a7991591e579411ff01165c",
+          "thumbnailUrl": "https://upload.wikimedia.org/wikipedia/commons/a/af/1974_Kawasaki_KZ400_%28USA%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/af/1974_Kawasaki_KZ400_%28USA%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:1974_Kawasaki_KZ400_(USA)_(cropped).jpg",
+          "author": "Zshutterbug",
+          "attribution": "",
+          "creditLine": "Own work",
+          "width": 499,
+          "height": 380,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "Public domain",
+            "url": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "shareAlike": false,
+            "attributionRequired": false,
+            "reason": "Domaine public ou CC0 identifié dans extmetadata"
+          },
+          "checkedAt": "2026-12-24T21:21:35.877709+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/a/af/1974_Kawasaki_KZ400_%28USA%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2026-12-24T21:21:35.877709+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1974-kawasaki-z400-5062039cd734-480.webp",
+            "800": "/images/1974-kawasaki-z400-5062039cd734-800.webp",
+            "1600": "/images/1974-kawasaki-z400-5062039cd734-1600.webp"
+          },
+          "image": "/images/1974-kawasaki-z400-5062039cd734-1600.webp",
+          "match": "exact",
+          "reviewNote": "KZ400 personnelle de Zshutterbug donnée et photographiée en 1974 dans le Michigan. Recadrage du même tirage pour isoler la moto ; domaine public déclaré par l’auteur, pas déduit de l’âge. Lieu de prise de vue sans preuve du lieu d’assemblage ; pas une Z400J quatre cylindres ni une Z400 moderne.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2026-12-24"
+        },
+        "gallery": [],
+        "photoStatus": "exact",
+        "photoStatusNote": "KZ400 personnelle de Zshutterbug donnée et photographiée en 1974 dans le Michigan. Recadrage du même tirage pour isoler la moto ; domaine public déclaré par l’auteur, pas déduit de l’âge. Lieu de prise de vue sans preuve du lieu d’assemblage ; pas une Z400J quatre cylindres ni une Z400 moderne."
+      },
+      "historical_manufacturer": null,
+      "documented_construction": {
+        "year": 1974,
+        "earliest": null,
+        "latest": null,
+        "precision": "exact",
+        "source_ids": [
+          "source-6b50aaf"
+        ],
+        "confidence": "A",
+        "verified": true,
+        "note": "Modèle construit documenté pour 1974 ; présentation, vente et prototype restent des événements indépendants."
+      }
     }
   ],
   "manufacturers": [
@@ -166383,6 +168411,272 @@
       "type": "archive",
       "confirmed_fields": [],
       "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    {
+      "id": "source-411187af",
+      "url": "https://global.honda/jp/news/1974/2741203f.html",
+      "title": "Honda communiqué japonais du 3 décembre 1974 — CB400 Four, vente le 4 décembre",
+      "organization": "Honda",
+      "author": null,
+      "published_at": "1974-12-03",
+      "consulted_at": "2026-12-24",
+      "reliability": "A",
+      "type": "archive",
+      "confirmed_fields": [
+        "1974-honda-cb400four:documented_construction",
+        "1974-honda-cb400four:specializations",
+        "1974-honda-cb400four:dates.commercialization_year",
+        "1974-honda-cb400four:technical.displacement_cc",
+        "1974-honda-cb400four:technical.cylinders",
+        "1974-honda-cb400four:technical.engine_type",
+        "1974-honda-cb400four:technical.cooling",
+        "1974-honda-cb400four:technical.power_hp",
+        "1974-honda-cb400four:technical.weight_kg",
+        "1974-honda-cb400four:technical.gears",
+        "1974-honda-cb400four:technical.starting",
+        "1974-honda-cb400four:technical.brakes",
+        "1974-honda-cb400four:name",
+        "1974-honda-cb400four:manufacturer_id",
+        "1974-honda-cb400four:origin_country",
+        "1974-honda-cb400four:existence_verified",
+        "1974-honda-cb400four:historical_status",
+        "1974-honda-cb400four:category",
+        "1974-honda-cb400four:subcategory",
+        "1974-honda-cb400four:propulsion"
+      ],
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    {
+      "id": "source-55ba440b",
+      "url": "https://global.honda/en/CB/history/stories/1974/",
+      "title": "Honda CB Stories — CB400 Four de décembre 1974, évolution de CB350 Four",
+      "organization": "Honda",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-24",
+      "reliability": "A",
+      "type": "archive",
+      "confirmed_fields": [],
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    {
+      "id": "source-6d708d3a",
+      "title": "File:Honda Dream CB400 Four.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Honda_Dream_CB400_Four.jpg",
+      "author": "Rikita",
+      "organization": "Wikimedia Commons",
+      "published_at": null,
+      "consulted_at": "2026-12-24T21:21:35.877709+00:00",
+      "type": "iconographic",
+      "reliability": "C",
+      "confirmed_fields": [
+        "1974-honda-cb400four:media"
+      ],
+      "notes": "Droits et identification du fichier, pas une preuve des spécifications mécaniques."
+    },
+    {
+      "id": "source-fb68bb46",
+      "title": "File:Honda Dream CB400 Four honda collection hall.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Honda_Dream_CB400_Four_honda_collection_hall.JPG",
+      "author": "Rainmaker47",
+      "organization": "Wikimedia Commons",
+      "published_at": null,
+      "consulted_at": "2026-12-24T21:21:35.877709+00:00",
+      "type": "iconographic",
+      "reliability": "C",
+      "confirmed_fields": [
+        "1974-honda-cb400four:media"
+      ],
+      "notes": "Droits et identification du fichier, pas une preuve des spécifications mécaniques."
+    },
+    {
+      "id": "source-849c31b8",
+      "url": "https://thevintagent.com/1974-ducati-750-ss/",
+      "title": "The Vintagent — Ducati 750 SS de 1974, collection Stuart Parr, série de 401",
+      "organization": "The Vintagent / Stuart Parr Collection",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-24",
+      "reliability": "B",
+      "type": "specialist_press",
+      "confirmed_fields": [
+        "1974-ducati-750ss:documented_construction",
+        "1974-ducati-750ss:specializations",
+        "1974-ducati-750ss:name",
+        "1974-ducati-750ss:manufacturer_id",
+        "1974-ducati-750ss:origin_country",
+        "1974-ducati-750ss:existence_verified",
+        "1974-ducati-750ss:historical_status",
+        "1974-ducati-750ss:category",
+        "1974-ducati-750ss:subcategory",
+        "1974-ducati-750ss:propulsion"
+      ],
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    {
+      "id": "source-e9029060",
+      "url": "https://www.ducati.com/fr/fr/heritage/1962-1989/750-super-sport-desmo",
+      "title": "Ducati Héritage français — 750 SS, présentation novembre 1973, 72 cv et 187 kg à sec",
+      "organization": "Ducati",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-24",
+      "reliability": "A",
+      "type": "archive",
+      "confirmed_fields": [
+        "1974-ducati-750ss:presentation_date",
+        "1974-ducati-750ss:technical.displacement_cc",
+        "1974-ducati-750ss:technical.cylinders",
+        "1974-ducati-750ss:technical.engine_type",
+        "1974-ducati-750ss:technical.power_hp",
+        "1974-ducati-750ss:technical.weight_kg"
+      ],
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    {
+      "id": "source-23b07ef9",
+      "title": "File:1974 Ducati 750 Super Sport.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:1974_Ducati_750_Super_Sport.jpg",
+      "author": "Calreyn88",
+      "organization": "Wikimedia Commons",
+      "published_at": null,
+      "consulted_at": "2026-12-24T21:21:35.877709+00:00",
+      "type": "iconographic",
+      "reliability": "C",
+      "confirmed_fields": [
+        "1974-ducati-750ss:media"
+      ],
+      "notes": "Droits et identification du fichier, pas une preuve des spécifications mécaniques."
+    },
+    {
+      "id": "source-d40f76f7",
+      "title": "File:Autostadt Wolfsburg - motorrad ikonen - Ducati 750 Super Sport Desmo 1974 2 - Flickr - KlausNahr.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Autostadt_Wolfsburg_-_motorrad_ikonen_-_Ducati_750_Super_Sport_Desmo_1974_2_-_Flickr_-_KlausNahr.jpg",
+      "author": "Klaus Nahr from Germany",
+      "organization": "Wikimedia Commons",
+      "published_at": null,
+      "consulted_at": "2026-12-24T21:21:35.877709+00:00",
+      "type": "iconographic",
+      "reliability": "C",
+      "confirmed_fields": [
+        "1974-ducati-750ss:media"
+      ],
+      "notes": "Droits et identification du fichier, pas une preuve des spécifications mécaniques."
+    },
+    {
+      "id": "source-892c3bf8",
+      "url": "https://global.yamaha-motor.com/showroom/cp/collection/racing_tz750/",
+      "title": "Yamaha Communication Plaza — TZ750 de 1974, chiffres du modèle de production client",
+      "organization": "Yamaha Motor",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-24",
+      "reliability": "A",
+      "type": "archive",
+      "confirmed_fields": [
+        "1974-yamaha-tz750:documented_construction",
+        "1974-yamaha-tz750:specializations",
+        "1974-yamaha-tz750:technical.displacement_cc",
+        "1974-yamaha-tz750:technical.cylinders",
+        "1974-yamaha-tz750:technical.engine_type",
+        "1974-yamaha-tz750:technical.cooling",
+        "1974-yamaha-tz750:technical.gears",
+        "1974-yamaha-tz750:technical.power_hp",
+        "1974-yamaha-tz750:technical.power_kw",
+        "1974-yamaha-tz750:name",
+        "1974-yamaha-tz750:manufacturer_id",
+        "1974-yamaha-tz750:origin_country",
+        "1974-yamaha-tz750:existence_verified",
+        "1974-yamaha-tz750:historical_status",
+        "1974-yamaha-tz750:category",
+        "1974-yamaha-tz750:subcategory",
+        "1974-yamaha-tz750:propulsion"
+      ],
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    {
+      "id": "source-a4327c27",
+      "title": "File:Paris - Bonhams 2016 - Yamaha TZ 750 A course - 1974 - 001.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Paris_-_Bonhams_2016_-_Yamaha_TZ_750_A_course_-_1974_-_001.jpg",
+      "author": "Thesupermat",
+      "organization": "Wikimedia Commons",
+      "published_at": null,
+      "consulted_at": "2026-12-24T21:21:35.877709+00:00",
+      "type": "iconographic",
+      "reliability": "C",
+      "confirmed_fields": [
+        "1974-yamaha-tz750:media"
+      ],
+      "notes": "Droits et identification du fichier, pas une preuve des spécifications mécaniques."
+    },
+    {
+      "id": "source-6b50aaf",
+      "url": "https://www.kawasaki.com/en-us/about/heritage",
+      "title": "Kawasaki Heritage — rubrique 1974 et KZ400 dans l’histoire de production américaine",
+      "organization": "Kawasaki Motors Corp. USA",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-24",
+      "reliability": "A",
+      "type": "archive",
+      "confirmed_fields": [
+        "1974-kawasaki-z400:documented_construction",
+        "1974-kawasaki-z400:specializations",
+        "1974-kawasaki-z400:name",
+        "1974-kawasaki-z400:manufacturer_id",
+        "1974-kawasaki-z400:origin_country",
+        "1974-kawasaki-z400:existence_verified",
+        "1974-kawasaki-z400:historical_status",
+        "1974-kawasaki-z400:category",
+        "1974-kawasaki-z400:subcategory",
+        "1974-kawasaki-z400:propulsion"
+      ],
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    {
+      "id": "source-f7045f7",
+      "url": "https://www.kawasaki.com/en-us/owner-center/parts/142689/1974/KZ400",
+      "title": "Kawasaki Owner Center — pièces KZ400, année 1974",
+      "organization": "Kawasaki Motors Corp. USA",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-24",
+      "reliability": "A",
+      "type": "archive",
+      "confirmed_fields": [],
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    {
+      "id": "source-44895f9a",
+      "url": "https://en.wikipedia.org/wiki/Kawasaki_KZ400",
+      "title": "Wikipédia — KZ400 Twin 398 cm³ distincte de la Z400J quatre cylindres",
+      "organization": "Wikipédia",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-24",
+      "reliability": "C",
+      "type": "secondary",
+      "confirmed_fields": [
+        "1974-kawasaki-z400:technical.displacement_cc",
+        "1974-kawasaki-z400:technical.cylinders",
+        "1974-kawasaki-z400:technical.engine_type"
+      ],
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    {
+      "id": "source-d7b8779b",
+      "title": "File:1974 Kawasaki KZ400 (USA) (cropped).jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:1974_Kawasaki_KZ400_(USA)_(cropped).jpg",
+      "author": "Zshutterbug",
+      "organization": "Wikimedia Commons",
+      "published_at": null,
+      "consulted_at": "2026-12-24T21:21:35.877709+00:00",
+      "type": "iconographic",
+      "reliability": "C",
+      "confirmed_fields": [
+        "1974-kawasaki-z400:media"
+      ],
+      "notes": "Droits et identification du fichier, pas une preuve des spécifications mécaniques."
     }
   ],
   "redirects": {},
@@ -169215,6 +171509,40 @@
         "construction-1973-1970-bmw-r60-5"
       ],
       "note": "Continuités de construction documentées, sans réécrire les fiches antérieures."
+    },
+    {
+      "at": "2026-12-24T21:22:13.927Z",
+      "action": "insert_vehicle",
+      "vehicle_id": "1974-honda-cb400four"
+    },
+    {
+      "at": "2026-12-24T21:22:14.098Z",
+      "action": "insert_vehicle",
+      "vehicle_id": "1974-ducati-750ss"
+    },
+    {
+      "at": "2026-12-24T21:22:14.211Z",
+      "action": "insert_vehicle",
+      "vehicle_id": "1974-yamaha-tz750"
+    },
+    {
+      "at": "2026-12-24T21:22:14.349Z",
+      "action": "insert_vehicle",
+      "vehicle_id": "1974-kawasaki-z400"
+    },
+    {
+      "at": "2026-12-24",
+      "action": "append_research_batch",
+      "batch_id": "historical-1974-v1",
+      "note": "6 références de travail ; les entrées non documentées sont des candidates séparées, pas des véhicules validés."
+    },
+    {
+      "at": "2026-12-24",
+      "action": "append_annual_construction",
+      "attestation_ids": [
+        "construction-1974-1973-bmw-r90s"
+      ],
+      "note": "Continuités de construction documentées, sans réécrire les fiches antérieures."
     }
   ],
   "legacy_archive": [
@@ -170451,7 +172779,7 @@
       "photoStatusNote": "Document ancien du projet Butler, daté vers 1885 par Commons ; variante précoce, à distinguer de la construction documentée en 1888."
     }
   ],
-  "catalogue_release": "historical-1973-v1",
+  "catalogue_release": "historical-1974-v1",
   "research_batches": [
     {
       "id": "historical-1890-1900-v1",
@@ -299183,6 +301511,105 @@
           ]
         }
       ]
+    },
+    {
+      "id": "historical-1974-v1",
+      "title": "Inventaire annuel 1974",
+      "start": 1974,
+      "end": 1974,
+      "consulted_at": "2026-12-24",
+      "references": [
+        {
+          "reference": "001",
+          "name": "Honda Dream CB400 Four — première série 408",
+          "requested_year": "1974",
+          "region": "Japon",
+          "decision": "added",
+          "assessment": "confirmed",
+          "vehicle_id": "1974-honda-cb400four",
+          "group": "motorcycle",
+          "note": "La Honda Dream CB400 Four est mise en vente au Japon le 4 décembre 1974. Son quatre-cylindres OHC de 408 cm³ associe une boîte à six rapports à un échappement quatre-en-un. Cette première série reste distincte des CB400 Four de 398 cm³ apparues ensuite et des CB400 modernes.",
+          "reviewed_at": "2026-12-24",
+          "source_ids": [
+            "source-411187af"
+          ]
+        },
+        {
+          "reference": "002",
+          "name": "Ducati 750 Super Sport Desmo — Green Frame",
+          "requested_year": "1974",
+          "region": "Italie",
+          "decision": "added",
+          "assessment": "confirmed",
+          "vehicle_id": "1974-ducati-750ss",
+          "group": "motorcycle",
+          "note": "La Ducati 750 Super Sport Desmo de 1974 est connue pour son cadre vert et son bicylindre à distribution desmodromique. Présentée au salon de Milan en novembre 1973, elle transpose à la route l’héritage de la victoire d’Imola. La série Green Frame reste distincte de la 750 GT, des préparations de compétition et des Supersport modernes.",
+          "reviewed_at": "2026-12-24",
+          "source_ids": [
+            "source-849c31b8"
+          ]
+        },
+        {
+          "reference": "003",
+          "name": "Yamaha TZ750 A — compétition client",
+          "requested_year": "1974",
+          "region": "Japon",
+          "decision": "added",
+          "assessment": "confirmed",
+          "vehicle_id": "1974-yamaha-tz750",
+          "group": "motorcycle",
+          "note": "La Yamaha TZ750 apparaît en 1974 comme machine de compétition destinée aux courses Formula 750. La première version client emploie un quatre-cylindres deux-temps de 694 cm³ refroidi par liquide, avec une boîte à six rapports. La version usine 0W19 et les évolutions ultérieures ne partagent pas automatiquement toutes ses spécifications.",
+          "reviewed_at": "2026-12-24",
+          "source_ids": [
+            "source-892c3bf8"
+          ]
+        },
+        {
+          "reference": "004",
+          "name": "Kawasaki KZ400 / Z400 — bicylindre initial",
+          "requested_year": "1974",
+          "region": "Japon",
+          "decision": "added",
+          "assessment": "confirmed",
+          "vehicle_id": "1974-kawasaki-z400",
+          "group": "motorcycle",
+          "note": "La Kawasaki KZ400, également appelée Z400 selon les marchés, est documentée pour 1974. Cette routière bicylindre de 398 cm³ privilégie un usage quotidien. Elle se distingue de la KZ440, de la future Z400J à quatre cylindres et de la Z400 moderne.",
+          "reviewed_at": "2026-12-24",
+          "source_ids": [
+            "source-6b50aaf"
+          ]
+        },
+        {
+          "reference": "005",
+          "name": "R 90 S",
+          "requested_year": "1974",
+          "region": "Allemagne",
+          "decision": "existing",
+          "assessment": "existing",
+          "vehicle_id": "1973-bmw-r90s",
+          "group": "motorcycle",
+          "note": "Période vérifiée 1973–1976 comprenant 1974, sans nouvelle fiche de millésime ni copie des caractéristiques initiales.",
+          "reviewed_at": "2026-12-24",
+          "source_ids": [
+            "source-1a6a9836"
+          ]
+        },
+        {
+          "reference": "006",
+          "name": "Triumph Bonneville T120 — borne de continuité",
+          "requested_year": "1974",
+          "region": "Royaume-Uni",
+          "decision": "existing",
+          "assessment": "existing",
+          "vehicle_id": "4",
+          "group": "motorcycle",
+          "note": "Pas de report annuel 1974 : la notice du musée dit début des années 1970 pour T120 et introduction T140 en 1973, sans borne exacte attestant T120 en 1974. La fiche familiale 4 est conservée ; audit des attestations antérieures de début 1970 à reprendre sans réécrire les snapshots.",
+          "reviewed_at": "2026-12-24",
+          "source_ids": [
+            "source-b2e5767f"
+          ]
+        }
+      ]
     }
   ],
   "construction_attestations": [
@@ -308847,6 +311274,33 @@
         "road"
       ],
       "note": "La période vérifiée 1969–1973 comprend 1973 ; aucune nouvelle fiche ni copie des spécifications initiales.",
+      "recorded_at": "2026-12-24"
+    },
+    {
+      "id": "construction-1974-1973-bmw-r90s",
+      "vehicle_id": "1973-bmw-r90s",
+      "verified": true,
+      "date": {
+        "year": 1974,
+        "earliest": null,
+        "latest": null,
+        "precision": "exact",
+        "source_ids": [
+          "source-1a6a9836"
+        ],
+        "confidence": "A",
+        "verified": true,
+        "note": "Période vérifiée 1973–1976 comprenant 1974, sans nouvelle fiche de millésime ni copie des caractéristiques initiales."
+      },
+      "source_ids": [
+        "source-1a6a9836"
+      ],
+      "confidence": "A",
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "Période vérifiée 1973–1976 comprenant 1974, sans nouvelle fiche de millésime ni copie des caractéristiques initiales.",
       "recorded_at": "2026-12-24"
     }
   ]

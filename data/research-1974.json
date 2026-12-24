@@ -1,0 +1,99 @@
+{
+  "id": "historical-1974-v1",
+  "title": "Inventaire annuel 1974",
+  "start": 1974,
+  "end": 1974,
+  "consulted_at": "2026-12-24",
+  "references": [
+    {
+      "reference": "001",
+      "name": "Honda Dream CB400 Four — première série 408",
+      "requested_year": "1974",
+      "region": "Japon",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1974-honda-cb400four",
+      "group": "motorcycle",
+      "source_keys": [
+        "cb400-jp"
+      ],
+      "note": "La Honda Dream CB400 Four est mise en vente au Japon le 4 décembre 1974. Son quatre-cylindres OHC de 408 cm³ associe une boîte à six rapports à un échappement quatre-en-un. Cette première série reste distincte des CB400 Four de 398 cm³ apparues ensuite et des CB400 modernes.",
+      "reviewed_at": "2026-12-24"
+    },
+    {
+      "reference": "002",
+      "name": "Ducati 750 Super Sport Desmo — Green Frame",
+      "requested_year": "1974",
+      "region": "Italie",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1974-ducati-750ss",
+      "group": "motorcycle",
+      "source_keys": [
+        "ducati-1974"
+      ],
+      "note": "La Ducati 750 Super Sport Desmo de 1974 est connue pour son cadre vert et son bicylindre à distribution desmodromique. Présentée au salon de Milan en novembre 1973, elle transpose à la route l’héritage de la victoire d’Imola. La série Green Frame reste distincte de la 750 GT, des préparations de compétition et des Supersport modernes.",
+      "reviewed_at": "2026-12-24"
+    },
+    {
+      "reference": "003",
+      "name": "Yamaha TZ750 A — compétition client",
+      "requested_year": "1974",
+      "region": "Japon",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1974-yamaha-tz750",
+      "group": "motorcycle",
+      "source_keys": [
+        "tz750"
+      ],
+      "note": "La Yamaha TZ750 apparaît en 1974 comme machine de compétition destinée aux courses Formula 750. La première version client emploie un quatre-cylindres deux-temps de 694 cm³ refroidi par liquide, avec une boîte à six rapports. La version usine 0W19 et les évolutions ultérieures ne partagent pas automatiquement toutes ses spécifications.",
+      "reviewed_at": "2026-12-24"
+    },
+    {
+      "reference": "004",
+      "name": "Kawasaki KZ400 / Z400 — bicylindre initial",
+      "requested_year": "1974",
+      "region": "Japon",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1974-kawasaki-z400",
+      "group": "motorcycle",
+      "source_keys": [
+        "kz400"
+      ],
+      "note": "La Kawasaki KZ400, également appelée Z400 selon les marchés, est documentée pour 1974. Cette routière bicylindre de 398 cm³ privilégie un usage quotidien. Elle se distingue de la KZ440, de la future Z400J à quatre cylindres et de la Z400 moderne.",
+      "reviewed_at": "2026-12-24"
+    },
+    {
+      "reference": "005",
+      "name": "R 90 S",
+      "requested_year": "1974",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1973-bmw-r90s",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-1a6a9836"
+      ],
+      "note": "Période vérifiée 1973–1976 comprenant 1974, sans nouvelle fiche de millésime ni copie des caractéristiques initiales.",
+      "reviewed_at": "2026-12-24"
+    },
+    {
+      "reference": "006",
+      "name": "Triumph Bonneville T120 — borne de continuité",
+      "requested_year": "1974",
+      "region": "Royaume-Uni",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "4",
+      "group": "motorcycle",
+      "source_keys": [
+        "bonneville-scope"
+      ],
+      "note": "Pas de report annuel 1974 : la notice du musée dit début des années 1970 pour T120 et introduction T140 en 1973, sans borne exacte attestant T120 en 1974. La fiche familiale 4 est conservée ; audit des attestations antérieures de début 1970 à reprendre sans réécrire les snapshots.",
+      "reviewed_at": "2026-12-24"
+    }
+  ]
+}
