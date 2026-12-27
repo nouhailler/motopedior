@@ -2,6 +2,13 @@
 
 Ce journal décrit les livraisons du dépôt. Les dates sont celles des changements logiciels, pas les années de construction des motos. Les sources, décisions par modèle et validations historiques restent dans [le journal des inventaires](docs/INVENTORY-CHANGES.md), les [rapports annuels](docs/inventories/) et [CONTEXT.md](CONTEXT.md).
 
+## 2026-12-24 — Lot 1975
+
+- **Trois fiches** : Honda Gold Wing GL1000, Suzuki RE-5 et Ducati 900 SS ; cinq photos Commons, une continuité R90S et **377 véhicules**. TT500 confirmée, différée faute de photo fiable ; 1 163 références ouvertes, 88 fiches publiées sans photo inchangées.
+- Présentation/production GL1000 **1974** et ventes américaines **1975** séparées. RE-5 monorotor de 497 cm³, champ cylindres inconnu, 230 kg à sec. Ducati 864 cm³ distincts du nom nominal 900 ; prototype de moteur 1973 non attribué à la moto de série.
+- Cinq originaux importés, 15 WebP de plus grand côté 1600 px sans agrandissement, crédits et licences BY-SA individuels. Versions RE-5 type A, NCR de course et légende Gold Wing mêlant des données modernes écartées.
+- Snapshot des 374 véhicules, test 1974 figé et six tests dédiés. **422 tests JavaScript + cinq Python**, build et restitution de **7 100 644 octets**, quatre parties sous 6 Mio chacune (maximum 2 366 190 octets). Pas de nouvelle recette navigateur/mobile/Lighthouse. Dépôt propre et déjà synchronisé sur `603cf8c` avant ajout ; pas de commit vide ; ajouts 1975 inclus dans la livraison Git suivante. [Rapport, crédits et limites](docs/inventories/1975.md).
+
 ## 2026-12-24 — Lot 1974
 
 - Quatre fiches : **Honda Dream CB400 Four 408, Ducati 750 SS Green Frame, Yamaha TZ750 A et Kawasaki KZ400 Twin** ; six images Commons et une continuité BMW R90S, **374 véhicules**. Les BMW /5 et la T120 ne sont pas prolongées ; les anciens dossiers et pistes sont conservés.

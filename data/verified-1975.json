@@ -1,0 +1,228 @@
+{
+  "sources": {
+    "gl1000": {
+      "url": "https://global.honda/en/GOLDWING/history/stories/1975/",
+      "title": "Honda Gold Wing Stories — présentation et production en 1974, vente américaine en 1975",
+      "organization": "Honda",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-24",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "gl1000-999": {
+      "url": "https://global.honda/en/about/history-digest/75years-history/chapter3/section1_2/page3.html",
+      "title": "Honda 75 ans — première GL1000 de 999 cm³, quatre cylindres à plat",
+      "organization": "Honda",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-24",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "gl1000-model": {
+      "url": "https://global.honda/en/GOLDWING/models/1975_gl1000/",
+      "title": "Honda — fiche GL1000 1975, transmission par arbre et fabrication japonaise dès 1974",
+      "organization": "Honda",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-24",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "re5": {
+      "url": "https://www.globalsuzuki.com/motorcycle/smgs/digital-archive/2_bike/ss2_004b.php",
+      "title": "Suzuki Digital Archive — RE-5 de 1975, moteur Wankel monorotor",
+      "organization": "Suzuki Motor Corporation",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-24",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "900ss": {
+      "url": "https://www.ducati.com/jp/ja/heritage/bikes/900-twin-cylinder",
+      "title": "Ducati Heritage — moteur bicylindre 864 cm³ sur 900 SS en 1975",
+      "organization": "Ducati",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-24",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "900ss-fr": {
+      "url": "https://www.ducati.com/fr/fr/heritage/1990-1999/900-superlight",
+      "title": "Ducati Héritage — rappel historique de la 900 Supersport améliorée en 1975",
+      "organization": "Ducati",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-24",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "tt500": {
+      "url": "https://global.yamaha-motor.com/stories/offroadmania/ch4/",
+      "title": "Yamaha Off-road Mania — TT500 lancée en 1975, XT500 en 1976",
+      "organization": "Yamaha Motor",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-24",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "continued-source-1a6a9836": {
+      "url": "https://www.bmwgroup-classic.com/en/models/bmw-motorcycle-classics/product-description-page.md-623-1.bmw-r-90-s.html",
+      "title": "BMW Group Classic — R90S, production 1973–1976 et Daytona Orange à partir de 1975",
+      "organization": "BMW Group",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-24",
+      "reliability": "A",
+      "type": "archive",
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    }
+  },
+  "models": [
+    {
+      "id": "1975-honda-gl1000",
+      "manufacturer": "Honda",
+      "brand": "Honda",
+      "name": "Gold Wing GL1000 — première génération",
+      "origin_country": "Japon",
+      "status": "production",
+      "description": "La Honda Gold Wing GL1000 est commercialisée aux États-Unis en 1975, après sa présentation et le démarrage de sa production au Japon en 1974. Son quatre-cylindres à plat refroidi par liquide entraîne la roue arrière par arbre. La première génération est livrée sans le grand carénage qui caractérisera les Gold Wing ultérieures.",
+      "construction": {
+        "year": 1975,
+        "precision": "exact",
+        "note": "Modèle documenté pour 1975 ; le repère annuel ne fixe pas la première construction de la famille."
+      },
+      "sources": [
+        "gl1000",
+        "gl1000-999",
+        "gl1000-model"
+      ],
+      "technical": {
+        "displacement_cc": 999,
+        "cylinders": 4,
+        "engine_type": "Quatre cylindres à plat quatre-temps OHC",
+        "cooling": "Liquide",
+        "transmission": "Arbre de transmission"
+      },
+      "aliases": [
+        "GL1000",
+        "GL 1000",
+        "Goldwing 1000"
+      ],
+      "specializations": [
+        "road"
+      ],
+      "technical_notes": "Présentation à Las Vegas en septembre 1974, moteurs et production des motos complètes en décembre 1974 selon Honda ; ventes aux États-Unis en 1975. Ces événements restent séparés du premier prototype, laissé inconnu ; le prototype M1 à six cylindres ne devient pas une GL1000 de série. 999 cm³ confirmés par l’histoire Honda, pas 1000 exact par déduction du nom. Pas de six-cylindres, marche arrière, carénage de série, puissance ou masse des GL1100/1500/1800 transférés.",
+      "technical_sources": {
+        "displacement_cc": "gl1000-999",
+        "transmission": "gl1000-model"
+      },
+      "dates": {
+        "production_start_year": 1974,
+        "commercialization_year": 1975
+      },
+      "date_sources": {
+        "production_start_year": "gl1000",
+        "commercialization_year": "gl1000"
+      },
+      "presentation_year": 1974
+    },
+    {
+      "id": "1975-suzuki-re5",
+      "manufacturer": "Suzuki",
+      "brand": "Suzuki",
+      "name": "RE-5 — première génération",
+      "origin_country": "Japon",
+      "status": "production",
+      "description": "La Suzuki RE-5 documentée pour 1975 emploie un moteur rotatif Wankel monorotor de 497 cm³ refroidi par liquide. Destinée à l’exportation, cette routière associe une boîte à cinq rapports à une mécanique particulièrement originale. Le rotor ne doit pas être compté comme un cylindre à piston.",
+      "construction": {
+        "year": 1975,
+        "precision": "exact",
+        "note": "Modèle documenté pour 1975 ; le repère annuel ne fixe pas la première construction de la famille."
+      },
+      "sources": [
+        "re5"
+      ],
+      "technical": {
+        "displacement_cc": 497,
+        "engine_type": "Wankel rotatif monorotor",
+        "cooling": "Liquide",
+        "gears": 5,
+        "power_hp": 62,
+        "power_kw": 45.6,
+        "torque_nm": 74.5,
+        "weight_kg": 230
+      },
+      "aliases": [
+        "RE5",
+        "RE 5",
+        "Rotary RE5"
+      ],
+      "specializations": [
+        "road"
+      ],
+      "technical_notes": "497 cm³, 62 PS/45,6 kW, 74,5 Nm et 230 kg À SEC selon Suzuki. Le champ cylinders reste null : un rotor n’est pas un cylindre, ni une convention zéro cylindre inventée. Le texte évoque un arrêt environ un an après le début : aucune borne annuelle exacte de production n’en est déduite. Photos du premier type M et de son instrumentation spécifique ; type A ultérieur à compteurs conventionnels non substitué, même si une légende porte 1974."
+    },
+    {
+      "id": "1975-ducati-900ss",
+      "manufacturer": "Ducati",
+      "brand": "Ducati",
+      "name": "900 SS — bicylindre à couples coniques",
+      "origin_country": "Italie",
+      "status": "production",
+      "description": "La Ducati 900 SS reçoit en 1975 le bicylindre en L de 864 cm³ à distribution desmodromique. Son moteur se reconnaît à ses carters de forme plus anguleuse que ceux des premières 750. Cette famille reste distincte des 750 SS, des machines de compétition NCR et des Supersport modernes.",
+      "construction": {
+        "year": 1975,
+        "precision": "exact",
+        "note": "Modèle documenté pour 1975 ; le repère annuel ne fixe pas la première construction de la famille."
+      },
+      "sources": [
+        "900ss",
+        "900ss-fr"
+      ],
+      "technical": {
+        "displacement_cc": 864,
+        "cylinders": 2,
+        "engine_type": "Bicylindre en L à couples coniques, distribution desmodromique"
+      },
+      "aliases": [
+        "900SS",
+        "900 Super Sport",
+        "900 SS Desmo"
+      ],
+      "specializations": [
+        "road"
+      ],
+      "technical_notes": "Ducati précise 864 cm³ malgré l’appellation 900 et des notices résumant 860. Le prototype du moteur 860 engagé à Montjuïc en 1973 est un moteur antérieur, pas une preuve de premier prototype de la 900 SS de série : prototype_year reste inconnu. Pas de 904 cm³, puissance/masse des 900 Superlight modernes ou données NCR transférés. Premier début de fabrication et vente mondiale non déduits de l’année de montée du moteur sur la 900 SS.",
+      "relationships": [
+        {
+          "type": "related_to",
+          "target_id": "1974-ducati-750ss",
+          "sources": [
+            "900ss-fr"
+          ],
+          "note": "Évolution de gamme, 750 SS et 900 SS conservées comme modèles distincts ; chiffres de la Superlight de 1992 non transférés."
+        }
+      ]
+    }
+  ],
+  "attestations": [
+    {
+      "id": "construction-1975-1973-bmw-r90s",
+      "vehicle_id": "1973-bmw-r90s",
+      "year": 1975,
+      "sources": [
+        "continued-source-1a6a9836"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "Période vérifiée 1973–1976 comprenant 1975, sans nouvelle fiche de millésime ni copie des caractéristiques initiales."
+    }
+  ]
+}

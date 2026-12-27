@@ -1,0 +1,84 @@
+{
+  "id": "historical-1975-v1",
+  "title": "Inventaire annuel 1975",
+  "start": 1975,
+  "end": 1975,
+  "consulted_at": "2026-12-24",
+  "references": [
+    {
+      "reference": "001",
+      "name": "Honda Gold Wing GL1000 — première génération",
+      "requested_year": "1975",
+      "region": "Japon",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1975-honda-gl1000",
+      "group": "motorcycle",
+      "source_keys": [
+        "gl1000"
+      ],
+      "note": "La Honda Gold Wing GL1000 est commercialisée aux États-Unis en 1975, après sa présentation et le démarrage de sa production au Japon en 1974. Son quatre-cylindres à plat refroidi par liquide entraîne la roue arrière par arbre. La première génération est livrée sans le grand carénage qui caractérisera les Gold Wing ultérieures.",
+      "reviewed_at": "2026-12-24"
+    },
+    {
+      "reference": "002",
+      "name": "Suzuki RE-5 — première génération",
+      "requested_year": "1975",
+      "region": "Japon",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1975-suzuki-re5",
+      "group": "motorcycle",
+      "source_keys": [
+        "re5"
+      ],
+      "note": "La Suzuki RE-5 documentée pour 1975 emploie un moteur rotatif Wankel monorotor de 497 cm³ refroidi par liquide. Destinée à l’exportation, cette routière associe une boîte à cinq rapports à une mécanique particulièrement originale. Le rotor ne doit pas être compté comme un cylindre à piston.",
+      "reviewed_at": "2026-12-24"
+    },
+    {
+      "reference": "003",
+      "name": "Ducati 900 SS — bicylindre à couples coniques",
+      "requested_year": "1975",
+      "region": "Italie",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1975-ducati-900ss",
+      "group": "motorcycle",
+      "source_keys": [
+        "900ss"
+      ],
+      "note": "La Ducati 900 SS reçoit en 1975 le bicylindre en L de 864 cm³ à distribution desmodromique. Son moteur se reconnaît à ses carters de forme plus anguleuse que ceux des premières 750. Cette famille reste distincte des 750 SS, des machines de compétition NCR et des Supersport modernes.",
+      "reviewed_at": "2026-12-24"
+    },
+    {
+      "reference": "004",
+      "name": "Yamaha TT500",
+      "requested_year": "1975",
+      "region": "Japon",
+      "decision": "pending",
+      "assessment": "confirmed",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "tt500"
+      ],
+      "note": "Modèle enduro monocylindre quatre-temps lancé en 1975 selon Yamaha, distinct de XT500 lancée en 1976. Aucune photo réutilisable correspondante validée dans les recherches Commons/catégories/titres inspectés ; XT500 et TT600 non substituées. Référence confirmée conservée hors catalogue visuel publié.",
+      "reviewed_at": "2026-12-24"
+    },
+    {
+      "reference": "005",
+      "name": "R 90 S",
+      "requested_year": "1975",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1973-bmw-r90s",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-1a6a9836"
+      ],
+      "note": "Période vérifiée 1973–1976 comprenant 1975, sans nouvelle fiche de millésime ni copie des caractéristiques initiales.",
+      "reviewed_at": "2026-12-24"
+    }
+  ]
+}
