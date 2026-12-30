@@ -2,6 +2,13 @@
 
 Ce journal décrit les livraisons du dépôt. Les dates sont celles des changements logiciels, pas les années de construction des motos. Les sources, décisions par modèle et validations historiques restent dans [le journal des inventaires](docs/INVENTORY-CHANGES.md), les [rapports annuels](docs/inventories/) et [CONTEXT.md](CONTEXT.md).
 
+## 2026-12-30 — Lot 1977
+
+- **Quatre fiches** : Honda Hawk II CB400T, Suzuki GS550, Kawasaki Z650 B1 et Yamaha Passol S50 ; sept photos locales, deux continuités R100RS/GX750II et **385 véhicules**. R90S non prolongée en 1977 ; anciennes pistes et 88 fiches sans photo conservées.
+- Honda manuelle bicylindre distincte de CB400 Four/Hondamatic ; couple GS550 recoupé dans les archives anglaise et japonaise malgré une erreur de prose. Z650 historique quatre-cylindres de gamme 1977 séparée du début de production 1976 et de la moderne ; Passol thermique séparé du Passola et des électriques. GX750II 67 PS documentée annuellement sans réécrire la GX750 initiale 60 PS.
+- Sept originaux, 21 WebP sans agrandissement et licences BY/BY-SA individuelles ; vues Honda et GS550 principale approximatives, détail moteur réservé à la galerie. Résolutions maximales réelles de 800 à 1600 px selon la source, sans prétendre tous les fichiers en 1600 px.
+- Snapshot des 381 véhicules, test 1976 figé, six tests dédiés et anciens modèles/médias préservés. **434 tests JavaScript + cinq Python**, build et restitution de **7 246 821 octets**, quatre parties sous 6 Mio chacune (maximum 2 357 626). Pas de nouvelle recette navigateur/mobile/Lighthouse. **1976 commité et poussé dans d41676b avant 1977** ; ajouts 1977, initialement locaux, inclus dans la livraison Git avant 1978. [Rapport, crédits et limites](docs/inventories/1977.md).
+
 ## 2026-12-24 — Lot 1976
 
 - **Quatre fiches** : Yamaha XT500, Suzuki GS750, BMW R100RS et Yamaha GX750/XS750 ; six photos Commons, une continuité R90S et **381 véhicules**. TT500 reste différée ; 1 163 références ouvertes et 88 fiches sans photo inchangées.

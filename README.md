@@ -10,8 +10,8 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Version-1.1.0-c5965b?style=flat-square" alt="Version 1.1.0" />
-  <img src="https://img.shields.io/badge/Fiches-381%20(347%20v%C3%A9rifi%C3%A9es)-75a385?style=flat-square" alt="381 fiches" />
-  <img src="https://img.shields.io/badge/P%C3%A9riode-1867%E2%80%931976-181b1c?style=flat-square" alt="1867-1976" />
+  <img src="https://img.shields.io/badge/Fiches-385%20(351%20v%C3%A9rifi%C3%A9es)-75a385?style=flat-square" alt="385 fiches" />
+  <img src="https://img.shields.io/badge/P%C3%A9riode-1867%E2%80%931977-181b1c?style=flat-square" alt="1867-1977" />
   <img src="https://img.shields.io/badge/PWA-Installable%20%26%20Hors%20ligne-27543e?style=flat-square" alt="PWA hors ligne" />
   <img src="https://img.shields.io/badge/React-19-61dafb?style=flat-square" alt="React 19" />
   <img src="https://img.shields.io/badge/Vite-6-646cff?style=flat-square" alt="Vite 6" />
@@ -48,17 +48,17 @@
 | Indicateur | État |
 | --- | --- |
 | 🏷️ Version applicative | **v1.1.0** (menu hamburger, paramètres système, auto-mises à jour, onboarding légal, infobulles) |
-| Catalogue | **381 fiches**, dont **347 vérifiées** ; 27 non revues et 7 en cours de revue |
-| Références | **106 constructeurs**, 107 marques et **986 sources** |
-| Historique | **57 lots de recherche**, **374 attestations annuelles** ; dernier lot intégré : **1976** |
-| Catalogue photo | **293 fiches illustrées**, **88 sans photo validée**, selon `public/motos.json` |
-| Médias publiés | 341 utilisations de photos, 338 fichiers sources distincts ; versions WebP locales avec crédits |
+| Catalogue | **385 fiches**, dont **351 vérifiées** ; 27 non revues et 7 en cours de revue |
+| Références | **106 constructeurs**, 107 marques et **999 sources** |
+| Historique | **58 lots de recherche**, **376 attestations annuelles** ; dernier lot intégré : **1977** |
+| Catalogue photo | **297 fiches illustrées**, **88 sans photo validée**, selon `public/motos.json` |
+| Médias publiés | 348 utilisations de photos, 345 fichiers sources distincts ; versions WebP locales avec crédits |
 | Recherche restante | **1 163 références en attente** dans les lots ; ce sont des pistes, pas autant de modèles distincts |
-| Validation | 428 tests JavaScript + 5 tests Python réussis ; build PWA et contrôle du précache réussis |
+| Validation | 434 tests JavaScript + 5 tests Python réussis ; build PWA et contrôle du précache réussis |
 
-Le catalogue est une sélection documentée, pas encore un inventaire mondial exhaustif. Les fiches modernes de départ sont conservées : « dernier lot 1976 » décrit la progression des recherches historiques et non la date maximale de tous les modèles présents. Les compteurs photo décrivent le catalogue média ; l’inventaire historique conserve aussi ses propres médias, complétés à l’affichage lorsque nécessaire.
+Le catalogue est une sélection documentée, pas encore un inventaire mondial exhaustif. Les fiches modernes de départ sont conservées : « dernier lot 1977 » décrit la progression des recherches historiques et non la date maximale de tous les modèles présents. Les compteurs photo décrivent le catalogue média ; l’inventaire historique conserve aussi ses propres médias, complétés à l’affichage lorsque nécessaire.
 
-### 🆕 Livraisons 1956–1976
+### 🆕 Livraisons 1956–1977
 
 - **1956** : BMW R26, BMW R60, Norton Dominator 99, NSU Supermax et Yamaha YC-1 ; huit continuités, quatre photos principales et deux vues de galerie. La YC-1 reste sans photo validée.
 - **1957** : Harley-Davidson XL Sportster initiale, Honda Dream C70, Yamaha YD-1, Ducati 175 Sport et Triumph Twenty One ; neuf continuités, quatre photos principales et trois vues de galerie. La Dream C70 reste sans photo validée.
@@ -100,7 +100,9 @@ Le catalogue est une sélection documentée, pas encore un inventaire mondial ex
 
 - **1976** : Yamaha XT500, Suzuki GS750, BMW R100RS et Yamaha GX750/XS750 ; six photos locales, versions/millésimes différents explicitement signalés. R90S à sa dernière borne documentée 1976, TT500 toujours différée. GS et GX initiales distinguées des évolutions ultérieures.
 
-Rapports détaillés : [1956](docs/inventories/1956.md), [1957](docs/inventories/1957.md), [1958](docs/inventories/1958.md), [1959](docs/inventories/1959.md), [1960](docs/inventories/1960.md), [1961](docs/inventories/1961.md), [1962](docs/inventories/1962.md), [1963](docs/inventories/1963.md), [1964](docs/inventories/1964.md), [1965](docs/inventories/1965.md), [1966](docs/inventories/1966.md), [1967](docs/inventories/1967.md), [1968](docs/inventories/1968.md), [1969](docs/inventories/1969.md), [1970](docs/inventories/1970.md), [1971](docs/inventories/1971.md), [1972](docs/inventories/1972.md), [1973](docs/inventories/1973.md), [1974](docs/inventories/1974.md), [1975](docs/inventories/1975.md), [1976](docs/inventories/1976.md). Le [CONTEXT](CONTEXT.md) conserve les règles, les limites, les commandes de reprise et le travail restant.
+- **1977** : Honda Hawk II CB400T, Suzuki GS550, Kawasaki Z650 B1 et Yamaha Passol S50 ; sept photos locales. R100RS et évolution GX750II attestées sans doublons, R90S non prolongée. Versions manuelle/automatique, quatre/bicylindre et thermique/électrique séparées ; couple Suzuki recoupé avec l’archive japonaise.
+
+Rapports détaillés : [1956](docs/inventories/1956.md), [1957](docs/inventories/1957.md), [1958](docs/inventories/1958.md), [1959](docs/inventories/1959.md), [1960](docs/inventories/1960.md), [1961](docs/inventories/1961.md), [1962](docs/inventories/1962.md), [1963](docs/inventories/1963.md), [1964](docs/inventories/1964.md), [1965](docs/inventories/1965.md), [1966](docs/inventories/1966.md), [1967](docs/inventories/1967.md), [1968](docs/inventories/1968.md), [1969](docs/inventories/1969.md), [1970](docs/inventories/1970.md), [1971](docs/inventories/1971.md), [1972](docs/inventories/1972.md), [1973](docs/inventories/1973.md), [1974](docs/inventories/1974.md), [1975](docs/inventories/1975.md), [1976](docs/inventories/1976.md), [1977](docs/inventories/1977.md). Le [CONTEXT](CONTEXT.md) conserve les règles, les limites, les commandes de reprise et le travail restant.
 
 PWA mobile-first en français, avec React 19, Vite, Tailwind CSS 4, IndexedDB (`idb`), Fuse.js et Workbox via `vite-plugin-pwa`.
 

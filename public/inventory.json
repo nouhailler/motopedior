@@ -151458,6 +151458,2193 @@
         "verified": true,
         "note": "Modèle construit documenté pour 1976 ; première présentation, production et vente restent des événements indépendants."
       }
+    },
+    {
+      "id": "1977-honda-cb400t",
+      "name": "Hawk II CB400T — version japonaise",
+      "aliases": [
+        "CB 400 T",
+        "CB400T",
+        "HAWK-II",
+        "Hawk II",
+        "Honda Hawk II CB400T — version japonaise"
+      ],
+      "manufacturer_id": "manufacturer-bb251b59",
+      "brand_id": "brand-bb251b59",
+      "origin_country": "Japon",
+      "category": "motorcycle",
+      "subcategory": "gasoline",
+      "propulsion": "gasoline",
+      "specializations": [
+        "road"
+      ],
+      "historical_status": "production",
+      "existence_verified": true,
+      "variant": null,
+      "edition": null,
+      "description": "La Honda Hawk II CB400T est commercialisée au Japon en mai 1977. Son bicylindre quatre-temps OHC de 395 cm³ adopte trois soupapes par cylindre et une boîte à cinq rapports. Cette routière à roues Comstar reste distincte de la CB400 Four à quatre cylindres et de la Hondamatic automatique ultérieure.",
+      "dates": {
+        "design_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "patent_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "prototype_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "production_start_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "production_end_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "commercialization_year": {
+          "year": 1977,
+          "earliest": null,
+          "latest": null,
+          "precision": "exact",
+          "source_ids": [
+            "source-cfa630f7"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "Date de commercialisation indépendante de la construction de cet exemplaire."
+        }
+      },
+      "technical": {
+        "engine_type": "Bicylindre quatre-temps OHC à trois soupapes",
+        "cylinders": 2,
+        "displacement_cc": 395,
+        "power_hp": 40,
+        "power_kw": null,
+        "torque_nm": null,
+        "cooling": "Air",
+        "transmission": null,
+        "gears": 5,
+        "starting": null,
+        "top_speed_kmh": null,
+        "weight_kg": 181,
+        "chassis": null,
+        "brakes": null,
+        "length_mm": null,
+        "width_mm": null,
+        "height_mm": null,
+        "wheelbase_mm": null
+      },
+      "production": {
+        "units_built": null,
+        "manufacturing_countries": [],
+        "type": null,
+        "period_note": null,
+        "notes": null
+      },
+      "source_ids": [
+        "source-cfa630f7",
+        "source-14cfc024",
+        "source-5ac4dedd",
+        "source-ab481a48"
+      ],
+      "evidence": [
+        {
+          "id": "evidence-94288c60",
+          "field_path": "documented_construction",
+          "value": {
+            "year": 1977,
+            "earliest": null,
+            "latest": null,
+            "precision": "exact"
+          },
+          "source_ids": [
+            "source-cfa630f7"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-9978c180",
+          "field_path": "specializations",
+          "value": [
+            "road"
+          ],
+          "source_ids": [
+            "source-cfa630f7"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-fb72d951",
+          "field_path": "dates.commercialization_year",
+          "value": {
+            "year": 1977,
+            "precision": "exact"
+          },
+          "source_ids": [
+            "source-cfa630f7"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-75e2b1b0",
+          "field_path": "technical.displacement_cc",
+          "value": 395,
+          "source_ids": [
+            "source-cfa630f7"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-e8726580",
+          "field_path": "technical.cylinders",
+          "value": 2,
+          "source_ids": [
+            "source-cfa630f7"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-1e658e64",
+          "field_path": "technical.engine_type",
+          "value": "Bicylindre quatre-temps OHC à trois soupapes",
+          "source_ids": [
+            "source-cfa630f7"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-676f96ea",
+          "field_path": "technical.cooling",
+          "value": "Air",
+          "source_ids": [
+            "source-cfa630f7"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-371a05ae",
+          "field_path": "technical.gears",
+          "value": 5,
+          "source_ids": [
+            "source-cfa630f7"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-67aa8977",
+          "field_path": "technical.power_hp",
+          "value": 40,
+          "source_ids": [
+            "source-cfa630f7"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-9ed2cae6",
+          "field_path": "technical.weight_kg",
+          "value": 181,
+          "source_ids": [
+            "source-cfa630f7"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-51c97777",
+          "field_path": "name",
+          "value": "Hawk II CB400T — version japonaise",
+          "source_ids": [
+            "source-cfa630f7"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-ecbfa987",
+          "field_path": "manufacturer_id",
+          "value": "manufacturer-bb251b59",
+          "source_ids": [
+            "source-cfa630f7"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-3af2c151",
+          "field_path": "origin_country",
+          "value": "Japon",
+          "source_ids": [
+            "source-cfa630f7"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-2f756c7b",
+          "field_path": "existence_verified",
+          "value": true,
+          "source_ids": [
+            "source-cfa630f7"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-c2ef28dc",
+          "field_path": "historical_status",
+          "value": "production",
+          "source_ids": [
+            "source-cfa630f7"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-ea8d869b",
+          "field_path": "category",
+          "value": "motorcycle",
+          "source_ids": [
+            "source-cfa630f7"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-9df4954a",
+          "field_path": "subcategory",
+          "value": "gasoline",
+          "source_ids": [
+            "source-cfa630f7"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-73fe48cb",
+          "field_path": "propulsion",
+          "value": "gasoline",
+          "source_ids": [
+            "source-cfa630f7"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        }
+      ],
+      "contradictions": [],
+      "justifications": [
+        {
+          "code": "scope_of_specifications",
+          "note": "Spécifications du communiqué japonais de mai 1977 : 395 cm³, 40 PS, cinq rapports, masse véhicule 181 kg sans qualification sèche inventée. Couple original 3,2 kg-m conservé dans la note, pas converti automatiquement en Nm ; puissance kW inconnue. Annonce 12 mai et début de vente 25 mai séparés ; premier prototype et début exact de fabrication inconnus. Pas de données 408 cm³/quatre cylindres de CB400 Four, ni boîte automatique CB400A ou finition américaine Hawk I à tambour transférées. Photo de version export ou millésime différent explicitement approximative.",
+          "source_ids": [
+            "source-cfa630f7",
+            "source-14cfc024"
+          ]
+        }
+      ],
+      "relationships": [],
+      "confidence": {
+        "global": "A",
+        "dates": "A",
+        "technical": "A",
+        "production": "A"
+      },
+      "review": {
+        "status": "verified",
+        "reviewed_at": "2026-12-30",
+        "note": "Validation limitée aux faits renseignés et à l’identité de la version ; valeurs inconnues nulles, sources et dates indépendantes conservées."
+      },
+      "history": [
+        {
+          "at": "2026-12-30",
+          "action": "integrate_1977_1977",
+          "note": "Existence et version documentées avant insertion. Les fiches antérieures ne sont pas réécrites."
+        }
+      ],
+      "legacy": {
+        "id": "1977-honda-cb400t",
+        "brand": "Honda",
+        "model": "Hawk II CB400T — version japonaise",
+        "year": null,
+        "endYear": null,
+        "country": "Japon",
+        "category": "Vintage",
+        "description": "La Honda Hawk II CB400T est commercialisée au Japon en mai 1977. Son bicylindre quatre-temps OHC de 395 cm³ adopte trois soupapes par cylindre et une boîte à cinq rapports. Cette routière à roues Comstar reste distincte de la CB400 Four à quatre cylindres et de la Hondamatic automatique ultérieure.",
+        "sourcePage": "https://global.honda/jp/news/1977/2770512.html",
+        "photo": {
+          "fileTitle": "File:Honda Hawk 01.jpg",
+          "pageId": 4252438,
+          "sourceSha1": "890e174e3f873631f0737c07b27dbeffe0151d5b",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Honda_Hawk_01.jpg/960px-Honda_Hawk_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/83/Honda_Hawk_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Honda_Hawk_01.jpg",
+          "author": "joel",
+          "attribution": "",
+          "creditLine": "originally posted to Flickr as moto dave",
+          "width": 1200,
+          "height": 800,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 2.0",
+            "url": "https://creativecommons.org/licenses/by-sa/2.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "checkedAt": "2026-12-30T08:42:11.580923+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/8/83/Honda_Hawk_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2026-12-30T08:42:11.580923+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1977-honda-cb400t-94f66586a693-480.webp",
+            "800": "/images/1977-honda-cb400t-94f66586a693-800.webp",
+            "1600": "/images/1977-honda-cb400t-94f66586a693-1600.webp"
+          },
+          "image": "/images/1977-honda-cb400t-94f66586a693-1600.webp",
+          "match": "approximate",
+          "reviewNote": "Honda CB400T par joel, vue latérale avec pilote et porte-bagages. Photo de famille Hawk à boîte manuelle, millésime et marché non certifiés : illustration approximative de la Hawk II japonaise 1977. Pas une CB400 Four quatre-cylindres ni une CB400A automatique ; accessoires et puissance export non attribués au modèle japonais.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2026-12-30"
+        },
+        "image": "/images/1977-honda-cb400t-94f66586a693-1600.webp",
+        "gallery": [
+          {
+            "fileTitle": "File:Honda Hawk 02.jpg",
+            "pageId": 4427994,
+            "sourceSha1": "73791ff8df52211f5692c7991ac67ac2dd164a3d",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Honda_Hawk_02.jpg/960px-Honda_Hawk_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/58/Honda_Hawk_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:Honda_Hawk_02.jpg",
+            "author": "Maestro_AU",
+            "attribution": "",
+            "creditLine": "originally posted to Flickr as 01-ready to go",
+            "width": 1024,
+            "height": 768,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY 2.0",
+              "url": "https://creativecommons.org/licenses/by/2.0/",
+              "shareAlike": false,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "checkedAt": "2026-12-30T08:42:11.580923+00:00",
+            "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/5/58/Honda_Hawk_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "originalImportedAt": "2026-12-30T08:42:11.580923+00:00",
+            "mediaKind": "photo",
+            "local": {
+              "480": "/images/1977-honda-cb400t-e73da1944717-480.webp",
+              "800": "/images/1977-honda-cb400t-e73da1944717-800.webp",
+              "1600": "/images/1977-honda-cb400t-e73da1944717-1600.webp"
+            },
+            "image": "/images/1977-honda-cb400t-e73da1944717-1600.webp",
+            "match": "approximate",
+            "reviewNote": "Honda Hawk CB400T par Maestro_AU, vue latérale avec sacoches, roues Comstar et échappement visibles. Autre exemplaire, millésime non certifié, scan au contraste limité ; pas une preuve de tous les équipements de livraison de mai 1977 au Japon.",
+            "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+            "reviewedAt": "2026-12-30"
+          }
+        ],
+        "photoStatus": "approximate",
+        "photoStatusNote": "Honda CB400T par joel, vue latérale avec pilote et porte-bagages. Photo de famille Hawk à boîte manuelle, millésime et marché non certifiés : illustration approximative de la Hawk II japonaise 1977. Pas une CB400 Four quatre-cylindres ni une CB400A automatique ; accessoires et puissance export non attribués au modèle japonais."
+      },
+      "media": {
+        "photo": {
+          "fileTitle": "File:Honda Hawk 01.jpg",
+          "pageId": 4252438,
+          "sourceSha1": "890e174e3f873631f0737c07b27dbeffe0151d5b",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Honda_Hawk_01.jpg/960px-Honda_Hawk_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/83/Honda_Hawk_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Honda_Hawk_01.jpg",
+          "author": "joel",
+          "attribution": "",
+          "creditLine": "originally posted to Flickr as moto dave",
+          "width": 1200,
+          "height": 800,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 2.0",
+            "url": "https://creativecommons.org/licenses/by-sa/2.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "checkedAt": "2026-12-30T08:42:11.580923+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/8/83/Honda_Hawk_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2026-12-30T08:42:11.580923+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1977-honda-cb400t-94f66586a693-480.webp",
+            "800": "/images/1977-honda-cb400t-94f66586a693-800.webp",
+            "1600": "/images/1977-honda-cb400t-94f66586a693-1600.webp"
+          },
+          "image": "/images/1977-honda-cb400t-94f66586a693-1600.webp",
+          "match": "approximate",
+          "reviewNote": "Honda CB400T par joel, vue latérale avec pilote et porte-bagages. Photo de famille Hawk à boîte manuelle, millésime et marché non certifiés : illustration approximative de la Hawk II japonaise 1977. Pas une CB400 Four quatre-cylindres ni une CB400A automatique ; accessoires et puissance export non attribués au modèle japonais.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2026-12-30"
+        },
+        "gallery": [
+          {
+            "fileTitle": "File:Honda Hawk 02.jpg",
+            "pageId": 4427994,
+            "sourceSha1": "73791ff8df52211f5692c7991ac67ac2dd164a3d",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Honda_Hawk_02.jpg/960px-Honda_Hawk_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/58/Honda_Hawk_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:Honda_Hawk_02.jpg",
+            "author": "Maestro_AU",
+            "attribution": "",
+            "creditLine": "originally posted to Flickr as 01-ready to go",
+            "width": 1024,
+            "height": 768,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY 2.0",
+              "url": "https://creativecommons.org/licenses/by/2.0/",
+              "shareAlike": false,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "checkedAt": "2026-12-30T08:42:11.580923+00:00",
+            "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/5/58/Honda_Hawk_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "originalImportedAt": "2026-12-30T08:42:11.580923+00:00",
+            "mediaKind": "photo",
+            "local": {
+              "480": "/images/1977-honda-cb400t-e73da1944717-480.webp",
+              "800": "/images/1977-honda-cb400t-e73da1944717-800.webp",
+              "1600": "/images/1977-honda-cb400t-e73da1944717-1600.webp"
+            },
+            "image": "/images/1977-honda-cb400t-e73da1944717-1600.webp",
+            "match": "approximate",
+            "reviewNote": "Honda Hawk CB400T par Maestro_AU, vue latérale avec sacoches, roues Comstar et échappement visibles. Autre exemplaire, millésime non certifié, scan au contraste limité ; pas une preuve de tous les équipements de livraison de mai 1977 au Japon.",
+            "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+            "reviewedAt": "2026-12-30"
+          }
+        ],
+        "photoStatus": "approximate",
+        "photoStatusNote": "Honda CB400T par joel, vue latérale avec pilote et porte-bagages. Photo de famille Hawk à boîte manuelle, millésime et marché non certifiés : illustration approximative de la Hawk II japonaise 1977. Pas une CB400 Four quatre-cylindres ni une CB400A automatique ; accessoires et puissance export non attribués au modèle japonais."
+      },
+      "historical_manufacturer": null,
+      "documented_construction": {
+        "year": 1977,
+        "earliest": null,
+        "latest": null,
+        "precision": "exact",
+        "source_ids": [
+          "source-cfa630f7"
+        ],
+        "confidence": "A",
+        "verified": true,
+        "note": "Modèle construit documenté pour 1977 ; ni premier exemplaire, ni année de présentation automatiquement déduits du millésime."
+      }
+    },
+    {
+      "id": "1977-suzuki-gs550",
+      "name": "GS550 — première génération",
+      "aliases": [
+        "GS 550",
+        "GS550 1977",
+        "Suzuki GS550 — première génération"
+      ],
+      "manufacturer_id": "manufacturer-61894fc0",
+      "brand_id": "brand-61894fc0",
+      "origin_country": "Japon",
+      "category": "motorcycle",
+      "subcategory": "gasoline",
+      "propulsion": "gasoline",
+      "specializations": [
+        "road"
+      ],
+      "historical_status": "production",
+      "existence_verified": true,
+      "variant": null,
+      "edition": null,
+      "description": "La Suzuki GS550 de 1977 reprend le principe de la GS750 dans une routière quatre-cylindres plus compacte. Son moteur quatre-temps DOHC à air de 549 cm³ développe 51 PS et reçoit une boîte à six rapports. La première version à roues à rayons est distinguée de la GS550E à roues moulées apparue en 1978.",
+      "dates": {
+        "design_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "patent_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "prototype_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "production_start_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "production_end_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "commercialization_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        }
+      },
+      "technical": {
+        "engine_type": "Quatre cylindres en ligne quatre-temps DOHC à deux soupapes",
+        "cylinders": 4,
+        "displacement_cc": 549,
+        "power_hp": 51,
+        "power_kw": 37.5,
+        "torque_nm": 41.2,
+        "cooling": "Air",
+        "transmission": null,
+        "gears": 6,
+        "starting": null,
+        "top_speed_kmh": null,
+        "weight_kg": 198,
+        "chassis": null,
+        "brakes": null,
+        "length_mm": null,
+        "width_mm": null,
+        "height_mm": null,
+        "wheelbase_mm": null
+      },
+      "production": {
+        "units_built": null,
+        "manufacturing_countries": [],
+        "type": null,
+        "period_note": null,
+        "notes": null
+      },
+      "source_ids": [
+        "source-6e5a72a0",
+        "source-7efc1545",
+        "source-d4eaac",
+        "source-9240839e"
+      ],
+      "evidence": [
+        {
+          "id": "evidence-8708dcd4",
+          "field_path": "documented_construction",
+          "value": {
+            "year": 1977,
+            "earliest": null,
+            "latest": null,
+            "precision": "exact"
+          },
+          "source_ids": [
+            "source-6e5a72a0"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-11da51d4",
+          "field_path": "specializations",
+          "value": [
+            "road"
+          ],
+          "source_ids": [
+            "source-6e5a72a0"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-9bc0c15f",
+          "field_path": "technical.displacement_cc",
+          "value": 549,
+          "source_ids": [
+            "source-6e5a72a0"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-b704d57e",
+          "field_path": "technical.cylinders",
+          "value": 4,
+          "source_ids": [
+            "source-6e5a72a0"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-5762e0e3",
+          "field_path": "technical.engine_type",
+          "value": "Quatre cylindres en ligne quatre-temps DOHC à deux soupapes",
+          "source_ids": [
+            "source-7efc1545"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-bd3378e6",
+          "field_path": "technical.cooling",
+          "value": "Air",
+          "source_ids": [
+            "source-6e5a72a0"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-3672e8c7",
+          "field_path": "technical.gears",
+          "value": 6,
+          "source_ids": [
+            "source-6e5a72a0"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-33ad0cad",
+          "field_path": "technical.power_hp",
+          "value": 51,
+          "source_ids": [
+            "source-6e5a72a0"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-c09c9136",
+          "field_path": "technical.power_kw",
+          "value": 37.5,
+          "source_ids": [
+            "source-6e5a72a0"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-6141b6de",
+          "field_path": "technical.torque_nm",
+          "value": 41.2,
+          "source_ids": [
+            "source-6e5a72a0"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-1081eedc",
+          "field_path": "technical.weight_kg",
+          "value": 198,
+          "source_ids": [
+            "source-6e5a72a0"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-f4a172f5",
+          "field_path": "name",
+          "value": "GS550 — première génération",
+          "source_ids": [
+            "source-6e5a72a0"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-f0a7f0fe",
+          "field_path": "manufacturer_id",
+          "value": "manufacturer-61894fc0",
+          "source_ids": [
+            "source-6e5a72a0"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-6bdf0575",
+          "field_path": "origin_country",
+          "value": "Japon",
+          "source_ids": [
+            "source-6e5a72a0"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-a6605937",
+          "field_path": "existence_verified",
+          "value": true,
+          "source_ids": [
+            "source-6e5a72a0"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-1af8def8",
+          "field_path": "historical_status",
+          "value": "production",
+          "source_ids": [
+            "source-6e5a72a0"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-bdf70157",
+          "field_path": "category",
+          "value": "motorcycle",
+          "source_ids": [
+            "source-6e5a72a0"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-ea00115e",
+          "field_path": "subcategory",
+          "value": "gasoline",
+          "source_ids": [
+            "source-6e5a72a0"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-b0210af7",
+          "field_path": "propulsion",
+          "value": "gasoline",
+          "source_ids": [
+            "source-6e5a72a0"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        }
+      ],
+      "contradictions": [],
+      "justifications": [
+        {
+          "code": "scope_of_specifications",
+          "note": "Spécifications 1977 : 549 cm³ réels distincts de 550 nominaux, 51 PS/37,5 kW, 198 kg À SEC et six rapports. Couple 41,2 N-m repris du tableau anglais, corroboré par 4,2 kg-m dans la prose ET le tableau japonais. Prose anglaise 41,1 kg-m incohérente conservée comme erreur de texte, pas prise comme spécification ni convertie ; aucune conversion créée dans cet import. GS550E à roues moulées donnée 1978 ; aucun équipement E/ES/GSX550 ultérieur généralisé à la première version. Pas de première six-vitesses mondiale revendiquée.",
+          "source_ids": [
+            "source-6e5a72a0",
+            "source-7efc1545"
+          ]
+        }
+      ],
+      "relationships": [],
+      "confidence": {
+        "global": "A",
+        "dates": "A",
+        "technical": "A",
+        "production": "A"
+      },
+      "review": {
+        "status": "verified",
+        "reviewed_at": "2026-12-30",
+        "note": "Validation limitée aux faits renseignés et à l’identité de la version ; valeurs inconnues nulles, sources et dates indépendantes conservées."
+      },
+      "history": [
+        {
+          "at": "2026-12-30",
+          "action": "integrate_1977_1977",
+          "note": "Existence et version documentées avant insertion. Les fiches antérieures ne sont pas réécrites."
+        }
+      ],
+      "legacy": {
+        "id": "1977-suzuki-gs550",
+        "brand": "Suzuki",
+        "model": "GS550 — première génération",
+        "year": null,
+        "endYear": null,
+        "country": "Japon",
+        "category": "Vintage",
+        "description": "La Suzuki GS550 de 1977 reprend le principe de la GS750 dans une routière quatre-cylindres plus compacte. Son moteur quatre-temps DOHC à air de 549 cm³ développe 51 PS et reçoit une boîte à six rapports. La première version à roues à rayons est distinguée de la GS550E à roues moulées apparue en 1978.",
+        "sourcePage": "https://www.globalsuzuki.com/motorcycle/smgs/digital-archive/2_bike/ss4_046.php",
+        "photo": {
+          "fileTitle": "File:GS550 Suzuki (17575228978).jpg",
+          "pageId": 148201055,
+          "sourceSha1": "04896bd5ae69577077c4cb34c4b0969b044cbd2f",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/GS550_Suzuki_%2817575228978%29.jpg/960px-GS550_Suzuki_%2817575228978%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5c/GS550_Suzuki_%2817575228978%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:GS550_Suzuki_(17575228978).jpg",
+          "author": "NESR",
+          "attribution": "",
+          "creditLine": "GS550 Suzuki",
+          "width": 2890,
+          "height": 2071,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 2.0",
+            "url": "https://creativecommons.org/licenses/by-sa/2.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "checkedAt": "2026-12-30T08:42:11.580923+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5c/GS550_Suzuki_%2817575228978%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2026-12-30T08:42:11.580923+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1977-suzuki-gs550-4bacd87e31bc-480.webp",
+            "800": "/images/1977-suzuki-gs550-4bacd87e31bc-800.webp",
+            "1600": "/images/1977-suzuki-gs550-4bacd87e31bc-1600.webp"
+          },
+          "image": "/images/1977-suzuki-gs550-4bacd87e31bc-1600.webp",
+          "match": "approximate",
+          "reviewNote": "GS550 par NESR, moto entière avec roues à rayons et groupe en arrière-plan. Millésime individuel non précisé : illustration de famille, sans certifier la première version 1977 ou chaque accessoire. La date numérique 2015 dans la notice ne prouve pas la date de prise de vue de ce tirage.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2026-12-30"
+        },
+        "image": "/images/1977-suzuki-gs550-4bacd87e31bc-1600.webp",
+        "gallery": [
+          {
+            "fileTitle": "File:Suzuki-GS550-DOHC.jpg",
+            "pageId": 2055817,
+            "sourceSha1": "265861b4c62e90e396770ffd2429f1829a24303d",
+            "thumbnailUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Suzuki-GS550-DOHC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Suzuki-GS550-DOHC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:Suzuki-GS550-DOHC.jpg",
+            "author": "The original uploader was Matthew Newton at English Wikipedia .",
+            "attribution": "",
+            "creditLine": "Transferred from en.wikipedia to Commons.",
+            "width": 800,
+            "height": 590,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY-SA 2.5",
+              "url": "https://creativecommons.org/licenses/by-sa/2.5/",
+              "shareAlike": true,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "checkedAt": "2026-12-30T08:42:11.580923+00:00",
+            "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Suzuki-GS550-DOHC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "originalImportedAt": "2026-12-30T08:42:11.580923+00:00",
+            "mediaKind": "photo",
+            "local": {
+              "480": "/images/1977-suzuki-gs550-7e02ab592cc6-480.webp",
+              "800": "/images/1977-suzuki-gs550-7e02ab592cc6-800.webp",
+              "1600": "/images/1977-suzuki-gs550-7e02ab592cc6-1600.webp"
+            },
+            "image": "/images/1977-suzuki-gs550-7e02ab592cc6-1600.webp",
+            "match": "exact",
+            "reviewNote": "Détail de culasse/moteur de GS550 donnée 1977, auteur crédité dans Commons : Matthew Newton. Vue technique de galerie seulement, pas une photo de moto entière ; ne remplace pas la vue principale. Source de 800 pixels, variantes locales sans agrandissement.",
+            "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+            "reviewedAt": "2026-12-30"
+          }
+        ],
+        "photoStatus": "approximate",
+        "photoStatusNote": "GS550 par NESR, moto entière avec roues à rayons et groupe en arrière-plan. Millésime individuel non précisé : illustration de famille, sans certifier la première version 1977 ou chaque accessoire. La date numérique 2015 dans la notice ne prouve pas la date de prise de vue de ce tirage."
+      },
+      "media": {
+        "photo": {
+          "fileTitle": "File:GS550 Suzuki (17575228978).jpg",
+          "pageId": 148201055,
+          "sourceSha1": "04896bd5ae69577077c4cb34c4b0969b044cbd2f",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/GS550_Suzuki_%2817575228978%29.jpg/960px-GS550_Suzuki_%2817575228978%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5c/GS550_Suzuki_%2817575228978%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:GS550_Suzuki_(17575228978).jpg",
+          "author": "NESR",
+          "attribution": "",
+          "creditLine": "GS550 Suzuki",
+          "width": 2890,
+          "height": 2071,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 2.0",
+            "url": "https://creativecommons.org/licenses/by-sa/2.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "checkedAt": "2026-12-30T08:42:11.580923+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5c/GS550_Suzuki_%2817575228978%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2026-12-30T08:42:11.580923+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1977-suzuki-gs550-4bacd87e31bc-480.webp",
+            "800": "/images/1977-suzuki-gs550-4bacd87e31bc-800.webp",
+            "1600": "/images/1977-suzuki-gs550-4bacd87e31bc-1600.webp"
+          },
+          "image": "/images/1977-suzuki-gs550-4bacd87e31bc-1600.webp",
+          "match": "approximate",
+          "reviewNote": "GS550 par NESR, moto entière avec roues à rayons et groupe en arrière-plan. Millésime individuel non précisé : illustration de famille, sans certifier la première version 1977 ou chaque accessoire. La date numérique 2015 dans la notice ne prouve pas la date de prise de vue de ce tirage.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2026-12-30"
+        },
+        "gallery": [
+          {
+            "fileTitle": "File:Suzuki-GS550-DOHC.jpg",
+            "pageId": 2055817,
+            "sourceSha1": "265861b4c62e90e396770ffd2429f1829a24303d",
+            "thumbnailUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Suzuki-GS550-DOHC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Suzuki-GS550-DOHC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:Suzuki-GS550-DOHC.jpg",
+            "author": "The original uploader was Matthew Newton at English Wikipedia .",
+            "attribution": "",
+            "creditLine": "Transferred from en.wikipedia to Commons.",
+            "width": 800,
+            "height": 590,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY-SA 2.5",
+              "url": "https://creativecommons.org/licenses/by-sa/2.5/",
+              "shareAlike": true,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "checkedAt": "2026-12-30T08:42:11.580923+00:00",
+            "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Suzuki-GS550-DOHC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "originalImportedAt": "2026-12-30T08:42:11.580923+00:00",
+            "mediaKind": "photo",
+            "local": {
+              "480": "/images/1977-suzuki-gs550-7e02ab592cc6-480.webp",
+              "800": "/images/1977-suzuki-gs550-7e02ab592cc6-800.webp",
+              "1600": "/images/1977-suzuki-gs550-7e02ab592cc6-1600.webp"
+            },
+            "image": "/images/1977-suzuki-gs550-7e02ab592cc6-1600.webp",
+            "match": "exact",
+            "reviewNote": "Détail de culasse/moteur de GS550 donnée 1977, auteur crédité dans Commons : Matthew Newton. Vue technique de galerie seulement, pas une photo de moto entière ; ne remplace pas la vue principale. Source de 800 pixels, variantes locales sans agrandissement.",
+            "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+            "reviewedAt": "2026-12-30"
+          }
+        ],
+        "photoStatus": "approximate",
+        "photoStatusNote": "GS550 par NESR, moto entière avec roues à rayons et groupe en arrière-plan. Millésime individuel non précisé : illustration de famille, sans certifier la première version 1977 ou chaque accessoire. La date numérique 2015 dans la notice ne prouve pas la date de prise de vue de ce tirage."
+      },
+      "historical_manufacturer": null,
+      "documented_construction": {
+        "year": 1977,
+        "earliest": null,
+        "latest": null,
+        "precision": "exact",
+        "source_ids": [
+          "source-6e5a72a0"
+        ],
+        "confidence": "A",
+        "verified": true,
+        "note": "Modèle construit documenté pour 1977 ; ni premier exemplaire, ni année de présentation automatiquement déduits du millésime."
+      }
+    },
+    {
+      "id": "1977-kawasaki-z650",
+      "name": "Z650 B1 — quatre cylindres historique",
+      "aliases": [
+        "Z 650 B1",
+        "Z650B1",
+        "KZ650",
+        "KZ 650",
+        "Kawasaki Z650 B1 — quatre cylindres historique"
+      ],
+      "manufacturer_id": "manufacturer-bae46131",
+      "brand_id": "brand-bae46131",
+      "origin_country": "Japon",
+      "category": "motorcycle",
+      "subcategory": "gasoline",
+      "propulsion": "gasoline",
+      "specializations": [
+        "road"
+      ],
+      "historical_status": "production",
+      "existence_verified": true,
+      "variant": null,
+      "edition": null,
+      "description": "La Kawasaki Z650 B1 figure dans la gamme historique 1977 du constructeur. Son quatre-cylindres DOHC à air de 652 cm³ associe une boîte à cinq rapports à un châssis plus compact que celui de la Z900. Elle reste distincte de la Z650 bicylindre moderne et des déclinaisons Custom ou SR ultérieures.",
+      "dates": {
+        "design_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "patent_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "prototype_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "production_start_year": {
+          "year": 1976,
+          "earliest": null,
+          "latest": null,
+          "precision": "exact",
+          "source_ids": [
+            "source-349212f2"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "Modèle construit documenté pour 1977 ; ni premier exemplaire, ni année de présentation automatiquement déduits du millésime."
+        },
+        "production_end_year": {
+          "year": 1983,
+          "earliest": null,
+          "latest": null,
+          "precision": "exact",
+          "source_ids": [
+            "source-349212f2"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "Modèle construit documenté pour 1977 ; ni premier exemplaire, ni année de présentation automatiquement déduits du millésime."
+        },
+        "commercialization_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        }
+      },
+      "technical": {
+        "engine_type": "Quatre cylindres en ligne quatre-temps DOHC à deux soupapes",
+        "cylinders": 4,
+        "displacement_cc": 652,
+        "power_hp": 64,
+        "power_kw": null,
+        "torque_nm": null,
+        "cooling": "Air",
+        "transmission": "Chaîne",
+        "gears": 5,
+        "starting": null,
+        "top_speed_kmh": null,
+        "weight_kg": 211,
+        "chassis": null,
+        "brakes": null,
+        "length_mm": null,
+        "width_mm": null,
+        "height_mm": null,
+        "wheelbase_mm": null
+      },
+      "production": {
+        "units_built": null,
+        "manufacturing_countries": [],
+        "type": null,
+        "period_note": null,
+        "notes": null
+      },
+      "source_ids": [
+        "source-527aaaab",
+        "source-349212f2",
+        "source-9adad767"
+      ],
+      "evidence": [
+        {
+          "id": "evidence-3d841666",
+          "field_path": "documented_construction",
+          "value": {
+            "year": 1977,
+            "earliest": null,
+            "latest": null,
+            "precision": "exact"
+          },
+          "source_ids": [
+            "source-527aaaab"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-2ee8e6c2",
+          "field_path": "specializations",
+          "value": [
+            "road"
+          ],
+          "source_ids": [
+            "source-527aaaab"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-5e486aee",
+          "field_path": "dates.production_start_year",
+          "value": {
+            "year": 1976,
+            "precision": "exact"
+          },
+          "source_ids": [
+            "source-349212f2"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-b9ede299",
+          "field_path": "dates.production_end_year",
+          "value": {
+            "year": 1983,
+            "precision": "exact"
+          },
+          "source_ids": [
+            "source-349212f2"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-dd820c68",
+          "field_path": "technical.displacement_cc",
+          "value": 652,
+          "source_ids": [
+            "source-349212f2"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-d97ebb34",
+          "field_path": "technical.cylinders",
+          "value": 4,
+          "source_ids": [
+            "source-349212f2"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-b9574aed",
+          "field_path": "technical.engine_type",
+          "value": "Quatre cylindres en ligne quatre-temps DOHC à deux soupapes",
+          "source_ids": [
+            "source-349212f2"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-b7bfd054",
+          "field_path": "technical.cooling",
+          "value": "Air",
+          "source_ids": [
+            "source-349212f2"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-891a70c4",
+          "field_path": "technical.gears",
+          "value": 5,
+          "source_ids": [
+            "source-349212f2"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-ebeb90b8",
+          "field_path": "technical.transmission",
+          "value": "Chaîne",
+          "source_ids": [
+            "source-349212f2"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-d4b65117",
+          "field_path": "technical.power_hp",
+          "value": 64,
+          "source_ids": [
+            "source-527aaaab"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-196582d8",
+          "field_path": "technical.weight_kg",
+          "value": 211,
+          "source_ids": [
+            "source-349212f2"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-b4d187eb",
+          "field_path": "name",
+          "value": "Z650 B1 — quatre cylindres historique",
+          "source_ids": [
+            "source-527aaaab"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-129bf052",
+          "field_path": "manufacturer_id",
+          "value": "manufacturer-bae46131",
+          "source_ids": [
+            "source-527aaaab"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-168bfd97",
+          "field_path": "origin_country",
+          "value": "Japon",
+          "source_ids": [
+            "source-527aaaab"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-446a39ed",
+          "field_path": "existence_verified",
+          "value": true,
+          "source_ids": [
+            "source-527aaaab"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-e04389e2",
+          "field_path": "historical_status",
+          "value": "production",
+          "source_ids": [
+            "source-527aaaab"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-3807a709",
+          "field_path": "category",
+          "value": "motorcycle",
+          "source_ids": [
+            "source-527aaaab"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-cfac860",
+          "field_path": "subcategory",
+          "value": "gasoline",
+          "source_ids": [
+            "source-527aaaab"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-882c63a9",
+          "field_path": "propulsion",
+          "value": "gasoline",
+          "source_ids": [
+            "source-527aaaab"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        }
+      ],
+      "contradictions": [],
+      "justifications": [
+        {
+          "code": "scope_of_specifications",
+          "note": "Kawasaki Heritage confirme le modèle 1977 et 64 horsepower, unité source conservée sans conversion en kW. Old Bike décrit 652 cm³, quatre cylindres à air DOHC deux soupapes, cinq rapports, chaîne et 211 kg À SEC pour B1 ; ces valeurs ne sont pas celles de la Z650 moderne bicylindre 649 cm³. Old Bike situe la production de famille en 1976–1983, le lancement presse en 1976 et une présentation à Tokyo fin 1975 : présentation/premier prototype laissés inconnus faute de recoupement de ce dernier événement. Millésime constructeur 1977 distinct du début de production 1976. Aucun freinage C/SR ou chiffres de préparations compétition transférés.",
+          "source_ids": [
+            "source-527aaaab",
+            "source-349212f2"
+          ]
+        }
+      ],
+      "relationships": [],
+      "confidence": {
+        "global": "B",
+        "dates": "A",
+        "technical": "B",
+        "production": "A"
+      },
+      "review": {
+        "status": "verified",
+        "reviewed_at": "2026-12-30",
+        "note": "Validation limitée aux faits renseignés et à l’identité de la version ; valeurs inconnues nulles, sources et dates indépendantes conservées."
+      },
+      "history": [
+        {
+          "at": "2026-12-30",
+          "action": "integrate_1977_1977",
+          "note": "Existence et version documentées avant insertion. Les fiches antérieures ne sont pas réécrites."
+        }
+      ],
+      "legacy": {
+        "id": "1977-kawasaki-z650",
+        "brand": "Kawasaki",
+        "model": "Z650 B1 — quatre cylindres historique",
+        "year": null,
+        "endYear": null,
+        "country": "Japon",
+        "category": "Vintage",
+        "description": "La Kawasaki Z650 B1 figure dans la gamme historique 1977 du constructeur. Son quatre-cylindres DOHC à air de 652 cm³ associe une boîte à cinq rapports à un châssis plus compact que celui de la Z900. Elle reste distincte de la Z650 bicylindre moderne et des déclinaisons Custom ou SR ultérieures.",
+        "sourcePage": "https://www.kawasaki.co.uk/en/about-kawasaki/heritage.html",
+        "photo": {
+          "fileTitle": "File:KZ650-B1 from 2008.jpg",
+          "pageId": 50951000,
+          "sourceSha1": "a06bcdf0cf429cd2d8da9c087e660271789f19bc",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/KZ650-B1_from_2008.jpg/960px-KZ650-B1_from_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/ba/KZ650-B1_from_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:KZ650-B1_from_2008.jpg",
+          "author": "Daveymat",
+          "attribution": "",
+          "creditLine": "Own work",
+          "width": 2048,
+          "height": 1536,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "checkedAt": "2026-12-30T08:42:11.580923+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/b/ba/KZ650-B1_from_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2026-12-30T08:42:11.580923+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1977-kawasaki-z650-7b1707de5372-480.webp",
+            "800": "/images/1977-kawasaki-z650-7b1707de5372-800.webp",
+            "1600": "/images/1977-kawasaki-z650-7b1707de5372-1600.webp"
+          },
+          "image": "/images/1977-kawasaki-z650-7b1707de5372-1600.webp",
+          "match": "exact",
+          "reviewNote": "Kawasaki KZ650-B1 donnée 1976/1977, photographiée par Daveymat en 2008 à Mequon. Moto entière à roues à rayons, porte-bagages et selle/accessoires visibles. B1 historique quatre-cylindres identifiée ; année exacte de fabrication et authenticité de chaque pièce non certifiées. Pas la Z650 bicylindre moderne ni une variante SR/Custom à roues moulées.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2026-12-30"
+        },
+        "image": "/images/1977-kawasaki-z650-7b1707de5372-1600.webp",
+        "gallery": [],
+        "photoStatus": "exact",
+        "photoStatusNote": "Kawasaki KZ650-B1 donnée 1976/1977, photographiée par Daveymat en 2008 à Mequon. Moto entière à roues à rayons, porte-bagages et selle/accessoires visibles. B1 historique quatre-cylindres identifiée ; année exacte de fabrication et authenticité de chaque pièce non certifiées. Pas la Z650 bicylindre moderne ni une variante SR/Custom à roues moulées."
+      },
+      "media": {
+        "photo": {
+          "fileTitle": "File:KZ650-B1 from 2008.jpg",
+          "pageId": 50951000,
+          "sourceSha1": "a06bcdf0cf429cd2d8da9c087e660271789f19bc",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/KZ650-B1_from_2008.jpg/960px-KZ650-B1_from_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/ba/KZ650-B1_from_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:KZ650-B1_from_2008.jpg",
+          "author": "Daveymat",
+          "attribution": "",
+          "creditLine": "Own work",
+          "width": 2048,
+          "height": 1536,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "checkedAt": "2026-12-30T08:42:11.580923+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/b/ba/KZ650-B1_from_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2026-12-30T08:42:11.580923+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1977-kawasaki-z650-7b1707de5372-480.webp",
+            "800": "/images/1977-kawasaki-z650-7b1707de5372-800.webp",
+            "1600": "/images/1977-kawasaki-z650-7b1707de5372-1600.webp"
+          },
+          "image": "/images/1977-kawasaki-z650-7b1707de5372-1600.webp",
+          "match": "exact",
+          "reviewNote": "Kawasaki KZ650-B1 donnée 1976/1977, photographiée par Daveymat en 2008 à Mequon. Moto entière à roues à rayons, porte-bagages et selle/accessoires visibles. B1 historique quatre-cylindres identifiée ; année exacte de fabrication et authenticité de chaque pièce non certifiées. Pas la Z650 bicylindre moderne ni une variante SR/Custom à roues moulées.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2026-12-30"
+        },
+        "gallery": [],
+        "photoStatus": "exact",
+        "photoStatusNote": "Kawasaki KZ650-B1 donnée 1976/1977, photographiée par Daveymat en 2008 à Mequon. Moto entière à roues à rayons, porte-bagages et selle/accessoires visibles. B1 historique quatre-cylindres identifiée ; année exacte de fabrication et authenticité de chaque pièce non certifiées. Pas la Z650 bicylindre moderne ni une variante SR/Custom à roues moulées."
+      },
+      "historical_manufacturer": null,
+      "documented_construction": {
+        "year": 1977,
+        "earliest": null,
+        "latest": null,
+        "precision": "exact",
+        "source_ids": [
+          "source-527aaaab"
+        ],
+        "confidence": "A",
+        "verified": true,
+        "note": "Modèle construit documenté pour 1977 ; ni premier exemplaire, ni année de présentation automatiquement déduits du millésime."
+      }
+    },
+    {
+      "id": "1977-yamaha-passol",
+      "name": "Passol S50 — scooter thermique",
+      "aliases": [
+        "Passol (S50)",
+        "S50 Passol",
+        "パッソル",
+        "Yamaha Passol S50 — scooter thermique"
+      ],
+      "manufacturer_id": "manufacturer-46c37742",
+      "brand_id": "brand-46c37742",
+      "origin_country": "Japon",
+      "category": "motorcycle",
+      "subcategory": "gasoline",
+      "propulsion": "gasoline",
+      "specializations": [
+        "road"
+      ],
+      "historical_status": "production",
+      "existence_verified": true,
+      "variant": null,
+      "edition": null,
+      "description": "Le Yamaha Passol S50 de 1977 est un petit scooter urbain à plancher ouvert. Son monocylindre deux-temps à air de 49 cm³ et son embrayage centrifuge automatique privilégient une utilisation simple. Il ne doit pas être confondu avec le Passola de 1978 ni avec les Passol électriques des années 2000.",
+      "dates": {
+        "design_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "patent_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "prototype_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "production_start_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "production_end_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "commercialization_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        }
+      },
+      "technical": {
+        "engine_type": "Monocylindre deux-temps",
+        "cylinders": 1,
+        "displacement_cc": 49,
+        "power_hp": 2.3,
+        "power_kw": 1.7,
+        "torque_nm": 3.6,
+        "cooling": "Air",
+        "transmission": null,
+        "gears": null,
+        "starting": null,
+        "top_speed_kmh": null,
+        "weight_kg": 45,
+        "chassis": null,
+        "brakes": null,
+        "length_mm": null,
+        "width_mm": null,
+        "height_mm": null,
+        "wheelbase_mm": null
+      },
+      "production": {
+        "units_built": null,
+        "manufacturing_countries": [],
+        "type": null,
+        "period_note": null,
+        "notes": null
+      },
+      "source_ids": [
+        "source-a50e3d46",
+        "source-746b2e2c",
+        "source-3832d223"
+      ],
+      "evidence": [
+        {
+          "id": "evidence-1f274f68",
+          "field_path": "documented_construction",
+          "value": {
+            "year": 1977,
+            "earliest": null,
+            "latest": null,
+            "precision": "exact"
+          },
+          "source_ids": [
+            "source-a50e3d46"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-d9ceeb8",
+          "field_path": "specializations",
+          "value": [
+            "road"
+          ],
+          "source_ids": [
+            "source-a50e3d46"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-930219b2",
+          "field_path": "technical.displacement_cc",
+          "value": 49,
+          "source_ids": [
+            "source-a50e3d46"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-3b68aff1",
+          "field_path": "technical.cylinders",
+          "value": 1,
+          "source_ids": [
+            "source-a50e3d46"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-17715ac5",
+          "field_path": "technical.engine_type",
+          "value": "Monocylindre deux-temps",
+          "source_ids": [
+            "source-a50e3d46"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-1dc10d02",
+          "field_path": "technical.cooling",
+          "value": "Air",
+          "source_ids": [
+            "source-a50e3d46"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-eae8266c",
+          "field_path": "technical.power_hp",
+          "value": 2.3,
+          "source_ids": [
+            "source-a50e3d46"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-707cd1cb",
+          "field_path": "technical.power_kw",
+          "value": 1.7,
+          "source_ids": [
+            "source-a50e3d46"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-dd55d642",
+          "field_path": "technical.torque_nm",
+          "value": 3.6,
+          "source_ids": [
+            "source-a50e3d46"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-cd10ad0d",
+          "field_path": "technical.weight_kg",
+          "value": 45,
+          "source_ids": [
+            "source-a50e3d46"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-e82cec90",
+          "field_path": "name",
+          "value": "Passol S50 — scooter thermique",
+          "source_ids": [
+            "source-a50e3d46"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-b78a51b",
+          "field_path": "manufacturer_id",
+          "value": "manufacturer-46c37742",
+          "source_ids": [
+            "source-a50e3d46"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-9adeb419",
+          "field_path": "origin_country",
+          "value": "Japon",
+          "source_ids": [
+            "source-a50e3d46"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-4525e963",
+          "field_path": "existence_verified",
+          "value": true,
+          "source_ids": [
+            "source-a50e3d46"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-6ac18d54",
+          "field_path": "historical_status",
+          "value": "production",
+          "source_ids": [
+            "source-a50e3d46"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-ebdf49d3",
+          "field_path": "category",
+          "value": "motorcycle",
+          "source_ids": [
+            "source-a50e3d46"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-1401e9e2",
+          "field_path": "subcategory",
+          "value": "gasoline",
+          "source_ids": [
+            "source-a50e3d46"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-a5fd12a3",
+          "field_path": "propulsion",
+          "value": "gasoline",
+          "source_ids": [
+            "source-a50e3d46"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        }
+      ],
+      "contradictions": [],
+      "justifications": [
+        {
+          "code": "scope_of_specifications",
+          "note": "Notice Communication Plaza pour le modèle 1977 : 49 cm³, 2,3 PS/1,7 kW, 3,6 Nm, 45 kg sans qualification sèche/équipée inventée. Embrayage centrifuge automatique attesté, nombre de rapports inconnu : ne pas copier les deux rapports/2,8 PS/51 kg du Passola SA50 de 1978. Pas de moteur électrique, batterie ni rappel des Passol 2000 transférés. Date de premier prototype et début exact de série inconnus ; pas de première invention mondiale du plancher ouvert revendiquée.",
+          "source_ids": [
+            "source-a50e3d46"
+          ]
+        }
+      ],
+      "relationships": [],
+      "confidence": {
+        "global": "A",
+        "dates": "A",
+        "technical": "A",
+        "production": "A"
+      },
+      "review": {
+        "status": "verified",
+        "reviewed_at": "2026-12-30",
+        "note": "Validation limitée aux faits renseignés et à l’identité de la version ; valeurs inconnues nulles, sources et dates indépendantes conservées."
+      },
+      "history": [
+        {
+          "at": "2026-12-30",
+          "action": "integrate_1977_1977",
+          "note": "Existence et version documentées avant insertion. Les fiches antérieures ne sont pas réécrites."
+        }
+      ],
+      "legacy": {
+        "id": "1977-yamaha-passol",
+        "brand": "Yamaha",
+        "model": "Passol S50 — scooter thermique",
+        "year": null,
+        "endYear": null,
+        "country": "Japon",
+        "category": "Vintage",
+        "description": "Le Yamaha Passol S50 de 1977 est un petit scooter urbain à plancher ouvert. Son monocylindre deux-temps à air de 49 cm³ et son embrayage centrifuge automatique privilégient une utilisation simple. Il ne doit pas être confondu avec le Passola de 1978 ni avec les Passol électriques des années 2000.",
+        "sourcePage": "https://global.yamaha-motor.com/showroom/cp/collection/passol_s50/",
+        "photo": {
+          "fileTitle": "File:Yamaha passol YCP.JPG",
+          "pageId": 44715255,
+          "sourceSha1": "d3885bd8b57237be291942a671337f453452e9a3",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Yamaha_passol_YCP.JPG/960px-Yamaha_passol_YCP.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/18/Yamaha_passol_YCP.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Yamaha_passol_YCP.JPG",
+          "author": "Rainmaker47",
+          "attribution": "",
+          "creditLine": "Own work",
+          "width": 3872,
+          "height": 2592,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "checkedAt": "2026-12-30T08:42:11.580923+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/1/18/Yamaha_passol_YCP.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2026-12-30T08:42:11.580923+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1977-yamaha-passol-4c307d45d778-480.webp",
+            "800": "/images/1977-yamaha-passol-4c307d45d778-800.webp",
+            "1600": "/images/1977-yamaha-passol-4c307d45d778-1600.webp"
+          },
+          "image": "/images/1977-yamaha-passol-4c307d45d778-1600.webp",
+          "match": "exact",
+          "reviewNote": "Passol S50 thermique donné 1977 au Yamaha Communication Plaza, par Rainmaker47. Scooter jaune au premier plan, autres deux-roues du musée derrière ; pas le Passola SA50 ni un Passol électrique des années 2000.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2026-12-30"
+        },
+        "image": "/images/1977-yamaha-passol-4c307d45d778-1600.webp",
+        "gallery": [
+          {
+            "fileTitle": "File:YAMAHA PASSOL S50 1977.jpg",
+            "pageId": 2579213,
+            "sourceSha1": "65bef023aa8004d410157d9f95082f7b642bf13c",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/YAMAHA_PASSOL_S50_1977.jpg/960px-YAMAHA_PASSOL_S50_1977.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4f/YAMAHA_PASSOL_S50_1977.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:YAMAHA_PASSOL_S50_1977.jpg",
+            "author": "baku13",
+            "attribution": "",
+            "creditLine": "photo taken by baku13",
+            "width": 1152,
+            "height": 768,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY-SA 3.0",
+              "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+              "shareAlike": true,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "checkedAt": "2026-12-30T08:42:11.580923+00:00",
+            "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4f/YAMAHA_PASSOL_S50_1977.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "originalImportedAt": "2026-12-30T08:42:11.580923+00:00",
+            "mediaKind": "photo",
+            "local": {
+              "480": "/images/1977-yamaha-passol-8c0bf12ed4c5-480.webp",
+              "800": "/images/1977-yamaha-passol-8c0bf12ed4c5-800.webp",
+              "1600": "/images/1977-yamaha-passol-8c0bf12ed4c5-1600.webp"
+            },
+            "image": "/images/1977-yamaha-passol-8c0bf12ed4c5-1600.webp",
+            "match": "exact",
+            "reviewNote": "Passol S50 donné 1977 photographié par baku13 au Honda Collection Hall. Scooter orange et plaque de musée visibles, sans certification de chaque restauration ; pas un Passola ni un modèle électrique.",
+            "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+            "reviewedAt": "2026-12-30"
+          }
+        ],
+        "photoStatus": "exact",
+        "photoStatusNote": "Passol S50 thermique donné 1977 au Yamaha Communication Plaza, par Rainmaker47. Scooter jaune au premier plan, autres deux-roues du musée derrière ; pas le Passola SA50 ni un Passol électrique des années 2000."
+      },
+      "media": {
+        "photo": {
+          "fileTitle": "File:Yamaha passol YCP.JPG",
+          "pageId": 44715255,
+          "sourceSha1": "d3885bd8b57237be291942a671337f453452e9a3",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Yamaha_passol_YCP.JPG/960px-Yamaha_passol_YCP.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/18/Yamaha_passol_YCP.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Yamaha_passol_YCP.JPG",
+          "author": "Rainmaker47",
+          "attribution": "",
+          "creditLine": "Own work",
+          "width": 3872,
+          "height": 2592,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "checkedAt": "2026-12-30T08:42:11.580923+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/1/18/Yamaha_passol_YCP.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2026-12-30T08:42:11.580923+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1977-yamaha-passol-4c307d45d778-480.webp",
+            "800": "/images/1977-yamaha-passol-4c307d45d778-800.webp",
+            "1600": "/images/1977-yamaha-passol-4c307d45d778-1600.webp"
+          },
+          "image": "/images/1977-yamaha-passol-4c307d45d778-1600.webp",
+          "match": "exact",
+          "reviewNote": "Passol S50 thermique donné 1977 au Yamaha Communication Plaza, par Rainmaker47. Scooter jaune au premier plan, autres deux-roues du musée derrière ; pas le Passola SA50 ni un Passol électrique des années 2000.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2026-12-30"
+        },
+        "gallery": [
+          {
+            "fileTitle": "File:YAMAHA PASSOL S50 1977.jpg",
+            "pageId": 2579213,
+            "sourceSha1": "65bef023aa8004d410157d9f95082f7b642bf13c",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/YAMAHA_PASSOL_S50_1977.jpg/960px-YAMAHA_PASSOL_S50_1977.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4f/YAMAHA_PASSOL_S50_1977.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:YAMAHA_PASSOL_S50_1977.jpg",
+            "author": "baku13",
+            "attribution": "",
+            "creditLine": "photo taken by baku13",
+            "width": 1152,
+            "height": 768,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY-SA 3.0",
+              "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+              "shareAlike": true,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "checkedAt": "2026-12-30T08:42:11.580923+00:00",
+            "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4f/YAMAHA_PASSOL_S50_1977.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "originalImportedAt": "2026-12-30T08:42:11.580923+00:00",
+            "mediaKind": "photo",
+            "local": {
+              "480": "/images/1977-yamaha-passol-8c0bf12ed4c5-480.webp",
+              "800": "/images/1977-yamaha-passol-8c0bf12ed4c5-800.webp",
+              "1600": "/images/1977-yamaha-passol-8c0bf12ed4c5-1600.webp"
+            },
+            "image": "/images/1977-yamaha-passol-8c0bf12ed4c5-1600.webp",
+            "match": "exact",
+            "reviewNote": "Passol S50 donné 1977 photographié par baku13 au Honda Collection Hall. Scooter orange et plaque de musée visibles, sans certification de chaque restauration ; pas un Passola ni un modèle électrique.",
+            "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+            "reviewedAt": "2026-12-30"
+          }
+        ],
+        "photoStatus": "exact",
+        "photoStatusNote": "Passol S50 thermique donné 1977 au Yamaha Communication Plaza, par Rainmaker47. Scooter jaune au premier plan, autres deux-roues du musée derrière ; pas le Passola SA50 ni un Passol électrique des années 2000."
+      },
+      "historical_manufacturer": null,
+      "documented_construction": {
+        "year": 1977,
+        "earliest": null,
+        "latest": null,
+        "precision": "exact",
+        "source_ids": [
+          "source-a50e3d46"
+        ],
+        "confidence": "A",
+        "verified": true,
+        "note": "Modèle construit documenté pour 1977 ; ni premier exemplaire, ni année de présentation automatiquement déduits du millésime."
+      }
     }
   ],
   "manufacturers": [
@@ -170373,7 +172560,18 @@
         "1972-kawasaki-h2:historical_status",
         "1972-kawasaki-h2:category",
         "1972-kawasaki-h2:subcategory",
-        "1972-kawasaki-h2:propulsion"
+        "1972-kawasaki-h2:propulsion",
+        "1977-kawasaki-z650:documented_construction",
+        "1977-kawasaki-z650:specializations",
+        "1977-kawasaki-z650:technical.power_hp",
+        "1977-kawasaki-z650:name",
+        "1977-kawasaki-z650:manufacturer_id",
+        "1977-kawasaki-z650:origin_country",
+        "1977-kawasaki-z650:existence_verified",
+        "1977-kawasaki-z650:historical_status",
+        "1977-kawasaki-z650:category",
+        "1977-kawasaki-z650:subcategory",
+        "1977-kawasaki-z650:propulsion"
       ],
       "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
     },
@@ -172812,6 +175010,258 @@
       "reliability": "C",
       "confirmed_fields": [
         "1976-yamaha-gx750:media"
+      ],
+      "notes": "Droits et identification du fichier, pas une preuve des spécifications mécaniques."
+    },
+    {
+      "id": "source-cfa630f7",
+      "url": "https://global.honda/jp/news/1977/2770512.html",
+      "title": "Honda — communiqué HAWK-II CB400T du 12 mai 1977, vente le 25 mai",
+      "organization": "Honda Motor",
+      "author": null,
+      "published_at": "1977-05-12",
+      "consulted_at": "2026-12-30",
+      "reliability": "A",
+      "type": "archive",
+      "confirmed_fields": [
+        "1977-honda-cb400t:documented_construction",
+        "1977-honda-cb400t:specializations",
+        "1977-honda-cb400t:dates.commercialization_year",
+        "1977-honda-cb400t:technical.displacement_cc",
+        "1977-honda-cb400t:technical.cylinders",
+        "1977-honda-cb400t:technical.engine_type",
+        "1977-honda-cb400t:technical.cooling",
+        "1977-honda-cb400t:technical.gears",
+        "1977-honda-cb400t:technical.power_hp",
+        "1977-honda-cb400t:technical.weight_kg",
+        "1977-honda-cb400t:name",
+        "1977-honda-cb400t:manufacturer_id",
+        "1977-honda-cb400t:origin_country",
+        "1977-honda-cb400t:existence_verified",
+        "1977-honda-cb400t:historical_status",
+        "1977-honda-cb400t:category",
+        "1977-honda-cb400t:subcategory",
+        "1977-honda-cb400t:propulsion"
+      ],
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    {
+      "id": "source-14cfc024",
+      "url": "https://global.honda/jp/CB/models/1977_hawk-2-cb400t/",
+      "title": "Honda CB Models — Hawk II CB400T 1977, trois soupapes et roues Comstar",
+      "organization": "Honda Motor",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-30",
+      "reliability": "A",
+      "type": "archive",
+      "confirmed_fields": [],
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    {
+      "id": "source-5ac4dedd",
+      "title": "File:Honda Hawk 01.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Honda_Hawk_01.jpg",
+      "author": "joel",
+      "organization": "Wikimedia Commons",
+      "published_at": null,
+      "consulted_at": "2026-12-30T08:42:11.580923+00:00",
+      "type": "iconographic",
+      "reliability": "C",
+      "confirmed_fields": [
+        "1977-honda-cb400t:media"
+      ],
+      "notes": "Droits et identification du fichier, pas une preuve des spécifications mécaniques."
+    },
+    {
+      "id": "source-ab481a48",
+      "title": "File:Honda Hawk 02.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Honda_Hawk_02.jpg",
+      "author": "Maestro_AU",
+      "organization": "Wikimedia Commons",
+      "published_at": null,
+      "consulted_at": "2026-12-30T08:42:11.580923+00:00",
+      "type": "iconographic",
+      "reliability": "C",
+      "confirmed_fields": [
+        "1977-honda-cb400t:media"
+      ],
+      "notes": "Droits et identification du fichier, pas une preuve des spécifications mécaniques."
+    },
+    {
+      "id": "source-6e5a72a0",
+      "url": "https://www.globalsuzuki.com/motorcycle/smgs/digital-archive/2_bike/ss4_046.php",
+      "title": "Suzuki Digital Archive — GS550 1977, distincte de GS550E 1978",
+      "organization": "Suzuki Motor Corporation",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-30",
+      "reliability": "A",
+      "type": "archive",
+      "confirmed_fields": [
+        "1977-suzuki-gs550:documented_construction",
+        "1977-suzuki-gs550:specializations",
+        "1977-suzuki-gs550:technical.displacement_cc",
+        "1977-suzuki-gs550:technical.cylinders",
+        "1977-suzuki-gs550:technical.cooling",
+        "1977-suzuki-gs550:technical.gears",
+        "1977-suzuki-gs550:technical.power_hp",
+        "1977-suzuki-gs550:technical.power_kw",
+        "1977-suzuki-gs550:technical.torque_nm",
+        "1977-suzuki-gs550:technical.weight_kg",
+        "1977-suzuki-gs550:name",
+        "1977-suzuki-gs550:manufacturer_id",
+        "1977-suzuki-gs550:origin_country",
+        "1977-suzuki-gs550:existence_verified",
+        "1977-suzuki-gs550:historical_status",
+        "1977-suzuki-gs550:category",
+        "1977-suzuki-gs550:subcategory",
+        "1977-suzuki-gs550:propulsion"
+      ],
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    {
+      "id": "source-7efc1545",
+      "url": "https://www.suzuki.co.jp/suzuki_digital_library/2_moto/ss4_046.html",
+      "title": "Suzuki Digital Library japonaise — GS550 1977, DOHC deux soupapes et couple 4,2 kg-m",
+      "organization": "Suzuki Motor Corporation",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-30",
+      "reliability": "A",
+      "type": "archive",
+      "confirmed_fields": [
+        "1977-suzuki-gs550:technical.engine_type"
+      ],
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    {
+      "id": "source-d4eaac",
+      "title": "File:GS550 Suzuki (17575228978).jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:GS550_Suzuki_(17575228978).jpg",
+      "author": "NESR",
+      "organization": "Wikimedia Commons",
+      "published_at": null,
+      "consulted_at": "2026-12-30T08:42:11.580923+00:00",
+      "type": "iconographic",
+      "reliability": "C",
+      "confirmed_fields": [
+        "1977-suzuki-gs550:media"
+      ],
+      "notes": "Droits et identification du fichier, pas une preuve des spécifications mécaniques."
+    },
+    {
+      "id": "source-9240839e",
+      "title": "File:Suzuki-GS550-DOHC.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Suzuki-GS550-DOHC.jpg",
+      "author": "The original uploader was Matthew Newton at English Wikipedia .",
+      "organization": "Wikimedia Commons",
+      "published_at": null,
+      "consulted_at": "2026-12-30T08:42:11.580923+00:00",
+      "type": "iconographic",
+      "reliability": "C",
+      "confirmed_fields": [
+        "1977-suzuki-gs550:media"
+      ],
+      "notes": "Droits et identification du fichier, pas une preuve des spécifications mécaniques."
+    },
+    {
+      "id": "source-349212f2",
+      "url": "https://www.oldbikemag.com.au/kawasaki-z650-big-hearted-middleweight/",
+      "title": "Old Bike Australasia — Z650 B1, données initiales et production 1976–1983",
+      "organization": "Old Bike Australasia",
+      "author": "Peter Laverty",
+      "published_at": "2025-11-07",
+      "consulted_at": "2026-12-30",
+      "reliability": "B",
+      "type": "specialist_press",
+      "confirmed_fields": [
+        "1977-kawasaki-z650:dates.production_start_year",
+        "1977-kawasaki-z650:dates.production_end_year",
+        "1977-kawasaki-z650:technical.displacement_cc",
+        "1977-kawasaki-z650:technical.cylinders",
+        "1977-kawasaki-z650:technical.engine_type",
+        "1977-kawasaki-z650:technical.cooling",
+        "1977-kawasaki-z650:technical.gears",
+        "1977-kawasaki-z650:technical.transmission",
+        "1977-kawasaki-z650:technical.weight_kg"
+      ],
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    {
+      "id": "source-9adad767",
+      "title": "File:KZ650-B1 from 2008.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:KZ650-B1_from_2008.jpg",
+      "author": "Daveymat",
+      "organization": "Wikimedia Commons",
+      "published_at": null,
+      "consulted_at": "2026-12-30T08:42:11.580923+00:00",
+      "type": "iconographic",
+      "reliability": "C",
+      "confirmed_fields": [
+        "1977-kawasaki-z650:media"
+      ],
+      "notes": "Droits et identification du fichier, pas une preuve des spécifications mécaniques."
+    },
+    {
+      "id": "source-a50e3d46",
+      "url": "https://global.yamaha-motor.com/showroom/cp/collection/passol_s50/",
+      "title": "Yamaha Communication Plaza — Passol S50 de série 1977",
+      "organization": "Yamaha Motor",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-30",
+      "reliability": "A",
+      "type": "archive",
+      "confirmed_fields": [
+        "1977-yamaha-passol:documented_construction",
+        "1977-yamaha-passol:specializations",
+        "1977-yamaha-passol:technical.displacement_cc",
+        "1977-yamaha-passol:technical.cylinders",
+        "1977-yamaha-passol:technical.engine_type",
+        "1977-yamaha-passol:technical.cooling",
+        "1977-yamaha-passol:technical.power_hp",
+        "1977-yamaha-passol:technical.power_kw",
+        "1977-yamaha-passol:technical.torque_nm",
+        "1977-yamaha-passol:technical.weight_kg",
+        "1977-yamaha-passol:name",
+        "1977-yamaha-passol:manufacturer_id",
+        "1977-yamaha-passol:origin_country",
+        "1977-yamaha-passol:existence_verified",
+        "1977-yamaha-passol:historical_status",
+        "1977-yamaha-passol:category",
+        "1977-yamaha-passol:subcategory",
+        "1977-yamaha-passol:propulsion"
+      ],
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    {
+      "id": "source-746b2e2c",
+      "title": "File:Yamaha passol YCP.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Yamaha_passol_YCP.JPG",
+      "author": "Rainmaker47",
+      "organization": "Wikimedia Commons",
+      "published_at": null,
+      "consulted_at": "2026-12-30T08:42:11.580923+00:00",
+      "type": "iconographic",
+      "reliability": "C",
+      "confirmed_fields": [
+        "1977-yamaha-passol:media"
+      ],
+      "notes": "Droits et identification du fichier, pas une preuve des spécifications mécaniques."
+    },
+    {
+      "id": "source-3832d223",
+      "title": "File:YAMAHA PASSOL S50 1977.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:YAMAHA_PASSOL_S50_1977.jpg",
+      "author": "baku13",
+      "organization": "Wikimedia Commons",
+      "published_at": null,
+      "consulted_at": "2026-12-30T08:42:11.580923+00:00",
+      "type": "iconographic",
+      "reliability": "C",
+      "confirmed_fields": [
+        "1977-yamaha-passol:media"
       ],
       "notes": "Droits et identification du fichier, pas une preuve des spécifications mécaniques."
     }
@@ -175743,6 +178193,41 @@
         "construction-1976-1973-bmw-r90s"
       ],
       "note": "Continuités de construction documentées, sans réécrire les fiches antérieures."
+    },
+    {
+      "at": "2026-12-30T08:44:05.578Z",
+      "action": "insert_vehicle",
+      "vehicle_id": "1977-honda-cb400t"
+    },
+    {
+      "at": "2026-12-30T08:44:05.664Z",
+      "action": "insert_vehicle",
+      "vehicle_id": "1977-suzuki-gs550"
+    },
+    {
+      "at": "2026-12-30T08:44:05.715Z",
+      "action": "insert_vehicle",
+      "vehicle_id": "1977-kawasaki-z650"
+    },
+    {
+      "at": "2026-12-30T08:44:05.769Z",
+      "action": "insert_vehicle",
+      "vehicle_id": "1977-yamaha-passol"
+    },
+    {
+      "at": "2026-12-30",
+      "action": "append_research_batch",
+      "batch_id": "historical-1977-v1",
+      "note": "6 références de travail ; les entrées non documentées sont des candidates séparées, pas des véhicules validés."
+    },
+    {
+      "at": "2026-12-30",
+      "action": "append_annual_construction",
+      "attestation_ids": [
+        "construction-1977-1976-bmw-r100rs",
+        "construction-1977-1976-yamaha-gx750"
+      ],
+      "note": "Continuités de construction documentées, sans réécrire les fiches antérieures."
     }
   ],
   "legacy_archive": [
@@ -176979,7 +179464,7 @@
       "photoStatusNote": "Document ancien du projet Butler, daté vers 1885 par Commons ; variante précoce, à distinguer de la construction documentée en 1888."
     }
   ],
-  "catalogue_release": "historical-1976-v1",
+  "catalogue_release": "historical-1977-v1",
   "research_batches": [
     {
       "id": "historical-1890-1900-v1",
@@ -306066,6 +308551,105 @@
           ]
         }
       ]
+    },
+    {
+      "id": "historical-1977-v1",
+      "title": "Inventaire annuel 1977",
+      "start": 1977,
+      "end": 1977,
+      "consulted_at": "2026-12-30",
+      "references": [
+        {
+          "reference": "001",
+          "name": "Honda Hawk II CB400T — version japonaise",
+          "requested_year": "1977",
+          "region": "Japon",
+          "decision": "added",
+          "assessment": "confirmed",
+          "vehicle_id": "1977-honda-cb400t",
+          "group": "motorcycle",
+          "note": "La Honda Hawk II CB400T est commercialisée au Japon en mai 1977. Son bicylindre quatre-temps OHC de 395 cm³ adopte trois soupapes par cylindre et une boîte à cinq rapports. Cette routière à roues Comstar reste distincte de la CB400 Four à quatre cylindres et de la Hondamatic automatique ultérieure.",
+          "reviewed_at": "2026-12-30",
+          "source_ids": [
+            "source-cfa630f7"
+          ]
+        },
+        {
+          "reference": "002",
+          "name": "Suzuki GS550 — première génération",
+          "requested_year": "1977",
+          "region": "Japon",
+          "decision": "added",
+          "assessment": "confirmed",
+          "vehicle_id": "1977-suzuki-gs550",
+          "group": "motorcycle",
+          "note": "La Suzuki GS550 de 1977 reprend le principe de la GS750 dans une routière quatre-cylindres plus compacte. Son moteur quatre-temps DOHC à air de 549 cm³ développe 51 PS et reçoit une boîte à six rapports. La première version à roues à rayons est distinguée de la GS550E à roues moulées apparue en 1978.",
+          "reviewed_at": "2026-12-30",
+          "source_ids": [
+            "source-6e5a72a0"
+          ]
+        },
+        {
+          "reference": "003",
+          "name": "Kawasaki Z650 B1 — quatre cylindres historique",
+          "requested_year": "1977",
+          "region": "Japon",
+          "decision": "added",
+          "assessment": "confirmed",
+          "vehicle_id": "1977-kawasaki-z650",
+          "group": "motorcycle",
+          "note": "La Kawasaki Z650 B1 figure dans la gamme historique 1977 du constructeur. Son quatre-cylindres DOHC à air de 652 cm³ associe une boîte à cinq rapports à un châssis plus compact que celui de la Z900. Elle reste distincte de la Z650 bicylindre moderne et des déclinaisons Custom ou SR ultérieures.",
+          "reviewed_at": "2026-12-30",
+          "source_ids": [
+            "source-527aaaab"
+          ]
+        },
+        {
+          "reference": "004",
+          "name": "Yamaha Passol S50 — scooter thermique",
+          "requested_year": "1977",
+          "region": "Japon",
+          "decision": "added",
+          "assessment": "confirmed",
+          "vehicle_id": "1977-yamaha-passol",
+          "group": "motorcycle",
+          "note": "Le Yamaha Passol S50 de 1977 est un petit scooter urbain à plancher ouvert. Son monocylindre deux-temps à air de 49 cm³ et son embrayage centrifuge automatique privilégient une utilisation simple. Il ne doit pas être confondu avec le Passola de 1978 ni avec les Passol électriques des années 2000.",
+          "reviewed_at": "2026-12-30",
+          "source_ids": [
+            "source-a50e3d46"
+          ]
+        },
+        {
+          "reference": "005",
+          "name": "R 100 RS — première série à deux amortisseurs",
+          "requested_year": "1977",
+          "region": "Allemagne",
+          "decision": "existing",
+          "assessment": "existing",
+          "vehicle_id": "1976-bmw-r100rs",
+          "group": "motorcycle",
+          "note": "Période vérifiée 1976–1984 comprenant 1977, sans nouvelle fiche de millésime ni copie des caractéristiques initiales.",
+          "reviewed_at": "2026-12-30",
+          "source_ids": [
+            "source-d25b83f9"
+          ]
+        },
+        {
+          "reference": "006",
+          "name": "GX750 — première série japonaise, famille XS750",
+          "requested_year": "1977",
+          "region": "Japon",
+          "decision": "existing",
+          "assessment": "existing",
+          "vehicle_id": "1976-yamaha-gx750",
+          "group": "motorcycle",
+          "note": "Yamaha décrit GX750II l’année suivant 1976, donc 1977 : échappement 3-en-2 et 67 PS. Même famille conservée sans doublon ; ces chiffres ne réécrivent pas la fiche japonaise initiale de 1976 à 60 PS. Caractéristiques structurées absentes de la vue annuelle.",
+          "reviewed_at": "2026-12-30",
+          "source_ids": [
+            "source-8ca6c6ea"
+          ]
+        }
+      ]
     }
   ],
   "construction_attestations": [
@@ -315812,6 +318396,60 @@
       ],
       "note": "Période vérifiée 1973–1976 comprenant 1976, sans nouvelle fiche de millésime ni copie des caractéristiques initiales.",
       "recorded_at": "2026-12-24"
+    },
+    {
+      "id": "construction-1977-1976-bmw-r100rs",
+      "vehicle_id": "1976-bmw-r100rs",
+      "verified": true,
+      "date": {
+        "year": 1977,
+        "earliest": null,
+        "latest": null,
+        "precision": "exact",
+        "source_ids": [
+          "source-d25b83f9"
+        ],
+        "confidence": "A",
+        "verified": true,
+        "note": "Période vérifiée 1976–1984 comprenant 1977, sans nouvelle fiche de millésime ni copie des caractéristiques initiales."
+      },
+      "source_ids": [
+        "source-d25b83f9"
+      ],
+      "confidence": "A",
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "Période vérifiée 1976–1984 comprenant 1977, sans nouvelle fiche de millésime ni copie des caractéristiques initiales.",
+      "recorded_at": "2026-12-30"
+    },
+    {
+      "id": "construction-1977-1976-yamaha-gx750",
+      "vehicle_id": "1976-yamaha-gx750",
+      "verified": true,
+      "date": {
+        "year": 1977,
+        "earliest": null,
+        "latest": null,
+        "precision": "exact",
+        "source_ids": [
+          "source-8ca6c6ea"
+        ],
+        "confidence": "A",
+        "verified": true,
+        "note": "Yamaha décrit GX750II l’année suivant 1976, donc 1977 : échappement 3-en-2 et 67 PS. Même famille conservée sans doublon ; ces chiffres ne réécrivent pas la fiche japonaise initiale de 1976 à 60 PS. Caractéristiques structurées absentes de la vue annuelle."
+      },
+      "source_ids": [
+        "source-8ca6c6ea"
+      ],
+      "confidence": "A",
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "Yamaha décrit GX750II l’année suivant 1976, donc 1977 : échappement 3-en-2 et 67 PS. Même famille conservée sans doublon ; ces chiffres ne réécrivent pas la fiche japonaise initiale de 1976 à 60 PS. Caractéristiques structurées absentes de la vue annuelle.",
+      "recorded_at": "2026-12-30"
     }
   ]
 }

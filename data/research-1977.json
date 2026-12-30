@@ -1,0 +1,99 @@
+{
+  "id": "historical-1977-v1",
+  "title": "Inventaire annuel 1977",
+  "start": 1977,
+  "end": 1977,
+  "consulted_at": "2026-12-30",
+  "references": [
+    {
+      "reference": "001",
+      "name": "Honda Hawk II CB400T — version japonaise",
+      "requested_year": "1977",
+      "region": "Japon",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1977-honda-cb400t",
+      "group": "motorcycle",
+      "source_keys": [
+        "hawk-release"
+      ],
+      "note": "La Honda Hawk II CB400T est commercialisée au Japon en mai 1977. Son bicylindre quatre-temps OHC de 395 cm³ adopte trois soupapes par cylindre et une boîte à cinq rapports. Cette routière à roues Comstar reste distincte de la CB400 Four à quatre cylindres et de la Hondamatic automatique ultérieure.",
+      "reviewed_at": "2026-12-30"
+    },
+    {
+      "reference": "002",
+      "name": "Suzuki GS550 — première génération",
+      "requested_year": "1977",
+      "region": "Japon",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1977-suzuki-gs550",
+      "group": "motorcycle",
+      "source_keys": [
+        "gs550"
+      ],
+      "note": "La Suzuki GS550 de 1977 reprend le principe de la GS750 dans une routière quatre-cylindres plus compacte. Son moteur quatre-temps DOHC à air de 549 cm³ développe 51 PS et reçoit une boîte à six rapports. La première version à roues à rayons est distinguée de la GS550E à roues moulées apparue en 1978.",
+      "reviewed_at": "2026-12-30"
+    },
+    {
+      "reference": "003",
+      "name": "Kawasaki Z650 B1 — quatre cylindres historique",
+      "requested_year": "1977",
+      "region": "Japon",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1977-kawasaki-z650",
+      "group": "motorcycle",
+      "source_keys": [
+        "z650"
+      ],
+      "note": "La Kawasaki Z650 B1 figure dans la gamme historique 1977 du constructeur. Son quatre-cylindres DOHC à air de 652 cm³ associe une boîte à cinq rapports à un châssis plus compact que celui de la Z900. Elle reste distincte de la Z650 bicylindre moderne et des déclinaisons Custom ou SR ultérieures.",
+      "reviewed_at": "2026-12-30"
+    },
+    {
+      "reference": "004",
+      "name": "Yamaha Passol S50 — scooter thermique",
+      "requested_year": "1977",
+      "region": "Japon",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1977-yamaha-passol",
+      "group": "motorcycle",
+      "source_keys": [
+        "passol"
+      ],
+      "note": "Le Yamaha Passol S50 de 1977 est un petit scooter urbain à plancher ouvert. Son monocylindre deux-temps à air de 49 cm³ et son embrayage centrifuge automatique privilégient une utilisation simple. Il ne doit pas être confondu avec le Passola de 1978 ni avec les Passol électriques des années 2000.",
+      "reviewed_at": "2026-12-30"
+    },
+    {
+      "reference": "005",
+      "name": "R 100 RS — première série à deux amortisseurs",
+      "requested_year": "1977",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1976-bmw-r100rs",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-d25b83f9"
+      ],
+      "note": "Période vérifiée 1976–1984 comprenant 1977, sans nouvelle fiche de millésime ni copie des caractéristiques initiales.",
+      "reviewed_at": "2026-12-30"
+    },
+    {
+      "reference": "006",
+      "name": "GX750 — première série japonaise, famille XS750",
+      "requested_year": "1977",
+      "region": "Japon",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1976-yamaha-gx750",
+      "group": "motorcycle",
+      "source_keys": [
+        "gx750-ii"
+      ],
+      "note": "Yamaha décrit GX750II l’année suivant 1976, donc 1977 : échappement 3-en-2 et 67 PS. Même famille conservée sans doublon ; ces chiffres ne réécrivent pas la fiche japonaise initiale de 1976 à 60 PS. Caractéristiques structurées absentes de la vue annuelle.",
+      "reviewed_at": "2026-12-30"
+    }
+  ]
+}
