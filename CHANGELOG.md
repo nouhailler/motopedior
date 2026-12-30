@@ -2,6 +2,13 @@
 
 Ce journal décrit les livraisons du dépôt. Les dates sont celles des changements logiciels, pas les années de construction des motos. Les sources, décisions par modèle et validations historiques restent dans [le journal des inventaires](docs/INVENTORY-CHANGES.md), les [rapports annuels](docs/inventories/) et [CONTEXT.md](CONTEXT.md).
 
+## 2026-12-30 — Lot 1980
+
+- **Quatre fiches** : Honda CB250RS, Yamaha RZ250, Suzuki GSX1100E et Yamaha XT250 ; six nouvelles photos locales, six attestations sur fiches existantes et **397 véhicules**. **BMW R80 G/S id8 réutilisée sans doublon**, vue annuelle 1980 documentée sans changer sa revue globale ni hériter de ses anciennes caractéristiques.
+- Présentation RZ 1979/vente 1980 séparées, RS 25 PS/kick distincte de RS-Z 1981, XT250 historique distincte de Serow. Conflits Suzuki 105/100 PS et périmètres de masse conservés en notes, champs non résolus inconnus. BMW et photo GSX données 1981 signalées comme autres millésimes.
+- Six originaux, 18 WebP sans agrandissement, crédits et licences individuels ; RZ principale 1500 px, cinq autres sources 1600 px. Anciens médias et 88 fiches sans photo conservés.
+- Snapshot des 393 véhicules, test 1979 figé, six tests dédiés ; **452 tests JavaScript + cinq Python**, build et restitution de **7 477 185 octets**, quatre parties sous 6 Mio (maximum 2 343 891). Pas de nouvelle recette navigateur/mobile/Lighthouse. **1979 poussé dans 7d72368 avant 1980** ; ajouts 1980, initialement locaux, inclus dans la livraison Git avant 1981. [Rapport](docs/inventories/1980.md).
+
 ## 2026-12-30 — Lot 1979
 
 - **Quatre fiches** : Honda CB900F, Kawasaki Z1300, Ducati 500 Pantah et Yamaha TZ350 client ; sept photos locales, trois continuités et **393 véhicules**. Pistes et 88 fiches sans photo conservées.

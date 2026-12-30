@@ -157840,6 +157840,2092 @@
         "verified": true,
         "note": "Modèle construit documenté pour 1979 ; cette preuve ne date pas automatiquement le premier prototype ou le début de toute la famille."
       }
+    },
+    {
+      "id": "1980-honda-cb250rs",
+      "name": "CB250RS — première version japonaise à kick",
+      "aliases": [
+        "CB 250 RS",
+        "CB250RS MC02",
+        "Honda CB250RS — première version japonaise à kick"
+      ],
+      "manufacturer_id": "manufacturer-bb251b59",
+      "brand_id": "brand-bb251b59",
+      "origin_country": "Japon",
+      "category": "motorcycle",
+      "subcategory": "gasoline",
+      "propulsion": "gasoline",
+      "specializations": [
+        "road"
+      ],
+      "historical_status": "production",
+      "existence_verified": true,
+      "variant": null,
+      "edition": null,
+      "description": "La Honda CB250RS est lancée au Japon en mars 1980 comme une routière légère à monocylindre. Son quatre-temps à air de 248 cm³ développe 25 PS et s’associe à une boîte à cinq rapports. Elle se distingue du bicylindre CB250T et de la CB250RS-Z à démarreur électrique apparue ensuite.",
+      "dates": {
+        "design_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "patent_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "prototype_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "production_start_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "production_end_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "commercialization_year": {
+          "year": 1980,
+          "earliest": null,
+          "latest": null,
+          "precision": "exact",
+          "source_ids": [
+            "source-bf0206b4"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "Date de commercialisation indépendante de la construction de cet exemplaire."
+        }
+      },
+      "technical": {
+        "engine_type": "Monocylindre quatre-temps",
+        "cylinders": 1,
+        "displacement_cc": 248,
+        "power_hp": 25,
+        "power_kw": null,
+        "torque_nm": null,
+        "cooling": "Air",
+        "transmission": null,
+        "gears": 5,
+        "starting": "Kick",
+        "top_speed_kmh": null,
+        "weight_kg": 128,
+        "chassis": null,
+        "brakes": null,
+        "length_mm": null,
+        "width_mm": null,
+        "height_mm": null,
+        "wheelbase_mm": null
+      },
+      "production": {
+        "units_built": null,
+        "manufacturing_countries": [],
+        "type": null,
+        "period_note": null,
+        "notes": null
+      },
+      "source_ids": [
+        "source-bf0206b4",
+        "source-3c200c4c",
+        "source-42b0ba33",
+        "source-80fccd3f"
+      ],
+      "evidence": [
+        {
+          "id": "evidence-ebc2400",
+          "field_path": "documented_construction",
+          "value": {
+            "year": 1980,
+            "earliest": null,
+            "latest": null,
+            "precision": "exact"
+          },
+          "source_ids": [
+            "source-bf0206b4"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-17760e46",
+          "field_path": "specializations",
+          "value": [
+            "road"
+          ],
+          "source_ids": [
+            "source-bf0206b4"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-1b3799",
+          "field_path": "dates.commercialization_year",
+          "value": {
+            "year": 1980,
+            "precision": "exact"
+          },
+          "source_ids": [
+            "source-bf0206b4"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-831cd38f",
+          "field_path": "technical.displacement_cc",
+          "value": 248,
+          "source_ids": [
+            "source-bf0206b4"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-f30fa49f",
+          "field_path": "technical.cylinders",
+          "value": 1,
+          "source_ids": [
+            "source-bf0206b4"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-86381cb7",
+          "field_path": "technical.engine_type",
+          "value": "Monocylindre quatre-temps",
+          "source_ids": [
+            "source-bf0206b4"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-348941f0",
+          "field_path": "technical.cooling",
+          "value": "Air",
+          "source_ids": [
+            "source-bf0206b4"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-b983d140",
+          "field_path": "technical.gears",
+          "value": 5,
+          "source_ids": [
+            "source-bf0206b4"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-fd3d337d",
+          "field_path": "technical.starting",
+          "value": "Kick",
+          "source_ids": [
+            "source-bf0206b4"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-ecc3535c",
+          "field_path": "technical.power_hp",
+          "value": 25,
+          "source_ids": [
+            "source-bf0206b4"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-e5a37c81",
+          "field_path": "technical.weight_kg",
+          "value": 128,
+          "source_ids": [
+            "source-bf0206b4"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-ff5b0c5a",
+          "field_path": "name",
+          "value": "CB250RS — première version japonaise à kick",
+          "source_ids": [
+            "source-bf0206b4"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-94e14419",
+          "field_path": "manufacturer_id",
+          "value": "manufacturer-bb251b59",
+          "source_ids": [
+            "source-bf0206b4"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-25f34ceb",
+          "field_path": "origin_country",
+          "value": "Japon",
+          "source_ids": [
+            "source-bf0206b4"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-7e401729",
+          "field_path": "existence_verified",
+          "value": true,
+          "source_ids": [
+            "source-bf0206b4"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-8a87136e",
+          "field_path": "historical_status",
+          "value": "production",
+          "source_ids": [
+            "source-bf0206b4"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-acf4ca85",
+          "field_path": "category",
+          "value": "motorcycle",
+          "source_ids": [
+            "source-bf0206b4"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-b58aa334",
+          "field_path": "subcategory",
+          "value": "gasoline",
+          "source_ids": [
+            "source-bf0206b4"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-62c8e905",
+          "field_path": "propulsion",
+          "value": "gasoline",
+          "source_ids": [
+            "source-bf0206b4"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        }
+      ],
+      "contradictions": [],
+      "justifications": [
+        {
+          "code": "scope_of_specifications",
+          "note": "Communiqué japonais : annonce 27 février, vente 1er mars 1980, 248 cm³, monocylindre quatre-temps à air, 25 PS, cinq rapports, démarrage au kick. Masse 128 kg À SEC distincte de 139 kg en ordre de marche ; couple source 2,2 kg-m non converti automatiquement en Nm, kW inconnus. Ne pas prendre la colonne CB650 Custom (626 cm³, quatre cylindres, 53 PS, 202 kg sec). La RS-Z de 1981 passe à 26 PS et au démarreur électrique : pas d’équipement ni de chiffres RS-Z, CBX250RS RFVC 30 PS ou CB250T bicylindre transférés. Premier prototype, présentation et début exact de fabrication inconnus.",
+          "source_ids": [
+            "source-bf0206b4",
+            "source-3c200c4c"
+          ]
+        }
+      ],
+      "relationships": [],
+      "confidence": {
+        "global": "A",
+        "dates": "A",
+        "technical": "A",
+        "production": "A"
+      },
+      "review": {
+        "status": "verified",
+        "reviewed_at": "2026-12-30",
+        "note": "Validation limitée aux faits renseignés et à l’identité de la version ; valeurs inconnues nulles, sources et dates indépendantes conservées."
+      },
+      "history": [
+        {
+          "at": "2026-12-30",
+          "action": "integrate_1980_1980",
+          "note": "Existence et version documentées avant insertion. Les fiches antérieures ne sont pas réécrites."
+        }
+      ],
+      "legacy": {
+        "id": "1980-honda-cb250rs",
+        "brand": "Honda",
+        "model": "CB250RS — première version japonaise à kick",
+        "year": null,
+        "endYear": null,
+        "country": "Japon",
+        "category": "Vintage",
+        "description": "La Honda CB250RS est lancée au Japon en mars 1980 comme une routière légère à monocylindre. Son quatre-temps à air de 248 cm³ développe 25 PS et s’associe à une boîte à cinq rapports. Elle se distingue du bicylindre CB250T et de la CB250RS-Z à démarreur électrique apparue ensuite.",
+        "sourcePage": "https://global.honda/jp/news/1980/2800227.html",
+        "photo": {
+          "fileTitle": "File:Honda CB250RS.jpg",
+          "pageId": 70874297,
+          "sourceSha1": "9fb7e390ff9da65755cb69e1ba45d5ac670e7cb0",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Honda_CB250RS.jpg/960px-Honda_CB250RS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Honda_CB250RS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Honda_CB250RS.jpg",
+          "author": "Rikita",
+          "attribution": "",
+          "creditLine": "Own work",
+          "width": 2000,
+          "height": 1434,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "checkedAt": "2026-12-30T16:50:22.226967+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Honda_CB250RS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2026-12-30T16:50:22.226967+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1980-honda-cb250rs-2a2656cb28a2-480.webp",
+            "800": "/images/1980-honda-cb250rs-2a2656cb28a2-800.webp",
+            "1600": "/images/1980-honda-cb250rs-2a2656cb28a2-1600.webp"
+          },
+          "image": "/images/1980-honda-cb250rs-2a2656cb28a2-1600.webp",
+          "match": "exact",
+          "reviewNote": "Honda CB250RS donnée 1980, par Rikita au musée, vue entière de trois quarts. Première famille à monocylindre et kick ; pas une CB250T bicylindre, une RS-Z à démarreur électrique ou la CB650 Custom voisine. Authenticité de chaque accessoire/restauration non certifiée.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2026-12-30"
+        },
+        "image": "/images/1980-honda-cb250rs-2a2656cb28a2-1600.webp",
+        "gallery": [
+          {
+            "fileTitle": "File:Honda CB250RS (1980) - 30455646736.jpg",
+            "pageId": 58409526,
+            "sourceSha1": "d68ede1a3e8a4f1a8b587b2155556f0f68a81d6b",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Honda_CB250RS_%281980%29_-_30455646736.jpg/960px-Honda_CB250RS_%281980%29_-_30455646736.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Honda_CB250RS_%281980%29_-_30455646736.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:Honda_CB250RS_(1980)_-_30455646736.jpg",
+            "author": "SG2012",
+            "attribution": "",
+            "creditLine": "https://www.flickr.com/photos/57664366@N08/30455646736/",
+            "width": 2000,
+            "height": 1333,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY 2.0",
+              "url": "https://creativecommons.org/licenses/by/2.0/",
+              "shareAlike": false,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "checkedAt": "2026-12-30T16:50:22.226967+00:00",
+            "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Honda_CB250RS_%281980%29_-_30455646736.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "originalImportedAt": "2026-12-30T16:50:22.226967+00:00",
+            "mediaKind": "photo",
+            "local": {
+              "480": "/images/1980-honda-cb250rs-27ff4b7676fa-480.webp",
+              "800": "/images/1980-honda-cb250rs-27ff4b7676fa-800.webp",
+              "1600": "/images/1980-honda-cb250rs-27ff4b7676fa-1600.webp"
+            },
+            "image": "/images/1980-honda-cb250rs-27ff4b7676fa-1600.webp",
+            "match": "exact",
+            "reviewNote": "CB250RS donnée 1980, par SG2012 au Cholmondeley Classic Car Show 2016. Vue latérale entière d’un exemplaire rouge, motos et bagages voisins visibles ; millésime annoncé, sans certification indépendante de chaque équipement.",
+            "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+            "reviewedAt": "2026-12-30"
+          }
+        ],
+        "photoStatus": "exact",
+        "photoStatusNote": "Honda CB250RS donnée 1980, par Rikita au musée, vue entière de trois quarts. Première famille à monocylindre et kick ; pas une CB250T bicylindre, une RS-Z à démarreur électrique ou la CB650 Custom voisine. Authenticité de chaque accessoire/restauration non certifiée."
+      },
+      "media": {
+        "photo": {
+          "fileTitle": "File:Honda CB250RS.jpg",
+          "pageId": 70874297,
+          "sourceSha1": "9fb7e390ff9da65755cb69e1ba45d5ac670e7cb0",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Honda_CB250RS.jpg/960px-Honda_CB250RS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Honda_CB250RS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Honda_CB250RS.jpg",
+          "author": "Rikita",
+          "attribution": "",
+          "creditLine": "Own work",
+          "width": 2000,
+          "height": 1434,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "checkedAt": "2026-12-30T16:50:22.226967+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Honda_CB250RS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2026-12-30T16:50:22.226967+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1980-honda-cb250rs-2a2656cb28a2-480.webp",
+            "800": "/images/1980-honda-cb250rs-2a2656cb28a2-800.webp",
+            "1600": "/images/1980-honda-cb250rs-2a2656cb28a2-1600.webp"
+          },
+          "image": "/images/1980-honda-cb250rs-2a2656cb28a2-1600.webp",
+          "match": "exact",
+          "reviewNote": "Honda CB250RS donnée 1980, par Rikita au musée, vue entière de trois quarts. Première famille à monocylindre et kick ; pas une CB250T bicylindre, une RS-Z à démarreur électrique ou la CB650 Custom voisine. Authenticité de chaque accessoire/restauration non certifiée.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2026-12-30"
+        },
+        "gallery": [
+          {
+            "fileTitle": "File:Honda CB250RS (1980) - 30455646736.jpg",
+            "pageId": 58409526,
+            "sourceSha1": "d68ede1a3e8a4f1a8b587b2155556f0f68a81d6b",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Honda_CB250RS_%281980%29_-_30455646736.jpg/960px-Honda_CB250RS_%281980%29_-_30455646736.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Honda_CB250RS_%281980%29_-_30455646736.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:Honda_CB250RS_(1980)_-_30455646736.jpg",
+            "author": "SG2012",
+            "attribution": "",
+            "creditLine": "https://www.flickr.com/photos/57664366@N08/30455646736/",
+            "width": 2000,
+            "height": 1333,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY 2.0",
+              "url": "https://creativecommons.org/licenses/by/2.0/",
+              "shareAlike": false,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "checkedAt": "2026-12-30T16:50:22.226967+00:00",
+            "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Honda_CB250RS_%281980%29_-_30455646736.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "originalImportedAt": "2026-12-30T16:50:22.226967+00:00",
+            "mediaKind": "photo",
+            "local": {
+              "480": "/images/1980-honda-cb250rs-27ff4b7676fa-480.webp",
+              "800": "/images/1980-honda-cb250rs-27ff4b7676fa-800.webp",
+              "1600": "/images/1980-honda-cb250rs-27ff4b7676fa-1600.webp"
+            },
+            "image": "/images/1980-honda-cb250rs-27ff4b7676fa-1600.webp",
+            "match": "exact",
+            "reviewNote": "CB250RS donnée 1980, par SG2012 au Cholmondeley Classic Car Show 2016. Vue latérale entière d’un exemplaire rouge, motos et bagages voisins visibles ; millésime annoncé, sans certification indépendante de chaque équipement.",
+            "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+            "reviewedAt": "2026-12-30"
+          }
+        ],
+        "photoStatus": "exact",
+        "photoStatusNote": "Honda CB250RS donnée 1980, par Rikita au musée, vue entière de trois quarts. Première famille à monocylindre et kick ; pas une CB250T bicylindre, une RS-Z à démarreur électrique ou la CB650 Custom voisine. Authenticité de chaque accessoire/restauration non certifiée."
+      },
+      "historical_manufacturer": null,
+      "documented_construction": {
+        "year": 1980,
+        "earliest": null,
+        "latest": null,
+        "precision": "exact",
+        "source_ids": [
+          "source-bf0206b4"
+        ],
+        "confidence": "A",
+        "verified": true,
+        "note": "Modèle construit documenté pour 1980 ; présentation, vente et premier prototype restent indépendants."
+      }
+    },
+    {
+      "id": "1980-yamaha-rz250",
+      "name": "RZ250 — première génération",
+      "aliases": [
+        "RZ 250",
+        "RZ250 4L3",
+        "Yamaha RZ250 — première génération"
+      ],
+      "manufacturer_id": "manufacturer-46c37742",
+      "brand_id": "brand-46c37742",
+      "origin_country": "Japon",
+      "category": "motorcycle",
+      "subcategory": "gasoline",
+      "propulsion": "gasoline",
+      "specializations": [
+        "road"
+      ],
+      "historical_status": "production",
+      "existence_verified": true,
+      "variant": null,
+      "edition": null,
+      "description": "La Yamaha RZ250 de 1980 est une sportive routière à bicylindre deux-temps refroidi par liquide. Son moteur de 247 cm³ développe 35 PS et s’intègre à une partie-cycle à suspension arrière Monocross. Sa présentation en 1979 et sa commercialisation japonaise en 1980 sont distinguées de celles de la RZ350 et des RZ250R ultérieures.",
+      "dates": {
+        "design_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "patent_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "prototype_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "production_start_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "production_end_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "commercialization_year": {
+          "year": 1980,
+          "earliest": null,
+          "latest": null,
+          "precision": "exact",
+          "source_ids": [
+            "source-516d7489"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "Date de commercialisation indépendante de la construction de cet exemplaire."
+        }
+      },
+      "technical": {
+        "engine_type": "Bicylindre en ligne deux-temps",
+        "cylinders": 2,
+        "displacement_cc": 247,
+        "power_hp": 35,
+        "power_kw": 25.7,
+        "torque_nm": 29.4,
+        "cooling": "Liquide",
+        "transmission": null,
+        "gears": null,
+        "starting": null,
+        "top_speed_kmh": null,
+        "weight_kg": 139,
+        "chassis": null,
+        "brakes": null,
+        "length_mm": null,
+        "width_mm": null,
+        "height_mm": null,
+        "wheelbase_mm": null
+      },
+      "production": {
+        "units_built": null,
+        "manufacturing_countries": [],
+        "type": null,
+        "period_note": null,
+        "notes": null
+      },
+      "source_ids": [
+        "source-8b796294",
+        "source-516d7489",
+        "source-aa7c64fb",
+        "source-292c10fd"
+      ],
+      "evidence": [
+        {
+          "id": "evidence-b0a9fd71",
+          "field_path": "documented_construction",
+          "value": {
+            "year": 1980,
+            "earliest": null,
+            "latest": null,
+            "precision": "exact"
+          },
+          "source_ids": [
+            "source-8b796294"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-4bd855ad",
+          "field_path": "specializations",
+          "value": [
+            "road"
+          ],
+          "source_ids": [
+            "source-8b796294"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-c23293a2",
+          "field_path": "dates.commercialization_year",
+          "value": {
+            "year": 1980,
+            "precision": "exact"
+          },
+          "source_ids": [
+            "source-516d7489"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-b507f08a",
+          "field_path": "presentation_date",
+          "value": {
+            "year": 1979,
+            "precision": "exact"
+          },
+          "source_ids": [
+            "source-516d7489"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-2ffd9f63",
+          "field_path": "technical.displacement_cc",
+          "value": 247,
+          "source_ids": [
+            "source-8b796294"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-98954ad7",
+          "field_path": "technical.cylinders",
+          "value": 2,
+          "source_ids": [
+            "source-8b796294"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-6d96b526",
+          "field_path": "technical.engine_type",
+          "value": "Bicylindre en ligne deux-temps",
+          "source_ids": [
+            "source-8b796294"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-c2fc25c4",
+          "field_path": "technical.cooling",
+          "value": "Liquide",
+          "source_ids": [
+            "source-8b796294"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-fc8c179c",
+          "field_path": "technical.power_hp",
+          "value": 35,
+          "source_ids": [
+            "source-8b796294"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-d4961f5c",
+          "field_path": "technical.power_kw",
+          "value": 25.7,
+          "source_ids": [
+            "source-8b796294"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-762b6fcb",
+          "field_path": "technical.torque_nm",
+          "value": 29.4,
+          "source_ids": [
+            "source-8b796294"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-4b7fe3de",
+          "field_path": "technical.weight_kg",
+          "value": 139,
+          "source_ids": [
+            "source-8b796294"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-bf8a5999",
+          "field_path": "name",
+          "value": "RZ250 — première génération",
+          "source_ids": [
+            "source-8b796294"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-46b2def0",
+          "field_path": "manufacturer_id",
+          "value": "manufacturer-46c37742",
+          "source_ids": [
+            "source-8b796294"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-76ba3068",
+          "field_path": "origin_country",
+          "value": "Japon",
+          "source_ids": [
+            "source-8b796294"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-299fb028",
+          "field_path": "existence_verified",
+          "value": true,
+          "source_ids": [
+            "source-8b796294"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-a07fe7a5",
+          "field_path": "historical_status",
+          "value": "production",
+          "source_ids": [
+            "source-8b796294"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-6acd36e0",
+          "field_path": "category",
+          "value": "motorcycle",
+          "source_ids": [
+            "source-8b796294"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-3c54943",
+          "field_path": "subcategory",
+          "value": "gasoline",
+          "source_ids": [
+            "source-8b796294"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-7c115588",
+          "field_path": "propulsion",
+          "value": "gasoline",
+          "source_ids": [
+            "source-8b796294"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        }
+      ],
+      "contradictions": [],
+      "justifications": [
+        {
+          "code": "scope_of_specifications",
+          "note": "Notice Yamaha : 247 cm³, deux-temps bicylindre liquide, 35 PS/25,7 kW, 29,4 Nm, 139 kg sans qualification sèche/équipée inventée. Yamaha History21 distingue présentation au Tokyo Motor Show 1979 et lancement japonais août 1980 ; RZ350 lancée mars 1981, pas la RZ250 de ce lot. Premier prototype et bornes exactes de série inconnus. Pas de 350 cm³/45 PS de la sœur ni de YPVS/RZ250R ultérieure ou de chiffres TZ de course transférés ; boîte laissée inconnue dans ce lot.",
+          "source_ids": [
+            "source-8b796294",
+            "source-516d7489"
+          ]
+        }
+      ],
+      "relationships": [],
+      "confidence": {
+        "global": "A",
+        "dates": "A",
+        "technical": "A",
+        "production": "A"
+      },
+      "review": {
+        "status": "verified",
+        "reviewed_at": "2026-12-30",
+        "note": "Validation limitée aux faits renseignés et à l’identité de la version ; valeurs inconnues nulles, sources et dates indépendantes conservées."
+      },
+      "history": [
+        {
+          "at": "2026-12-30",
+          "action": "integrate_1980_1980",
+          "note": "Existence et version documentées avant insertion. Les fiches antérieures ne sont pas réécrites."
+        }
+      ],
+      "legacy": {
+        "id": "1980-yamaha-rz250",
+        "brand": "Yamaha",
+        "model": "RZ250 — première génération",
+        "year": null,
+        "endYear": null,
+        "country": "Japon",
+        "category": "Vintage",
+        "description": "La Yamaha RZ250 de 1980 est une sportive routière à bicylindre deux-temps refroidi par liquide. Son moteur de 247 cm³ développe 35 PS et s’intègre à une partie-cycle à suspension arrière Monocross. Sa présentation en 1979 et sa commercialisation japonaise en 1980 sont distinguées de celles de la RZ350 et des RZ250R ultérieures.",
+        "sourcePage": "https://global.yamaha-motor.com/showroom/cp/collection/rz250/",
+        "photo": {
+          "fileTitle": "File:Yamaha RZ250 2.jpg",
+          "pageId": 13533168,
+          "sourceSha1": "9f9f790c436e1bd89a448ac4024a22b573049eac",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Yamaha_RZ250_2.jpg/960px-Yamaha_RZ250_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Yamaha_RZ250_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Yamaha_RZ250_2.jpg",
+          "author": "Rikita",
+          "attribution": "",
+          "creditLine": "Own work",
+          "width": 1500,
+          "height": 1254,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "checkedAt": "2026-12-30T16:50:22.226967+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Yamaha_RZ250_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2026-12-30T16:50:22.226967+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1980-yamaha-rz250-5a4e5b86d2bc-480.webp",
+            "800": "/images/1980-yamaha-rz250-5a4e5b86d2bc-800.webp",
+            "1600": "/images/1980-yamaha-rz250-5a4e5b86d2bc-1600.webp"
+          },
+          "image": "/images/1980-yamaha-rz250-5a4e5b86d2bc-1600.webp",
+          "match": "exact",
+          "reviewNote": "Yamaha RZ250 donnée 1980, par Rikita, vue entière de trois quarts au musée. Première génération 250 cm³, pas une RZ350 ni une RZ250R YPVS ultérieure ; photographie contemporaine, pas photographie prise en 1980.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2026-12-30"
+        },
+        "image": "/images/1980-yamaha-rz250-5a4e5b86d2bc-1600.webp",
+        "gallery": [
+          {
+            "fileTitle": "File:1980 Yamaha RZ250.JPG",
+            "pageId": 44271089,
+            "sourceSha1": "3b13dc5f3387816894afc340fd2f03070fc08e6b",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/1980_Yamaha_RZ250.JPG/960px-1980_Yamaha_RZ250.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ad/1980_Yamaha_RZ250.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:1980_Yamaha_RZ250.JPG",
+            "author": "Rainmaker47",
+            "attribution": "",
+            "creditLine": "Own work",
+            "width": 3872,
+            "height": 2592,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY-SA 4.0",
+              "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+              "shareAlike": true,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "checkedAt": "2026-12-30T16:50:22.226967+00:00",
+            "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ad/1980_Yamaha_RZ250.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "originalImportedAt": "2026-12-30T16:50:22.226967+00:00",
+            "mediaKind": "photo",
+            "local": {
+              "480": "/images/1980-yamaha-rz250-83bcc450a0de-480.webp",
+              "800": "/images/1980-yamaha-rz250-83bcc450a0de-800.webp",
+              "1600": "/images/1980-yamaha-rz250-83bcc450a0de-1600.webp"
+            },
+            "image": "/images/1980-yamaha-rz250-83bcc450a0de-1600.webp",
+            "match": "exact",
+            "reviewNote": "RZ250 donnée 1980 au Yamaha Communication Plaza, par Rainmaker47, vue latérale entière avec une XT voisine en arrière-plan. La légende RD250 est conservée comme appellation de fichier, sans fusion avec une RD250 à air plus ancienne ni déduction de chiffres export.",
+            "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+            "reviewedAt": "2026-12-30"
+          }
+        ],
+        "photoStatus": "exact",
+        "photoStatusNote": "Yamaha RZ250 donnée 1980, par Rikita, vue entière de trois quarts au musée. Première génération 250 cm³, pas une RZ350 ni une RZ250R YPVS ultérieure ; photographie contemporaine, pas photographie prise en 1980."
+      },
+      "media": {
+        "photo": {
+          "fileTitle": "File:Yamaha RZ250 2.jpg",
+          "pageId": 13533168,
+          "sourceSha1": "9f9f790c436e1bd89a448ac4024a22b573049eac",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Yamaha_RZ250_2.jpg/960px-Yamaha_RZ250_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Yamaha_RZ250_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Yamaha_RZ250_2.jpg",
+          "author": "Rikita",
+          "attribution": "",
+          "creditLine": "Own work",
+          "width": 1500,
+          "height": 1254,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "checkedAt": "2026-12-30T16:50:22.226967+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Yamaha_RZ250_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2026-12-30T16:50:22.226967+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1980-yamaha-rz250-5a4e5b86d2bc-480.webp",
+            "800": "/images/1980-yamaha-rz250-5a4e5b86d2bc-800.webp",
+            "1600": "/images/1980-yamaha-rz250-5a4e5b86d2bc-1600.webp"
+          },
+          "image": "/images/1980-yamaha-rz250-5a4e5b86d2bc-1600.webp",
+          "match": "exact",
+          "reviewNote": "Yamaha RZ250 donnée 1980, par Rikita, vue entière de trois quarts au musée. Première génération 250 cm³, pas une RZ350 ni une RZ250R YPVS ultérieure ; photographie contemporaine, pas photographie prise en 1980.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2026-12-30"
+        },
+        "gallery": [
+          {
+            "fileTitle": "File:1980 Yamaha RZ250.JPG",
+            "pageId": 44271089,
+            "sourceSha1": "3b13dc5f3387816894afc340fd2f03070fc08e6b",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/1980_Yamaha_RZ250.JPG/960px-1980_Yamaha_RZ250.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ad/1980_Yamaha_RZ250.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:1980_Yamaha_RZ250.JPG",
+            "author": "Rainmaker47",
+            "attribution": "",
+            "creditLine": "Own work",
+            "width": 3872,
+            "height": 2592,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY-SA 4.0",
+              "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+              "shareAlike": true,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "checkedAt": "2026-12-30T16:50:22.226967+00:00",
+            "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ad/1980_Yamaha_RZ250.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "originalImportedAt": "2026-12-30T16:50:22.226967+00:00",
+            "mediaKind": "photo",
+            "local": {
+              "480": "/images/1980-yamaha-rz250-83bcc450a0de-480.webp",
+              "800": "/images/1980-yamaha-rz250-83bcc450a0de-800.webp",
+              "1600": "/images/1980-yamaha-rz250-83bcc450a0de-1600.webp"
+            },
+            "image": "/images/1980-yamaha-rz250-83bcc450a0de-1600.webp",
+            "match": "exact",
+            "reviewNote": "RZ250 donnée 1980 au Yamaha Communication Plaza, par Rainmaker47, vue latérale entière avec une XT voisine en arrière-plan. La légende RD250 est conservée comme appellation de fichier, sans fusion avec une RD250 à air plus ancienne ni déduction de chiffres export.",
+            "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+            "reviewedAt": "2026-12-30"
+          }
+        ],
+        "photoStatus": "exact",
+        "photoStatusNote": "Yamaha RZ250 donnée 1980, par Rikita, vue entière de trois quarts au musée. Première génération 250 cm³, pas une RZ350 ni une RZ250R YPVS ultérieure ; photographie contemporaine, pas photographie prise en 1980."
+      },
+      "historical_manufacturer": null,
+      "documented_construction": {
+        "year": 1980,
+        "earliest": null,
+        "latest": null,
+        "precision": "exact",
+        "source_ids": [
+          "source-8b796294"
+        ],
+        "confidence": "A",
+        "verified": true,
+        "note": "Modèle construit documenté pour 1980 ; présentation, vente et premier prototype restent indépendants."
+      },
+      "presentation_date": {
+        "year": 1979,
+        "earliest": null,
+        "latest": null,
+        "precision": "exact",
+        "source_ids": [
+          "source-516d7489"
+        ],
+        "confidence": "A",
+        "verified": true,
+        "note": "Présentation publique distincte de la date de fabrication de l’exemplaire."
+      }
+    },
+    {
+      "id": "1980-suzuki-gsx1100e",
+      "name": "GSX1100E — première génération 16 soupapes",
+      "aliases": [
+        "GSX 1100 E",
+        "GSX1100ET",
+        "GS1100E 16-valve",
+        "Suzuki GSX1100E — première génération 16 soupapes"
+      ],
+      "manufacturer_id": "manufacturer-61894fc0",
+      "brand_id": "brand-61894fc0",
+      "origin_country": "Japon",
+      "category": "motorcycle",
+      "subcategory": "gasoline",
+      "propulsion": "gasoline",
+      "specializations": [
+        "road"
+      ],
+      "historical_status": "production",
+      "existence_verified": true,
+      "variant": null,
+      "edition": null,
+      "description": "La Suzuki GSX1100E documentée pour 1980 renouvelle la grosse routière quatre-cylindres de la marque. Son moteur DOHC à air de 1 074 cm³ adopte quatre soupapes par cylindre et les chambres TSCC, avec une boîte à cinq rapports. Elle reste distincte de la GS1000 à deux soupapes, de la Katana et des GSX-R ultérieures.",
+      "dates": {
+        "design_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "patent_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "prototype_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "production_start_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "production_end_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "commercialization_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        }
+      },
+      "technical": {
+        "engine_type": "Quatre cylindres en ligne quatre-temps DOHC à quatre soupapes, TSCC",
+        "cylinders": 4,
+        "displacement_cc": 1074,
+        "power_hp": null,
+        "power_kw": null,
+        "torque_nm": null,
+        "cooling": "Air",
+        "transmission": null,
+        "gears": 5,
+        "starting": null,
+        "top_speed_kmh": null,
+        "weight_kg": null,
+        "chassis": null,
+        "brakes": null,
+        "length_mm": null,
+        "width_mm": null,
+        "height_mm": null,
+        "wheelbase_mm": null
+      },
+      "production": {
+        "units_built": null,
+        "manufacturing_countries": [],
+        "type": null,
+        "period_note": null,
+        "notes": null
+      },
+      "source_ids": [
+        "source-37377a36",
+        "source-b27ee35f",
+        "source-9d023a3f",
+        "source-e8e0adaa"
+      ],
+      "evidence": [
+        {
+          "id": "evidence-32b8858f",
+          "field_path": "documented_construction",
+          "value": {
+            "year": 1980,
+            "earliest": null,
+            "latest": null,
+            "precision": "exact"
+          },
+          "source_ids": [
+            "source-37377a36"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-334c8f97",
+          "field_path": "specializations",
+          "value": [
+            "road"
+          ],
+          "source_ids": [
+            "source-37377a36"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-74b5da64",
+          "field_path": "technical.displacement_cc",
+          "value": 1074,
+          "source_ids": [
+            "source-37377a36"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-db951af3",
+          "field_path": "technical.cylinders",
+          "value": 4,
+          "source_ids": [
+            "source-37377a36"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-9478aaaf",
+          "field_path": "technical.engine_type",
+          "value": "Quatre cylindres en ligne quatre-temps DOHC à quatre soupapes, TSCC",
+          "source_ids": [
+            "source-37377a36"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-610ebf93",
+          "field_path": "technical.cooling",
+          "value": "Air",
+          "source_ids": [
+            "source-37377a36"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-2be2acf",
+          "field_path": "technical.gears",
+          "value": 5,
+          "source_ids": [
+            "source-37377a36"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-4c4ce2b2",
+          "field_path": "name",
+          "value": "GSX1100E — première génération 16 soupapes",
+          "source_ids": [
+            "source-37377a36"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-32cc8253",
+          "field_path": "manufacturer_id",
+          "value": "manufacturer-61894fc0",
+          "source_ids": [
+            "source-37377a36"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-74ebff4e",
+          "field_path": "origin_country",
+          "value": "Japon",
+          "source_ids": [
+            "source-37377a36"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-af639222",
+          "field_path": "existence_verified",
+          "value": true,
+          "source_ids": [
+            "source-37377a36"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-4e15632b",
+          "field_path": "historical_status",
+          "value": "production",
+          "source_ids": [
+            "source-37377a36"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-7dc40386",
+          "field_path": "category",
+          "value": "motorcycle",
+          "source_ids": [
+            "source-37377a36"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-ce11a0c9",
+          "field_path": "subcategory",
+          "value": "gasoline",
+          "source_ids": [
+            "source-37377a36"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-c68d4c16",
+          "field_path": "propulsion",
+          "value": "gasoline",
+          "source_ids": [
+            "source-37377a36"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        }
+      ],
+      "contradictions": [],
+      "justifications": [
+        {
+          "code": "scope_of_specifications",
+          "note": "Section 1980 des archives Suzuki anglaise ET japonaise : 1074 cm³, quatre cylindres DOHC quatre soupapes à air, TSCC, cinq rapports. Prose 105 PS mais tableau 100 PS/73,6 kW sans marché précisé : puissance structurée inconnue. Tableau 266 kg À SEC et 85,3 Nm conservés ici comme assertions documentaires, pas chiffres génériques certifiés ; SuzukiCycles C donne notamment 243 kg et un autre périmètre de puissance/marché. Masse et couple laissés inconnus dans l’attente d’une brochure/version précise. La source C ne remplace pas l’archive A pour la cylindrée ; alias GS1100E nord-américain limité au 16-soupapes. Pas de chiffres GS1000 997 cm³/87 PS, Katana, GSX-R, 1135 cm³ ou anti-dive des années suivantes transférés. Premier prototype et bornes de série inconnus, millésime 1980 distinct d’une éventuelle présentation précédente.",
+          "source_ids": [
+            "source-37377a36",
+            "source-b27ee35f",
+            "source-9d023a3f"
+          ]
+        }
+      ],
+      "relationships": [],
+      "confidence": {
+        "global": "A",
+        "dates": "A",
+        "technical": "A",
+        "production": "A"
+      },
+      "review": {
+        "status": "verified",
+        "reviewed_at": "2026-12-30",
+        "note": "Validation limitée aux faits renseignés et à l’identité de la version ; valeurs inconnues nulles, sources et dates indépendantes conservées."
+      },
+      "history": [
+        {
+          "at": "2026-12-30",
+          "action": "integrate_1980_1980",
+          "note": "Existence et version documentées avant insertion. Les fiches antérieures ne sont pas réécrites."
+        }
+      ],
+      "legacy": {
+        "id": "1980-suzuki-gsx1100e",
+        "brand": "Suzuki",
+        "model": "GSX1100E — première génération 16 soupapes",
+        "year": null,
+        "endYear": null,
+        "country": "Japon",
+        "category": "Vintage",
+        "description": "La Suzuki GSX1100E documentée pour 1980 renouvelle la grosse routière quatre-cylindres de la marque. Son moteur DOHC à air de 1 074 cm³ adopte quatre soupapes par cylindre et les chambres TSCC, avec une boîte à cinq rapports. Elle reste distincte de la GS1000 à deux soupapes, de la Katana et des GSX-R ultérieures.",
+        "sourcePage": "https://www.globalsuzuki.com/motorcycle/smgs/digital-archive/2_bike/ss4_031.php",
+        "photo": {
+          "fileTitle": "File:1981 Suzuki GSX 1100, Deutsches Zweirad- und NSU-Museum Neckarsulm .jpg",
+          "pageId": 105135712,
+          "sourceSha1": "14071149b304327babec24533e7eb38dd849f3e9",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/1981_Suzuki_GSX_1100%2C_Deutsches_Zweirad-_und_NSU-Museum_Neckarsulm_.jpg/960px-1981_Suzuki_GSX_1100%2C_Deutsches_Zweirad-_und_NSU-Museum_Neckarsulm_.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/54/1981_Suzuki_GSX_1100%2C_Deutsches_Zweirad-_und_NSU-Museum_Neckarsulm_.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:1981_Suzuki_GSX_1100,_Deutsches_Zweirad-_und_NSU-Museum_Neckarsulm_.jpg",
+          "author": "Zweiradmuseum Neckarsulm",
+          "attribution": "",
+          "creditLine": "Own work",
+          "width": 2048,
+          "height": 1366,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "checkedAt": "2026-12-30T16:50:22.226967+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/5/54/1981_Suzuki_GSX_1100%2C_Deutsches_Zweirad-_und_NSU-Museum_Neckarsulm_.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2026-12-30T16:50:22.226967+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1980-suzuki-gsx1100e-b0a40cf72b88-480.webp",
+            "800": "/images/1980-suzuki-gsx1100e-b0a40cf72b88-800.webp",
+            "1600": "/images/1980-suzuki-gsx1100e-b0a40cf72b88-1600.webp"
+          },
+          "image": "/images/1980-suzuki-gsx1100e-b0a40cf72b88-1600.webp",
+          "match": "approximate",
+          "reviewNote": "Suzuki GSX1100 donnée 1981 par le Zweiradmuseum Neckarsulm, vue entière sur fond sombre. Illustration de la première famille 16-soupapes, autre millésime que 1980 ; marché et chiffres techniques de cet exemplaire ne règlent pas la contradiction prose/tableau de l’archive. Pas une GS1000 deux soupapes, Katana ou GSX-R.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2026-12-30"
+        },
+        "image": "/images/1980-suzuki-gsx1100e-b0a40cf72b88-1600.webp",
+        "gallery": [],
+        "photoStatus": "approximate",
+        "photoStatusNote": "Suzuki GSX1100 donnée 1981 par le Zweiradmuseum Neckarsulm, vue entière sur fond sombre. Illustration de la première famille 16-soupapes, autre millésime que 1980 ; marché et chiffres techniques de cet exemplaire ne règlent pas la contradiction prose/tableau de l’archive. Pas une GS1000 deux soupapes, Katana ou GSX-R."
+      },
+      "media": {
+        "photo": {
+          "fileTitle": "File:1981 Suzuki GSX 1100, Deutsches Zweirad- und NSU-Museum Neckarsulm .jpg",
+          "pageId": 105135712,
+          "sourceSha1": "14071149b304327babec24533e7eb38dd849f3e9",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/1981_Suzuki_GSX_1100%2C_Deutsches_Zweirad-_und_NSU-Museum_Neckarsulm_.jpg/960px-1981_Suzuki_GSX_1100%2C_Deutsches_Zweirad-_und_NSU-Museum_Neckarsulm_.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/54/1981_Suzuki_GSX_1100%2C_Deutsches_Zweirad-_und_NSU-Museum_Neckarsulm_.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:1981_Suzuki_GSX_1100,_Deutsches_Zweirad-_und_NSU-Museum_Neckarsulm_.jpg",
+          "author": "Zweiradmuseum Neckarsulm",
+          "attribution": "",
+          "creditLine": "Own work",
+          "width": 2048,
+          "height": 1366,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "checkedAt": "2026-12-30T16:50:22.226967+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/5/54/1981_Suzuki_GSX_1100%2C_Deutsches_Zweirad-_und_NSU-Museum_Neckarsulm_.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2026-12-30T16:50:22.226967+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1980-suzuki-gsx1100e-b0a40cf72b88-480.webp",
+            "800": "/images/1980-suzuki-gsx1100e-b0a40cf72b88-800.webp",
+            "1600": "/images/1980-suzuki-gsx1100e-b0a40cf72b88-1600.webp"
+          },
+          "image": "/images/1980-suzuki-gsx1100e-b0a40cf72b88-1600.webp",
+          "match": "approximate",
+          "reviewNote": "Suzuki GSX1100 donnée 1981 par le Zweiradmuseum Neckarsulm, vue entière sur fond sombre. Illustration de la première famille 16-soupapes, autre millésime que 1980 ; marché et chiffres techniques de cet exemplaire ne règlent pas la contradiction prose/tableau de l’archive. Pas une GS1000 deux soupapes, Katana ou GSX-R.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2026-12-30"
+        },
+        "gallery": [],
+        "photoStatus": "approximate",
+        "photoStatusNote": "Suzuki GSX1100 donnée 1981 par le Zweiradmuseum Neckarsulm, vue entière sur fond sombre. Illustration de la première famille 16-soupapes, autre millésime que 1980 ; marché et chiffres techniques de cet exemplaire ne règlent pas la contradiction prose/tableau de l’archive. Pas une GS1000 deux soupapes, Katana ou GSX-R."
+      },
+      "historical_manufacturer": null,
+      "documented_construction": {
+        "year": 1980,
+        "earliest": null,
+        "latest": null,
+        "precision": "exact",
+        "source_ids": [
+          "source-37377a36"
+        ],
+        "confidence": "A",
+        "verified": true,
+        "note": "Modèle construit documenté pour 1980 ; présentation, vente et premier prototype restent indépendants."
+      }
+    },
+    {
+      "id": "1980-yamaha-xt250",
+      "name": "XT250 — première génération Monocross",
+      "aliases": [
+        "XT 250",
+        "250 XT 1980",
+        "Yamaha XT250 — première génération Monocross"
+      ],
+      "manufacturer_id": "manufacturer-46c37742",
+      "brand_id": "brand-46c37742",
+      "origin_country": "Japon",
+      "category": "motorcycle",
+      "subcategory": "gasoline",
+      "propulsion": "gasoline",
+      "specializations": [
+        "road",
+        "off_road"
+      ],
+      "historical_status": "production",
+      "existence_verified": true,
+      "variant": null,
+      "edition": null,
+      "description": "La Yamaha XT250 de 1980 est un trail léger à monocylindre quatre-temps. Son moteur SOHC à deux soupapes de 249 cm³ et sa suspension arrière Monocross visent les chemins comme les déplacements sur route. Elle reste distincte des XT500, des XT250 Serow plus récentes et des conversions de compétition.",
+      "dates": {
+        "design_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "patent_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "prototype_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "production_start_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "production_end_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "commercialization_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        }
+      },
+      "technical": {
+        "engine_type": "Monocylindre quatre-temps SOHC à deux soupapes",
+        "cylinders": 1,
+        "displacement_cc": 249,
+        "power_hp": 21,
+        "power_kw": 15.4,
+        "torque_nm": 19.6,
+        "cooling": "Air",
+        "transmission": null,
+        "gears": null,
+        "starting": null,
+        "top_speed_kmh": null,
+        "weight_kg": 114,
+        "chassis": null,
+        "brakes": null,
+        "length_mm": null,
+        "width_mm": null,
+        "height_mm": null,
+        "wheelbase_mm": null
+      },
+      "production": {
+        "units_built": null,
+        "manufacturing_countries": [],
+        "type": null,
+        "period_note": null,
+        "notes": null
+      },
+      "source_ids": [
+        "source-d9bf917c",
+        "source-a46958c9"
+      ],
+      "evidence": [
+        {
+          "id": "evidence-f6740d89",
+          "field_path": "documented_construction",
+          "value": {
+            "year": 1980,
+            "earliest": null,
+            "latest": null,
+            "precision": "exact"
+          },
+          "source_ids": [
+            "source-d9bf917c"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-91d9b595",
+          "field_path": "specializations",
+          "value": [
+            "road",
+            "off_road"
+          ],
+          "source_ids": [
+            "source-d9bf917c"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-1d63eb05",
+          "field_path": "technical.displacement_cc",
+          "value": 249,
+          "source_ids": [
+            "source-d9bf917c"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-c8922782",
+          "field_path": "technical.cylinders",
+          "value": 1,
+          "source_ids": [
+            "source-d9bf917c"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-90e49813",
+          "field_path": "technical.engine_type",
+          "value": "Monocylindre quatre-temps SOHC à deux soupapes",
+          "source_ids": [
+            "source-d9bf917c"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-e7e3ca41",
+          "field_path": "technical.cooling",
+          "value": "Air",
+          "source_ids": [
+            "source-d9bf917c"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-4356d5",
+          "field_path": "technical.power_hp",
+          "value": 21,
+          "source_ids": [
+            "source-d9bf917c"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-b9e1d4e6",
+          "field_path": "technical.power_kw",
+          "value": 15.4,
+          "source_ids": [
+            "source-d9bf917c"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-332a095e",
+          "field_path": "technical.torque_nm",
+          "value": 19.6,
+          "source_ids": [
+            "source-d9bf917c"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-12f1978f",
+          "field_path": "technical.weight_kg",
+          "value": 114,
+          "source_ids": [
+            "source-d9bf917c"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-3ad0a70a",
+          "field_path": "name",
+          "value": "XT250 — première génération Monocross",
+          "source_ids": [
+            "source-d9bf917c"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-e134ca88",
+          "field_path": "manufacturer_id",
+          "value": "manufacturer-46c37742",
+          "source_ids": [
+            "source-d9bf917c"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-1b24d110",
+          "field_path": "origin_country",
+          "value": "Japon",
+          "source_ids": [
+            "source-d9bf917c"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-98147530",
+          "field_path": "existence_verified",
+          "value": true,
+          "source_ids": [
+            "source-d9bf917c"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-96c7827d",
+          "field_path": "historical_status",
+          "value": "production",
+          "source_ids": [
+            "source-d9bf917c"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-d3156518",
+          "field_path": "category",
+          "value": "motorcycle",
+          "source_ids": [
+            "source-d9bf917c"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-9ff6783b",
+          "field_path": "subcategory",
+          "value": "gasoline",
+          "source_ids": [
+            "source-d9bf917c"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-9471ccc0",
+          "field_path": "propulsion",
+          "value": "gasoline",
+          "source_ids": [
+            "source-d9bf917c"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        }
+      ],
+      "contradictions": [],
+      "justifications": [
+        {
+          "code": "scope_of_specifications",
+          "note": "Yamaha série 1980 : 249 cm³, monocylindre quatre-temps SOHC deux soupapes à air, 21 PS/15,4 kW, 19,6 Nm, poids 114 kg sans qualification sèche/équipée inventée, Monocross. Nombre de rapports, premier prototype et bornes exactes inconnus dans ce lot. Pas de XT250/Serow à injection des années 2000, XT500 ou moteur deux-temps DT transférés. Photo de millésime non certifié ou ultérieur explicitement approximative.",
+          "source_ids": [
+            "source-d9bf917c"
+          ]
+        }
+      ],
+      "relationships": [],
+      "confidence": {
+        "global": "A",
+        "dates": "A",
+        "technical": "A",
+        "production": "A"
+      },
+      "review": {
+        "status": "verified",
+        "reviewed_at": "2026-12-30",
+        "note": "Validation limitée aux faits renseignés et à l’identité de la version ; valeurs inconnues nulles, sources et dates indépendantes conservées."
+      },
+      "history": [
+        {
+          "at": "2026-12-30",
+          "action": "integrate_1980_1980",
+          "note": "Existence et version documentées avant insertion. Les fiches antérieures ne sont pas réécrites."
+        }
+      ],
+      "legacy": {
+        "id": "1980-yamaha-xt250",
+        "brand": "Yamaha",
+        "model": "XT250 — première génération Monocross",
+        "year": null,
+        "endYear": null,
+        "country": "Japon",
+        "category": "Vintage",
+        "description": "La Yamaha XT250 de 1980 est un trail léger à monocylindre quatre-temps. Son moteur SOHC à deux soupapes de 249 cm³ et sa suspension arrière Monocross visent les chemins comme les déplacements sur route. Elle reste distincte des XT500, des XT250 Serow plus récentes et des conversions de compétition.",
+        "sourcePage": "https://global.yamaha-motor.com/showroom/cp/collection/xt250/",
+        "photo": {
+          "fileTitle": "File:1980 Yamaha XT250.JPG",
+          "pageId": 44271091,
+          "sourceSha1": "14934c6e4c27982781f1bea2567967ad59962c99",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/1980_Yamaha_XT250.JPG/960px-1980_Yamaha_XT250.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/62/1980_Yamaha_XT250.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:1980_Yamaha_XT250.JPG",
+          "author": "Rainmaker47",
+          "attribution": "",
+          "creditLine": "Own work",
+          "width": 3872,
+          "height": 2592,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "checkedAt": "2026-12-30T16:50:22.226967+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/6/62/1980_Yamaha_XT250.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2026-12-30T16:50:22.226967+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1980-yamaha-xt250-5d4723ba7e9c-480.webp",
+            "800": "/images/1980-yamaha-xt250-5d4723ba7e9c-800.webp",
+            "1600": "/images/1980-yamaha-xt250-5d4723ba7e9c-1600.webp"
+          },
+          "image": "/images/1980-yamaha-xt250-5d4723ba7e9c-1600.webp",
+          "match": "exact",
+          "reviewNote": "XT250 donnée 1980 au Yamaha Communication Plaza, par Rainmaker47. Première génération Monocross à monocylindre quatre-temps ; vue entière, autre XT et machines du musée derrière. Pas une XT250/Serow moderne à injection, une XT500 ni une DT deux-temps ; chaque pièce de restauration non certifiée.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2026-12-30"
+        },
+        "image": "/images/1980-yamaha-xt250-5d4723ba7e9c-1600.webp",
+        "gallery": [],
+        "photoStatus": "exact",
+        "photoStatusNote": "XT250 donnée 1980 au Yamaha Communication Plaza, par Rainmaker47. Première génération Monocross à monocylindre quatre-temps ; vue entière, autre XT et machines du musée derrière. Pas une XT250/Serow moderne à injection, une XT500 ni une DT deux-temps ; chaque pièce de restauration non certifiée."
+      },
+      "media": {
+        "photo": {
+          "fileTitle": "File:1980 Yamaha XT250.JPG",
+          "pageId": 44271091,
+          "sourceSha1": "14934c6e4c27982781f1bea2567967ad59962c99",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/1980_Yamaha_XT250.JPG/960px-1980_Yamaha_XT250.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/62/1980_Yamaha_XT250.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:1980_Yamaha_XT250.JPG",
+          "author": "Rainmaker47",
+          "attribution": "",
+          "creditLine": "Own work",
+          "width": 3872,
+          "height": 2592,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "checkedAt": "2026-12-30T16:50:22.226967+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/6/62/1980_Yamaha_XT250.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2026-12-30T16:50:22.226967+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1980-yamaha-xt250-5d4723ba7e9c-480.webp",
+            "800": "/images/1980-yamaha-xt250-5d4723ba7e9c-800.webp",
+            "1600": "/images/1980-yamaha-xt250-5d4723ba7e9c-1600.webp"
+          },
+          "image": "/images/1980-yamaha-xt250-5d4723ba7e9c-1600.webp",
+          "match": "exact",
+          "reviewNote": "XT250 donnée 1980 au Yamaha Communication Plaza, par Rainmaker47. Première génération Monocross à monocylindre quatre-temps ; vue entière, autre XT et machines du musée derrière. Pas une XT250/Serow moderne à injection, une XT500 ni une DT deux-temps ; chaque pièce de restauration non certifiée.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2026-12-30"
+        },
+        "gallery": [],
+        "photoStatus": "exact",
+        "photoStatusNote": "XT250 donnée 1980 au Yamaha Communication Plaza, par Rainmaker47. Première génération Monocross à monocylindre quatre-temps ; vue entière, autre XT et machines du musée derrière. Pas une XT250/Serow moderne à injection, une XT500 ni une DT deux-temps ; chaque pièce de restauration non certifiée."
+      },
+      "historical_manufacturer": null,
+      "documented_construction": {
+        "year": 1980,
+        "earliest": null,
+        "latest": null,
+        "precision": "exact",
+        "source_ids": [
+          "source-d9bf917c"
+        ],
+        "confidence": "A",
+        "verified": true,
+        "note": "Modèle construit documenté pour 1980 ; présentation, vente et premier prototype restent indépendants."
+      }
     }
   ],
   "manufacturers": [
@@ -179649,7 +181735,22 @@
         "1978-suzuki-gs1000:historical_status",
         "1978-suzuki-gs1000:category",
         "1978-suzuki-gs1000:subcategory",
-        "1978-suzuki-gs1000:propulsion"
+        "1978-suzuki-gs1000:propulsion",
+        "1980-suzuki-gsx1100e:documented_construction",
+        "1980-suzuki-gsx1100e:specializations",
+        "1980-suzuki-gsx1100e:technical.displacement_cc",
+        "1980-suzuki-gsx1100e:technical.cylinders",
+        "1980-suzuki-gsx1100e:technical.engine_type",
+        "1980-suzuki-gsx1100e:technical.cooling",
+        "1980-suzuki-gsx1100e:technical.gears",
+        "1980-suzuki-gsx1100e:name",
+        "1980-suzuki-gsx1100e:manufacturer_id",
+        "1980-suzuki-gsx1100e:origin_country",
+        "1980-suzuki-gsx1100e:existence_verified",
+        "1980-suzuki-gsx1100e:historical_status",
+        "1980-suzuki-gsx1100e:category",
+        "1980-suzuki-gsx1100e:subcategory",
+        "1980-suzuki-gsx1100e:propulsion"
       ],
       "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
     },
@@ -179977,6 +182078,261 @@
         "1979-yamaha-tz350:media"
       ],
       "notes": "Droits et identification du fichier, pas une preuve des spécifications mécaniques."
+    },
+    {
+      "id": "source-bf0206b4",
+      "url": "https://global.honda/jp/news/1980/2800227.html",
+      "title": "Honda — CB250RS MC02, communiqué du 27 février 1980, vente le 1er mars",
+      "organization": "Honda Motor",
+      "author": null,
+      "published_at": "1980-02-27",
+      "consulted_at": "2026-12-30",
+      "reliability": "A",
+      "type": "archive",
+      "confirmed_fields": [
+        "1980-honda-cb250rs:documented_construction",
+        "1980-honda-cb250rs:specializations",
+        "1980-honda-cb250rs:dates.commercialization_year",
+        "1980-honda-cb250rs:technical.displacement_cc",
+        "1980-honda-cb250rs:technical.cylinders",
+        "1980-honda-cb250rs:technical.engine_type",
+        "1980-honda-cb250rs:technical.cooling",
+        "1980-honda-cb250rs:technical.gears",
+        "1980-honda-cb250rs:technical.starting",
+        "1980-honda-cb250rs:technical.power_hp",
+        "1980-honda-cb250rs:technical.weight_kg",
+        "1980-honda-cb250rs:name",
+        "1980-honda-cb250rs:manufacturer_id",
+        "1980-honda-cb250rs:origin_country",
+        "1980-honda-cb250rs:existence_verified",
+        "1980-honda-cb250rs:historical_status",
+        "1980-honda-cb250rs:category",
+        "1980-honda-cb250rs:subcategory",
+        "1980-honda-cb250rs:propulsion"
+      ],
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    {
+      "id": "source-3c200c4c",
+      "url": "https://global.honda/jp/news/1981/2810318c.html",
+      "title": "Honda — CB250RS-Z du 18 mars 1981, évolution 26 PS et démarreur distincts",
+      "organization": "Honda Motor",
+      "author": null,
+      "published_at": "1981-03-18",
+      "consulted_at": "2026-12-30",
+      "reliability": "A",
+      "type": "archive",
+      "confirmed_fields": [],
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    {
+      "id": "source-42b0ba33",
+      "title": "File:Honda CB250RS.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Honda_CB250RS.jpg",
+      "author": "Rikita",
+      "organization": "Wikimedia Commons",
+      "published_at": null,
+      "consulted_at": "2026-12-30T16:50:22.226967+00:00",
+      "type": "iconographic",
+      "reliability": "C",
+      "confirmed_fields": [
+        "1980-honda-cb250rs:media"
+      ],
+      "notes": "Droits et identification du fichier, pas une preuve des spécifications mécaniques."
+    },
+    {
+      "id": "source-80fccd3f",
+      "title": "File:Honda CB250RS (1980) - 30455646736.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Honda_CB250RS_(1980)_-_30455646736.jpg",
+      "author": "SG2012",
+      "organization": "Wikimedia Commons",
+      "published_at": null,
+      "consulted_at": "2026-12-30T16:50:22.226967+00:00",
+      "type": "iconographic",
+      "reliability": "C",
+      "confirmed_fields": [
+        "1980-honda-cb250rs:media"
+      ],
+      "notes": "Droits et identification du fichier, pas une preuve des spécifications mécaniques."
+    },
+    {
+      "id": "source-8b796294",
+      "url": "https://global.yamaha-motor.com/showroom/cp/collection/rz250/",
+      "title": "Yamaha Communication Plaza — RZ250 de série 1980, 247 cm³",
+      "organization": "Yamaha Motor",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-30",
+      "reliability": "A",
+      "type": "archive",
+      "confirmed_fields": [
+        "1980-yamaha-rz250:documented_construction",
+        "1980-yamaha-rz250:specializations",
+        "1980-yamaha-rz250:technical.displacement_cc",
+        "1980-yamaha-rz250:technical.cylinders",
+        "1980-yamaha-rz250:technical.engine_type",
+        "1980-yamaha-rz250:technical.cooling",
+        "1980-yamaha-rz250:technical.power_hp",
+        "1980-yamaha-rz250:technical.power_kw",
+        "1980-yamaha-rz250:technical.torque_nm",
+        "1980-yamaha-rz250:technical.weight_kg",
+        "1980-yamaha-rz250:name",
+        "1980-yamaha-rz250:manufacturer_id",
+        "1980-yamaha-rz250:origin_country",
+        "1980-yamaha-rz250:existence_verified",
+        "1980-yamaha-rz250:historical_status",
+        "1980-yamaha-rz250:category",
+        "1980-yamaha-rz250:subcategory",
+        "1980-yamaha-rz250:propulsion"
+      ],
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    {
+      "id": "source-516d7489",
+      "url": "https://global.yamaha-motor.com/stories/history/stories/0021.html",
+      "title": "Yamaha History21 — présentation RZ en 1979, RZ250 lancée août 1980 et RZ350 mars 1981",
+      "organization": "Yamaha Motor",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-30",
+      "reliability": "A",
+      "type": "archive",
+      "confirmed_fields": [
+        "1980-yamaha-rz250:dates.commercialization_year",
+        "1980-yamaha-rz250:presentation_date"
+      ],
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    {
+      "id": "source-aa7c64fb",
+      "title": "File:Yamaha RZ250 2.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Yamaha_RZ250_2.jpg",
+      "author": "Rikita",
+      "organization": "Wikimedia Commons",
+      "published_at": null,
+      "consulted_at": "2026-12-30T16:50:22.226967+00:00",
+      "type": "iconographic",
+      "reliability": "C",
+      "confirmed_fields": [
+        "1980-yamaha-rz250:media"
+      ],
+      "notes": "Droits et identification du fichier, pas une preuve des spécifications mécaniques."
+    },
+    {
+      "id": "source-292c10fd",
+      "title": "File:1980 Yamaha RZ250.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:1980_Yamaha_RZ250.JPG",
+      "author": "Rainmaker47",
+      "organization": "Wikimedia Commons",
+      "published_at": null,
+      "consulted_at": "2026-12-30T16:50:22.226967+00:00",
+      "type": "iconographic",
+      "reliability": "C",
+      "confirmed_fields": [
+        "1980-yamaha-rz250:media"
+      ],
+      "notes": "Droits et identification du fichier, pas une preuve des spécifications mécaniques."
+    },
+    {
+      "id": "source-b27ee35f",
+      "url": "https://www.suzuki.co.jp/suzuki_digital_library/2_moto/ss4_031.html",
+      "title": "Suzuki Digital Library japonaise — GSX1100E 1980, incohérence prose 105 PS/tableau 100 PS",
+      "organization": "Suzuki Motor Corporation",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-30",
+      "reliability": "A",
+      "type": "archive",
+      "confirmed_fields": [],
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    {
+      "id": "source-9d023a3f",
+      "url": "https://suzukicycles.org/GSX-series/GSX1100E.shtml",
+      "title": "SuzukiCycles — alias GS1100E nord-américain et autres valeurs de masse/puissance à recouper",
+      "organization": "SuzukiCycles",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-30",
+      "reliability": "C",
+      "type": "secondary",
+      "confirmed_fields": [],
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    {
+      "id": "source-e8e0adaa",
+      "title": "File:1981 Suzuki GSX 1100, Deutsches Zweirad- und NSU-Museum Neckarsulm .jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:1981_Suzuki_GSX_1100,_Deutsches_Zweirad-_und_NSU-Museum_Neckarsulm_.jpg",
+      "author": "Zweiradmuseum Neckarsulm",
+      "organization": "Wikimedia Commons",
+      "published_at": null,
+      "consulted_at": "2026-12-30T16:50:22.226967+00:00",
+      "type": "iconographic",
+      "reliability": "C",
+      "confirmed_fields": [
+        "1980-suzuki-gsx1100e:media"
+      ],
+      "notes": "Droits et identification du fichier, pas une preuve des spécifications mécaniques."
+    },
+    {
+      "id": "source-d9bf917c",
+      "url": "https://global.yamaha-motor.com/showroom/cp/collection/xt250/",
+      "title": "Yamaha Communication Plaza — XT250 de série 1980, Monocross et 249 cm³",
+      "organization": "Yamaha Motor",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-30",
+      "reliability": "A",
+      "type": "archive",
+      "confirmed_fields": [
+        "1980-yamaha-xt250:documented_construction",
+        "1980-yamaha-xt250:specializations",
+        "1980-yamaha-xt250:technical.displacement_cc",
+        "1980-yamaha-xt250:technical.cylinders",
+        "1980-yamaha-xt250:technical.engine_type",
+        "1980-yamaha-xt250:technical.cooling",
+        "1980-yamaha-xt250:technical.power_hp",
+        "1980-yamaha-xt250:technical.power_kw",
+        "1980-yamaha-xt250:technical.torque_nm",
+        "1980-yamaha-xt250:technical.weight_kg",
+        "1980-yamaha-xt250:name",
+        "1980-yamaha-xt250:manufacturer_id",
+        "1980-yamaha-xt250:origin_country",
+        "1980-yamaha-xt250:existence_verified",
+        "1980-yamaha-xt250:historical_status",
+        "1980-yamaha-xt250:category",
+        "1980-yamaha-xt250:subcategory",
+        "1980-yamaha-xt250:propulsion"
+      ],
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    {
+      "id": "source-a46958c9",
+      "title": "File:1980 Yamaha XT250.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:1980_Yamaha_XT250.JPG",
+      "author": "Rainmaker47",
+      "organization": "Wikimedia Commons",
+      "published_at": null,
+      "consulted_at": "2026-12-30T16:50:22.226967+00:00",
+      "type": "iconographic",
+      "reliability": "C",
+      "confirmed_fields": [
+        "1980-yamaha-xt250:media"
+      ],
+      "notes": "Droits et identification du fichier, pas une preuve des spécifications mécaniques."
+    },
+    {
+      "id": "source-de64150a",
+      "url": "https://www.bmwgroup.com/en/news/general/2023/100-years-bmw-motorrad.html",
+      "title": "BMW Group — lancement R80 G/S en 1980, modèle déjà présent sous identifiant 8",
+      "organization": "BMW Group",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-30",
+      "reliability": "A",
+      "type": "archive",
+      "confirmed_fields": [],
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
     }
   ],
   "redirects": {},
@@ -183014,6 +185370,45 @@
         "construction-1979-1978-honda-cbx"
       ],
       "note": "Continuités de construction documentées, sans réécrire les fiches antérieures."
+    },
+    {
+      "at": "2026-12-30T16:50:42.908Z",
+      "action": "insert_vehicle",
+      "vehicle_id": "1980-honda-cb250rs"
+    },
+    {
+      "at": "2026-12-30T16:50:42.956Z",
+      "action": "insert_vehicle",
+      "vehicle_id": "1980-yamaha-rz250"
+    },
+    {
+      "at": "2026-12-30T16:50:43.008Z",
+      "action": "insert_vehicle",
+      "vehicle_id": "1980-suzuki-gsx1100e"
+    },
+    {
+      "at": "2026-12-30T16:50:43.058Z",
+      "action": "insert_vehicle",
+      "vehicle_id": "1980-yamaha-xt250"
+    },
+    {
+      "at": "2026-12-30",
+      "action": "append_research_batch",
+      "batch_id": "historical-1980-v1",
+      "note": "10 références de travail ; les entrées non documentées sont des candidates séparées, pas des véhicules validés."
+    },
+    {
+      "at": "2026-12-30",
+      "action": "append_annual_construction",
+      "attestation_ids": [
+        "construction-1980-1976-bmw-r100rs",
+        "construction-1980-1977-kawasaki-z650",
+        "construction-1980-1978-honda-cbx",
+        "construction-1980-1979-honda-cb900f",
+        "construction-1980-1979-ducati-pantah500",
+        "construction-1980-8"
+      ],
+      "note": "Continuités de construction documentées, sans réécrire les fiches antérieures."
     }
   ],
   "legacy_archive": [
@@ -184250,7 +186645,7 @@
       "photoStatusNote": "Document ancien du projet Butler, daté vers 1885 par Commons ; variante précoce, à distinguer de la construction documentée en 1888."
     }
   ],
-  "catalogue_release": "historical-1979-v1",
+  "catalogue_release": "historical-1980-v1",
   "research_batches": [
     {
       "id": "historical-1890-1900-v1",
@@ -313679,6 +316074,165 @@
           ]
         }
       ]
+    },
+    {
+      "id": "historical-1980-v1",
+      "title": "Inventaire annuel 1980",
+      "start": 1980,
+      "end": 1980,
+      "consulted_at": "2026-12-30",
+      "references": [
+        {
+          "reference": "001",
+          "name": "Honda CB250RS — première version japonaise à kick",
+          "requested_year": "1980",
+          "region": "Japon",
+          "decision": "added",
+          "assessment": "confirmed",
+          "vehicle_id": "1980-honda-cb250rs",
+          "group": "motorcycle",
+          "note": "La Honda CB250RS est lancée au Japon en mars 1980 comme une routière légère à monocylindre. Son quatre-temps à air de 248 cm³ développe 25 PS et s’associe à une boîte à cinq rapports. Elle se distingue du bicylindre CB250T et de la CB250RS-Z à démarreur électrique apparue ensuite.",
+          "reviewed_at": "2026-12-30",
+          "source_ids": [
+            "source-bf0206b4"
+          ]
+        },
+        {
+          "reference": "002",
+          "name": "Yamaha RZ250 — première génération",
+          "requested_year": "1980",
+          "region": "Japon",
+          "decision": "added",
+          "assessment": "confirmed",
+          "vehicle_id": "1980-yamaha-rz250",
+          "group": "motorcycle",
+          "note": "La Yamaha RZ250 de 1980 est une sportive routière à bicylindre deux-temps refroidi par liquide. Son moteur de 247 cm³ développe 35 PS et s’intègre à une partie-cycle à suspension arrière Monocross. Sa présentation en 1979 et sa commercialisation japonaise en 1980 sont distinguées de celles de la RZ350 et des RZ250R ultérieures.",
+          "reviewed_at": "2026-12-30",
+          "source_ids": [
+            "source-8b796294"
+          ]
+        },
+        {
+          "reference": "003",
+          "name": "Suzuki GSX1100E — première génération 16 soupapes",
+          "requested_year": "1980",
+          "region": "Japon",
+          "decision": "added",
+          "assessment": "confirmed",
+          "vehicle_id": "1980-suzuki-gsx1100e",
+          "group": "motorcycle",
+          "note": "La Suzuki GSX1100E documentée pour 1980 renouvelle la grosse routière quatre-cylindres de la marque. Son moteur DOHC à air de 1 074 cm³ adopte quatre soupapes par cylindre et les chambres TSCC, avec une boîte à cinq rapports. Elle reste distincte de la GS1000 à deux soupapes, de la Katana et des GSX-R ultérieures.",
+          "reviewed_at": "2026-12-30",
+          "source_ids": [
+            "source-37377a36"
+          ]
+        },
+        {
+          "reference": "004",
+          "name": "Yamaha XT250 — première génération Monocross",
+          "requested_year": "1980",
+          "region": "Japon",
+          "decision": "added",
+          "assessment": "confirmed",
+          "vehicle_id": "1980-yamaha-xt250",
+          "group": "motorcycle",
+          "note": "La Yamaha XT250 de 1980 est un trail léger à monocylindre quatre-temps. Son moteur SOHC à deux soupapes de 249 cm³ et sa suspension arrière Monocross visent les chemins comme les déplacements sur route. Elle reste distincte des XT500, des XT250 Serow plus récentes et des conversions de compétition.",
+          "reviewed_at": "2026-12-30",
+          "source_ids": [
+            "source-d9bf917c"
+          ]
+        },
+        {
+          "reference": "005",
+          "name": "R 100 RS — première série à deux amortisseurs",
+          "requested_year": "1980",
+          "region": "Allemagne",
+          "decision": "existing",
+          "assessment": "existing",
+          "vehicle_id": "1976-bmw-r100rs",
+          "group": "motorcycle",
+          "note": "Période vérifiée 1976–1984 comprenant 1980, sans nouvelle fiche ni copie des caractéristiques initiales.",
+          "reviewed_at": "2026-12-30",
+          "source_ids": [
+            "source-d25b83f9"
+          ]
+        },
+        {
+          "reference": "006",
+          "name": "Z650 B1 — quatre cylindres historique",
+          "requested_year": "1980",
+          "region": "Japon",
+          "decision": "existing",
+          "assessment": "existing",
+          "vehicle_id": "1977-kawasaki-z650",
+          "group": "motorcycle",
+          "note": "Période vérifiée 1976–1983 comprenant 1980, sans nouvelle fiche ni copie des caractéristiques initiales.",
+          "reviewed_at": "2026-12-30",
+          "source_ids": [
+            "source-349212f2"
+          ]
+        },
+        {
+          "reference": "007",
+          "name": "CBX 1000 — première série six cylindres",
+          "requested_year": "1980",
+          "region": "Japon",
+          "decision": "existing",
+          "assessment": "existing",
+          "vehicle_id": "1978-honda-cbx",
+          "group": "motorcycle",
+          "note": "Période vérifiée 1978–1982 comprenant 1980, sans nouvelle fiche ni copie des caractéristiques initiales.",
+          "reviewed_at": "2026-12-30",
+          "source_ids": [
+            "source-27d4bdfc"
+          ]
+        },
+        {
+          "reference": "008",
+          "name": "CB900F — première génération européenne",
+          "requested_year": "1980",
+          "region": "Japon",
+          "decision": "existing",
+          "assessment": "existing",
+          "vehicle_id": "1979-honda-cb900f",
+          "group": "motorcycle",
+          "note": "Dumas documente explicitement cette version sur 1979–1980 : attestation 1980 sans nouvelle fiche ni fin inventée de toute la famille, sans caractéristiques initiales projetées.",
+          "reviewed_at": "2026-12-30",
+          "source_ids": [
+            "source-241a3e71"
+          ]
+        },
+        {
+          "reference": "009",
+          "name": "500 SL Pantah — première génération",
+          "requested_year": "1980",
+          "region": "Italie",
+          "decision": "existing",
+          "assessment": "existing",
+          "vehicle_id": "1979-ducati-pantah500",
+          "group": "motorcycle",
+          "note": "MOTORRAD atteste la livrée bleu clair en 1980 après la série rouge de 1979. Même famille 500 conservée sans doublon ; caractéristiques de la moto préparée et année des photos existantes non déduites.",
+          "reviewed_at": "2026-12-30",
+          "source_ids": [
+            "source-810be9bb"
+          ]
+        },
+        {
+          "reference": "010",
+          "name": "R 80 G/S",
+          "requested_year": "1980",
+          "region": "Allemagne",
+          "decision": "existing",
+          "assessment": "existing",
+          "vehicle_id": "8",
+          "group": "motorcycle",
+          "note": "BMW Group atteste le lancement et la construction de la R80 G/S en 1980. Identifiant 8 existant conservé, aucune nouvelle fiche. Sa revue globale et ses anciennes assertions restent inchangées ; la vue annuelle est vérifiée et sans caractéristiques héritées. La photo existante est donnée 1981, pas une preuve d’équipement 1980. Pas de R80 GS Paralever ou préparation Dakar transférée.",
+          "reviewed_at": "2026-12-30",
+          "source_ids": [
+            "source-de64150a"
+          ]
+        }
+      ]
     }
   ],
   "construction_attestations": [
@@ -323667,6 +326221,169 @@
         "road"
       ],
       "note": "Période vérifiée 1978–1982 comprenant 1979, sans nouvelle fiche de millésime ni copie des caractéristiques initiales.",
+      "recorded_at": "2026-12-30"
+    },
+    {
+      "id": "construction-1980-1976-bmw-r100rs",
+      "vehicle_id": "1976-bmw-r100rs",
+      "verified": true,
+      "date": {
+        "year": 1980,
+        "earliest": null,
+        "latest": null,
+        "precision": "exact",
+        "source_ids": [
+          "source-d25b83f9"
+        ],
+        "confidence": "A",
+        "verified": true,
+        "note": "Période vérifiée 1976–1984 comprenant 1980, sans nouvelle fiche ni copie des caractéristiques initiales."
+      },
+      "source_ids": [
+        "source-d25b83f9"
+      ],
+      "confidence": "A",
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "Période vérifiée 1976–1984 comprenant 1980, sans nouvelle fiche ni copie des caractéristiques initiales.",
+      "recorded_at": "2026-12-30"
+    },
+    {
+      "id": "construction-1980-1977-kawasaki-z650",
+      "vehicle_id": "1977-kawasaki-z650",
+      "verified": true,
+      "date": {
+        "year": 1980,
+        "earliest": null,
+        "latest": null,
+        "precision": "exact",
+        "source_ids": [
+          "source-349212f2"
+        ],
+        "confidence": "B",
+        "verified": true,
+        "note": "Période vérifiée 1976–1983 comprenant 1980, sans nouvelle fiche ni copie des caractéristiques initiales."
+      },
+      "source_ids": [
+        "source-349212f2"
+      ],
+      "confidence": "B",
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "Période vérifiée 1976–1983 comprenant 1980, sans nouvelle fiche ni copie des caractéristiques initiales.",
+      "recorded_at": "2026-12-30"
+    },
+    {
+      "id": "construction-1980-1978-honda-cbx",
+      "vehicle_id": "1978-honda-cbx",
+      "verified": true,
+      "date": {
+        "year": 1980,
+        "earliest": null,
+        "latest": null,
+        "precision": "exact",
+        "source_ids": [
+          "source-27d4bdfc"
+        ],
+        "confidence": "A",
+        "verified": true,
+        "note": "Période vérifiée 1978–1982 comprenant 1980, sans nouvelle fiche ni copie des caractéristiques initiales."
+      },
+      "source_ids": [
+        "source-27d4bdfc"
+      ],
+      "confidence": "A",
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "Période vérifiée 1978–1982 comprenant 1980, sans nouvelle fiche ni copie des caractéristiques initiales.",
+      "recorded_at": "2026-12-30"
+    },
+    {
+      "id": "construction-1980-1979-honda-cb900f",
+      "vehicle_id": "1979-honda-cb900f",
+      "verified": true,
+      "date": {
+        "year": 1980,
+        "earliest": null,
+        "latest": null,
+        "precision": "exact",
+        "source_ids": [
+          "source-241a3e71"
+        ],
+        "confidence": "B",
+        "verified": true,
+        "note": "Dumas documente explicitement cette version sur 1979–1980 : attestation 1980 sans nouvelle fiche ni fin inventée de toute la famille, sans caractéristiques initiales projetées."
+      },
+      "source_ids": [
+        "source-241a3e71"
+      ],
+      "confidence": "B",
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "Dumas documente explicitement cette version sur 1979–1980 : attestation 1980 sans nouvelle fiche ni fin inventée de toute la famille, sans caractéristiques initiales projetées.",
+      "recorded_at": "2026-12-30"
+    },
+    {
+      "id": "construction-1980-1979-ducati-pantah500",
+      "vehicle_id": "1979-ducati-pantah500",
+      "verified": true,
+      "date": {
+        "year": 1980,
+        "earliest": null,
+        "latest": null,
+        "precision": "exact",
+        "source_ids": [
+          "source-810be9bb"
+        ],
+        "confidence": "B",
+        "verified": true,
+        "note": "MOTORRAD atteste la livrée bleu clair en 1980 après la série rouge de 1979. Même famille 500 conservée sans doublon ; caractéristiques de la moto préparée et année des photos existantes non déduites."
+      },
+      "source_ids": [
+        "source-810be9bb"
+      ],
+      "confidence": "B",
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "MOTORRAD atteste la livrée bleu clair en 1980 après la série rouge de 1979. Même famille 500 conservée sans doublon ; caractéristiques de la moto préparée et année des photos existantes non déduites.",
+      "recorded_at": "2026-12-30"
+    },
+    {
+      "id": "construction-1980-8",
+      "vehicle_id": "8",
+      "verified": true,
+      "date": {
+        "year": 1980,
+        "earliest": null,
+        "latest": null,
+        "precision": "exact",
+        "source_ids": [
+          "source-de64150a"
+        ],
+        "confidence": "A",
+        "verified": true,
+        "note": "BMW Group atteste le lancement et la construction de la R80 G/S en 1980. Identifiant 8 existant conservé, aucune nouvelle fiche. Sa revue globale et ses anciennes assertions restent inchangées ; la vue annuelle est vérifiée et sans caractéristiques héritées. La photo existante est donnée 1981, pas une preuve d’équipement 1980. Pas de R80 GS Paralever ou préparation Dakar transférée."
+      },
+      "source_ids": [
+        "source-de64150a"
+      ],
+      "confidence": "A",
+      "historical_status": "production",
+      "specializations": [
+        "road",
+        "off_road"
+      ],
+      "note": "BMW Group atteste le lancement et la construction de la R80 G/S en 1980. Identifiant 8 existant conservé, aucune nouvelle fiche. Sa revue globale et ses anciennes assertions restent inchangées ; la vue annuelle est vérifiée et sans caractéristiques héritées. La photo existante est donnée 1981, pas une preuve d’équipement 1980. Pas de R80 GS Paralever ou préparation Dakar transférée.",
       "recorded_at": "2026-12-30"
     }
   ]

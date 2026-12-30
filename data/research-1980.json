@@ -1,0 +1,159 @@
+{
+  "id": "historical-1980-v1",
+  "title": "Inventaire annuel 1980",
+  "start": 1980,
+  "end": 1980,
+  "consulted_at": "2026-12-30",
+  "references": [
+    {
+      "reference": "001",
+      "name": "Honda CB250RS — première version japonaise à kick",
+      "requested_year": "1980",
+      "region": "Japon",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1980-honda-cb250rs",
+      "group": "motorcycle",
+      "source_keys": [
+        "cb250rs"
+      ],
+      "note": "La Honda CB250RS est lancée au Japon en mars 1980 comme une routière légère à monocylindre. Son quatre-temps à air de 248 cm³ développe 25 PS et s’associe à une boîte à cinq rapports. Elle se distingue du bicylindre CB250T et de la CB250RS-Z à démarreur électrique apparue ensuite.",
+      "reviewed_at": "2026-12-30"
+    },
+    {
+      "reference": "002",
+      "name": "Yamaha RZ250 — première génération",
+      "requested_year": "1980",
+      "region": "Japon",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1980-yamaha-rz250",
+      "group": "motorcycle",
+      "source_keys": [
+        "rz250"
+      ],
+      "note": "La Yamaha RZ250 de 1980 est une sportive routière à bicylindre deux-temps refroidi par liquide. Son moteur de 247 cm³ développe 35 PS et s’intègre à une partie-cycle à suspension arrière Monocross. Sa présentation en 1979 et sa commercialisation japonaise en 1980 sont distinguées de celles de la RZ350 et des RZ250R ultérieures.",
+      "reviewed_at": "2026-12-30"
+    },
+    {
+      "reference": "003",
+      "name": "Suzuki GSX1100E — première génération 16 soupapes",
+      "requested_year": "1980",
+      "region": "Japon",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1980-suzuki-gsx1100e",
+      "group": "motorcycle",
+      "source_keys": [
+        "gsx1100e"
+      ],
+      "note": "La Suzuki GSX1100E documentée pour 1980 renouvelle la grosse routière quatre-cylindres de la marque. Son moteur DOHC à air de 1 074 cm³ adopte quatre soupapes par cylindre et les chambres TSCC, avec une boîte à cinq rapports. Elle reste distincte de la GS1000 à deux soupapes, de la Katana et des GSX-R ultérieures.",
+      "reviewed_at": "2026-12-30"
+    },
+    {
+      "reference": "004",
+      "name": "Yamaha XT250 — première génération Monocross",
+      "requested_year": "1980",
+      "region": "Japon",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1980-yamaha-xt250",
+      "group": "motorcycle",
+      "source_keys": [
+        "xt250"
+      ],
+      "note": "La Yamaha XT250 de 1980 est un trail léger à monocylindre quatre-temps. Son moteur SOHC à deux soupapes de 249 cm³ et sa suspension arrière Monocross visent les chemins comme les déplacements sur route. Elle reste distincte des XT500, des XT250 Serow plus récentes et des conversions de compétition.",
+      "reviewed_at": "2026-12-30"
+    },
+    {
+      "reference": "005",
+      "name": "R 100 RS — première série à deux amortisseurs",
+      "requested_year": "1980",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1976-bmw-r100rs",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-d25b83f9"
+      ],
+      "note": "Période vérifiée 1976–1984 comprenant 1980, sans nouvelle fiche ni copie des caractéristiques initiales.",
+      "reviewed_at": "2026-12-30"
+    },
+    {
+      "reference": "006",
+      "name": "Z650 B1 — quatre cylindres historique",
+      "requested_year": "1980",
+      "region": "Japon",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1977-kawasaki-z650",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-349212f2"
+      ],
+      "note": "Période vérifiée 1976–1983 comprenant 1980, sans nouvelle fiche ni copie des caractéristiques initiales.",
+      "reviewed_at": "2026-12-30"
+    },
+    {
+      "reference": "007",
+      "name": "CBX 1000 — première série six cylindres",
+      "requested_year": "1980",
+      "region": "Japon",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1978-honda-cbx",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-27d4bdfc"
+      ],
+      "note": "Période vérifiée 1978–1982 comprenant 1980, sans nouvelle fiche ni copie des caractéristiques initiales.",
+      "reviewed_at": "2026-12-30"
+    },
+    {
+      "reference": "008",
+      "name": "CB900F — première génération européenne",
+      "requested_year": "1980",
+      "region": "Japon",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1979-honda-cb900f",
+      "group": "motorcycle",
+      "source_keys": [
+        "cb900f-1980"
+      ],
+      "note": "Dumas documente explicitement cette version sur 1979–1980 : attestation 1980 sans nouvelle fiche ni fin inventée de toute la famille, sans caractéristiques initiales projetées.",
+      "reviewed_at": "2026-12-30"
+    },
+    {
+      "reference": "009",
+      "name": "500 SL Pantah — première génération",
+      "requested_year": "1980",
+      "region": "Italie",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1979-ducati-pantah500",
+      "group": "motorcycle",
+      "source_keys": [
+        "pantah-1980"
+      ],
+      "note": "MOTORRAD atteste la livrée bleu clair en 1980 après la série rouge de 1979. Même famille 500 conservée sans doublon ; caractéristiques de la moto préparée et année des photos existantes non déduites.",
+      "reviewed_at": "2026-12-30"
+    },
+    {
+      "reference": "010",
+      "name": "R 80 G/S",
+      "requested_year": "1980",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "8",
+      "group": "motorcycle",
+      "source_keys": [
+        "bmw-existing-1980"
+      ],
+      "note": "BMW Group atteste le lancement et la construction de la R80 G/S en 1980. Identifiant 8 existant conservé, aucune nouvelle fiche. Sa revue globale et ses anciennes assertions restent inchangées ; la vue annuelle est vérifiée et sans caractéristiques héritées. La photo existante est donnée 1981, pas une preuve d’équipement 1980. Pas de R80 GS Paralever ou préparation Dakar transférée.",
+      "reviewed_at": "2026-12-30"
+    }
+  ]
+}

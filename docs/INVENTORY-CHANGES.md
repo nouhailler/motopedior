@@ -261,3 +261,7 @@ Quatre fiches : Honda CBX 1000, Yamaha SR500, Suzuki GS1000 et Kawasaki Z1-R ; s
 ## 1979 — 30 décembre 2026
 
 Quatre fiches : Honda CB900F, Kawasaki Z1300, Ducati 500 Pantah et Yamaha TZ350 client ; sept photos créditées, trois continuités et **393 véhicules**. Marchés/unités et préparations distingués, photos d’autres millésimes annotées ; six originaux et un aperçu TZ350 après limite de taille, sans agrandissement. Snapshot des 389 véhicules, six tests dédiés, anciens modèles/médias préservés. **446 tests JavaScript et cinq Python**, build et restitution de **7 399 616 octets** depuis quatre parties sous 6 Mio. **1978 poussé dans 52845fc avant 1979** ; ajouts 1979 initialement locaux, inclus dans la livraison Git avant 1980. [Sources, crédits et limites](inventories/1979.md).
+
+## 1980 — 30 décembre 2026
+
+Quatre fiches : Honda CB250RS, Yamaha RZ250, Suzuki GSX1100E et Yamaha XT250 ; six photos créditées, six attestations existantes et **397 véhicules**. BMW R80 G/S id8 réutilisée sans doublon : preuve annuelle 1980, revue globale et données brutes inchangées, photo 1981 signalée. Dates RZ, versions RS/RS-Z, conflits Suzuki et générations XT distingués. Snapshot des 393 véhicules, six tests dédiés, anciens modèles/médias préservés. **452 tests JavaScript et cinq Python**, build et restitution de **7 477 185 octets** depuis quatre parties sous 6 Mio. **1979 poussé dans 7d72368 avant 1980** ; ajouts 1980, initialement locaux, inclus dans la livraison Git avant 1981. [Sources, crédits et limites](inventories/1980.md).
