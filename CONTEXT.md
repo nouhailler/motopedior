@@ -1,6 +1,6 @@
 # 🧭 CONTEXT — MotoPedia
 
-**État de référence : 30 décembre 2026, Europe/Zurich. Version applicative : v1.1.0. Dernier lot annuel intégré : 1977.** Ce fichier sert à reprendre le projet sans perdre ses choix documentaires, les travaux réalisés ni les tâches restantes. Les détails par modèle restent dans les JSON et rapports liés : les résumer ici ne les remplace pas.
+**État de référence : 30 décembre 2026, Europe/Zurich. Version applicative : v1.1.0. Dernier lot annuel intégré : 1978.** Ce fichier sert à reprendre le projet sans perdre ses choix documentaires, les travaux réalisés ni les tâches restantes. Les détails par modèle restent dans les JSON et rapports liés : les résumer ici ne les remplace pas.
 
 ## 1. 🎯 Demande et direction du produit
 
@@ -15,23 +15,23 @@ Fonctions demandées et conservées : menu hamburger par catégorie, paramètres
 | Indicateur | Valeur et périmètre |
 | --- | --- |
 | Version applicative | **v1.1.0** (`package.json`, `dist/version.json`) |
-| Véhicules historiques | 385, dans `public/inventory.json` |
-| Revue des fiches | 351 `verified`, 7 `in_review`, 27 `unreviewed` |
-| Existence documentée | 365 `existence_verified:true` ; ce champ ne signifie pas revue globale terminée |
+| Véhicules historiques | 389, dans `public/inventory.json` |
+| Revue des fiches | 355 `verified`, 7 `in_review`, 27 `unreviewed` |
+| Existence documentée | 369 `existence_verified:true` ; ce champ ne signifie pas revue globale terminée |
 | Constructeurs / marques | 106 / 107 |
-| Sources | 999 |
-| Lots de recherche | 58 |
-| Attestations annuelles | 376 |
+| Sources | 1012 |
+| Lots de recherche | 59 |
+| Attestations annuelles | 380 |
 | Références encore ouvertes | 1 163 lignes `pending`, hors lignes `assessment:rejected` ; elles ne correspondent pas à 1 163 modèles uniques |
-| Catalogue média `public/motos.json` | 385 lignes : 74 photos principales `exact`, 223 `approximate`, 88 `none` |
-| Médias du catalogue photo | 348 utilisations de photos, 345 fichiers sources distincts, 1041 chemins WebP distincts |
-| Médias inscrits dans le seul inventaire historique | 263 fiches illustrées, 122 sans photo ; 314 utilisations de photos et 939 chemins WebP |
-| Catalogue historique compacté en production | 7 246 821 octets ; quatre parties précachées, maximum 2 357 626 octets par partie, sous 6 Mio (6 291 456 octets) |
-| Validation courante | 434 tests JavaScript + 5 tests Python réussis ; compilation et vérification du précache réussies |
+| Catalogue média `public/motos.json` | 389 lignes : 76 photos principales `exact`, 225 `approximate`, 88 `none` |
+| Médias du catalogue photo | 354 utilisations de photos, 351 fichiers sources distincts, 1059 chemins WebP distincts |
+| Médias inscrits dans le seul inventaire historique | 267 fiches illustrées, 122 sans photo ; 320 utilisations de photos et 957 chemins WebP |
+| Catalogue historique compacté en production | 7 320 949 octets ; quatre parties précachées, maximum 2 353 422 octets par partie, sous 6 Mio (6 291 456 octets) |
+| Validation courante | 440 tests JavaScript + 5 tests Python réussis ; compilation et vérification du précache réussies |
 
 La différence entre les deux compteurs photo est attendue dans l’architecture actuelle : `src/main.jsx` complète les fiches historiques sans photo autorisée avec les médias approuvés de `motos.json`. Une photo historique déjà approuvée reste prioritaire. Ne pas supprimer ce raccordement, ne pas annoncer 122 absences dans l’interface à partir du seul inventaire, et ne pas remplacer globalement les fiches locales pour aligner artificiellement les fichiers.
 
-La progression des lots s’arrête à 1977 ; le catalogue conserve des modèles modernes de la démo d’origine, dont les dates et données n’ont pas toutes été validées. Il ne faut donc pas confondre dernière année de recherche intégrée, année portée par un identifiant, année de présentation et première construction prouvée.
+La progression des lots s’arrête à 1978 ; le catalogue conserve des modèles modernes de la démo d’origine, dont les dates et données n’ont pas toutes été validées. Il ne faut donc pas confondre dernière année de recherche intégrée, année portée par un identifiant, année de présentation et première construction prouvée.
 
 ## 3. ✅ Ce qui a été livré
 
@@ -369,6 +369,21 @@ Sept originaux inspectés et importés, **21 WebP sans agrandissement**. joel, M
 
 Snapshot des **381 véhicules**, test 1976 figé ; anciens modèles, sources, médias et **918 chemins historiques/1020 chemins média** préservés. **434 tests JavaScript + cinq Python**, build et restitution de **7 246 821 octets** depuis quatre parties sous 6 Mio (maximum 2 357 626). Métadonnées v1.1.0 / 385 motos, pas de nouvelle recette navigateur/mobile/Lighthouse. **1976 commité et poussé sur main dans d41676b avant 1977** ; ajouts 1977, initialement locaux, inclus dans la livraison Git avant 1978, aucun déploiement annoncé. Prochain lot : **1978**.
 
+### 3.23 Lot 1978 — 30 décembre 2026
+
+**Honda CBX 1000, Yamaha SR500, Suzuki GS1000 et Kawasaki Z1-R**, six photos locales et **389 véhicules**. Quatre continuités, huit fiches/familles et huit références sans nouvelle piste différée. [Sources, crédits et limites](docs/inventories/1978.md).
+
+- CBX : Honda Brésil atteste lancement début **1978**, production **1978–1982**, six cylindres DOHC et **105 CV**. Le nom 1050 est nominal, **1047 cm³** corroborés par Honda Italia et le National Motor Museum, notices titrées **1979**. Moteur quatre-temps à air/24 soupapes confirmé dans Honda Italia ; histoire Pro-Link **1981**, masse 247 kg, boîte et couple de cette page non attribués à la configuration 1978. Pas de conversion 105 CV/105 bhp musée, kW inconnus ; prototype inconnu et RC166/CBX400/550 distinctes. Deux vues données 1978, domaine public déclaré de l’une, pas déduit de l’âge.
+- SR500 : Yamaha série **1978**, monocylindre quatre-temps SOHC deux soupapes à air **499 cm³**, **32 PS/23,5 kW**, 36,3 Nm, **158 kg non qualifiés**. Routière distincte de XT500 et SR400 ; boîte/prototype inconnus, freinage non généralisé entre marchés. Vue entière sans millésime certifié `approximate`, préparations café racer/modifiée rejetées.
+- GS1000 : seul tableau Suzuki **1978**, **997 cm³**, quatre cylindres DOHC deux soupapes à air, cinq rapports, **87 PS/64 kW**, 83,4 Nm, **234 kg à sec**. Tableau GSX1100E 1980, chiffres Yoshimura de course et arbre de GS1000G non transférés. Vue GS1000S au musée Barber signalée comme autre version de famille, `approximate` ; chercher une GS1000 routière initiale sans tête de fourche.
+- Z1-R : Kawasaki Heritage gamme **1978**, **90 horsepower**, kW inconnus ; source Kawasaki polonaise **1015 cm³**, JUST BIKES B pour quatre cylindres DOHC à air/cinq rapports/chaîne. Sortie fin 1977 dans cette revue distinguée du millésime constructeur ; présentation/prototype/début exact inconnus. Ne pas recopier son tableau incohérent compression/couple/carburateurs, masse laissée inconnue. Réservoir initial 13 l distinct des 20 l ultérieurs, Z1R-TC turbo distincte. Vue principale Rikita donnée 1978 en 1600 px, vue latérale Massabossa de type D1 en galerie seulement (640 px).
+
+R100RS **1976–1984** et Z650 **1976–1983** réutilisées. GS750 : double disque **janvier 1978**, GS750E à roues moulées **juillet 1978** ; GS550E attestée **1978**. Ces évolutions de famille ne créent pas de doublons ni de réécriture des chiffres initiaux ; vues annuelles sans techniques héritées. **R90S non prolongée après 1976, GX750II non reportée après sa preuve 1977**. /5/T120 et audit T120 conservés, anciennes pistes inchangées : **1 163 références ouvertes**, 88 fiches publiées sans photo.
+
+Six originaux inspectés et importés, **18 WebP sans agrandissement**. Andrés Teixidó, Calreyn88, Addvisor, Mike Schinkel, Rikita et Massabossa crédités ; domaine public déclaré, BY 2.0, BY-SA 3.0/4.0. CBX principale 1024 px, Z1-R latérale 640 px en galerie ; quatre autres sources atteignent 1600 px. Conversions et réserves publiées, aucun droit déduit de l’âge.
+
+Snapshot des **385 véhicules**, test 1977 figé ; anciens modèles, sources, médias et **939 chemins historiques/1041 chemins média** préservés. **440 tests JavaScript + cinq Python**, build et restitution de **7 320 949 octets** depuis quatre parties sous 6 Mio (maximum 2 353 422). Métadonnées v1.1.0 / 389 motos, pas de nouvelle recette navigateur/mobile/Lighthouse. **1977 commité et poussé sur main dans 809e74d avant 1978** ; ajouts 1978, initialement locaux, inclus dans la livraison Git avant 1979, aucun déploiement annoncé. Prochain lot : **1979**.
+
 ## 4. 📷 Règles impératives pour les photos
 
 Wikimedia Commons est la source principale ; Wikipédia est complémentaire pour la documentation. L’import utilise l’API Commons, notamment `imageinfo` et `extmetadata`. Pour chaque fichier : miniature, original haute définition, auteur, licence, page originale, description, dimensions et empreinte SHA1 sont conservés.
@@ -445,17 +460,17 @@ Le manifest définit MotoPedia, langue française, mode standalone, couleurs et 
 
 Le budget de précache **par ressource** reste de 6 Mio, distinct du poids total du précache ou des photos. Depuis 1964, `scripts/offline-catalog-build.mjs` partitionne le texte UTF-8 du catalogue en portions de 2 Mio, encodées en chaînes JSON, avec noms dépendant du contenu et index révisionné. `src/offline-catalog.js` reconstitue `/inventory.json` via le seul `matchPrecache` actif, sans mélange d’anciennes versions ni catalogue partiel ; une erreur renvoie 503. `HistoryProvider` et IndexedDB gardent leur format complet. L’installation Workbox doit réussir avant activation de l’ensemble nouveau. [Architecture et procédure](docs/OFFLINE-CATALOG.md).
 
-État 1977 : **7 246 821 octets**, quatre parties, maximum **2 357 626 octets** par partie. Le build compare la restitution complète et la source ; six tests couvrent Unicode, pertes, parties manquantes/tronquées, index invalides et générations différentes. Ce découpage ne réduit pas la mémoire ni ne crée une pagination ; le poids total et les quotas restent à mesurer.
+État 1978 : **7 320 949 octets**, quatre parties, maximum **2 353 422 octets** par partie. Le build compare la restitution complète et la source ; six tests couvrent Unicode, pertes, parties manquantes/tronquées, index invalides et générations différentes. Ce découpage ne réduit pas la mémoire ni ne crée une pagination ; le poids total et les quotas restent à mesurer.
 
 `npm run test:pwa` prépare une recette Chromium avec profil jetable, ancien catalogue de 332 fiches, note et favoris, coupure réseau et partie manquante. **Cette recette réelle n’a pas été exécutée** : le contrôle automatique d’autorisation a signalé une limite d’utilisation, sans conclure à un risque. Ne pas contourner cette étape ni revendiquer un succès navigateur. Son code a seulement été vérifié syntaxiquement.
 
-## 7. 🛠️ Procédure de reprise pour 1978 et les lots suivants
+## 7. 🛠️ Procédure de reprise pour 1979 et les lots suivants
 
 ### Avant de modifier les données
 
 1. Vérifier branche, changements locaux et état distant. Conserver les travaux déjà présents. Ne pas lancer une régénération initiale sur un inventaire enrichi.
 2. Lire le dernier rapport annuel, les tests correspondants et les sources pertinentes. Rechercher les modèles/familles et alias existants avant chaque proposition.
-3. Pour le prochain lot, figer l’inventaire courant dans `data/migrations/catalogue-385-before-1978.json`, puis faire lire cet état au test 1977. Ne pas modifier les snapshots anciens pour faire passer un test.
+3. Pour le prochain lot, figer l’inventaire courant dans `data/migrations/catalogue-389-before-1979.json`, puis faire lire cet état au test 1978. Ne pas modifier les snapshots anciens pour faire passer un test.
 4. Définir une sélection documentée, sans prétendre à l’exhaustivité. Sources de constructeur, archives, musées et littérature spécialisée ; Wikipédia en complément. Consigner aussi les décisions négatives/incertaines.
 5. Séparer années de présentation, de prototype, de production, de vente et de millésime. Vérifier la version et les chiffres au champ.
 
@@ -464,7 +479,7 @@ Le budget de précache **par ressource** reste de 6 Mio, distinct du poids total
 6. Créer les fichiers `verified`, `research`, préparation/import et tests de la nouvelle année, en reprenant le mécanisme existant et en adaptant réellement son périmètre.
 7. Dédupliquer les constructeurs, marques et familles. Ajouter une attestation annuelle aux modèles existants seulement si une preuve explicite couvre l’année. Ne pas prolonger une période ouverte par défaut.
 8. Découvrir les images Commons via API, archiver les candidats, vérifier visuellement chaque finaliste et ses droits, noter tous les écarts de version/millésime.
-9. **Publier dans un répertoire isolé**, par exemple `/tmp/mp1978-media`, puis fusionner avec le catalogue existant. `commons_sync.publish` retire les assets qu’il ne référence plus : l’exécuter directement sur toute la bibliothèque pourrait supprimer des images d’anciens lots.
+9. **Publier dans un répertoire isolé**, par exemple `/tmp/mp1979-media`, puis fusionner avec le catalogue existant. `commons_sync.publish` retire les assets qu’il ne référence plus : l’exécuter directement sur toute la bibliothèque pourrait supprimer des images d’anciens lots.
 10. Le staging temporaire n’est pas une archive : conserver candidats, décisions, sources et scripts dans le dépôt. Prévoir une reprise après échec API/téléchargement.
 11. Fusionner les données médias puis importer l’historique ; vérifier que les anciennes fiches et leurs assets sont intacts, que les galeries sont créditées et qu’aucune substitution de modèle n’a été faite.
 
@@ -489,11 +504,13 @@ npm run build
 npm run preview         # servir le build pour la recette PWA
 ```
 
-Reproduction du dernier lot : voir [1977](docs/inventories/1977.md). Pour les futurs lots, ajouter explicitement les commandes à `package.json`. `npm run migrate:history` correspond à la migration initiale ; ce n’est pas la commande pour ajouter une année. Les collectes éditoriales distantes ne s’exécutent jamais à l’ouverture de l’application.
+Reproduction du dernier lot : voir [1978](docs/inventories/1978.md). Pour les futurs lots, ajouter explicitement les commandes à `package.json`. `npm run migrate:history` correspond à la migration initiale ; ce n’est pas la commande pour ajouter une année. Les collectes éditoriales distantes ne s’exécutent jamais à l’ouverture de l’application.
 
 ## 8. 🧩 Ce qu’il reste à faire
 
 ### Priorité A — photos, identification et dossiers ouverts
+
+- Trouver une **GS1000 routière initiale 1978** sans substituer S/G/R, et une **SR500 1978** certifiée. Améliorer les vues CBX 1024 px et Z1-R latérale 640 px tout en conservant leurs réserves/droits. Approfondir unités et chiffres CBX/Z1-R sur des documents de première version ; ne pas copier Pro-Link 1981, masse de notice 1979 ni turbo. Évolutions GS750E/GS550E attestées 1978 sans réécrire 1976/1977 ; une nouvelle preuve reste nécessaire pour GX750II au-delà de 1977.
 
 - Obtenir des vues certifiées **Hawk II japonaise de mai 1977** et **GS550 initiale 1977**, sans substituer Hondamatic, Hawk III, Super Four ou GS550E. Approfondir chronologie Z650 (Tokyo 1975 mentionné sans recoupement, lancement presse 1976, gamme 1977), unités de puissance et variantes ; conserver la distinction Passol thermique/électrique et Passola. Évolution GX750II attestée en 1977 sans reporter ses 67 PS sur 1976.
 
@@ -514,7 +531,7 @@ Reproduction du dernier lot : voir [1977](docs/inventories/1977.md). Pour les fu
 - Rechercher une photo routière réutilisable de **T350 1969** : référence confirmée au registre mais non publiée, candidate de course rejetée. Conserver le tableau initial (141 kg à sec), distinct de GT350 1971.
 
 - Traiter les **88 fiches sans photo validée** listées plus bas. Chercher d’abord Commons, puis musées, archives et contributeurs si leurs droits sont adaptés. Une photo seulement disponible sous restrictions ne clôt pas la tâche.
-- Améliorer les **223 correspondances approximatives** du catalogue média : photo exacte du modèle, millésime/version documentés et meilleure qualité quand possible. Une image techniquement nette peut rester historiquement approximative.
+- Améliorer les **225 correspondances approximatives** du catalogue média : photo exacte du modèle, millésime/version documentés et meilleure qualité quand possible. Une image techniquement nette peut rester historiquement approximative.
 - Reprendre les **1 163 références ouvertes** par lot, en évitant les doublons et les conclusions tirées de simples listes de constructeurs. Les **108 de 1923** restent ouvertes dans le registre actuel : la demande antérieure n’est pas considérée comme entièrement résolue.
 - Revoir les 34 fiches non entièrement vérifiées, leurs assertions et contradictions, dont les références pionnières incertaines et les données modernes de départ. Une existence documentée ne valide pas toutes les dates et spécifications.
 - Améliorer les vues 1964–1966 : obtenir des photos documentées de C50 OHC dans sa configuration japonaise initiale de 1966, de CS90 japonaise initiale, de YA-6/YDS-3 de première série et de Continental GT 250 non carénée de 1965. Reprendre les explorations C65/CT200 avec des fichiers réellement identifiés, sans substituer une Honda 65 ambiguë ou une CT110.
@@ -526,7 +543,7 @@ Reproduction du dernier lot : voir [1977](docs/inventories/1977.md). Pour les fu
 
 ### Priorité B — couverture historique
 
-- Prochain lot chronologique : **1978**, puis poursuite des décennies suivantes selon les demandes et les sources.
+- Prochain lot chronologique : **1979**, puis poursuite des décennies suivantes selon les demandes et les sources.
 - Auditer les années peu couvertes et les pays sous-représentés ; une petite sélection annuelle n’est pas une liste mondiale complète.
 - **1927** n’a pas de lot dédié dans le registre courant. Des périodes de modèles peuvent croiser l’année sans constituer un inventaire annuel.
 - **1929** possède un importeur inachevé `scripts/add-1929.mjs` et un snapshot, mais pas de lot `verified/research-1929` ni de lot importé enregistré. Le [rapport 1930](docs/inventories/1930.md) le signalait déjà. Certaines familles couvrent 1929 ; ne pas les recréer au moment de compléter l’année.
@@ -562,9 +579,9 @@ Reproduction du dernier lot : voir [1977](docs/inventories/1977.md). Pour les fu
 
 Dépôt : [nouhailler/motopedior](https://github.com/nouhailler/motopedior). Branche de travail de cette livraison : `main`. Les récupérations distantes sont faites avant la synchronisation ; ne pas employer de push forcé ni écraser des fichiers locaux.
 
-Validation effectuée le 30 décembre 2026 : **434 tests JavaScript et 5 tests Python**, 64 modules JavaScript en groupes sans double comptage du test ciblé. Build et restitution du catalogue de **7 246 821 octets** depuis quatre parties précachées réussis. Sept originaux 1977 et WebP inspectés ; quatre sources limitées à 1200/1024/800/1152 px, trois à 1600 px, sans agrandissement. Les 918 chemins historiques et 1020 chemins média antérieurs restent accessibles ; anciens véhicules/marques/constructeurs/sources préservés. Métadonnées applicatives v1.1.0, 385 motos. Pas de nouvelle recette navigateur/mobile/Lighthouse ; résultats distants historiques, limites et pistes antérieures conservées.
+Validation effectuée le 30 décembre 2026 : **440 tests JavaScript et 5 tests Python**, 65 modules JavaScript en groupes sans double comptage du test ciblé. Build et restitution du catalogue de **7 320 949 octets** depuis quatre parties précachées réussis. Six originaux 1978 et WebP inspectés ; CBX principale limitée à 1024 px, Z1-R latérale 640 px en galerie, quatre autres à 1600 px sans agrandissement. Les 939 chemins historiques et 1041 chemins média antérieurs restent accessibles ; anciens véhicules/marques/constructeurs/sources préservés. Métadonnées applicatives v1.1.0, 389 motos. Pas de nouvelle recette navigateur/mobile/Lighthouse ; résultats distants historiques, limites et pistes antérieures conservées.
 
-Les confirmations d’un commit et d’un push sont à lire dans l’historique Git. Le 24 décembre, le travail 1959–1972 a été commité (`4476de9`) puis fusionné avec le commit GitHub `31149df` (interface v1.1.0). Les conflits documentaires, service worker et configuration ont été résolus en conservant les deux apports. Build, métadonnées 367 motos, précache, quatre tests d’interface et six tests hors ligne revérifiés après fusion. Le lot 1973 a ensuite été commité et poussé le 24 décembre (`0aaf5b4`) ; la branche était propre et synchronisée avant de commencer 1974. Le lot 1974 a été commité et poussé dans `603cf8c`. À l’ouverture de la demande suivante, fetch/comparaison/push ont confirmé un dépôt propre et synchronisé (aucun commit vide). Le lot 1975, avec données, photos, scripts, tests et documentation, a été commité et poussé sur `main` dans **83dbdaf** avant les ajouts 1976. Le lot 1976 a été commité et poussé sur `main` dans **d41676b** avant de commencer 1977. Les ajouts 1977 sont inclus dans la livraison Git demandée avant de commencer 1978. Vérifier l’état distant avant une nouvelle livraison. [CHANGELOG.md](CHANGELOG.md) décrit le contenu livré et [README.md](README.md) fournit l’entrée rapide du projet.
+Les confirmations d’un commit et d’un push sont à lire dans l’historique Git. Le 24 décembre, le travail 1959–1972 a été commité (`4476de9`) puis fusionné avec le commit GitHub `31149df` (interface v1.1.0). Les conflits documentaires, service worker et configuration ont été résolus en conservant les deux apports. Build, métadonnées 367 motos, précache, quatre tests d’interface et six tests hors ligne revérifiés après fusion. Le lot 1973 a ensuite été commité et poussé le 24 décembre (`0aaf5b4`) ; la branche était propre et synchronisée avant de commencer 1974. Le lot 1974 a été commité et poussé dans `603cf8c`. À l’ouverture de la demande suivante, fetch/comparaison/push ont confirmé un dépôt propre et synchronisé (aucun commit vide). Le lot 1975, avec données, photos, scripts, tests et documentation, a été commité et poussé sur `main` dans **83dbdaf** avant les ajouts 1976. Le lot 1976 a été commité et poussé sur `main` dans **d41676b** avant de commencer 1977. Le lot 1977 a été commité et poussé sur `main` dans **809e74d** avant de commencer 1978. Les ajouts 1978 sont inclus dans la livraison Git demandée avant de commencer 1979. Vérifier l’état distant avant une nouvelle livraison. [CHANGELOG.md](CHANGELOG.md) décrit le contenu livré et [README.md](README.md) fournit l’entrée rapide du projet.
 
 ## Annexe A — 📚 Lots enregistrés et pistes encore ouvertes
 
@@ -630,10 +647,11 @@ Les confirmations d’un commit et d’un push sont à lire dans l’historique 
 | 1975 | 5 | 1 | [1975](docs/inventories/1975.md) |
 | 1976 | 5 | 0 | [1976](docs/inventories/1976.md) |
 | 1977 | 6 | 0 | [1977](docs/inventories/1977.md) |
+| 1978 | 8 | 0 | [1978](docs/inventories/1978.md) |
 
 ## Annexe B — 📷 Les 88 fiches du catalogue média sans photo validée
 
-Liste calculée depuis `public/motos.json` après 1977, à traiter avec les critères de correspondance et de droits de la section 4. Elle inclut des références incertaines : clarifier l’identité avant de rechercher une image de remplacement. Les anciens chiffres « 43 fiches restantes » de la conversation ne décrivent plus le catalogue agrandi.
+Liste calculée depuis `public/motos.json` après 1978, à traiter avec les critères de correspondance et de droits de la section 4. Elle inclut des références incertaines : clarifier l’identité avant de rechercher une image de remplacement. Les anciens chiffres « 43 fiches restantes » de la conversation ne décrivent plus le catalogue agrandi.
 
 | Identifiant stable | Constructeur | Modèle à documenter |
 | --- | --- | --- |

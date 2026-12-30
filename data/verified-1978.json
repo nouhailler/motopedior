@@ -1,0 +1,350 @@
+{
+  "sources": {
+    "cbx-br": {
+      "url": "https://www.honda.com.br/motos/blog/honda-cbx-1050-lendaria-seis-cilindros",
+      "title": "Honda Brésil — CBX six-cylindres lancée début 1978, production 1978–1982",
+      "organization": "Honda Motor",
+      "author": null,
+      "published_at": "2022-04-18",
+      "consulted_at": "2026-12-30",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "cbx-it": {
+      "url": "https://hondaclassic.hondaitalia.com/cbx-1000/",
+      "title": "Honda Italia Classic — moteur CBX 1047 cm³ et distinction transformation Pro-Link 1981",
+      "organization": "Honda Motor Europe Italia",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-30",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "cbx-museum": {
+      "url": "https://nationalmotormuseum.org.uk/collections/vehicles/honda-cbx-1000/",
+      "title": "National Motor Museum — exemplaire CBX 1979, lancement du modèle en 1978",
+      "organization": "National Motor Museum",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-30",
+      "reliability": "B",
+      "type": "museum"
+    },
+    "sr500": {
+      "url": "https://global.yamaha-motor.com/showroom/cp/collection/sr500/",
+      "title": "Yamaha Communication Plaza — SR500 de série 1978",
+      "organization": "Yamaha Motor",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-30",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "gs1000": {
+      "url": "https://www.globalsuzuki.com/motorcycle/smgs/digital-archive/2_bike/ss4_031.php",
+      "title": "Suzuki Digital Archive — GS1000 de 1978 distincte de GSX1100E 1980",
+      "organization": "Suzuki Motor Corporation",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-30",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "z1r": {
+      "url": "https://www.kawasaki.co.uk/en/about-kawasaki/heritage.html",
+      "title": "Kawasaki Heritage — Z1-R de 1978, 90 horsepower et distinction Z1R-TC",
+      "organization": "Kawasaki Motors",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-30",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "z1r-pl": {
+      "url": "https://www.kawasaki.pl/pl_pl/about-kawasaki/heritage.html",
+      "title": "Kawasaki Heritage polonais — cylindrée Z1-R 1015 cm³",
+      "organization": "Kawasaki Motors",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-30",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "z1r-review": {
+      "url": "https://www.justbikes.com.au/news-and-reviews/1978-kawasaki-z1000-z1-r-review/7631",
+      "title": "JUST BIKES — Z1-R 1978, architecture moteur et sortie fin 1977",
+      "organization": "JUST BIKES",
+      "author": null,
+      "published_at": "2011-04-01",
+      "consulted_at": "2026-12-30",
+      "reliability": "B",
+      "type": "specialist_press"
+    },
+    "continued-source-d25b83f9": {
+      "url": "https://www.press.bmwgroup.com/deutschland/article/detail/T0457013DE/bmw-motorrad-feiert-50-jahre-bmw-rs-serien-und-wettbewerbsmotorraeder",
+      "title": "BMW PressClub allemand — R100RS, présentation 1976 et production 1976–1984",
+      "organization": "BMW Group",
+      "author": null,
+      "published_at": "2026-04-21",
+      "consulted_at": "2026-12-24",
+      "reliability": "A",
+      "type": "archive",
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    "continued-source-349212f2": {
+      "url": "https://www.oldbikemag.com.au/kawasaki-z650-big-hearted-middleweight/",
+      "title": "Old Bike Australasia — Z650 B1, données initiales et production 1976–1983",
+      "organization": "Old Bike Australasia",
+      "author": "Peter Laverty",
+      "published_at": "2025-11-07",
+      "consulted_at": "2026-12-30",
+      "reliability": "B",
+      "type": "specialist_press",
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    "gs750-e": {
+      "url": "https://www.globalsuzuki.com/motorcycle/smgs/digital-archive/2_bike/ss4_036.php",
+      "title": "Suzuki Digital Archive — évolutions GS750 et GS750E de 1978",
+      "organization": "Suzuki Motor Corporation",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-30",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "gs550-e": {
+      "url": "https://www.globalsuzuki.com/motorcycle/smgs/digital-archive/2_bike/ss4_046.php",
+      "title": "Suzuki Digital Archive — GS550E à roues moulées de 1978",
+      "organization": "Suzuki Motor Corporation",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-30",
+      "reliability": "A",
+      "type": "archive"
+    }
+  },
+  "models": [
+    {
+      "id": "1978-honda-cbx",
+      "manufacturer": "Honda",
+      "brand": "Honda",
+      "name": "CBX 1000 — première série six cylindres",
+      "origin_country": "Japon",
+      "status": "production",
+      "description": "La Honda CBX est lancée au début de 1978 avec un spectaculaire six-cylindres en ligne DOHC. Ce moteur de 1 047 cm³ à quatre soupapes par cylindre est largement exposé dans le cadre. La première version routière reste distincte des CBX carénées à suspension Pro-Link et des CBX400/550 à quatre cylindres.",
+      "construction": {
+        "year": 1978,
+        "precision": "exact",
+        "note": "Modèle construit documenté pour 1978 ; présentation, début de production et millésime restent des événements distincts."
+      },
+      "sources": [
+        "cbx-br",
+        "cbx-it",
+        "cbx-museum"
+      ],
+      "technical": {
+        "displacement_cc": 1047,
+        "cylinders": 6,
+        "engine_type": "Six cylindres en ligne quatre-temps DOHC à quatre soupapes",
+        "cooling": "Air",
+        "power_hp": 105
+      },
+      "aliases": [
+        "CBX1000",
+        "CBX 1050",
+        "CBX Six",
+        "CBX-Z"
+      ],
+      "specializations": [
+        "road"
+      ],
+      "technical_notes": "Honda Brésil nomme CBX 1050 mais ce nombre est nominal : 1047 cm³ corroborés par Honda Italia et le musée de Beaulieu, dont les notices portent 1979. Lancement début 1978 et production 1978–1982 attestés séparément ; le millésime 1979 de ces notices ne les annule pas. Puissance Honda 105 CV conservée, pas assimilée automatiquement aux 105 bhp de la notice musée ; kW inconnus. Données moteur initial DOHC quatre soupapes à air dans Honda Italia, mais sa page mêle titre 1979 et histoire Pro-Link 1981 : pas de masse 247 kg, boîte, couple ou suspension ultérieurs transférés à la fiche 1978. Premier prototype inconnu, RC166 de course distincte ; aucune revendication de première six-cylindres mondiale.",
+      "technical_sources": {
+        "displacement_cc": "cbx-it",
+        "engine_type": "cbx-it",
+        "cooling": "cbx-it"
+      },
+      "dates": {
+        "production_start_year": 1978,
+        "production_end_year": 1982,
+        "commercialization_year": 1978
+      },
+      "date_sources": {
+        "production_start_year": "cbx-br",
+        "production_end_year": "cbx-br",
+        "commercialization_year": "cbx-br"
+      }
+    },
+    {
+      "id": "1978-yamaha-sr500",
+      "manufacturer": "Yamaha",
+      "brand": "Yamaha",
+      "name": "SR500 — première génération",
+      "origin_country": "Japon",
+      "status": "production",
+      "description": "La Yamaha SR500 de 1978 transpose sur route l’expérience du monocylindre XT500. Son quatre-temps SOHC à air de 499 cm³ développe 32 PS dans une partie-cycle simple et étroite. Elle se distingue de la SR400 de cylindrée différente et des nombreuses transformations café racer réalisées plus tard.",
+      "construction": {
+        "year": 1978,
+        "precision": "exact",
+        "note": "Modèle construit documenté pour 1978 ; présentation, début de production et millésime restent des événements distincts."
+      },
+      "sources": [
+        "sr500"
+      ],
+      "technical": {
+        "displacement_cc": 499,
+        "cylinders": 1,
+        "engine_type": "Monocylindre quatre-temps SOHC à deux soupapes",
+        "cooling": "Air",
+        "power_hp": 32,
+        "power_kw": 23.5,
+        "torque_nm": 36.3,
+        "weight_kg": 158
+      },
+      "aliases": [
+        "SR 500",
+        "500 SR"
+      ],
+      "specializations": [
+        "road"
+      ],
+      "technical_notes": "Notice Yamaha de série 1978 : 499 cm³, 32 PS/23,5 kW, 36,3 Nm, 158 kg sans qualification sèche/équipée inventée. Modèle routier distinct de XT500 tout-terrain et de SR400 ; nombre de rapports et premier prototype laissés inconnus dans ce lot. Roues et freinage varient selon marché/millésime : photo sans année certifiée explicitement approximative, équipements de café racer ou tambour avant ultérieur non généralisés."
+    },
+    {
+      "id": "1978-suzuki-gs1000",
+      "manufacturer": "Suzuki",
+      "brand": "Suzuki",
+      "name": "GS1000 — première génération routière",
+      "origin_country": "Japon",
+      "status": "production",
+      "description": "La Suzuki GS1000 de 1978 étend la formule de la GS750 à la catégorie des grosses cylindrées. Son quatre-cylindres DOHC à deux soupapes de 997 cm³ développe 87 PS et reçoit une boîte à cinq rapports. Les préparations Yoshimura de compétition et les GS1000G à arbre ne définissent pas les caractéristiques de cette version routière initiale.",
+      "construction": {
+        "year": 1978,
+        "precision": "exact",
+        "note": "Modèle construit documenté pour 1978 ; présentation, début de production et millésime restent des événements distincts."
+      },
+      "sources": [
+        "gs1000"
+      ],
+      "technical": {
+        "displacement_cc": 997,
+        "cylinders": 4,
+        "engine_type": "Quatre cylindres en ligne quatre-temps DOHC à deux soupapes",
+        "cooling": "Air",
+        "gears": 5,
+        "power_hp": 87,
+        "power_kw": 64,
+        "torque_nm": 83.4,
+        "weight_kg": 234
+      },
+      "aliases": [
+        "GS 1000",
+        "GS1000 1978"
+      ],
+      "specializations": [
+        "road"
+      ],
+      "technical_notes": "Spécifications prises uniquement dans la section GS1000 1978 : 997 cm³, 87 PS/64 kW, 83,4 Nm, 234 kg À SEC, cinq rapports. La même page comporte GSX1100E 1980 : ne pas copier 1074 cm³, quatre soupapes, TSCC, puissance ou masse. Résultats Yoshimura Daytona/Suzuka 1978 ne prouvent pas la configuration ni la puissance du modèle routier. GS1000S avec tête de fourche et GS1000G à arbre sont des évolutions distinctes ; leurs équipements ne sont pas transférés aux caractéristiques initiales. Premier prototype et bornes exactes de série inconnus."
+    },
+    {
+      "id": "1978-kawasaki-z1r",
+      "manufacturer": "Kawasaki",
+      "brand": "Kawasaki",
+      "name": "Z1-R — Z1000-D1 atmosphérique",
+      "origin_country": "Japon",
+      "status": "production",
+      "description": "La Kawasaki Z1-R est documentée dans la gamme 1978 du constructeur avec son habillage anguleux et son petit carénage de phare. Son quatre-cylindres à air de 1 015 cm³ est annoncé à 90 horsepower. Cette routière à échappement quatre-en-un reste distincte des Z1-R TC à turbo et des transformations de compétition.",
+      "construction": {
+        "year": 1978,
+        "precision": "exact",
+        "note": "Modèle construit documenté pour 1978 ; présentation, début de production et millésime restent des événements distincts."
+      },
+      "sources": [
+        "z1r",
+        "z1r-pl",
+        "z1r-review"
+      ],
+      "technical": {
+        "displacement_cc": 1015,
+        "cylinders": 4,
+        "engine_type": "Quatre cylindres en ligne quatre-temps DOHC",
+        "cooling": "Air",
+        "gears": 5,
+        "transmission": "Chaîne",
+        "power_hp": 90
+      },
+      "aliases": [
+        "Z1R",
+        "Z 1 R",
+        "Z1000-D1",
+        "KZ1000-D1"
+      ],
+      "specializations": [
+        "road"
+      ],
+      "technical_notes": "Kawasaki Heritage anglais : gamme 1978, 90 horsepower, tête de fourche, roues moulées et échappement 4-en-1 ; réservoir initial 13 litres distinct des 20 litres ultérieurs, Z1R-TC américaine distincte. Notice Kawasaki polonaise corrobore 1015 cm³. JUST BIKES B confirme quatre cylindres DOHC à air, cinq rapports et chaîne, et mentionne une sortie fin 1977 : millésime 1978 distinct, présentation/prototype/début exact de fabrication laissés inconnus. Son tableau contient des incohérences visibles (compression 872:1, couple et unités, carburateurs) : ces champs, kW et masse non importés. Pas de puissance turbo ni d’équipements de Z1000 moderne transférés.",
+      "technical_sources": {
+        "cylinders": "z1r-review",
+        "engine_type": "z1r-review",
+        "cooling": "z1r-review",
+        "gears": "z1r-review",
+        "transmission": "z1r-review",
+        "displacement_cc": "z1r-pl"
+      }
+    }
+  ],
+  "attestations": [
+    {
+      "id": "construction-1978-1976-bmw-r100rs",
+      "vehicle_id": "1976-bmw-r100rs",
+      "year": 1978,
+      "sources": [
+        "continued-source-d25b83f9"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "Période vérifiée 1976–1984 comprenant 1978, sans nouvelle fiche de millésime ni copie des caractéristiques initiales."
+    },
+    {
+      "id": "construction-1978-1977-kawasaki-z650",
+      "vehicle_id": "1977-kawasaki-z650",
+      "year": 1978,
+      "sources": [
+        "continued-source-349212f2"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "Période vérifiée 1976–1983 comprenant 1978, sans nouvelle fiche de millésime ni copie des caractéristiques initiales."
+    },
+    {
+      "id": "construction-1978-1976-suzuki-gs750",
+      "vehicle_id": "1976-suzuki-gs750",
+      "year": 1978,
+      "sources": [
+        "gs750-e"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "Suzuki atteste double disque avant en janvier 1978 puis GS750E à roues moulées en juillet 1978. Même famille conservée sans doublon et sans réécrire les caractéristiques initiales 1976 ; pas de chiffres GSX750E ultérieurs hérités."
+    },
+    {
+      "id": "construction-1978-1977-suzuki-gs550",
+      "vehicle_id": "1977-suzuki-gs550",
+      "year": 1978,
+      "sources": [
+        "gs550-e"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "Suzuki atteste GS550E à roues moulées en 1978. Même famille conservée sans doublon, sans attribuer ces roues à la GS550 initiale 1977 et sans copier de caractéristiques structurées dans la vue annuelle."
+    }
+  ]
+}

@@ -153645,6 +153645,2083 @@
         "verified": true,
         "note": "Modèle construit documenté pour 1977 ; ni premier exemplaire, ni année de présentation automatiquement déduits du millésime."
       }
+    },
+    {
+      "id": "1978-honda-cbx",
+      "name": "CBX 1000 — première série six cylindres",
+      "aliases": [
+        "CBX1000",
+        "CBX 1050",
+        "CBX Six",
+        "CBX-Z",
+        "Honda CBX 1000 — première série six cylindres"
+      ],
+      "manufacturer_id": "manufacturer-bb251b59",
+      "brand_id": "brand-bb251b59",
+      "origin_country": "Japon",
+      "category": "motorcycle",
+      "subcategory": "gasoline",
+      "propulsion": "gasoline",
+      "specializations": [
+        "road"
+      ],
+      "historical_status": "production",
+      "existence_verified": true,
+      "variant": null,
+      "edition": null,
+      "description": "La Honda CBX est lancée au début de 1978 avec un spectaculaire six-cylindres en ligne DOHC. Ce moteur de 1 047 cm³ à quatre soupapes par cylindre est largement exposé dans le cadre. La première version routière reste distincte des CBX carénées à suspension Pro-Link et des CBX400/550 à quatre cylindres.",
+      "dates": {
+        "design_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "patent_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "prototype_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "production_start_year": {
+          "year": 1978,
+          "earliest": null,
+          "latest": null,
+          "precision": "exact",
+          "source_ids": [
+            "source-27d4bdfc"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "Modèle construit documenté pour 1978 ; présentation, début de production et millésime restent des événements distincts."
+        },
+        "production_end_year": {
+          "year": 1982,
+          "earliest": null,
+          "latest": null,
+          "precision": "exact",
+          "source_ids": [
+            "source-27d4bdfc"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "Modèle construit documenté pour 1978 ; présentation, début de production et millésime restent des événements distincts."
+        },
+        "commercialization_year": {
+          "year": 1978,
+          "earliest": null,
+          "latest": null,
+          "precision": "exact",
+          "source_ids": [
+            "source-27d4bdfc"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "Date de commercialisation indépendante de la construction de cet exemplaire."
+        }
+      },
+      "technical": {
+        "engine_type": "Six cylindres en ligne quatre-temps DOHC à quatre soupapes",
+        "cylinders": 6,
+        "displacement_cc": 1047,
+        "power_hp": 105,
+        "power_kw": null,
+        "torque_nm": null,
+        "cooling": "Air",
+        "transmission": null,
+        "gears": null,
+        "starting": null,
+        "top_speed_kmh": null,
+        "weight_kg": null,
+        "chassis": null,
+        "brakes": null,
+        "length_mm": null,
+        "width_mm": null,
+        "height_mm": null,
+        "wheelbase_mm": null
+      },
+      "production": {
+        "units_built": null,
+        "manufacturing_countries": [],
+        "type": null,
+        "period_note": null,
+        "notes": null
+      },
+      "source_ids": [
+        "source-27d4bdfc",
+        "source-5413b4f6",
+        "source-e906a1d9",
+        "source-cf81331f",
+        "source-61e94986"
+      ],
+      "evidence": [
+        {
+          "id": "evidence-713c0aba",
+          "field_path": "documented_construction",
+          "value": {
+            "year": 1978,
+            "earliest": null,
+            "latest": null,
+            "precision": "exact"
+          },
+          "source_ids": [
+            "source-27d4bdfc"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-7cdd2f87",
+          "field_path": "specializations",
+          "value": [
+            "road"
+          ],
+          "source_ids": [
+            "source-27d4bdfc"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-b950f1f",
+          "field_path": "dates.production_start_year",
+          "value": {
+            "year": 1978,
+            "precision": "exact"
+          },
+          "source_ids": [
+            "source-27d4bdfc"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-1f4e1af3",
+          "field_path": "dates.production_end_year",
+          "value": {
+            "year": 1982,
+            "precision": "exact"
+          },
+          "source_ids": [
+            "source-27d4bdfc"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-f2b615b5",
+          "field_path": "dates.commercialization_year",
+          "value": {
+            "year": 1978,
+            "precision": "exact"
+          },
+          "source_ids": [
+            "source-27d4bdfc"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-f6111802",
+          "field_path": "technical.displacement_cc",
+          "value": 1047,
+          "source_ids": [
+            "source-5413b4f6"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-1df9a489",
+          "field_path": "technical.cylinders",
+          "value": 6,
+          "source_ids": [
+            "source-27d4bdfc"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-8f00c9d6",
+          "field_path": "technical.engine_type",
+          "value": "Six cylindres en ligne quatre-temps DOHC à quatre soupapes",
+          "source_ids": [
+            "source-5413b4f6"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-ec33d763",
+          "field_path": "technical.cooling",
+          "value": "Air",
+          "source_ids": [
+            "source-5413b4f6"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-fce5921a",
+          "field_path": "technical.power_hp",
+          "value": 105,
+          "source_ids": [
+            "source-27d4bdfc"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-56f4dee7",
+          "field_path": "name",
+          "value": "CBX 1000 — première série six cylindres",
+          "source_ids": [
+            "source-27d4bdfc"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-628f0d72",
+          "field_path": "manufacturer_id",
+          "value": "manufacturer-bb251b59",
+          "source_ids": [
+            "source-27d4bdfc"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-63bd391e",
+          "field_path": "origin_country",
+          "value": "Japon",
+          "source_ids": [
+            "source-27d4bdfc"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-5184d7d2",
+          "field_path": "existence_verified",
+          "value": true,
+          "source_ids": [
+            "source-27d4bdfc"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-b19bdbb",
+          "field_path": "historical_status",
+          "value": "production",
+          "source_ids": [
+            "source-27d4bdfc"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-f1b27d56",
+          "field_path": "category",
+          "value": "motorcycle",
+          "source_ids": [
+            "source-27d4bdfc"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-25e117f9",
+          "field_path": "subcategory",
+          "value": "gasoline",
+          "source_ids": [
+            "source-27d4bdfc"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-c24c5126",
+          "field_path": "propulsion",
+          "value": "gasoline",
+          "source_ids": [
+            "source-27d4bdfc"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        }
+      ],
+      "contradictions": [],
+      "justifications": [
+        {
+          "code": "scope_of_specifications",
+          "note": "Honda Brésil nomme CBX 1050 mais ce nombre est nominal : 1047 cm³ corroborés par Honda Italia et le musée de Beaulieu, dont les notices portent 1979. Lancement début 1978 et production 1978–1982 attestés séparément ; le millésime 1979 de ces notices ne les annule pas. Puissance Honda 105 CV conservée, pas assimilée automatiquement aux 105 bhp de la notice musée ; kW inconnus. Données moteur initial DOHC quatre soupapes à air dans Honda Italia, mais sa page mêle titre 1979 et histoire Pro-Link 1981 : pas de masse 247 kg, boîte, couple ou suspension ultérieurs transférés à la fiche 1978. Premier prototype inconnu, RC166 de course distincte ; aucune revendication de première six-cylindres mondiale.",
+          "source_ids": [
+            "source-27d4bdfc",
+            "source-5413b4f6",
+            "source-e906a1d9"
+          ]
+        }
+      ],
+      "relationships": [],
+      "confidence": {
+        "global": "A",
+        "dates": "A",
+        "technical": "A",
+        "production": "A"
+      },
+      "review": {
+        "status": "verified",
+        "reviewed_at": "2026-12-30",
+        "note": "Validation limitée aux faits renseignés et à l’identité de la version ; valeurs inconnues nulles, sources et dates indépendantes conservées."
+      },
+      "history": [
+        {
+          "at": "2026-12-30",
+          "action": "integrate_1978_1978",
+          "note": "Existence et version documentées avant insertion. Les fiches antérieures ne sont pas réécrites."
+        }
+      ],
+      "legacy": {
+        "id": "1978-honda-cbx",
+        "brand": "Honda",
+        "model": "CBX 1000 — première série six cylindres",
+        "year": null,
+        "endYear": null,
+        "country": "Japon",
+        "category": "Vintage",
+        "description": "La Honda CBX est lancée au début de 1978 avec un spectaculaire six-cylindres en ligne DOHC. Ce moteur de 1 047 cm³ à quatre soupapes par cylindre est largement exposé dans le cadre. La première version routière reste distincte des CBX carénées à suspension Pro-Link et des CBX400/550 à quatre cylindres.",
+        "sourcePage": "https://www.honda.com.br/motos/blog/honda-cbx-1050-lendaria-seis-cilindros",
+        "photo": {
+          "fileTitle": "File:CBX 1000 arg.jpg",
+          "pageId": 7726206,
+          "sourceSha1": "040866b42dcb043455ce1f1afe01809a72f28602",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/CBX_1000_arg.jpg/960px-CBX_1000_arg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/03/CBX_1000_arg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:CBX_1000_arg.jpg",
+          "author": "Andrés Teixidó",
+          "attribution": "",
+          "creditLine": "Own work",
+          "width": 1024,
+          "height": 768,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "Public domain",
+            "url": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "shareAlike": false,
+            "attributionRequired": false,
+            "reason": "Domaine public ou CC0 identifié dans extmetadata"
+          },
+          "checkedAt": "2026-12-30T09:57:27.497835+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/0/03/CBX_1000_arg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2026-12-30T09:57:27.497835+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1978-honda-cbx-9c1ead8b7602-480.webp",
+            "800": "/images/1978-honda-cbx-9c1ead8b7602-800.webp",
+            "1600": "/images/1978-honda-cbx-9c1ead8b7602-1600.webp"
+          },
+          "image": "/images/1978-honda-cbx-9c1ead8b7602-1600.webp",
+          "match": "exact",
+          "reviewNote": "Honda CBX donnée 1978, par Andrés Teixidó à Buenos Aires, domaine public expressément déclaré par l’auteur. Vue entière de la première famille six cylindres à deux amortisseurs, sans carénage Pro-Link. Pas une CBX400/550 ; année et authenticité de chaque pièce de restauration non certifiées indépendamment de la notice.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2026-12-30"
+        },
+        "image": "/images/1978-honda-cbx-9c1ead8b7602-1600.webp",
+        "gallery": [
+          {
+            "fileTitle": "File:1978 Honda CBX 1047cc.jpg",
+            "pageId": 155681294,
+            "sourceSha1": "e336d0d40dd11114ca09cd98b2479fc7afef4bd8",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/1978_Honda_CBX_1047cc.jpg/960px-1978_Honda_CBX_1047cc.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2a/1978_Honda_CBX_1047cc.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:1978_Honda_CBX_1047cc.jpg",
+            "author": "Calreyn88",
+            "attribution": "",
+            "creditLine": "Own work",
+            "width": 2642,
+            "height": 3072,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY-SA 4.0",
+              "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+              "shareAlike": true,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "checkedAt": "2026-12-30T09:57:27.497835+00:00",
+            "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2a/1978_Honda_CBX_1047cc.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "originalImportedAt": "2026-12-30T09:57:27.497835+00:00",
+            "mediaKind": "photo",
+            "local": {
+              "480": "/images/1978-honda-cbx-8497664970b9-480.webp",
+              "800": "/images/1978-honda-cbx-8497664970b9-800.webp",
+              "1600": "/images/1978-honda-cbx-8497664970b9-1600.webp"
+            },
+            "image": "/images/1978-honda-cbx-8497664970b9-1600.webp",
+            "match": "exact",
+            "reviewNote": "Autre CBX donnée 1978, par Calreyn88, exposée sur une estrade dans un musée. Moteur six cylindres visible, objets et motos voisines en arrière-plan ; pas une preuve de la puissance ou de chaque accessoire de livraison.",
+            "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+            "reviewedAt": "2026-12-30"
+          }
+        ],
+        "photoStatus": "exact",
+        "photoStatusNote": "Honda CBX donnée 1978, par Andrés Teixidó à Buenos Aires, domaine public expressément déclaré par l’auteur. Vue entière de la première famille six cylindres à deux amortisseurs, sans carénage Pro-Link. Pas une CBX400/550 ; année et authenticité de chaque pièce de restauration non certifiées indépendamment de la notice."
+      },
+      "media": {
+        "photo": {
+          "fileTitle": "File:CBX 1000 arg.jpg",
+          "pageId": 7726206,
+          "sourceSha1": "040866b42dcb043455ce1f1afe01809a72f28602",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/CBX_1000_arg.jpg/960px-CBX_1000_arg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/03/CBX_1000_arg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:CBX_1000_arg.jpg",
+          "author": "Andrés Teixidó",
+          "attribution": "",
+          "creditLine": "Own work",
+          "width": 1024,
+          "height": 768,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "Public domain",
+            "url": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "shareAlike": false,
+            "attributionRequired": false,
+            "reason": "Domaine public ou CC0 identifié dans extmetadata"
+          },
+          "checkedAt": "2026-12-30T09:57:27.497835+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/0/03/CBX_1000_arg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2026-12-30T09:57:27.497835+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1978-honda-cbx-9c1ead8b7602-480.webp",
+            "800": "/images/1978-honda-cbx-9c1ead8b7602-800.webp",
+            "1600": "/images/1978-honda-cbx-9c1ead8b7602-1600.webp"
+          },
+          "image": "/images/1978-honda-cbx-9c1ead8b7602-1600.webp",
+          "match": "exact",
+          "reviewNote": "Honda CBX donnée 1978, par Andrés Teixidó à Buenos Aires, domaine public expressément déclaré par l’auteur. Vue entière de la première famille six cylindres à deux amortisseurs, sans carénage Pro-Link. Pas une CBX400/550 ; année et authenticité de chaque pièce de restauration non certifiées indépendamment de la notice.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2026-12-30"
+        },
+        "gallery": [
+          {
+            "fileTitle": "File:1978 Honda CBX 1047cc.jpg",
+            "pageId": 155681294,
+            "sourceSha1": "e336d0d40dd11114ca09cd98b2479fc7afef4bd8",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/1978_Honda_CBX_1047cc.jpg/960px-1978_Honda_CBX_1047cc.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2a/1978_Honda_CBX_1047cc.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:1978_Honda_CBX_1047cc.jpg",
+            "author": "Calreyn88",
+            "attribution": "",
+            "creditLine": "Own work",
+            "width": 2642,
+            "height": 3072,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY-SA 4.0",
+              "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+              "shareAlike": true,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "checkedAt": "2026-12-30T09:57:27.497835+00:00",
+            "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2a/1978_Honda_CBX_1047cc.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "originalImportedAt": "2026-12-30T09:57:27.497835+00:00",
+            "mediaKind": "photo",
+            "local": {
+              "480": "/images/1978-honda-cbx-8497664970b9-480.webp",
+              "800": "/images/1978-honda-cbx-8497664970b9-800.webp",
+              "1600": "/images/1978-honda-cbx-8497664970b9-1600.webp"
+            },
+            "image": "/images/1978-honda-cbx-8497664970b9-1600.webp",
+            "match": "exact",
+            "reviewNote": "Autre CBX donnée 1978, par Calreyn88, exposée sur une estrade dans un musée. Moteur six cylindres visible, objets et motos voisines en arrière-plan ; pas une preuve de la puissance ou de chaque accessoire de livraison.",
+            "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+            "reviewedAt": "2026-12-30"
+          }
+        ],
+        "photoStatus": "exact",
+        "photoStatusNote": "Honda CBX donnée 1978, par Andrés Teixidó à Buenos Aires, domaine public expressément déclaré par l’auteur. Vue entière de la première famille six cylindres à deux amortisseurs, sans carénage Pro-Link. Pas une CBX400/550 ; année et authenticité de chaque pièce de restauration non certifiées indépendamment de la notice."
+      },
+      "historical_manufacturer": null,
+      "documented_construction": {
+        "year": 1978,
+        "earliest": null,
+        "latest": null,
+        "precision": "exact",
+        "source_ids": [
+          "source-27d4bdfc"
+        ],
+        "confidence": "A",
+        "verified": true,
+        "note": "Modèle construit documenté pour 1978 ; présentation, début de production et millésime restent des événements distincts."
+      }
+    },
+    {
+      "id": "1978-yamaha-sr500",
+      "name": "SR500 — première génération",
+      "aliases": [
+        "SR 500",
+        "500 SR",
+        "Yamaha SR500 — première génération"
+      ],
+      "manufacturer_id": "manufacturer-46c37742",
+      "brand_id": "brand-46c37742",
+      "origin_country": "Japon",
+      "category": "motorcycle",
+      "subcategory": "gasoline",
+      "propulsion": "gasoline",
+      "specializations": [
+        "road"
+      ],
+      "historical_status": "production",
+      "existence_verified": true,
+      "variant": null,
+      "edition": null,
+      "description": "La Yamaha SR500 de 1978 transpose sur route l’expérience du monocylindre XT500. Son quatre-temps SOHC à air de 499 cm³ développe 32 PS dans une partie-cycle simple et étroite. Elle se distingue de la SR400 de cylindrée différente et des nombreuses transformations café racer réalisées plus tard.",
+      "dates": {
+        "design_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "patent_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "prototype_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "production_start_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "production_end_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "commercialization_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        }
+      },
+      "technical": {
+        "engine_type": "Monocylindre quatre-temps SOHC à deux soupapes",
+        "cylinders": 1,
+        "displacement_cc": 499,
+        "power_hp": 32,
+        "power_kw": 23.5,
+        "torque_nm": 36.3,
+        "cooling": "Air",
+        "transmission": null,
+        "gears": null,
+        "starting": null,
+        "top_speed_kmh": null,
+        "weight_kg": 158,
+        "chassis": null,
+        "brakes": null,
+        "length_mm": null,
+        "width_mm": null,
+        "height_mm": null,
+        "wheelbase_mm": null
+      },
+      "production": {
+        "units_built": null,
+        "manufacturing_countries": [],
+        "type": null,
+        "period_note": null,
+        "notes": null
+      },
+      "source_ids": [
+        "source-c04ae91d",
+        "source-bfa58545"
+      ],
+      "evidence": [
+        {
+          "id": "evidence-e3539e0e",
+          "field_path": "documented_construction",
+          "value": {
+            "year": 1978,
+            "earliest": null,
+            "latest": null,
+            "precision": "exact"
+          },
+          "source_ids": [
+            "source-c04ae91d"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-a30eebc3",
+          "field_path": "specializations",
+          "value": [
+            "road"
+          ],
+          "source_ids": [
+            "source-c04ae91d"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-cfe1dc0",
+          "field_path": "technical.displacement_cc",
+          "value": 499,
+          "source_ids": [
+            "source-c04ae91d"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-839072f8",
+          "field_path": "technical.cylinders",
+          "value": 1,
+          "source_ids": [
+            "source-c04ae91d"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-65db4a6d",
+          "field_path": "technical.engine_type",
+          "value": "Monocylindre quatre-temps SOHC à deux soupapes",
+          "source_ids": [
+            "source-c04ae91d"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-2b9fe437",
+          "field_path": "technical.cooling",
+          "value": "Air",
+          "source_ids": [
+            "source-c04ae91d"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-3e47262f",
+          "field_path": "technical.power_hp",
+          "value": 32,
+          "source_ids": [
+            "source-c04ae91d"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-2e7030a2",
+          "field_path": "technical.power_kw",
+          "value": 23.5,
+          "source_ids": [
+            "source-c04ae91d"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-4746d654",
+          "field_path": "technical.torque_nm",
+          "value": 36.3,
+          "source_ids": [
+            "source-c04ae91d"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-80921f79",
+          "field_path": "technical.weight_kg",
+          "value": 158,
+          "source_ids": [
+            "source-c04ae91d"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-d358dd32",
+          "field_path": "name",
+          "value": "SR500 — première génération",
+          "source_ids": [
+            "source-c04ae91d"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-8888b66a",
+          "field_path": "manufacturer_id",
+          "value": "manufacturer-46c37742",
+          "source_ids": [
+            "source-c04ae91d"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-22e979ea",
+          "field_path": "origin_country",
+          "value": "Japon",
+          "source_ids": [
+            "source-c04ae91d"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-c62b6d36",
+          "field_path": "existence_verified",
+          "value": true,
+          "source_ids": [
+            "source-c04ae91d"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-b84f847f",
+          "field_path": "historical_status",
+          "value": "production",
+          "source_ids": [
+            "source-c04ae91d"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-f0a328aa",
+          "field_path": "category",
+          "value": "motorcycle",
+          "source_ids": [
+            "source-c04ae91d"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-f1ce66a5",
+          "field_path": "subcategory",
+          "value": "gasoline",
+          "source_ids": [
+            "source-c04ae91d"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-79e50d9a",
+          "field_path": "propulsion",
+          "value": "gasoline",
+          "source_ids": [
+            "source-c04ae91d"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        }
+      ],
+      "contradictions": [],
+      "justifications": [
+        {
+          "code": "scope_of_specifications",
+          "note": "Notice Yamaha de série 1978 : 499 cm³, 32 PS/23,5 kW, 36,3 Nm, 158 kg sans qualification sèche/équipée inventée. Modèle routier distinct de XT500 tout-terrain et de SR400 ; nombre de rapports et premier prototype laissés inconnus dans ce lot. Roues et freinage varient selon marché/millésime : photo sans année certifiée explicitement approximative, équipements de café racer ou tambour avant ultérieur non généralisés.",
+          "source_ids": [
+            "source-c04ae91d"
+          ]
+        }
+      ],
+      "relationships": [],
+      "confidence": {
+        "global": "A",
+        "dates": "A",
+        "technical": "A",
+        "production": "A"
+      },
+      "review": {
+        "status": "verified",
+        "reviewed_at": "2026-12-30",
+        "note": "Validation limitée aux faits renseignés et à l’identité de la version ; valeurs inconnues nulles, sources et dates indépendantes conservées."
+      },
+      "history": [
+        {
+          "at": "2026-12-30",
+          "action": "integrate_1978_1978",
+          "note": "Existence et version documentées avant insertion. Les fiches antérieures ne sont pas réécrites."
+        }
+      ],
+      "legacy": {
+        "id": "1978-yamaha-sr500",
+        "brand": "Yamaha",
+        "model": "SR500 — première génération",
+        "year": null,
+        "endYear": null,
+        "country": "Japon",
+        "category": "Vintage",
+        "description": "La Yamaha SR500 de 1978 transpose sur route l’expérience du monocylindre XT500. Son quatre-temps SOHC à air de 499 cm³ développe 32 PS dans une partie-cycle simple et étroite. Elle se distingue de la SR400 de cylindrée différente et des nombreuses transformations café racer réalisées plus tard.",
+        "sourcePage": "https://global.yamaha-motor.com/showroom/cp/collection/sr500/",
+        "photo": {
+          "fileTitle": "File:Yamaha SR500.jpg",
+          "pageId": 42426640,
+          "sourceSha1": "6dd5971a24d2c222571169068cb4a8b8f88e2a3e",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Yamaha_SR500.jpg/960px-Yamaha_SR500.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/34/Yamaha_SR500.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Yamaha_SR500.jpg",
+          "author": "Addvisor",
+          "attribution": "",
+          "creditLine": "Own work",
+          "width": 2978,
+          "height": 2234,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "checkedAt": "2026-12-30T09:57:27.497835+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/3/34/Yamaha_SR500.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2026-12-30T09:57:27.497835+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1978-yamaha-sr500-5d55fd648043-480.webp",
+            "800": "/images/1978-yamaha-sr500-5d55fd648043-800.webp",
+            "1600": "/images/1978-yamaha-sr500-5d55fd648043-1600.webp"
+          },
+          "image": "/images/1978-yamaha-sr500-5d55fd648043-1600.webp",
+          "match": "approximate",
+          "reviewNote": "Yamaha SR500 par Addvisor, vue entière de profil trois quarts, roues à rayons et disque avant visibles. Millésime individuel non précisé : illustration de famille, pas certification de la configuration 1978 ni de chaque accessoire. Pas une SR400 ni une XT500 tout-terrain ; équipements de freinage non généralisés entre marchés.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2026-12-30"
+        },
+        "image": "/images/1978-yamaha-sr500-5d55fd648043-1600.webp",
+        "gallery": [],
+        "photoStatus": "approximate",
+        "photoStatusNote": "Yamaha SR500 par Addvisor, vue entière de profil trois quarts, roues à rayons et disque avant visibles. Millésime individuel non précisé : illustration de famille, pas certification de la configuration 1978 ni de chaque accessoire. Pas une SR400 ni une XT500 tout-terrain ; équipements de freinage non généralisés entre marchés."
+      },
+      "media": {
+        "photo": {
+          "fileTitle": "File:Yamaha SR500.jpg",
+          "pageId": 42426640,
+          "sourceSha1": "6dd5971a24d2c222571169068cb4a8b8f88e2a3e",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Yamaha_SR500.jpg/960px-Yamaha_SR500.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/34/Yamaha_SR500.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Yamaha_SR500.jpg",
+          "author": "Addvisor",
+          "attribution": "",
+          "creditLine": "Own work",
+          "width": 2978,
+          "height": 2234,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "checkedAt": "2026-12-30T09:57:27.497835+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/3/34/Yamaha_SR500.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2026-12-30T09:57:27.497835+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1978-yamaha-sr500-5d55fd648043-480.webp",
+            "800": "/images/1978-yamaha-sr500-5d55fd648043-800.webp",
+            "1600": "/images/1978-yamaha-sr500-5d55fd648043-1600.webp"
+          },
+          "image": "/images/1978-yamaha-sr500-5d55fd648043-1600.webp",
+          "match": "approximate",
+          "reviewNote": "Yamaha SR500 par Addvisor, vue entière de profil trois quarts, roues à rayons et disque avant visibles. Millésime individuel non précisé : illustration de famille, pas certification de la configuration 1978 ni de chaque accessoire. Pas une SR400 ni une XT500 tout-terrain ; équipements de freinage non généralisés entre marchés.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2026-12-30"
+        },
+        "gallery": [],
+        "photoStatus": "approximate",
+        "photoStatusNote": "Yamaha SR500 par Addvisor, vue entière de profil trois quarts, roues à rayons et disque avant visibles. Millésime individuel non précisé : illustration de famille, pas certification de la configuration 1978 ni de chaque accessoire. Pas une SR400 ni une XT500 tout-terrain ; équipements de freinage non généralisés entre marchés."
+      },
+      "historical_manufacturer": null,
+      "documented_construction": {
+        "year": 1978,
+        "earliest": null,
+        "latest": null,
+        "precision": "exact",
+        "source_ids": [
+          "source-c04ae91d"
+        ],
+        "confidence": "A",
+        "verified": true,
+        "note": "Modèle construit documenté pour 1978 ; présentation, début de production et millésime restent des événements distincts."
+      }
+    },
+    {
+      "id": "1978-suzuki-gs1000",
+      "name": "GS1000 — première génération routière",
+      "aliases": [
+        "GS 1000",
+        "GS1000 1978",
+        "Suzuki GS1000 — première génération routière"
+      ],
+      "manufacturer_id": "manufacturer-61894fc0",
+      "brand_id": "brand-61894fc0",
+      "origin_country": "Japon",
+      "category": "motorcycle",
+      "subcategory": "gasoline",
+      "propulsion": "gasoline",
+      "specializations": [
+        "road"
+      ],
+      "historical_status": "production",
+      "existence_verified": true,
+      "variant": null,
+      "edition": null,
+      "description": "La Suzuki GS1000 de 1978 étend la formule de la GS750 à la catégorie des grosses cylindrées. Son quatre-cylindres DOHC à deux soupapes de 997 cm³ développe 87 PS et reçoit une boîte à cinq rapports. Les préparations Yoshimura de compétition et les GS1000G à arbre ne définissent pas les caractéristiques de cette version routière initiale.",
+      "dates": {
+        "design_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "patent_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "prototype_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "production_start_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "production_end_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "commercialization_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        }
+      },
+      "technical": {
+        "engine_type": "Quatre cylindres en ligne quatre-temps DOHC à deux soupapes",
+        "cylinders": 4,
+        "displacement_cc": 997,
+        "power_hp": 87,
+        "power_kw": 64,
+        "torque_nm": 83.4,
+        "cooling": "Air",
+        "transmission": null,
+        "gears": 5,
+        "starting": null,
+        "top_speed_kmh": null,
+        "weight_kg": 234,
+        "chassis": null,
+        "brakes": null,
+        "length_mm": null,
+        "width_mm": null,
+        "height_mm": null,
+        "wheelbase_mm": null
+      },
+      "production": {
+        "units_built": null,
+        "manufacturing_countries": [],
+        "type": null,
+        "period_note": null,
+        "notes": null
+      },
+      "source_ids": [
+        "source-37377a36",
+        "source-6bfc2cb9"
+      ],
+      "evidence": [
+        {
+          "id": "evidence-952e6ce5",
+          "field_path": "documented_construction",
+          "value": {
+            "year": 1978,
+            "earliest": null,
+            "latest": null,
+            "precision": "exact"
+          },
+          "source_ids": [
+            "source-37377a36"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-7e70f82",
+          "field_path": "specializations",
+          "value": [
+            "road"
+          ],
+          "source_ids": [
+            "source-37377a36"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-c8625d62",
+          "field_path": "technical.displacement_cc",
+          "value": 997,
+          "source_ids": [
+            "source-37377a36"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-d0c072f4",
+          "field_path": "technical.cylinders",
+          "value": 4,
+          "source_ids": [
+            "source-37377a36"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-fb3afead",
+          "field_path": "technical.engine_type",
+          "value": "Quatre cylindres en ligne quatre-temps DOHC à deux soupapes",
+          "source_ids": [
+            "source-37377a36"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-6ecc2894",
+          "field_path": "technical.cooling",
+          "value": "Air",
+          "source_ids": [
+            "source-37377a36"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-f679884",
+          "field_path": "technical.gears",
+          "value": 5,
+          "source_ids": [
+            "source-37377a36"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-b9bfd020",
+          "field_path": "technical.power_hp",
+          "value": 87,
+          "source_ids": [
+            "source-37377a36"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-a7c0b8dd",
+          "field_path": "technical.power_kw",
+          "value": 64,
+          "source_ids": [
+            "source-37377a36"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-415f97d0",
+          "field_path": "technical.torque_nm",
+          "value": 83.4,
+          "source_ids": [
+            "source-37377a36"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-b02e6a65",
+          "field_path": "technical.weight_kg",
+          "value": 234,
+          "source_ids": [
+            "source-37377a36"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-62028c6",
+          "field_path": "name",
+          "value": "GS1000 — première génération routière",
+          "source_ids": [
+            "source-37377a36"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-f36cd984",
+          "field_path": "manufacturer_id",
+          "value": "manufacturer-61894fc0",
+          "source_ids": [
+            "source-37377a36"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-5955ec57",
+          "field_path": "origin_country",
+          "value": "Japon",
+          "source_ids": [
+            "source-37377a36"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-71477ead",
+          "field_path": "existence_verified",
+          "value": true,
+          "source_ids": [
+            "source-37377a36"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-69e828a2",
+          "field_path": "historical_status",
+          "value": "production",
+          "source_ids": [
+            "source-37377a36"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-ecaa68c9",
+          "field_path": "category",
+          "value": "motorcycle",
+          "source_ids": [
+            "source-37377a36"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-7aaff820",
+          "field_path": "subcategory",
+          "value": "gasoline",
+          "source_ids": [
+            "source-37377a36"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-cca60b69",
+          "field_path": "propulsion",
+          "value": "gasoline",
+          "source_ids": [
+            "source-37377a36"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        }
+      ],
+      "contradictions": [],
+      "justifications": [
+        {
+          "code": "scope_of_specifications",
+          "note": "Spécifications prises uniquement dans la section GS1000 1978 : 997 cm³, 87 PS/64 kW, 83,4 Nm, 234 kg À SEC, cinq rapports. La même page comporte GSX1100E 1980 : ne pas copier 1074 cm³, quatre soupapes, TSCC, puissance ou masse. Résultats Yoshimura Daytona/Suzuka 1978 ne prouvent pas la configuration ni la puissance du modèle routier. GS1000S avec tête de fourche et GS1000G à arbre sont des évolutions distinctes ; leurs équipements ne sont pas transférés aux caractéristiques initiales. Premier prototype et bornes exactes de série inconnus.",
+          "source_ids": [
+            "source-37377a36"
+          ]
+        }
+      ],
+      "relationships": [],
+      "confidence": {
+        "global": "A",
+        "dates": "A",
+        "technical": "A",
+        "production": "A"
+      },
+      "review": {
+        "status": "verified",
+        "reviewed_at": "2026-12-30",
+        "note": "Validation limitée aux faits renseignés et à l’identité de la version ; valeurs inconnues nulles, sources et dates indépendantes conservées."
+      },
+      "history": [
+        {
+          "at": "2026-12-30",
+          "action": "integrate_1978_1978",
+          "note": "Existence et version documentées avant insertion. Les fiches antérieures ne sont pas réécrites."
+        }
+      ],
+      "legacy": {
+        "id": "1978-suzuki-gs1000",
+        "brand": "Suzuki",
+        "model": "GS1000 — première génération routière",
+        "year": null,
+        "endYear": null,
+        "country": "Japon",
+        "category": "Vintage",
+        "description": "La Suzuki GS1000 de 1978 étend la formule de la GS750 à la catégorie des grosses cylindrées. Son quatre-cylindres DOHC à deux soupapes de 997 cm³ développe 87 PS et reçoit une boîte à cinq rapports. Les préparations Yoshimura de compétition et les GS1000G à arbre ne définissent pas les caractéristiques de cette version routière initiale.",
+        "sourcePage": "https://www.globalsuzuki.com/motorcycle/smgs/digital-archive/2_bike/ss4_031.php",
+        "photo": {
+          "fileTitle": "File:Suzuki GS1000S 01.jpg",
+          "pageId": 4343716,
+          "sourceSha1": "05d69d3695391121d0368d07c1cab45298876845",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Suzuki_GS1000S_01.jpg/960px-Suzuki_GS1000S_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Suzuki_GS1000S_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Suzuki_GS1000S_01.jpg",
+          "author": "Mike Schinkel",
+          "attribution": "",
+          "creditLine": "originally posted to Flickr as Barber Motorcycle Museum - Oct 22 2006 (91)",
+          "width": 1600,
+          "height": 1200,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY 2.0",
+            "url": "https://creativecommons.org/licenses/by/2.0/",
+            "shareAlike": false,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "checkedAt": "2026-12-30T09:57:27.497835+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Suzuki_GS1000S_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2026-12-30T09:57:27.497835+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1978-suzuki-gs1000-4ae867d8adbe-480.webp",
+            "800": "/images/1978-suzuki-gs1000-4ae867d8adbe-800.webp",
+            "1600": "/images/1978-suzuki-gs1000-4ae867d8adbe-1600.webp"
+          },
+          "image": "/images/1978-suzuki-gs1000-4ae867d8adbe-1600.webp",
+          "match": "approximate",
+          "reviewNote": "Suzuki GS1000S au Barber Motorcycle Museum, par Mike Schinkel en 2006. Illustration de famille par une version S à tête de fourche et décoration bleu/blanc, différente de la GS1000 routière initiale de 1978. Aucun carénage, millésime précis, puissance de course, transmission à arbre ou équipement S n’est attribué à la configuration initiale.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2026-12-30"
+        },
+        "image": "/images/1978-suzuki-gs1000-4ae867d8adbe-1600.webp",
+        "gallery": [],
+        "photoStatus": "approximate",
+        "photoStatusNote": "Suzuki GS1000S au Barber Motorcycle Museum, par Mike Schinkel en 2006. Illustration de famille par une version S à tête de fourche et décoration bleu/blanc, différente de la GS1000 routière initiale de 1978. Aucun carénage, millésime précis, puissance de course, transmission à arbre ou équipement S n’est attribué à la configuration initiale."
+      },
+      "media": {
+        "photo": {
+          "fileTitle": "File:Suzuki GS1000S 01.jpg",
+          "pageId": 4343716,
+          "sourceSha1": "05d69d3695391121d0368d07c1cab45298876845",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Suzuki_GS1000S_01.jpg/960px-Suzuki_GS1000S_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Suzuki_GS1000S_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Suzuki_GS1000S_01.jpg",
+          "author": "Mike Schinkel",
+          "attribution": "",
+          "creditLine": "originally posted to Flickr as Barber Motorcycle Museum - Oct 22 2006 (91)",
+          "width": 1600,
+          "height": 1200,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY 2.0",
+            "url": "https://creativecommons.org/licenses/by/2.0/",
+            "shareAlike": false,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "checkedAt": "2026-12-30T09:57:27.497835+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Suzuki_GS1000S_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2026-12-30T09:57:27.497835+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1978-suzuki-gs1000-4ae867d8adbe-480.webp",
+            "800": "/images/1978-suzuki-gs1000-4ae867d8adbe-800.webp",
+            "1600": "/images/1978-suzuki-gs1000-4ae867d8adbe-1600.webp"
+          },
+          "image": "/images/1978-suzuki-gs1000-4ae867d8adbe-1600.webp",
+          "match": "approximate",
+          "reviewNote": "Suzuki GS1000S au Barber Motorcycle Museum, par Mike Schinkel en 2006. Illustration de famille par une version S à tête de fourche et décoration bleu/blanc, différente de la GS1000 routière initiale de 1978. Aucun carénage, millésime précis, puissance de course, transmission à arbre ou équipement S n’est attribué à la configuration initiale.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2026-12-30"
+        },
+        "gallery": [],
+        "photoStatus": "approximate",
+        "photoStatusNote": "Suzuki GS1000S au Barber Motorcycle Museum, par Mike Schinkel en 2006. Illustration de famille par une version S à tête de fourche et décoration bleu/blanc, différente de la GS1000 routière initiale de 1978. Aucun carénage, millésime précis, puissance de course, transmission à arbre ou équipement S n’est attribué à la configuration initiale."
+      },
+      "historical_manufacturer": null,
+      "documented_construction": {
+        "year": 1978,
+        "earliest": null,
+        "latest": null,
+        "precision": "exact",
+        "source_ids": [
+          "source-37377a36"
+        ],
+        "confidence": "A",
+        "verified": true,
+        "note": "Modèle construit documenté pour 1978 ; présentation, début de production et millésime restent des événements distincts."
+      }
+    },
+    {
+      "id": "1978-kawasaki-z1r",
+      "name": "Z1-R — Z1000-D1 atmosphérique",
+      "aliases": [
+        "Z1R",
+        "Z 1 R",
+        "Z1000-D1",
+        "KZ1000-D1",
+        "Kawasaki Z1-R — Z1000-D1 atmosphérique"
+      ],
+      "manufacturer_id": "manufacturer-bae46131",
+      "brand_id": "brand-bae46131",
+      "origin_country": "Japon",
+      "category": "motorcycle",
+      "subcategory": "gasoline",
+      "propulsion": "gasoline",
+      "specializations": [
+        "road"
+      ],
+      "historical_status": "production",
+      "existence_verified": true,
+      "variant": null,
+      "edition": null,
+      "description": "La Kawasaki Z1-R est documentée dans la gamme 1978 du constructeur avec son habillage anguleux et son petit carénage de phare. Son quatre-cylindres à air de 1 015 cm³ est annoncé à 90 horsepower. Cette routière à échappement quatre-en-un reste distincte des Z1-R TC à turbo et des transformations de compétition.",
+      "dates": {
+        "design_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "patent_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "prototype_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "production_start_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "production_end_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "commercialization_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        }
+      },
+      "technical": {
+        "engine_type": "Quatre cylindres en ligne quatre-temps DOHC",
+        "cylinders": 4,
+        "displacement_cc": 1015,
+        "power_hp": 90,
+        "power_kw": null,
+        "torque_nm": null,
+        "cooling": "Air",
+        "transmission": "Chaîne",
+        "gears": 5,
+        "starting": null,
+        "top_speed_kmh": null,
+        "weight_kg": null,
+        "chassis": null,
+        "brakes": null,
+        "length_mm": null,
+        "width_mm": null,
+        "height_mm": null,
+        "wheelbase_mm": null
+      },
+      "production": {
+        "units_built": null,
+        "manufacturing_countries": [],
+        "type": null,
+        "period_note": null,
+        "notes": null
+      },
+      "source_ids": [
+        "source-527aaaab",
+        "source-5239c2a3",
+        "source-ebe2eca5",
+        "source-a7d3d3da",
+        "source-300284a3"
+      ],
+      "evidence": [
+        {
+          "id": "evidence-b241eb80",
+          "field_path": "documented_construction",
+          "value": {
+            "year": 1978,
+            "earliest": null,
+            "latest": null,
+            "precision": "exact"
+          },
+          "source_ids": [
+            "source-527aaaab"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-c3eb0d2d",
+          "field_path": "specializations",
+          "value": [
+            "road"
+          ],
+          "source_ids": [
+            "source-527aaaab"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-cb51b427",
+          "field_path": "technical.displacement_cc",
+          "value": 1015,
+          "source_ids": [
+            "source-5239c2a3"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-9f833e31",
+          "field_path": "technical.cylinders",
+          "value": 4,
+          "source_ids": [
+            "source-ebe2eca5"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-3eeeca70",
+          "field_path": "technical.engine_type",
+          "value": "Quatre cylindres en ligne quatre-temps DOHC",
+          "source_ids": [
+            "source-ebe2eca5"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-bfa363e9",
+          "field_path": "technical.cooling",
+          "value": "Air",
+          "source_ids": [
+            "source-ebe2eca5"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-ccb80df9",
+          "field_path": "technical.gears",
+          "value": 5,
+          "source_ids": [
+            "source-ebe2eca5"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-a88f8f5d",
+          "field_path": "technical.transmission",
+          "value": "Chaîne",
+          "source_ids": [
+            "source-ebe2eca5"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-86614149",
+          "field_path": "technical.power_hp",
+          "value": 90,
+          "source_ids": [
+            "source-527aaaab"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-46d4576c",
+          "field_path": "name",
+          "value": "Z1-R — Z1000-D1 atmosphérique",
+          "source_ids": [
+            "source-527aaaab"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-c8844377",
+          "field_path": "manufacturer_id",
+          "value": "manufacturer-bae46131",
+          "source_ids": [
+            "source-527aaaab"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-5553be8",
+          "field_path": "origin_country",
+          "value": "Japon",
+          "source_ids": [
+            "source-527aaaab"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-27b2caa8",
+          "field_path": "existence_verified",
+          "value": true,
+          "source_ids": [
+            "source-527aaaab"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-6740e325",
+          "field_path": "historical_status",
+          "value": "production",
+          "source_ids": [
+            "source-527aaaab"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-73bb2d60",
+          "field_path": "category",
+          "value": "motorcycle",
+          "source_ids": [
+            "source-527aaaab"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-926054c3",
+          "field_path": "subcategory",
+          "value": "gasoline",
+          "source_ids": [
+            "source-527aaaab"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-84ff4c08",
+          "field_path": "propulsion",
+          "value": "gasoline",
+          "source_ids": [
+            "source-527aaaab"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        }
+      ],
+      "contradictions": [],
+      "justifications": [
+        {
+          "code": "scope_of_specifications",
+          "note": "Kawasaki Heritage anglais : gamme 1978, 90 horsepower, tête de fourche, roues moulées et échappement 4-en-1 ; réservoir initial 13 litres distinct des 20 litres ultérieurs, Z1R-TC américaine distincte. Notice Kawasaki polonaise corrobore 1015 cm³. JUST BIKES B confirme quatre cylindres DOHC à air, cinq rapports et chaîne, et mentionne une sortie fin 1977 : millésime 1978 distinct, présentation/prototype/début exact de fabrication laissés inconnus. Son tableau contient des incohérences visibles (compression 872:1, couple et unités, carburateurs) : ces champs, kW et masse non importés. Pas de puissance turbo ni d’équipements de Z1000 moderne transférés.",
+          "source_ids": [
+            "source-527aaaab",
+            "source-5239c2a3",
+            "source-ebe2eca5"
+          ]
+        }
+      ],
+      "relationships": [],
+      "confidence": {
+        "global": "B",
+        "dates": "A",
+        "technical": "B",
+        "production": "A"
+      },
+      "review": {
+        "status": "verified",
+        "reviewed_at": "2026-12-30",
+        "note": "Validation limitée aux faits renseignés et à l’identité de la version ; valeurs inconnues nulles, sources et dates indépendantes conservées."
+      },
+      "history": [
+        {
+          "at": "2026-12-30",
+          "action": "integrate_1978_1978",
+          "note": "Existence et version documentées avant insertion. Les fiches antérieures ne sont pas réécrites."
+        }
+      ],
+      "legacy": {
+        "id": "1978-kawasaki-z1r",
+        "brand": "Kawasaki",
+        "model": "Z1-R — Z1000-D1 atmosphérique",
+        "year": null,
+        "endYear": null,
+        "country": "Japon",
+        "category": "Vintage",
+        "description": "La Kawasaki Z1-R est documentée dans la gamme 1978 du constructeur avec son habillage anguleux et son petit carénage de phare. Son quatre-cylindres à air de 1 015 cm³ est annoncé à 90 horsepower. Cette routière à échappement quatre-en-un reste distincte des Z1-R TC à turbo et des transformations de compétition.",
+        "sourcePage": "https://www.kawasaki.co.uk/en/about-kawasaki/heritage.html",
+        "photo": {
+          "fileTitle": "File:Kawasaki Z1-R.jpg",
+          "pageId": 67076550,
+          "sourceSha1": "dc219bbbd0fa2ced0520d5e178c4b55bd8e2c269",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Kawasaki_Z1-R.jpg/960px-Kawasaki_Z1-R.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Kawasaki_Z1-R.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Kawasaki_Z1-R.jpg",
+          "author": "Rikita",
+          "attribution": "",
+          "creditLine": "Own work",
+          "width": 2000,
+          "height": 1335,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "checkedAt": "2026-12-30T09:57:27.497835+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Kawasaki_Z1-R.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2026-12-30T09:57:27.497835+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1978-kawasaki-z1r-3d8134530d9e-480.webp",
+            "800": "/images/1978-kawasaki-z1r-3d8134530d9e-800.webp",
+            "1600": "/images/1978-kawasaki-z1r-3d8134530d9e-1600.webp"
+          },
+          "image": "/images/1978-kawasaki-z1r-3d8134530d9e-1600.webp",
+          "match": "exact",
+          "reviewNote": "Z1-R donnée 1978 au musée, par Rikita. Vue de trois quarts avant, panneau et décor d’exposition visibles ; même famille D1 atmosphérique, pas une préparation turbo. Restauration et chaque équipement de livraison non certifiés.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2026-12-30"
+        },
+        "image": "/images/1978-kawasaki-z1r-3d8134530d9e-1600.webp",
+        "gallery": [
+          {
+            "fileTitle": "File:KAWASAKI Z1-R（KZ1000-D1.jpg",
+            "pageId": 30657340,
+            "sourceSha1": "fd6bb7f0a29ed92cbbae42948011d5b2a083ec6f",
+            "thumbnailUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1a/KAWASAKI_Z1-R%EF%BC%88KZ1000-D1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1a/KAWASAKI_Z1-R%EF%BC%88KZ1000-D1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:KAWASAKI_Z1-R%EF%BC%88KZ1000-D1.jpg",
+            "author": "Massabossa",
+            "attribution": "",
+            "creditLine": "Own work",
+            "width": 640,
+            "height": 480,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY-SA 3.0",
+              "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+              "shareAlike": true,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "checkedAt": "2026-12-30T09:57:27.497835+00:00",
+            "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1a/KAWASAKI_Z1-R%EF%BC%88KZ1000-D1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "originalImportedAt": "2026-12-30T09:57:27.497835+00:00",
+            "mediaKind": "photo",
+            "local": {
+              "480": "/images/1978-kawasaki-z1r-969fbbd5f4e5-480.webp",
+              "800": "/images/1978-kawasaki-z1r-969fbbd5f4e5-800.webp",
+              "1600": "/images/1978-kawasaki-z1r-969fbbd5f4e5-1600.webp"
+            },
+            "image": "/images/1978-kawasaki-z1r-969fbbd5f4e5-1600.webp",
+            "match": "exact",
+            "reviewNote": "Kawasaki Z1-R identifiée KZ1000-D1 par Massabossa, vue latérale entière. Première famille atmosphérique à petit carénage, roues moulées et échappement quatre-en-un ; pas la Z1R-TC turbo. Millésime de l’exemplaire et authenticité de chaque pièce non certifiés indépendamment du type D1.",
+            "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+            "reviewedAt": "2026-12-30"
+          }
+        ],
+        "photoStatus": "exact",
+        "photoStatusNote": "Z1-R donnée 1978 au musée, par Rikita. Vue de trois quarts avant, panneau et décor d’exposition visibles ; même famille D1 atmosphérique, pas une préparation turbo. Restauration et chaque équipement de livraison non certifiés."
+      },
+      "media": {
+        "photo": {
+          "fileTitle": "File:Kawasaki Z1-R.jpg",
+          "pageId": 67076550,
+          "sourceSha1": "dc219bbbd0fa2ced0520d5e178c4b55bd8e2c269",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Kawasaki_Z1-R.jpg/960px-Kawasaki_Z1-R.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Kawasaki_Z1-R.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Kawasaki_Z1-R.jpg",
+          "author": "Rikita",
+          "attribution": "",
+          "creditLine": "Own work",
+          "width": 2000,
+          "height": 1335,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "checkedAt": "2026-12-30T09:57:27.497835+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Kawasaki_Z1-R.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2026-12-30T09:57:27.497835+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1978-kawasaki-z1r-3d8134530d9e-480.webp",
+            "800": "/images/1978-kawasaki-z1r-3d8134530d9e-800.webp",
+            "1600": "/images/1978-kawasaki-z1r-3d8134530d9e-1600.webp"
+          },
+          "image": "/images/1978-kawasaki-z1r-3d8134530d9e-1600.webp",
+          "match": "exact",
+          "reviewNote": "Z1-R donnée 1978 au musée, par Rikita. Vue de trois quarts avant, panneau et décor d’exposition visibles ; même famille D1 atmosphérique, pas une préparation turbo. Restauration et chaque équipement de livraison non certifiés.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2026-12-30"
+        },
+        "gallery": [
+          {
+            "fileTitle": "File:KAWASAKI Z1-R（KZ1000-D1.jpg",
+            "pageId": 30657340,
+            "sourceSha1": "fd6bb7f0a29ed92cbbae42948011d5b2a083ec6f",
+            "thumbnailUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1a/KAWASAKI_Z1-R%EF%BC%88KZ1000-D1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1a/KAWASAKI_Z1-R%EF%BC%88KZ1000-D1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:KAWASAKI_Z1-R%EF%BC%88KZ1000-D1.jpg",
+            "author": "Massabossa",
+            "attribution": "",
+            "creditLine": "Own work",
+            "width": 640,
+            "height": 480,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY-SA 3.0",
+              "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+              "shareAlike": true,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "checkedAt": "2026-12-30T09:57:27.497835+00:00",
+            "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1a/KAWASAKI_Z1-R%EF%BC%88KZ1000-D1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "originalImportedAt": "2026-12-30T09:57:27.497835+00:00",
+            "mediaKind": "photo",
+            "local": {
+              "480": "/images/1978-kawasaki-z1r-969fbbd5f4e5-480.webp",
+              "800": "/images/1978-kawasaki-z1r-969fbbd5f4e5-800.webp",
+              "1600": "/images/1978-kawasaki-z1r-969fbbd5f4e5-1600.webp"
+            },
+            "image": "/images/1978-kawasaki-z1r-969fbbd5f4e5-1600.webp",
+            "match": "exact",
+            "reviewNote": "Kawasaki Z1-R identifiée KZ1000-D1 par Massabossa, vue latérale entière. Première famille atmosphérique à petit carénage, roues moulées et échappement quatre-en-un ; pas la Z1R-TC turbo. Millésime de l’exemplaire et authenticité de chaque pièce non certifiés indépendamment du type D1.",
+            "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+            "reviewedAt": "2026-12-30"
+          }
+        ],
+        "photoStatus": "exact",
+        "photoStatusNote": "Z1-R donnée 1978 au musée, par Rikita. Vue de trois quarts avant, panneau et décor d’exposition visibles ; même famille D1 atmosphérique, pas une préparation turbo. Restauration et chaque équipement de livraison non certifiés."
+      },
+      "historical_manufacturer": null,
+      "documented_construction": {
+        "year": 1978,
+        "earliest": null,
+        "latest": null,
+        "precision": "exact",
+        "source_ids": [
+          "source-527aaaab"
+        ],
+        "confidence": "A",
+        "verified": true,
+        "note": "Modèle construit documenté pour 1978 ; présentation, début de production et millésime restent des événements distincts."
+      }
     }
   ],
   "manufacturers": [
@@ -172571,7 +174648,18 @@
         "1977-kawasaki-z650:historical_status",
         "1977-kawasaki-z650:category",
         "1977-kawasaki-z650:subcategory",
-        "1977-kawasaki-z650:propulsion"
+        "1977-kawasaki-z650:propulsion",
+        "1978-kawasaki-z1r:documented_construction",
+        "1978-kawasaki-z1r:specializations",
+        "1978-kawasaki-z1r:technical.power_hp",
+        "1978-kawasaki-z1r:name",
+        "1978-kawasaki-z1r:manufacturer_id",
+        "1978-kawasaki-z1r:origin_country",
+        "1978-kawasaki-z1r:existence_verified",
+        "1978-kawasaki-z1r:historical_status",
+        "1978-kawasaki-z1r:category",
+        "1978-kawasaki-z1r:subcategory",
+        "1978-kawasaki-z1r:propulsion"
       ],
       "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
     },
@@ -175262,6 +177350,254 @@
       "reliability": "C",
       "confirmed_fields": [
         "1977-yamaha-passol:media"
+      ],
+      "notes": "Droits et identification du fichier, pas une preuve des spécifications mécaniques."
+    },
+    {
+      "id": "source-27d4bdfc",
+      "url": "https://www.honda.com.br/motos/blog/honda-cbx-1050-lendaria-seis-cilindros",
+      "title": "Honda Brésil — CBX six-cylindres lancée début 1978, production 1978–1982",
+      "organization": "Honda Motor",
+      "author": null,
+      "published_at": "2022-04-18",
+      "consulted_at": "2026-12-30",
+      "reliability": "A",
+      "type": "archive",
+      "confirmed_fields": [
+        "1978-honda-cbx:documented_construction",
+        "1978-honda-cbx:specializations",
+        "1978-honda-cbx:dates.production_start_year",
+        "1978-honda-cbx:dates.production_end_year",
+        "1978-honda-cbx:dates.commercialization_year",
+        "1978-honda-cbx:technical.cylinders",
+        "1978-honda-cbx:technical.power_hp",
+        "1978-honda-cbx:name",
+        "1978-honda-cbx:manufacturer_id",
+        "1978-honda-cbx:origin_country",
+        "1978-honda-cbx:existence_verified",
+        "1978-honda-cbx:historical_status",
+        "1978-honda-cbx:category",
+        "1978-honda-cbx:subcategory",
+        "1978-honda-cbx:propulsion"
+      ],
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    {
+      "id": "source-5413b4f6",
+      "url": "https://hondaclassic.hondaitalia.com/cbx-1000/",
+      "title": "Honda Italia Classic — moteur CBX 1047 cm³ et distinction transformation Pro-Link 1981",
+      "organization": "Honda Motor Europe Italia",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-30",
+      "reliability": "A",
+      "type": "archive",
+      "confirmed_fields": [
+        "1978-honda-cbx:technical.displacement_cc",
+        "1978-honda-cbx:technical.engine_type",
+        "1978-honda-cbx:technical.cooling"
+      ],
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    {
+      "id": "source-e906a1d9",
+      "url": "https://nationalmotormuseum.org.uk/collections/vehicles/honda-cbx-1000/",
+      "title": "National Motor Museum — exemplaire CBX 1979, lancement du modèle en 1978",
+      "organization": "National Motor Museum",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-30",
+      "reliability": "B",
+      "type": "museum",
+      "confirmed_fields": [],
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    {
+      "id": "source-cf81331f",
+      "title": "File:CBX 1000 arg.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:CBX_1000_arg.jpg",
+      "author": "Andrés Teixidó",
+      "organization": "Wikimedia Commons",
+      "published_at": null,
+      "consulted_at": "2026-12-30T09:57:27.497835+00:00",
+      "type": "iconographic",
+      "reliability": "C",
+      "confirmed_fields": [
+        "1978-honda-cbx:media"
+      ],
+      "notes": "Droits et identification du fichier, pas une preuve des spécifications mécaniques."
+    },
+    {
+      "id": "source-61e94986",
+      "title": "File:1978 Honda CBX 1047cc.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:1978_Honda_CBX_1047cc.jpg",
+      "author": "Calreyn88",
+      "organization": "Wikimedia Commons",
+      "published_at": null,
+      "consulted_at": "2026-12-30T09:57:27.497835+00:00",
+      "type": "iconographic",
+      "reliability": "C",
+      "confirmed_fields": [
+        "1978-honda-cbx:media"
+      ],
+      "notes": "Droits et identification du fichier, pas une preuve des spécifications mécaniques."
+    },
+    {
+      "id": "source-c04ae91d",
+      "url": "https://global.yamaha-motor.com/showroom/cp/collection/sr500/",
+      "title": "Yamaha Communication Plaza — SR500 de série 1978",
+      "organization": "Yamaha Motor",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-30",
+      "reliability": "A",
+      "type": "archive",
+      "confirmed_fields": [
+        "1978-yamaha-sr500:documented_construction",
+        "1978-yamaha-sr500:specializations",
+        "1978-yamaha-sr500:technical.displacement_cc",
+        "1978-yamaha-sr500:technical.cylinders",
+        "1978-yamaha-sr500:technical.engine_type",
+        "1978-yamaha-sr500:technical.cooling",
+        "1978-yamaha-sr500:technical.power_hp",
+        "1978-yamaha-sr500:technical.power_kw",
+        "1978-yamaha-sr500:technical.torque_nm",
+        "1978-yamaha-sr500:technical.weight_kg",
+        "1978-yamaha-sr500:name",
+        "1978-yamaha-sr500:manufacturer_id",
+        "1978-yamaha-sr500:origin_country",
+        "1978-yamaha-sr500:existence_verified",
+        "1978-yamaha-sr500:historical_status",
+        "1978-yamaha-sr500:category",
+        "1978-yamaha-sr500:subcategory",
+        "1978-yamaha-sr500:propulsion"
+      ],
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    {
+      "id": "source-bfa58545",
+      "title": "File:Yamaha SR500.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Yamaha_SR500.jpg",
+      "author": "Addvisor",
+      "organization": "Wikimedia Commons",
+      "published_at": null,
+      "consulted_at": "2026-12-30T09:57:27.497835+00:00",
+      "type": "iconographic",
+      "reliability": "C",
+      "confirmed_fields": [
+        "1978-yamaha-sr500:media"
+      ],
+      "notes": "Droits et identification du fichier, pas une preuve des spécifications mécaniques."
+    },
+    {
+      "id": "source-37377a36",
+      "url": "https://www.globalsuzuki.com/motorcycle/smgs/digital-archive/2_bike/ss4_031.php",
+      "title": "Suzuki Digital Archive — GS1000 de 1978 distincte de GSX1100E 1980",
+      "organization": "Suzuki Motor Corporation",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-30",
+      "reliability": "A",
+      "type": "archive",
+      "confirmed_fields": [
+        "1978-suzuki-gs1000:documented_construction",
+        "1978-suzuki-gs1000:specializations",
+        "1978-suzuki-gs1000:technical.displacement_cc",
+        "1978-suzuki-gs1000:technical.cylinders",
+        "1978-suzuki-gs1000:technical.engine_type",
+        "1978-suzuki-gs1000:technical.cooling",
+        "1978-suzuki-gs1000:technical.gears",
+        "1978-suzuki-gs1000:technical.power_hp",
+        "1978-suzuki-gs1000:technical.power_kw",
+        "1978-suzuki-gs1000:technical.torque_nm",
+        "1978-suzuki-gs1000:technical.weight_kg",
+        "1978-suzuki-gs1000:name",
+        "1978-suzuki-gs1000:manufacturer_id",
+        "1978-suzuki-gs1000:origin_country",
+        "1978-suzuki-gs1000:existence_verified",
+        "1978-suzuki-gs1000:historical_status",
+        "1978-suzuki-gs1000:category",
+        "1978-suzuki-gs1000:subcategory",
+        "1978-suzuki-gs1000:propulsion"
+      ],
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    {
+      "id": "source-6bfc2cb9",
+      "title": "File:Suzuki GS1000S 01.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Suzuki_GS1000S_01.jpg",
+      "author": "Mike Schinkel",
+      "organization": "Wikimedia Commons",
+      "published_at": null,
+      "consulted_at": "2026-12-30T09:57:27.497835+00:00",
+      "type": "iconographic",
+      "reliability": "C",
+      "confirmed_fields": [
+        "1978-suzuki-gs1000:media"
+      ],
+      "notes": "Droits et identification du fichier, pas une preuve des spécifications mécaniques."
+    },
+    {
+      "id": "source-5239c2a3",
+      "url": "https://www.kawasaki.pl/pl_pl/about-kawasaki/heritage.html",
+      "title": "Kawasaki Heritage polonais — cylindrée Z1-R 1015 cm³",
+      "organization": "Kawasaki Motors",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-30",
+      "reliability": "A",
+      "type": "archive",
+      "confirmed_fields": [
+        "1978-kawasaki-z1r:technical.displacement_cc"
+      ],
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    {
+      "id": "source-ebe2eca5",
+      "url": "https://www.justbikes.com.au/news-and-reviews/1978-kawasaki-z1000-z1-r-review/7631",
+      "title": "JUST BIKES — Z1-R 1978, architecture moteur et sortie fin 1977",
+      "organization": "JUST BIKES",
+      "author": null,
+      "published_at": "2011-04-01",
+      "consulted_at": "2026-12-30",
+      "reliability": "B",
+      "type": "specialist_press",
+      "confirmed_fields": [
+        "1978-kawasaki-z1r:technical.cylinders",
+        "1978-kawasaki-z1r:technical.engine_type",
+        "1978-kawasaki-z1r:technical.cooling",
+        "1978-kawasaki-z1r:technical.gears",
+        "1978-kawasaki-z1r:technical.transmission"
+      ],
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    {
+      "id": "source-a7d3d3da",
+      "title": "File:Kawasaki Z1-R.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Kawasaki_Z1-R.jpg",
+      "author": "Rikita",
+      "organization": "Wikimedia Commons",
+      "published_at": null,
+      "consulted_at": "2026-12-30T09:57:27.497835+00:00",
+      "type": "iconographic",
+      "reliability": "C",
+      "confirmed_fields": [
+        "1978-kawasaki-z1r:media"
+      ],
+      "notes": "Droits et identification du fichier, pas une preuve des spécifications mécaniques."
+    },
+    {
+      "id": "source-300284a3",
+      "title": "File:KAWASAKI Z1-R（KZ1000-D1.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:KAWASAKI_Z1-R%EF%BC%88KZ1000-D1.jpg",
+      "author": "Massabossa",
+      "organization": "Wikimedia Commons",
+      "published_at": null,
+      "consulted_at": "2026-12-30T09:57:27.497835+00:00",
+      "type": "iconographic",
+      "reliability": "C",
+      "confirmed_fields": [
+        "1978-kawasaki-z1r:media"
       ],
       "notes": "Droits et identification du fichier, pas une preuve des spécifications mécaniques."
     }
@@ -178228,6 +180564,43 @@
         "construction-1977-1976-yamaha-gx750"
       ],
       "note": "Continuités de construction documentées, sans réécrire les fiches antérieures."
+    },
+    {
+      "at": "2026-12-30T09:59:00.024Z",
+      "action": "insert_vehicle",
+      "vehicle_id": "1978-honda-cbx"
+    },
+    {
+      "at": "2026-12-30T09:59:00.083Z",
+      "action": "insert_vehicle",
+      "vehicle_id": "1978-yamaha-sr500"
+    },
+    {
+      "at": "2026-12-30T09:59:00.134Z",
+      "action": "insert_vehicle",
+      "vehicle_id": "1978-suzuki-gs1000"
+    },
+    {
+      "at": "2026-12-30T09:59:00.190Z",
+      "action": "insert_vehicle",
+      "vehicle_id": "1978-kawasaki-z1r"
+    },
+    {
+      "at": "2026-12-30",
+      "action": "append_research_batch",
+      "batch_id": "historical-1978-v1",
+      "note": "8 références de travail ; les entrées non documentées sont des candidates séparées, pas des véhicules validés."
+    },
+    {
+      "at": "2026-12-30",
+      "action": "append_annual_construction",
+      "attestation_ids": [
+        "construction-1978-1976-bmw-r100rs",
+        "construction-1978-1977-kawasaki-z650",
+        "construction-1978-1976-suzuki-gs750",
+        "construction-1978-1977-suzuki-gs550"
+      ],
+      "note": "Continuités de construction documentées, sans réécrire les fiches antérieures."
     }
   ],
   "legacy_archive": [
@@ -179464,7 +181837,7 @@
       "photoStatusNote": "Document ancien du projet Butler, daté vers 1885 par Commons ; variante précoce, à distinguer de la construction documentée en 1888."
     }
   ],
-  "catalogue_release": "historical-1977-v1",
+  "catalogue_release": "historical-1978-v1",
   "research_batches": [
     {
       "id": "historical-1890-1900-v1",
@@ -308650,6 +311023,135 @@
           ]
         }
       ]
+    },
+    {
+      "id": "historical-1978-v1",
+      "title": "Inventaire annuel 1978",
+      "start": 1978,
+      "end": 1978,
+      "consulted_at": "2026-12-30",
+      "references": [
+        {
+          "reference": "001",
+          "name": "Honda CBX 1000 — première série six cylindres",
+          "requested_year": "1978",
+          "region": "Japon",
+          "decision": "added",
+          "assessment": "confirmed",
+          "vehicle_id": "1978-honda-cbx",
+          "group": "motorcycle",
+          "note": "La Honda CBX est lancée au début de 1978 avec un spectaculaire six-cylindres en ligne DOHC. Ce moteur de 1 047 cm³ à quatre soupapes par cylindre est largement exposé dans le cadre. La première version routière reste distincte des CBX carénées à suspension Pro-Link et des CBX400/550 à quatre cylindres.",
+          "reviewed_at": "2026-12-30",
+          "source_ids": [
+            "source-27d4bdfc"
+          ]
+        },
+        {
+          "reference": "002",
+          "name": "Yamaha SR500 — première génération",
+          "requested_year": "1978",
+          "region": "Japon",
+          "decision": "added",
+          "assessment": "confirmed",
+          "vehicle_id": "1978-yamaha-sr500",
+          "group": "motorcycle",
+          "note": "La Yamaha SR500 de 1978 transpose sur route l’expérience du monocylindre XT500. Son quatre-temps SOHC à air de 499 cm³ développe 32 PS dans une partie-cycle simple et étroite. Elle se distingue de la SR400 de cylindrée différente et des nombreuses transformations café racer réalisées plus tard.",
+          "reviewed_at": "2026-12-30",
+          "source_ids": [
+            "source-c04ae91d"
+          ]
+        },
+        {
+          "reference": "003",
+          "name": "Suzuki GS1000 — première génération routière",
+          "requested_year": "1978",
+          "region": "Japon",
+          "decision": "added",
+          "assessment": "confirmed",
+          "vehicle_id": "1978-suzuki-gs1000",
+          "group": "motorcycle",
+          "note": "La Suzuki GS1000 de 1978 étend la formule de la GS750 à la catégorie des grosses cylindrées. Son quatre-cylindres DOHC à deux soupapes de 997 cm³ développe 87 PS et reçoit une boîte à cinq rapports. Les préparations Yoshimura de compétition et les GS1000G à arbre ne définissent pas les caractéristiques de cette version routière initiale.",
+          "reviewed_at": "2026-12-30",
+          "source_ids": [
+            "source-37377a36"
+          ]
+        },
+        {
+          "reference": "004",
+          "name": "Kawasaki Z1-R — Z1000-D1 atmosphérique",
+          "requested_year": "1978",
+          "region": "Japon",
+          "decision": "added",
+          "assessment": "confirmed",
+          "vehicle_id": "1978-kawasaki-z1r",
+          "group": "motorcycle",
+          "note": "La Kawasaki Z1-R est documentée dans la gamme 1978 du constructeur avec son habillage anguleux et son petit carénage de phare. Son quatre-cylindres à air de 1 015 cm³ est annoncé à 90 horsepower. Cette routière à échappement quatre-en-un reste distincte des Z1-R TC à turbo et des transformations de compétition.",
+          "reviewed_at": "2026-12-30",
+          "source_ids": [
+            "source-527aaaab"
+          ]
+        },
+        {
+          "reference": "005",
+          "name": "R 100 RS — première série à deux amortisseurs",
+          "requested_year": "1978",
+          "region": "Allemagne",
+          "decision": "existing",
+          "assessment": "existing",
+          "vehicle_id": "1976-bmw-r100rs",
+          "group": "motorcycle",
+          "note": "Période vérifiée 1976–1984 comprenant 1978, sans nouvelle fiche de millésime ni copie des caractéristiques initiales.",
+          "reviewed_at": "2026-12-30",
+          "source_ids": [
+            "source-d25b83f9"
+          ]
+        },
+        {
+          "reference": "006",
+          "name": "Z650 B1 — quatre cylindres historique",
+          "requested_year": "1978",
+          "region": "Japon",
+          "decision": "existing",
+          "assessment": "existing",
+          "vehicle_id": "1977-kawasaki-z650",
+          "group": "motorcycle",
+          "note": "Période vérifiée 1976–1983 comprenant 1978, sans nouvelle fiche de millésime ni copie des caractéristiques initiales.",
+          "reviewed_at": "2026-12-30",
+          "source_ids": [
+            "source-349212f2"
+          ]
+        },
+        {
+          "reference": "007",
+          "name": "GS750 — première génération",
+          "requested_year": "1978",
+          "region": "Japon",
+          "decision": "existing",
+          "assessment": "existing",
+          "vehicle_id": "1976-suzuki-gs750",
+          "group": "motorcycle",
+          "note": "Suzuki atteste double disque avant en janvier 1978 puis GS750E à roues moulées en juillet 1978. Même famille conservée sans doublon et sans réécrire les caractéristiques initiales 1976 ; pas de chiffres GSX750E ultérieurs hérités.",
+          "reviewed_at": "2026-12-30",
+          "source_ids": [
+            "source-3b12c393"
+          ]
+        },
+        {
+          "reference": "008",
+          "name": "GS550 — première génération",
+          "requested_year": "1978",
+          "region": "Japon",
+          "decision": "existing",
+          "assessment": "existing",
+          "vehicle_id": "1977-suzuki-gs550",
+          "group": "motorcycle",
+          "note": "Suzuki atteste GS550E à roues moulées en 1978. Même famille conservée sans doublon, sans attribuer ces roues à la GS550 initiale 1977 et sans copier de caractéristiques structurées dans la vue annuelle.",
+          "reviewed_at": "2026-12-30",
+          "source_ids": [
+            "source-6e5a72a0"
+          ]
+        }
+      ]
     }
   ],
   "construction_attestations": [
@@ -318449,6 +320951,114 @@
         "road"
       ],
       "note": "Yamaha décrit GX750II l’année suivant 1976, donc 1977 : échappement 3-en-2 et 67 PS. Même famille conservée sans doublon ; ces chiffres ne réécrivent pas la fiche japonaise initiale de 1976 à 60 PS. Caractéristiques structurées absentes de la vue annuelle.",
+      "recorded_at": "2026-12-30"
+    },
+    {
+      "id": "construction-1978-1976-bmw-r100rs",
+      "vehicle_id": "1976-bmw-r100rs",
+      "verified": true,
+      "date": {
+        "year": 1978,
+        "earliest": null,
+        "latest": null,
+        "precision": "exact",
+        "source_ids": [
+          "source-d25b83f9"
+        ],
+        "confidence": "A",
+        "verified": true,
+        "note": "Période vérifiée 1976–1984 comprenant 1978, sans nouvelle fiche de millésime ni copie des caractéristiques initiales."
+      },
+      "source_ids": [
+        "source-d25b83f9"
+      ],
+      "confidence": "A",
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "Période vérifiée 1976–1984 comprenant 1978, sans nouvelle fiche de millésime ni copie des caractéristiques initiales.",
+      "recorded_at": "2026-12-30"
+    },
+    {
+      "id": "construction-1978-1977-kawasaki-z650",
+      "vehicle_id": "1977-kawasaki-z650",
+      "verified": true,
+      "date": {
+        "year": 1978,
+        "earliest": null,
+        "latest": null,
+        "precision": "exact",
+        "source_ids": [
+          "source-349212f2"
+        ],
+        "confidence": "B",
+        "verified": true,
+        "note": "Période vérifiée 1976–1983 comprenant 1978, sans nouvelle fiche de millésime ni copie des caractéristiques initiales."
+      },
+      "source_ids": [
+        "source-349212f2"
+      ],
+      "confidence": "B",
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "Période vérifiée 1976–1983 comprenant 1978, sans nouvelle fiche de millésime ni copie des caractéristiques initiales.",
+      "recorded_at": "2026-12-30"
+    },
+    {
+      "id": "construction-1978-1976-suzuki-gs750",
+      "vehicle_id": "1976-suzuki-gs750",
+      "verified": true,
+      "date": {
+        "year": 1978,
+        "earliest": null,
+        "latest": null,
+        "precision": "exact",
+        "source_ids": [
+          "source-3b12c393"
+        ],
+        "confidence": "A",
+        "verified": true,
+        "note": "Suzuki atteste double disque avant en janvier 1978 puis GS750E à roues moulées en juillet 1978. Même famille conservée sans doublon et sans réécrire les caractéristiques initiales 1976 ; pas de chiffres GSX750E ultérieurs hérités."
+      },
+      "source_ids": [
+        "source-3b12c393"
+      ],
+      "confidence": "A",
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "Suzuki atteste double disque avant en janvier 1978 puis GS750E à roues moulées en juillet 1978. Même famille conservée sans doublon et sans réécrire les caractéristiques initiales 1976 ; pas de chiffres GSX750E ultérieurs hérités.",
+      "recorded_at": "2026-12-30"
+    },
+    {
+      "id": "construction-1978-1977-suzuki-gs550",
+      "vehicle_id": "1977-suzuki-gs550",
+      "verified": true,
+      "date": {
+        "year": 1978,
+        "earliest": null,
+        "latest": null,
+        "precision": "exact",
+        "source_ids": [
+          "source-6e5a72a0"
+        ],
+        "confidence": "A",
+        "verified": true,
+        "note": "Suzuki atteste GS550E à roues moulées en 1978. Même famille conservée sans doublon, sans attribuer ces roues à la GS550 initiale 1977 et sans copier de caractéristiques structurées dans la vue annuelle."
+      },
+      "source_ids": [
+        "source-6e5a72a0"
+      ],
+      "confidence": "A",
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "Suzuki atteste GS550E à roues moulées en 1978. Même famille conservée sans doublon, sans attribuer ces roues à la GS550 initiale 1977 et sans copier de caractéristiques structurées dans la vue annuelle.",
       "recorded_at": "2026-12-30"
     }
   ]

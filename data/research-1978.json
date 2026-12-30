@@ -1,0 +1,129 @@
+{
+  "id": "historical-1978-v1",
+  "title": "Inventaire annuel 1978",
+  "start": 1978,
+  "end": 1978,
+  "consulted_at": "2026-12-30",
+  "references": [
+    {
+      "reference": "001",
+      "name": "Honda CBX 1000 — première série six cylindres",
+      "requested_year": "1978",
+      "region": "Japon",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1978-honda-cbx",
+      "group": "motorcycle",
+      "source_keys": [
+        "cbx-br"
+      ],
+      "note": "La Honda CBX est lancée au début de 1978 avec un spectaculaire six-cylindres en ligne DOHC. Ce moteur de 1 047 cm³ à quatre soupapes par cylindre est largement exposé dans le cadre. La première version routière reste distincte des CBX carénées à suspension Pro-Link et des CBX400/550 à quatre cylindres.",
+      "reviewed_at": "2026-12-30"
+    },
+    {
+      "reference": "002",
+      "name": "Yamaha SR500 — première génération",
+      "requested_year": "1978",
+      "region": "Japon",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1978-yamaha-sr500",
+      "group": "motorcycle",
+      "source_keys": [
+        "sr500"
+      ],
+      "note": "La Yamaha SR500 de 1978 transpose sur route l’expérience du monocylindre XT500. Son quatre-temps SOHC à air de 499 cm³ développe 32 PS dans une partie-cycle simple et étroite. Elle se distingue de la SR400 de cylindrée différente et des nombreuses transformations café racer réalisées plus tard.",
+      "reviewed_at": "2026-12-30"
+    },
+    {
+      "reference": "003",
+      "name": "Suzuki GS1000 — première génération routière",
+      "requested_year": "1978",
+      "region": "Japon",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1978-suzuki-gs1000",
+      "group": "motorcycle",
+      "source_keys": [
+        "gs1000"
+      ],
+      "note": "La Suzuki GS1000 de 1978 étend la formule de la GS750 à la catégorie des grosses cylindrées. Son quatre-cylindres DOHC à deux soupapes de 997 cm³ développe 87 PS et reçoit une boîte à cinq rapports. Les préparations Yoshimura de compétition et les GS1000G à arbre ne définissent pas les caractéristiques de cette version routière initiale.",
+      "reviewed_at": "2026-12-30"
+    },
+    {
+      "reference": "004",
+      "name": "Kawasaki Z1-R — Z1000-D1 atmosphérique",
+      "requested_year": "1978",
+      "region": "Japon",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1978-kawasaki-z1r",
+      "group": "motorcycle",
+      "source_keys": [
+        "z1r"
+      ],
+      "note": "La Kawasaki Z1-R est documentée dans la gamme 1978 du constructeur avec son habillage anguleux et son petit carénage de phare. Son quatre-cylindres à air de 1 015 cm³ est annoncé à 90 horsepower. Cette routière à échappement quatre-en-un reste distincte des Z1-R TC à turbo et des transformations de compétition.",
+      "reviewed_at": "2026-12-30"
+    },
+    {
+      "reference": "005",
+      "name": "R 100 RS — première série à deux amortisseurs",
+      "requested_year": "1978",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1976-bmw-r100rs",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-d25b83f9"
+      ],
+      "note": "Période vérifiée 1976–1984 comprenant 1978, sans nouvelle fiche de millésime ni copie des caractéristiques initiales.",
+      "reviewed_at": "2026-12-30"
+    },
+    {
+      "reference": "006",
+      "name": "Z650 B1 — quatre cylindres historique",
+      "requested_year": "1978",
+      "region": "Japon",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1977-kawasaki-z650",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-349212f2"
+      ],
+      "note": "Période vérifiée 1976–1983 comprenant 1978, sans nouvelle fiche de millésime ni copie des caractéristiques initiales.",
+      "reviewed_at": "2026-12-30"
+    },
+    {
+      "reference": "007",
+      "name": "GS750 — première génération",
+      "requested_year": "1978",
+      "region": "Japon",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1976-suzuki-gs750",
+      "group": "motorcycle",
+      "source_keys": [
+        "gs750-e"
+      ],
+      "note": "Suzuki atteste double disque avant en janvier 1978 puis GS750E à roues moulées en juillet 1978. Même famille conservée sans doublon et sans réécrire les caractéristiques initiales 1976 ; pas de chiffres GSX750E ultérieurs hérités.",
+      "reviewed_at": "2026-12-30"
+    },
+    {
+      "reference": "008",
+      "name": "GS550 — première génération",
+      "requested_year": "1978",
+      "region": "Japon",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1977-suzuki-gs550",
+      "group": "motorcycle",
+      "source_keys": [
+        "gs550-e"
+      ],
+      "note": "Suzuki atteste GS550E à roues moulées en 1978. Même famille conservée sans doublon, sans attribuer ces roues à la GS550 initiale 1977 et sans copier de caractéristiques structurées dans la vue annuelle.",
+      "reviewed_at": "2026-12-30"
+    }
+  ]
+}

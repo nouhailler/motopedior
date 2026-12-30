@@ -2,6 +2,13 @@
 
 Ce journal décrit les livraisons du dépôt. Les dates sont celles des changements logiciels, pas les années de construction des motos. Les sources, décisions par modèle et validations historiques restent dans [le journal des inventaires](docs/INVENTORY-CHANGES.md), les [rapports annuels](docs/inventories/) et [CONTEXT.md](CONTEXT.md).
 
+## 2026-12-30 — Lot 1978
+
+- **Quatre fiches** : Honda CBX 1000, Yamaha SR500, Suzuki GS1000 et Kawasaki Z1-R ; six photos locales, quatre continuités et **389 véhicules**. R100RS/Z650 et évolutions GS750E/GS550E réutilisées sans doublons ; R90S/GX non prolongées sans preuve nouvelle.
+- Lancement CBX 1978 distingué des notices 1979, cylindrée exacte 1047 cm³ et unité CV conservées. Spécifications initiales SR500/GS1000 séparées de SR400/GSX et préparations de course ; Z1-R atmosphérique séparée des turbo et sortie fin 1977 distinguée de la gamme 1978. Champs non corroborés laissés inconnus.
+- Six originaux, 18 WebP sans agrandissement, crédits et licences individuels ; GS1000S et SR500 sans millésime certifié signalées approximatives. Vue principale Z1-R en 1600 px, vue latérale 640 px en galerie ; CBX principale 1024 px, réserves de résolution conservées.
+- Snapshot des 385 véhicules, test 1977 figé, six tests dédiés et anciens modèles/médias préservés. **440 tests JavaScript + cinq Python**, build et restitution de **7 320 949 octets**, quatre parties sous 6 Mio chacune (maximum 2 353 422). Pas de nouvelle recette navigateur/mobile/Lighthouse. **1977 commité et poussé dans 809e74d avant 1978** ; ajouts 1978, initialement locaux, inclus dans la livraison Git avant 1979. [Rapport, crédits et limites](docs/inventories/1978.md).
+
 ## 2026-12-30 — Lot 1977
 
 - **Quatre fiches** : Honda Hawk II CB400T, Suzuki GS550, Kawasaki Z650 B1 et Yamaha Passol S50 ; sept photos locales, deux continuités R100RS/GX750II et **385 véhicules**. R90S non prolongée en 1977 ; anciennes pistes et 88 fiches sans photo conservées.
