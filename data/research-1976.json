@@ -1,0 +1,84 @@
+{
+  "id": "historical-1976-v1",
+  "title": "Inventaire annuel 1976",
+  "start": 1976,
+  "end": 1976,
+  "consulted_at": "2026-12-24",
+  "references": [
+    {
+      "reference": "001",
+      "name": "Yamaha XT500 — première génération",
+      "requested_year": "1976",
+      "region": "Japon",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1976-yamaha-xt500",
+      "group": "motorcycle",
+      "source_keys": [
+        "xt500"
+      ],
+      "note": "La Yamaha XT500 de 1976 adapte à la route la formule du gros monocylindre tout-terrain. Son quatre-temps OHC de 499 cm³ développe 30 PS et accompagne une partie-cycle polyvalente. Elle reste distincte de la TT500 d’enduro et des préparations de rallye engagées plus tard au Dakar.",
+      "reviewed_at": "2026-12-24"
+    },
+    {
+      "reference": "002",
+      "name": "Suzuki GS750 — première génération",
+      "requested_year": "1976",
+      "region": "Japon",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1976-suzuki-gs750",
+      "group": "motorcycle",
+      "source_keys": [
+        "gs750"
+      ],
+      "note": "La Suzuki GS750 documentée pour 1976 inaugure les grandes routières quatre-temps de la marque. Son quatre-cylindres DOHC à air de 748 cm³ est associé à une boîte à cinq rapports. Les GS750E ultérieures et les GSX750E à quatre soupapes ne doivent pas être confondues avec cette première version.",
+      "reviewed_at": "2026-12-24"
+    },
+    {
+      "reference": "003",
+      "name": "BMW R 100 RS — première série à deux amortisseurs",
+      "requested_year": "1976",
+      "region": "Allemagne",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1976-bmw-r100rs",
+      "group": "motorcycle",
+      "source_keys": [
+        "r100rs"
+      ],
+      "note": "La BMW R100RS est présentée à l’IFMA de 1976 avec un carénage intégral fixé au cadre. Son bicylindre à plat de 980 cm³ développe 70 PS, au service d’un programme de voyage sportif. Cette première série reste distincte des versions Monolever et des machines modifiées pour les records de Nardò.",
+      "reviewed_at": "2026-12-24"
+    },
+    {
+      "reference": "004",
+      "name": "Yamaha GX750 — première série japonaise, famille XS750",
+      "requested_year": "1976",
+      "region": "Japon",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1976-yamaha-gx750",
+      "group": "motorcycle",
+      "source_keys": [
+        "gx750"
+      ],
+      "note": "La Yamaha GX750 de 1976 adopte un trois-cylindres en ligne quatre-temps DOHC de 747 cm³ et une transmission par arbre. Le constructeur donne 60 PS pour cette première série japonaise. La famille est connue à l’export sous le nom XS750, avec des finitions et évolutions qui ne partagent pas automatiquement ses chiffres.",
+      "reviewed_at": "2026-12-24"
+    },
+    {
+      "reference": "005",
+      "name": "R 90 S",
+      "requested_year": "1976",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1973-bmw-r90s",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-1a6a9836"
+      ],
+      "note": "Période vérifiée 1973–1976 comprenant 1976, sans nouvelle fiche de millésime ni copie des caractéristiques initiales.",
+      "reviewed_at": "2026-12-24"
+    }
+  ]
+}

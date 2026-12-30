@@ -1,0 +1,251 @@
+{
+  "sources": {
+    "xt500": {
+      "url": "https://global.yamaha-motor.com/showroom/cp/collection/xt500/",
+      "title": "Yamaha Communication Plaza — XT500 de série 1976",
+      "organization": "Yamaha Motor",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-24",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "xt500-release": {
+      "url": "https://global.yamaha-motor.com/stories/offroadmania/ch4/",
+      "title": "Yamaha Off-road Mania — XT500 lancée en 1976 après TT500 de 1975",
+      "organization": "Yamaha Motor",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-24",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "gs750": {
+      "url": "https://www.globalsuzuki.com/motorcycle/smgs/digital-archive/2_bike/ss4_036.php",
+      "title": "Suzuki Digital Archive — section GS750 1976 distincte des GSX750E 1980/1983",
+      "organization": "Suzuki Motor Corporation",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-24",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "r100rs": {
+      "url": "https://www.press.bmwgroup.com/deutschland/article/detail/T0457013DE/bmw-motorrad-feiert-50-jahre-bmw-rs-serien-und-wettbewerbsmotorraeder",
+      "title": "BMW PressClub allemand — R100RS, présentation 1976 et production 1976–1984",
+      "organization": "BMW Group",
+      "author": null,
+      "published_at": "2026-04-21",
+      "consulted_at": "2026-12-24",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "gx750": {
+      "url": "https://global.yamaha-motor.com/showroom/cp/collection/gx750/",
+      "title": "Yamaha Communication Plaza — GX750 japonaise de 1976 et GX750II de l’année suivante",
+      "organization": "Yamaha Motor",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-24",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "gx-xs-name": {
+      "url": "https://en.wikipedia.org/wiki/Yamaha_XS750",
+      "title": "Wikipédia — nom GX750 au Japon et XS750 à l’export",
+      "organization": "Wikipédia",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-24",
+      "reliability": "C",
+      "type": "secondary"
+    },
+    "continued-source-1a6a9836": {
+      "url": "https://www.bmwgroup-classic.com/en/models/bmw-motorcycle-classics/product-description-page.md-623-1.bmw-r-90-s.html",
+      "title": "BMW Group Classic — R90S, production 1973–1976 et Daytona Orange à partir de 1975",
+      "organization": "BMW Group",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-24",
+      "reliability": "A",
+      "type": "archive",
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    }
+  },
+  "models": [
+    {
+      "id": "1976-yamaha-xt500",
+      "manufacturer": "Yamaha",
+      "brand": "Yamaha",
+      "name": "XT500 — première génération",
+      "origin_country": "Japon",
+      "status": "production",
+      "description": "La Yamaha XT500 de 1976 adapte à la route la formule du gros monocylindre tout-terrain. Son quatre-temps OHC de 499 cm³ développe 30 PS et accompagne une partie-cycle polyvalente. Elle reste distincte de la TT500 d’enduro et des préparations de rallye engagées plus tard au Dakar.",
+      "construction": {
+        "year": 1976,
+        "precision": "exact",
+        "note": "Modèle construit documenté pour 1976 ; première présentation, production et vente restent des événements indépendants."
+      },
+      "sources": [
+        "xt500",
+        "xt500-release"
+      ],
+      "technical": {
+        "displacement_cc": 499,
+        "cylinders": 1,
+        "engine_type": "Monocylindre quatre-temps OHC à deux soupapes",
+        "cooling": "Air",
+        "power_hp": 30,
+        "power_kw": 22,
+        "torque_nm": 38.2,
+        "weight_kg": 139
+      },
+      "aliases": [
+        "XT 500",
+        "500 XT"
+      ],
+      "specializations": [
+        "road",
+        "off_road"
+      ],
+      "technical_notes": "Poids 139 kg sans qualification sèche/équipée inventée dans la notice. 499 cm³ réels distincts du nom nominal 500. La TT500 de 1975 reste une référence distincte, confirmée mais différée faute de photo ; la XT500 ne la remplace pas. Aucun résultat ni équipement de rallye 1979, kit moteur ou chiffres XT550/600 transférés. Premier prototype, début exact de fabrication et boîte laissés inconnus dans ce lot.",
+      "dates": {
+        "commercialization_year": 1976
+      },
+      "date_sources": {
+        "commercialization_year": "xt500-release"
+      }
+    },
+    {
+      "id": "1976-suzuki-gs750",
+      "manufacturer": "Suzuki",
+      "brand": "Suzuki",
+      "name": "GS750 — première génération",
+      "origin_country": "Japon",
+      "status": "production",
+      "description": "La Suzuki GS750 documentée pour 1976 inaugure les grandes routières quatre-temps de la marque. Son quatre-cylindres DOHC à air de 748 cm³ est associé à une boîte à cinq rapports. Les GS750E ultérieures et les GSX750E à quatre soupapes ne doivent pas être confondues avec cette première version.",
+      "construction": {
+        "year": 1976,
+        "precision": "exact",
+        "note": "Modèle construit documenté pour 1976 ; première présentation, production et vente restent des événements indépendants."
+      },
+      "sources": [
+        "gs750"
+      ],
+      "technical": {
+        "displacement_cc": 748,
+        "cylinders": 4,
+        "engine_type": "Quatre cylindres en ligne quatre-temps DOHC à deux soupapes",
+        "cooling": "Air",
+        "gears": 5,
+        "power_hp": 68,
+        "power_kw": 50,
+        "torque_nm": 58.8,
+        "weight_kg": 221
+      },
+      "aliases": [
+        "GS 750",
+        "GS750 1976"
+      ],
+      "specializations": [
+        "road"
+      ],
+      "technical_notes": "Spécifications prises uniquement dans la section 1976 : 748 cm³, 68 PS/50 kW, 58,8 Nm, 221 kg À SEC. Les tableaux GSX750E 1980/1983 de la même page ne sont pas copiés : pas de 747 cm³/69 ou 72 PS/TSCC/ANDF. Suzuki atteste double disque avant en janvier 1978 puis roues moulées GS750E en juillet 1978 ; aucun équipement ultérieur n’est attribué au millésime initial. Photo GS750E au musée explicitement approximative, millésime non certifié ; freinage structuré inconnu. La Colleda CO de 1954 est déjà une Suzuki quatre-temps : pas de revendication de toute première quatre-temps de la marque."
+    },
+    {
+      "id": "1976-bmw-r100rs",
+      "manufacturer": "BMW",
+      "brand": "BMW",
+      "name": "R 100 RS — première série à deux amortisseurs",
+      "origin_country": "Allemagne",
+      "status": "production",
+      "description": "La BMW R100RS est présentée à l’IFMA de 1976 avec un carénage intégral fixé au cadre. Son bicylindre à plat de 980 cm³ développe 70 PS, au service d’un programme de voyage sportif. Cette première série reste distincte des versions Monolever et des machines modifiées pour les records de Nardò.",
+      "construction": {
+        "year": 1976,
+        "precision": "exact",
+        "note": "Modèle construit documenté pour 1976 ; première présentation, production et vente restent des événements indépendants."
+      },
+      "sources": [
+        "r100rs"
+      ],
+      "technical": {
+        "displacement_cc": 980,
+        "cylinders": 2,
+        "engine_type": "Bicylindre à plat Boxer",
+        "power_hp": 70,
+        "power_kw": 51
+      },
+      "aliases": [
+        "R100RS",
+        "R 100RS",
+        "R100 RS"
+      ],
+      "specializations": [
+        "road"
+      ],
+      "technical_notes": "Communiqué constructeur allemand, section première R100RS : 1976–1984, 980 cm³, 70 PS/51 kW. Pas de 84 PS de la machine de record 1977, ni de 60 PS/44 kW et suspension Monolever 1986–1992 pris dans les sections suivantes. Source Classic marquée IA non utilisée comme preuve principale. Présentation 1976 distincte d’un premier prototype inconnu ; masse, boîte et refroidissement laissés inconnus dans ce lot. Photo donnée 1977 signalée comme autre millésime, jantes à rayons visibles ; aucun équipement ultérieur généralisé.",
+      "presentation_year": 1976,
+      "dates": {
+        "production_start_year": 1976,
+        "production_end_year": 1984
+      },
+      "date_sources": {
+        "production_start_year": "r100rs",
+        "production_end_year": "r100rs"
+      }
+    },
+    {
+      "id": "1976-yamaha-gx750",
+      "manufacturer": "Yamaha",
+      "brand": "Yamaha",
+      "name": "GX750 — première série japonaise, famille XS750",
+      "origin_country": "Japon",
+      "status": "production",
+      "description": "La Yamaha GX750 de 1976 adopte un trois-cylindres en ligne quatre-temps DOHC de 747 cm³ et une transmission par arbre. Le constructeur donne 60 PS pour cette première série japonaise. La famille est connue à l’export sous le nom XS750, avec des finitions et évolutions qui ne partagent pas automatiquement ses chiffres.",
+      "construction": {
+        "year": 1976,
+        "precision": "exact",
+        "note": "Modèle construit documenté pour 1976 ; première présentation, production et vente restent des événements indépendants."
+      },
+      "sources": [
+        "gx750",
+        "gx-xs-name"
+      ],
+      "technical": {
+        "displacement_cc": 747,
+        "cylinders": 3,
+        "engine_type": "Trois cylindres en ligne quatre-temps DOHC à deux soupapes",
+        "cooling": "Air",
+        "transmission": "Arbre de transmission",
+        "power_hp": 60,
+        "power_kw": 44.1,
+        "torque_nm": 58.8,
+        "weight_kg": 229
+      },
+      "aliases": [
+        "GX 750",
+        "XS750",
+        "XS 750"
+      ],
+      "specializations": [
+        "road"
+      ],
+      "technical_notes": "Données Yamaha de la GX750 japonaise initiale : 747 cm³, 60 PS/44,1 kW, 58,8 Nm, poids 229 kg sans qualification sèche/équipée inventée. Les 67 PS et échappement 3-en-2 de GX750II appartiennent à l’année suivante ; aucune masse/puissance des XS export ou de XS850 transférée. Appellation XS750 d’export documentée en complément par Wikipédia C pour éviter un futur doublon ; première fiche conservée avec son périmètre japonais explicite. Photo XS750 à jantes moulées et finition ultérieure approximative, pas preuve de configuration GX1976 ; vue de groupe GX1976 réservée à la galerie, moto partiellement masquée."
+    }
+  ],
+  "attestations": [
+    {
+      "id": "construction-1976-1973-bmw-r90s",
+      "vehicle_id": "1973-bmw-r90s",
+      "year": 1976,
+      "sources": [
+        "continued-source-1a6a9836"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "Période vérifiée 1973–1976 comprenant 1976, sans nouvelle fiche de millésime ni copie des caractéristiques initiales."
+    }
+  ]
+}

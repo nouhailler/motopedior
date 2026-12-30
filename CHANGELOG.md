@@ -2,6 +2,13 @@
 
 Ce journal décrit les livraisons du dépôt. Les dates sont celles des changements logiciels, pas les années de construction des motos. Les sources, décisions par modèle et validations historiques restent dans [le journal des inventaires](docs/INVENTORY-CHANGES.md), les [rapports annuels](docs/inventories/) et [CONTEXT.md](CONTEXT.md).
 
+## 2026-12-24 — Lot 1976
+
+- **Quatre fiches** : Yamaha XT500, Suzuki GS750, BMW R100RS et Yamaha GX750/XS750 ; six photos Commons, une continuité R90S et **381 véhicules**. TT500 reste différée ; 1 163 références ouvertes et 88 fiches sans photo inchangées.
+- GS750 initiale 748 cm³/68 PS distincte des GSX ultérieures ; GX750 japonaise 60 PS distincte de GX750II 67 PS. Présentation et production R100RS 1976–1984 séparées des versions Monolever/record. R90S à sa dernière borne documentée 1976, pas de prolongation automatique en 1977.
+- Six originaux, 18 WebP sans agrandissement, crédits et licences BY-SA/CC0/domaine public individuels. Photos GS750E, R100RS 1977 et XS750 export signalées approximatives ; vue de groupe GX réservée à la galerie, Kawasaki voisine identifiée distinctement.
+- Snapshot des 377 véhicules, test 1975 figé, six tests dédiés ; **428 tests JavaScript + cinq Python**, build et restitution intégrale de **7 171 140 octets**, quatre parties sous 6 Mio chacune (maximum 2 362 084). Pas de nouvelle recette navigateur/mobile/Lighthouse. **1975 commité et poussé dans 83dbdaf avant 1976** ; ajouts 1976 initialement locaux, inclus dans la livraison Git avant 1977. [Rapport, crédits et limites](docs/inventories/1976.md).
+
 ## 2026-12-24 — Lot 1975
 
 - **Trois fiches** : Honda Gold Wing GL1000, Suzuki RE-5 et Ducati 900 SS ; cinq photos Commons, une continuité R90S et **377 véhicules**. TT500 confirmée, différée faute de photo fiable ; 1 163 références ouvertes, 88 fiches publiées sans photo inchangées.
