@@ -155722,6 +155722,2124 @@
         "verified": true,
         "note": "Modèle construit documenté pour 1978 ; présentation, début de production et millésime restent des événements distincts."
       }
+    },
+    {
+      "id": "1979-honda-cb900f",
+      "name": "CB900F — première génération européenne",
+      "aliases": [
+        "CB 900 F",
+        "900 CB F",
+        "CB900F Bol d’Or",
+        "CB900F SC01",
+        "Honda CB900F — première génération européenne"
+      ],
+      "manufacturer_id": "manufacturer-bb251b59",
+      "brand_id": "brand-bb251b59",
+      "origin_country": "Japon",
+      "category": "motorcycle",
+      "subcategory": "gasoline",
+      "propulsion": "gasoline",
+      "specializations": [
+        "road"
+      ],
+      "historical_status": "production",
+      "existence_verified": true,
+      "variant": null,
+      "edition": null,
+      "description": "La Honda CB900F arrive sur le marché européen comme modèle 1979. Son quatre-cylindres de 901 cm³ à double arbre et quatre soupapes par cylindre prolonge l’image sportive acquise par Honda en endurance. Elle reste distincte des CB750F de cylindrée différente et de la Hornet 900 à injection apparue bien plus tard.",
+      "dates": {
+        "design_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "patent_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "prototype_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "production_start_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "production_end_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "commercialization_year": {
+          "year": 1979,
+          "earliest": null,
+          "latest": null,
+          "precision": "exact",
+          "source_ids": [
+            "source-f5da0096"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "Date de commercialisation indépendante de la construction de cet exemplaire."
+        }
+      },
+      "technical": {
+        "engine_type": "Quatre cylindres en ligne quatre-temps DOHC à quatre soupapes",
+        "cylinders": 4,
+        "displacement_cc": 901,
+        "power_hp": 95,
+        "power_kw": null,
+        "torque_nm": null,
+        "cooling": "Air",
+        "transmission": "Chaîne",
+        "gears": 5,
+        "starting": null,
+        "top_speed_kmh": null,
+        "weight_kg": 232,
+        "chassis": null,
+        "brakes": null,
+        "length_mm": null,
+        "width_mm": null,
+        "height_mm": null,
+        "wheelbase_mm": null
+      },
+      "production": {
+        "units_built": null,
+        "manufacturing_countries": [],
+        "type": null,
+        "period_note": null,
+        "notes": null
+      },
+      "source_ids": [
+        "source-f5da0096",
+        "source-241a3e71",
+        "source-b2351610",
+        "source-c1b5651d"
+      ],
+      "evidence": [
+        {
+          "id": "evidence-526f5a5f",
+          "field_path": "documented_construction",
+          "value": {
+            "year": 1979,
+            "earliest": null,
+            "latest": null,
+            "precision": "exact"
+          },
+          "source_ids": [
+            "source-f5da0096"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-58ed8d1f",
+          "field_path": "specializations",
+          "value": [
+            "road"
+          ],
+          "source_ids": [
+            "source-f5da0096"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-2749f2d4",
+          "field_path": "dates.commercialization_year",
+          "value": {
+            "year": 1979,
+            "precision": "exact"
+          },
+          "source_ids": [
+            "source-f5da0096"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-bc79c68a",
+          "field_path": "technical.displacement_cc",
+          "value": 901,
+          "source_ids": [
+            "source-241a3e71"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-a193a77b",
+          "field_path": "technical.cylinders",
+          "value": 4,
+          "source_ids": [
+            "source-241a3e71"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-48af5166",
+          "field_path": "technical.engine_type",
+          "value": "Quatre cylindres en ligne quatre-temps DOHC à quatre soupapes",
+          "source_ids": [
+            "source-241a3e71"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-99ef0a3b",
+          "field_path": "technical.cooling",
+          "value": "Air",
+          "source_ids": [
+            "source-241a3e71"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-8f7df757",
+          "field_path": "technical.gears",
+          "value": 5,
+          "source_ids": [
+            "source-241a3e71"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-90b566c7",
+          "field_path": "technical.transmission",
+          "value": "Chaîne",
+          "source_ids": [
+            "source-241a3e71"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-1e3f06e4",
+          "field_path": "technical.power_hp",
+          "value": 95,
+          "source_ids": [
+            "source-241a3e71"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-8d99f2dc",
+          "field_path": "technical.weight_kg",
+          "value": 232,
+          "source_ids": [
+            "source-241a3e71"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-38665e70",
+          "field_path": "name",
+          "value": "CB900F — première génération européenne",
+          "source_ids": [
+            "source-f5da0096"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-fe0318ba",
+          "field_path": "manufacturer_id",
+          "value": "manufacturer-bb251b59",
+          "source_ids": [
+            "source-f5da0096"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-632a2aa6",
+          "field_path": "origin_country",
+          "value": "Japon",
+          "source_ids": [
+            "source-f5da0096"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-f732201a",
+          "field_path": "existence_verified",
+          "value": true,
+          "source_ids": [
+            "source-f5da0096"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-d5432f73",
+          "field_path": "historical_status",
+          "value": "production",
+          "source_ids": [
+            "source-f5da0096"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-23710ece",
+          "field_path": "category",
+          "value": "motorcycle",
+          "source_ids": [
+            "source-f5da0096"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-2d1cd691",
+          "field_path": "subcategory",
+          "value": "gasoline",
+          "source_ids": [
+            "source-f5da0096"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-669ca85e",
+          "field_path": "propulsion",
+          "value": "gasoline",
+          "source_ids": [
+            "source-f5da0096"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        }
+      ],
+      "contradictions": [],
+      "justifications": [
+        {
+          "code": "scope_of_specifications",
+          "note": "Honda atteste le modèle européen 1979 et les quatre soupapes DOHC ; Moto-Collection Dumas corrobore 901 cm³, 95 ch, cinq rapports, chaîne et 232 kg À SEC. Ses 250 kg AVEC LES PLEINS ne sont pas la masse sèche. Sa ligne 1979–1980 décrit la version documentée, pas une borne certaine de toute la famille : fin de production inconnue ici. Puissance kW et couple inconnus, aucune conversion créée. Pas de 919 cm³/injection/liquide de Hornet moderne, ni de chiffres RCB/RS1000 de course ; équipements F2/TRAC et fourches ultérieures non généralisés. Premier prototype et présentation laissés inconnus, commercialisation 1979 indépendante.",
+          "source_ids": [
+            "source-f5da0096",
+            "source-241a3e71"
+          ]
+        }
+      ],
+      "relationships": [],
+      "confidence": {
+        "global": "B",
+        "dates": "A",
+        "technical": "B",
+        "production": "A"
+      },
+      "review": {
+        "status": "verified",
+        "reviewed_at": "2026-12-30",
+        "note": "Validation limitée aux faits renseignés et à l’identité de la version ; valeurs inconnues nulles, sources et dates indépendantes conservées."
+      },
+      "history": [
+        {
+          "at": "2026-12-30",
+          "action": "integrate_1979_1979",
+          "note": "Existence et version documentées avant insertion. Les fiches antérieures ne sont pas réécrites."
+        }
+      ],
+      "legacy": {
+        "id": "1979-honda-cb900f",
+        "brand": "Honda",
+        "model": "CB900F — première génération européenne",
+        "year": null,
+        "endYear": null,
+        "country": "Japon",
+        "category": "Vintage",
+        "description": "La Honda CB900F arrive sur le marché européen comme modèle 1979. Son quatre-cylindres de 901 cm³ à double arbre et quatre soupapes par cylindre prolonge l’image sportive acquise par Honda en endurance. Elle reste distincte des CB750F de cylindrée différente et de la Hornet 900 à injection apparue bien plus tard.",
+        "sourcePage": "https://global.honda/en/CB/history/stories/1979/",
+        "photo": {
+          "fileTitle": "File:Honda CB900F 01.jpg",
+          "pageId": 4252960,
+          "sourceSha1": "b6854706a1eccff35296d74dbc930f2753087042",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Honda_CB900F_01.jpg/960px-Honda_CB900F_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Honda_CB900F_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Honda_CB900F_01.jpg",
+          "author": "Reg Mckenna",
+          "attribution": "",
+          "creditLine": "originally posted to Flickr as [1]",
+          "width": 2048,
+          "height": 1733,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY 2.0",
+            "url": "https://creativecommons.org/licenses/by/2.0/",
+            "shareAlike": false,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "checkedAt": "2026-12-30T10:33:36.605748+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Honda_CB900F_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2026-12-30T10:33:36.605748+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1979-honda-cb900f-c67114954161-480.webp",
+            "800": "/images/1979-honda-cb900f-c67114954161-800.webp",
+            "1600": "/images/1979-honda-cb900f-c67114954161-1600.webp"
+          },
+          "image": "/images/1979-honda-cb900f-c67114954161-1600.webp",
+          "match": "approximate",
+          "reviewNote": "Honda CB900F par Reg Mckenna, vue entière de trois quarts, moteur et échappements visibles. Année et marché de cet exemplaire non précisés : illustration de la première famille, pas certification de chaque équipement de la version européenne 1979. Pas une Hornet 900 moderne.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2026-12-30"
+        },
+        "image": "/images/1979-honda-cb900f-c67114954161-1600.webp",
+        "gallery": [
+          {
+            "fileTitle": "File:1982 Honda CB900F Super Sport in Silver, front right.jpg",
+            "pageId": 198036280,
+            "sourceSha1": "514808a041c868327e523cf747328a11e44d8192",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/1982_Honda_CB900F_Super_Sport_in_Silver%2C_front_right.jpg/960px-1982_Honda_CB900F_Super_Sport_in_Silver%2C_front_right.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1b/1982_Honda_CB900F_Super_Sport_in_Silver%2C_front_right.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:1982_Honda_CB900F_Super_Sport_in_Silver,_front_right.jpg",
+            "author": "Mr.choppers",
+            "attribution": "",
+            "creditLine": "Own work",
+            "width": 4046,
+            "height": 3500,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY-SA 4.0",
+              "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+              "shareAlike": true,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "checkedAt": "2026-12-30T10:33:36.605748+00:00",
+            "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1b/1982_Honda_CB900F_Super_Sport_in_Silver%2C_front_right.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "originalImportedAt": "2026-12-30T10:33:36.605748+00:00",
+            "mediaKind": "photo",
+            "local": {
+              "480": "/images/1979-honda-cb900f-9afe2e7964fb-480.webp",
+              "800": "/images/1979-honda-cb900f-9afe2e7964fb-800.webp",
+              "1600": "/images/1979-honda-cb900f-9afe2e7964fb-1600.webp"
+            },
+            "image": "/images/1979-honda-cb900f-9afe2e7964fb-1600.webp",
+            "match": "approximate",
+            "reviewNote": "CB900F Super Sport donnée 1982, par Mr.choppers au Greenwich Concours 2026. Autre millésime et marché, moteur noir et équipements visibles non généralisés à la configuration européenne initiale 1979 ; vue secondaire de famille.",
+            "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+            "reviewedAt": "2026-12-30"
+          }
+        ],
+        "photoStatus": "approximate",
+        "photoStatusNote": "Honda CB900F par Reg Mckenna, vue entière de trois quarts, moteur et échappements visibles. Année et marché de cet exemplaire non précisés : illustration de la première famille, pas certification de chaque équipement de la version européenne 1979. Pas une Hornet 900 moderne."
+      },
+      "media": {
+        "photo": {
+          "fileTitle": "File:Honda CB900F 01.jpg",
+          "pageId": 4252960,
+          "sourceSha1": "b6854706a1eccff35296d74dbc930f2753087042",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Honda_CB900F_01.jpg/960px-Honda_CB900F_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Honda_CB900F_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Honda_CB900F_01.jpg",
+          "author": "Reg Mckenna",
+          "attribution": "",
+          "creditLine": "originally posted to Flickr as [1]",
+          "width": 2048,
+          "height": 1733,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY 2.0",
+            "url": "https://creativecommons.org/licenses/by/2.0/",
+            "shareAlike": false,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "checkedAt": "2026-12-30T10:33:36.605748+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Honda_CB900F_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2026-12-30T10:33:36.605748+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1979-honda-cb900f-c67114954161-480.webp",
+            "800": "/images/1979-honda-cb900f-c67114954161-800.webp",
+            "1600": "/images/1979-honda-cb900f-c67114954161-1600.webp"
+          },
+          "image": "/images/1979-honda-cb900f-c67114954161-1600.webp",
+          "match": "approximate",
+          "reviewNote": "Honda CB900F par Reg Mckenna, vue entière de trois quarts, moteur et échappements visibles. Année et marché de cet exemplaire non précisés : illustration de la première famille, pas certification de chaque équipement de la version européenne 1979. Pas une Hornet 900 moderne.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2026-12-30"
+        },
+        "gallery": [
+          {
+            "fileTitle": "File:1982 Honda CB900F Super Sport in Silver, front right.jpg",
+            "pageId": 198036280,
+            "sourceSha1": "514808a041c868327e523cf747328a11e44d8192",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/1982_Honda_CB900F_Super_Sport_in_Silver%2C_front_right.jpg/960px-1982_Honda_CB900F_Super_Sport_in_Silver%2C_front_right.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1b/1982_Honda_CB900F_Super_Sport_in_Silver%2C_front_right.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:1982_Honda_CB900F_Super_Sport_in_Silver,_front_right.jpg",
+            "author": "Mr.choppers",
+            "attribution": "",
+            "creditLine": "Own work",
+            "width": 4046,
+            "height": 3500,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY-SA 4.0",
+              "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+              "shareAlike": true,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "checkedAt": "2026-12-30T10:33:36.605748+00:00",
+            "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1b/1982_Honda_CB900F_Super_Sport_in_Silver%2C_front_right.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "originalImportedAt": "2026-12-30T10:33:36.605748+00:00",
+            "mediaKind": "photo",
+            "local": {
+              "480": "/images/1979-honda-cb900f-9afe2e7964fb-480.webp",
+              "800": "/images/1979-honda-cb900f-9afe2e7964fb-800.webp",
+              "1600": "/images/1979-honda-cb900f-9afe2e7964fb-1600.webp"
+            },
+            "image": "/images/1979-honda-cb900f-9afe2e7964fb-1600.webp",
+            "match": "approximate",
+            "reviewNote": "CB900F Super Sport donnée 1982, par Mr.choppers au Greenwich Concours 2026. Autre millésime et marché, moteur noir et équipements visibles non généralisés à la configuration européenne initiale 1979 ; vue secondaire de famille.",
+            "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+            "reviewedAt": "2026-12-30"
+          }
+        ],
+        "photoStatus": "approximate",
+        "photoStatusNote": "Honda CB900F par Reg Mckenna, vue entière de trois quarts, moteur et échappements visibles. Année et marché de cet exemplaire non précisés : illustration de la première famille, pas certification de chaque équipement de la version européenne 1979. Pas une Hornet 900 moderne."
+      },
+      "historical_manufacturer": null,
+      "documented_construction": {
+        "year": 1979,
+        "earliest": null,
+        "latest": null,
+        "precision": "exact",
+        "source_ids": [
+          "source-f5da0096"
+        ],
+        "confidence": "A",
+        "verified": true,
+        "note": "Modèle construit documenté pour 1979 ; cette preuve ne date pas automatiquement le premier prototype ou le début de toute la famille."
+      }
+    },
+    {
+      "id": "1979-kawasaki-z1300",
+      "name": "Z1300 — première série à carburateurs",
+      "aliases": [
+        "Z 1300",
+        "KZ1300",
+        "KZ 1300",
+        "Z1300 A1",
+        "Kawasaki Z1300 — première série à carburateurs"
+      ],
+      "manufacturer_id": "manufacturer-bae46131",
+      "brand_id": "brand-bae46131",
+      "origin_country": "Japon",
+      "category": "motorcycle",
+      "subcategory": "gasoline",
+      "propulsion": "gasoline",
+      "specializations": [
+        "road"
+      ],
+      "historical_status": "production",
+      "existence_verified": true,
+      "variant": null,
+      "edition": null,
+      "description": "La Kawasaki Z1300 documentée pour 1979 adopte un imposant six-cylindres en ligne de 1 286 cm³ refroidi par liquide. La transmission par arbre et la boîte à cinq rapports servent une grande routière au programme très différent de celui de la Honda CBX. La première série à carburateurs est distinguée des versions à injection et des Voyager carénées.",
+      "dates": {
+        "design_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "patent_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "prototype_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "production_start_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "production_end_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "commercialization_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        }
+      },
+      "technical": {
+        "engine_type": "Six cylindres en ligne quatre-temps DOHC",
+        "cylinders": 6,
+        "displacement_cc": 1286,
+        "power_hp": null,
+        "power_kw": null,
+        "torque_nm": null,
+        "cooling": "Liquide",
+        "transmission": "Arbre de transmission",
+        "gears": 5,
+        "starting": null,
+        "top_speed_kmh": null,
+        "weight_kg": null,
+        "chassis": null,
+        "brakes": null,
+        "length_mm": null,
+        "width_mm": null,
+        "height_mm": null,
+        "wheelbase_mm": null
+      },
+      "production": {
+        "units_built": null,
+        "manufacturing_countries": [],
+        "type": null,
+        "period_note": null,
+        "notes": null
+      },
+      "source_ids": [
+        "source-527aaaab",
+        "source-6cfa73ff",
+        "source-e15acc38"
+      ],
+      "evidence": [
+        {
+          "id": "evidence-652d73b3",
+          "field_path": "documented_construction",
+          "value": {
+            "year": 1979,
+            "earliest": null,
+            "latest": null,
+            "precision": "exact"
+          },
+          "source_ids": [
+            "source-527aaaab"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-8025dfcb",
+          "field_path": "specializations",
+          "value": [
+            "road"
+          ],
+          "source_ids": [
+            "source-527aaaab"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-983f2d47",
+          "field_path": "technical.displacement_cc",
+          "value": 1286,
+          "source_ids": [
+            "source-6cfa73ff"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-cb3d2905",
+          "field_path": "technical.cylinders",
+          "value": 6,
+          "source_ids": [
+            "source-527aaaab"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-738c75de",
+          "field_path": "technical.engine_type",
+          "value": "Six cylindres en ligne quatre-temps DOHC",
+          "source_ids": [
+            "source-6cfa73ff"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-ab16616e",
+          "field_path": "technical.cooling",
+          "value": "Liquide",
+          "source_ids": [
+            "source-527aaaab"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-4ebc7a1b",
+          "field_path": "technical.gears",
+          "value": 5,
+          "source_ids": [
+            "source-6cfa73ff"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-a81c5795",
+          "field_path": "technical.transmission",
+          "value": "Arbre de transmission",
+          "source_ids": [
+            "source-527aaaab"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-d04d037b",
+          "field_path": "name",
+          "value": "Z1300 — première série à carburateurs",
+          "source_ids": [
+            "source-527aaaab"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-b4e4dde5",
+          "field_path": "manufacturer_id",
+          "value": "manufacturer-bae46131",
+          "source_ids": [
+            "source-527aaaab"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-711e3322",
+          "field_path": "origin_country",
+          "value": "Japon",
+          "source_ids": [
+            "source-527aaaab"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-e8ece9ee",
+          "field_path": "existence_verified",
+          "value": true,
+          "source_ids": [
+            "source-527aaaab"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-40d9c1a7",
+          "field_path": "historical_status",
+          "value": "production",
+          "source_ids": [
+            "source-527aaaab"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-b0c356b2",
+          "field_path": "category",
+          "value": "motorcycle",
+          "source_ids": [
+            "source-527aaaab"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-62ecdb6d",
+          "field_path": "subcategory",
+          "value": "gasoline",
+          "source_ids": [
+            "source-527aaaab"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-b8494742",
+          "field_path": "propulsion",
+          "value": "gasoline",
+          "source_ids": [
+            "source-527aaaab"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        }
+      ],
+      "contradictions": [],
+      "justifications": [
+        {
+          "code": "scope_of_specifications",
+          "note": "Kawasaki Heritage situe Z1300 en 1979, avec trois carburateurs double corps à l’origine, six cylindres à liquide et arbre ; son chiffre de 120 bhp décrit une évolution à injection et ne fixe pas la puissance initiale. Le musée de Neckarsulm documente un exemplaire 1979 jamais utilisé, 1286 cm³, quatre-temps DOHC et cinq rapports. Ses environ 100 PS/106 Nm/317 kg concernent la version allemande ; son texte oppose 120 PS possibles à 130 PS injectés sur d’autres marchés. Puissance, couple et masse génériques laissés inconnus plutôt que mélanger ces périmètres. Pas de Voyager, turbo Godier-Genoud, injection ultérieure ou conversion de masse en livres transférés. Premier prototype, présentation et bornes de toute la série inconnus dans ce lot.",
+          "source_ids": [
+            "source-527aaaab",
+            "source-6cfa73ff"
+          ]
+        }
+      ],
+      "relationships": [],
+      "confidence": {
+        "global": "B",
+        "dates": "A",
+        "technical": "B",
+        "production": "A"
+      },
+      "review": {
+        "status": "verified",
+        "reviewed_at": "2026-12-30",
+        "note": "Validation limitée aux faits renseignés et à l’identité de la version ; valeurs inconnues nulles, sources et dates indépendantes conservées."
+      },
+      "history": [
+        {
+          "at": "2026-12-30",
+          "action": "integrate_1979_1979",
+          "note": "Existence et version documentées avant insertion. Les fiches antérieures ne sont pas réécrites."
+        }
+      ],
+      "legacy": {
+        "id": "1979-kawasaki-z1300",
+        "brand": "Kawasaki",
+        "model": "Z1300 — première série à carburateurs",
+        "year": null,
+        "endYear": null,
+        "country": "Japon",
+        "category": "Vintage",
+        "description": "La Kawasaki Z1300 documentée pour 1979 adopte un imposant six-cylindres en ligne de 1 286 cm³ refroidi par liquide. La transmission par arbre et la boîte à cinq rapports servent une grande routière au programme très différent de celui de la Honda CBX. La première série à carburateurs est distinguée des versions à injection et des Voyager carénées.",
+        "sourcePage": "https://www.kawasaki.co.uk/en/about-kawasaki/heritage.html",
+        "photo": {
+          "fileTitle": "File:1979 Kawasaki Z 1300, Deutsches Zweirad- und NSU-Museum Neckarsulm .jpg",
+          "pageId": 105135691,
+          "sourceSha1": "52b358ed80956cad4641aa9abe3307f6f3a3bb81",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/1979_Kawasaki_Z_1300%2C_Deutsches_Zweirad-_und_NSU-Museum_Neckarsulm_.jpg/960px-1979_Kawasaki_Z_1300%2C_Deutsches_Zweirad-_und_NSU-Museum_Neckarsulm_.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/07/1979_Kawasaki_Z_1300%2C_Deutsches_Zweirad-_und_NSU-Museum_Neckarsulm_.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:1979_Kawasaki_Z_1300,_Deutsches_Zweirad-_und_NSU-Museum_Neckarsulm_.jpg",
+          "author": "Zweiradmuseum Neckarsulm",
+          "attribution": "",
+          "creditLine": "Own work",
+          "width": 2048,
+          "height": 1366,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "checkedAt": "2026-12-30T10:33:36.605748+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/0/07/1979_Kawasaki_Z_1300%2C_Deutsches_Zweirad-_und_NSU-Museum_Neckarsulm_.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2026-12-30T10:33:36.605748+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1979-kawasaki-z1300-0ba3028f6b73-480.webp",
+            "800": "/images/1979-kawasaki-z1300-0ba3028f6b73-800.webp",
+            "1600": "/images/1979-kawasaki-z1300-0ba3028f6b73-1600.webp"
+          },
+          "image": "/images/1979-kawasaki-z1300-0ba3028f6b73-1600.webp",
+          "match": "exact",
+          "reviewNote": "Kawasaki Z1300 donnée 1979 par le Zweiradmuseum Neckarsulm, profil entier sur fond sombre. Le musée documente une moto reçue neuve et jamais roulée ; chiffres spécifiques au marché allemand non généralisés aux autres marchés. Pas une injection ultérieure, une Voyager carénée ou une préparation turbo.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2026-12-30"
+        },
+        "image": "/images/1979-kawasaki-z1300-0ba3028f6b73-1600.webp",
+        "gallery": [],
+        "photoStatus": "exact",
+        "photoStatusNote": "Kawasaki Z1300 donnée 1979 par le Zweiradmuseum Neckarsulm, profil entier sur fond sombre. Le musée documente une moto reçue neuve et jamais roulée ; chiffres spécifiques au marché allemand non généralisés aux autres marchés. Pas une injection ultérieure, une Voyager carénée ou une préparation turbo."
+      },
+      "media": {
+        "photo": {
+          "fileTitle": "File:1979 Kawasaki Z 1300, Deutsches Zweirad- und NSU-Museum Neckarsulm .jpg",
+          "pageId": 105135691,
+          "sourceSha1": "52b358ed80956cad4641aa9abe3307f6f3a3bb81",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/1979_Kawasaki_Z_1300%2C_Deutsches_Zweirad-_und_NSU-Museum_Neckarsulm_.jpg/960px-1979_Kawasaki_Z_1300%2C_Deutsches_Zweirad-_und_NSU-Museum_Neckarsulm_.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/07/1979_Kawasaki_Z_1300%2C_Deutsches_Zweirad-_und_NSU-Museum_Neckarsulm_.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:1979_Kawasaki_Z_1300,_Deutsches_Zweirad-_und_NSU-Museum_Neckarsulm_.jpg",
+          "author": "Zweiradmuseum Neckarsulm",
+          "attribution": "",
+          "creditLine": "Own work",
+          "width": 2048,
+          "height": 1366,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "checkedAt": "2026-12-30T10:33:36.605748+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/0/07/1979_Kawasaki_Z_1300%2C_Deutsches_Zweirad-_und_NSU-Museum_Neckarsulm_.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2026-12-30T10:33:36.605748+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1979-kawasaki-z1300-0ba3028f6b73-480.webp",
+            "800": "/images/1979-kawasaki-z1300-0ba3028f6b73-800.webp",
+            "1600": "/images/1979-kawasaki-z1300-0ba3028f6b73-1600.webp"
+          },
+          "image": "/images/1979-kawasaki-z1300-0ba3028f6b73-1600.webp",
+          "match": "exact",
+          "reviewNote": "Kawasaki Z1300 donnée 1979 par le Zweiradmuseum Neckarsulm, profil entier sur fond sombre. Le musée documente une moto reçue neuve et jamais roulée ; chiffres spécifiques au marché allemand non généralisés aux autres marchés. Pas une injection ultérieure, une Voyager carénée ou une préparation turbo.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2026-12-30"
+        },
+        "gallery": [],
+        "photoStatus": "exact",
+        "photoStatusNote": "Kawasaki Z1300 donnée 1979 par le Zweiradmuseum Neckarsulm, profil entier sur fond sombre. Le musée documente une moto reçue neuve et jamais roulée ; chiffres spécifiques au marché allemand non généralisés aux autres marchés. Pas une injection ultérieure, une Voyager carénée ou une préparation turbo."
+      },
+      "historical_manufacturer": null,
+      "documented_construction": {
+        "year": 1979,
+        "earliest": null,
+        "latest": null,
+        "precision": "exact",
+        "source_ids": [
+          "source-527aaaab"
+        ],
+        "confidence": "A",
+        "verified": true,
+        "note": "Modèle construit documenté pour 1979 ; cette preuve ne date pas automatiquement le premier prototype ou le début de toute la famille."
+      }
+    },
+    {
+      "id": "1979-ducati-pantah500",
+      "name": "500 SL Pantah — première génération",
+      "aliases": [
+        "Pantah 500",
+        "500 Pantah",
+        "500 SL",
+        "500SL Pantah",
+        "Ducati 500 SL Pantah — première génération"
+      ],
+      "manufacturer_id": "manufacturer-3d4d14ed",
+      "brand_id": "brand-3d4d14ed",
+      "origin_country": "Italie",
+      "category": "motorcycle",
+      "subcategory": "gasoline",
+      "propulsion": "gasoline",
+      "specializations": [
+        "road"
+      ],
+      "historical_status": "production",
+      "existence_verified": true,
+      "variant": null,
+      "edition": null,
+      "description": "La Ducati 500 Pantah est documentée par le constructeur pour 1979. Son bicylindre en L de 498,9 cm³ associe deux soupapes desmodromiques par cylindre à une commande par courroies et à un cadre en treillis. Cette architecture ouvre une nouvelle famille, distincte des anciens bicylindres à couples coniques et des Pantah 600/650 ultérieures.",
+      "dates": {
+        "design_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "patent_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "prototype_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "production_start_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "production_end_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "commercialization_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        }
+      },
+      "technical": {
+        "engine_type": "Bicylindre en L quatre-temps à deux soupapes desmodromiques, arbres commandés par courroies",
+        "cylinders": 2,
+        "displacement_cc": 498.9,
+        "power_hp": 45,
+        "power_kw": null,
+        "torque_nm": null,
+        "cooling": "Air",
+        "transmission": "Chaîne",
+        "gears": 5,
+        "starting": null,
+        "top_speed_kmh": null,
+        "weight_kg": 180,
+        "chassis": null,
+        "brakes": null,
+        "length_mm": null,
+        "width_mm": null,
+        "height_mm": null,
+        "wheelbase_mm": null
+      },
+      "production": {
+        "units_built": null,
+        "manufacturing_countries": [],
+        "type": null,
+        "period_note": null,
+        "notes": null
+      },
+      "source_ids": [
+        "source-ef26cf8b",
+        "source-810be9bb",
+        "source-7453d26c",
+        "source-b4316adb"
+      ],
+      "evidence": [
+        {
+          "id": "evidence-777ea4c2",
+          "field_path": "documented_construction",
+          "value": {
+            "year": 1979,
+            "earliest": null,
+            "latest": null,
+            "precision": "exact"
+          },
+          "source_ids": [
+            "source-ef26cf8b"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-476f48dc",
+          "field_path": "specializations",
+          "value": [
+            "road"
+          ],
+          "source_ids": [
+            "source-ef26cf8b"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-b0fd3daf",
+          "field_path": "technical.displacement_cc",
+          "value": 498.9,
+          "source_ids": [
+            "source-ef26cf8b"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-d356288c",
+          "field_path": "technical.cylinders",
+          "value": 2,
+          "source_ids": [
+            "source-ef26cf8b"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-dc54472f",
+          "field_path": "technical.engine_type",
+          "value": "Bicylindre en L quatre-temps à deux soupapes desmodromiques, arbres commandés par courroies",
+          "source_ids": [
+            "source-ef26cf8b"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-7e6384ae",
+          "field_path": "technical.cooling",
+          "value": "Air",
+          "source_ids": [
+            "source-810be9bb"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-d7b98bc2",
+          "field_path": "technical.gears",
+          "value": 5,
+          "source_ids": [
+            "source-810be9bb"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-b7de3dd2",
+          "field_path": "technical.transmission",
+          "value": "Chaîne",
+          "source_ids": [
+            "source-810be9bb"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-fdadb074",
+          "field_path": "technical.power_hp",
+          "value": 45,
+          "source_ids": [
+            "source-ef26cf8b"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-fc3114f5",
+          "field_path": "technical.weight_kg",
+          "value": 180,
+          "source_ids": [
+            "source-ef26cf8b"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-d8e0e437",
+          "field_path": "name",
+          "value": "500 SL Pantah — première génération",
+          "source_ids": [
+            "source-ef26cf8b"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-ac473aaa",
+          "field_path": "manufacturer_id",
+          "value": "manufacturer-3d4d14ed",
+          "source_ids": [
+            "source-ef26cf8b"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-8c2908e3",
+          "field_path": "origin_country",
+          "value": "Italie",
+          "source_ids": [
+            "source-ef26cf8b"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-b211ad6f",
+          "field_path": "existence_verified",
+          "value": true,
+          "source_ids": [
+            "source-ef26cf8b"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-e0b60880",
+          "field_path": "historical_status",
+          "value": "production",
+          "source_ids": [
+            "source-ef26cf8b"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-cc3a625f",
+          "field_path": "category",
+          "value": "motorcycle",
+          "source_ids": [
+            "source-ef26cf8b"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-c2aa7266",
+          "field_path": "subcategory",
+          "value": "gasoline",
+          "source_ids": [
+            "source-ef26cf8b"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-239b1ebf",
+          "field_path": "propulsion",
+          "value": "gasoline",
+          "source_ids": [
+            "source-ef26cf8b"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        }
+      ],
+      "contradictions": [],
+      "justifications": [
+        {
+          "code": "scope_of_specifications",
+          "note": "Ducati Heritage : 498,9 cm³ réels distincts de 500 nominaux, 45 hp à 9050 tr/min, 180 kg À SEC. MOTORRAD corrobore la série rouge en 1979 puis bleu clair en 1980, quatre-temps à air, boîte cinq rapports et chaîne. Ses 46 PS allemands, 202 kg et 50–53 PS estimés de la moto préparée à échappements Conti ne sont pas copiés ; aucune conversion hp/PS/kW inventée. Chronologie de présentation et premier prototype laissés inconnus : la mention de Milan 1977 dans la revue concerne aussi un moteur/monocylindre dérivé et ne date pas automatiquement ce premier exemplaire. Pas de 600/650, TT2 de course ou embrayage hydraulique de version ultérieure transférés. Photo de livrée bleue/année différente explicitement approximative.",
+          "source_ids": [
+            "source-ef26cf8b",
+            "source-810be9bb"
+          ]
+        }
+      ],
+      "relationships": [],
+      "confidence": {
+        "global": "B",
+        "dates": "A",
+        "technical": "B",
+        "production": "A"
+      },
+      "review": {
+        "status": "verified",
+        "reviewed_at": "2026-12-30",
+        "note": "Validation limitée aux faits renseignés et à l’identité de la version ; valeurs inconnues nulles, sources et dates indépendantes conservées."
+      },
+      "history": [
+        {
+          "at": "2026-12-30",
+          "action": "integrate_1979_1979",
+          "note": "Existence et version documentées avant insertion. Les fiches antérieures ne sont pas réécrites."
+        }
+      ],
+      "legacy": {
+        "id": "1979-ducati-pantah500",
+        "brand": "Ducati",
+        "model": "500 SL Pantah — première génération",
+        "year": null,
+        "endYear": null,
+        "country": "Italie",
+        "category": "Vintage",
+        "description": "La Ducati 500 Pantah est documentée par le constructeur pour 1979. Son bicylindre en L de 498,9 cm³ associe deux soupapes desmodromiques par cylindre à une commande par courroies et à un cadre en treillis. Cette architecture ouvre une nouvelle famille, distincte des anciens bicylindres à couples coniques et des Pantah 600/650 ultérieures.",
+        "sourcePage": "https://www.ducati.com/ww/en/heritage/1962-1989/500-pantah",
+        "photo": {
+          "fileTitle": "File:Ducati 500 Pantah.jpg",
+          "pageId": 7698857,
+          "sourceSha1": "68c2e2afed72dcaafe0415ca5f326ba0b5e5f4bb",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Ducati_500_Pantah.jpg/960px-Ducati_500_Pantah.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Ducati_500_Pantah.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Ducati_500_Pantah.jpg",
+          "author": "elenchos from Seattle, USA",
+          "attribution": "",
+          "creditLine": "IMG_4386.JPG",
+          "width": 1280,
+          "height": 960,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY 2.0",
+            "url": "https://creativecommons.org/licenses/by/2.0/",
+            "shareAlike": false,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "checkedAt": "2026-12-30T10:33:36.605748+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Ducati_500_Pantah.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2026-12-30T10:33:36.605748+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1979-ducati-pantah500-ee93fb5642bc-480.webp",
+            "800": "/images/1979-ducati-pantah500-ee93fb5642bc-800.webp",
+            "1600": "/images/1979-ducati-pantah500-ee93fb5642bc-1600.webp"
+          },
+          "image": "/images/1979-ducati-pantah500-ee93fb5642bc-1600.webp",
+          "match": "approximate",
+          "reviewNote": "Ducati 500 Pantah par elenchos from Seattle, USA, vue entière de trois quarts. Livrée bleu clair, apparue en 1980 selon MOTORRAD, et millésime individuel non certifié : illustration de famille, pas de la livrée rouge de 1979. Pas une 600/650 ou TT2 de course ; accessoires non certifiés.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2026-12-30"
+        },
+        "image": "/images/1979-ducati-pantah500-ee93fb5642bc-1600.webp",
+        "gallery": [
+          {
+            "fileTitle": "File:Ducati 500 Pantah dx.jpg",
+            "pageId": 12248966,
+            "sourceSha1": "32d08682a1bf9592734c5dae4e63699d9d8ca440",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Ducati_500_Pantah_dx.jpg/960px-Ducati_500_Pantah_dx.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Ducati_500_Pantah_dx.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:Ducati_500_Pantah_dx.jpg",
+            "author": "elenchos seattle",
+            "attribution": "",
+            "creditLine": "https://www.flickr.com/photos/elenchos-seattle/3872085063/sizes/o/in/set-72157622065650381/",
+            "width": 1280,
+            "height": 960,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY 2.0",
+              "url": "https://creativecommons.org/licenses/by/2.0/",
+              "shareAlike": false,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "checkedAt": "2026-12-30T10:33:36.605748+00:00",
+            "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Ducati_500_Pantah_dx.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "originalImportedAt": "2026-12-30T10:33:36.605748+00:00",
+            "mediaKind": "photo",
+            "local": {
+              "480": "/images/1979-ducati-pantah500-0b8c95aa9395-480.webp",
+              "800": "/images/1979-ducati-pantah500-0b8c95aa9395-800.webp",
+              "1600": "/images/1979-ducati-pantah500-0b8c95aa9395-1600.webp"
+            },
+            "image": "/images/1979-ducati-pantah500-0b8c95aa9395-1600.webp",
+            "match": "approximate",
+            "reviewNote": "Autre vue de la 500 Pantah bleue par elenchos seattle ; notice couvrant 1979–1983, sans datation individuelle. La plage de la notice ne certifie pas un exemplaire 1979. Livrée et accessoires non attribués à la première version rouge.",
+            "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+            "reviewedAt": "2026-12-30"
+          }
+        ],
+        "photoStatus": "approximate",
+        "photoStatusNote": "Ducati 500 Pantah par elenchos from Seattle, USA, vue entière de trois quarts. Livrée bleu clair, apparue en 1980 selon MOTORRAD, et millésime individuel non certifié : illustration de famille, pas de la livrée rouge de 1979. Pas une 600/650 ou TT2 de course ; accessoires non certifiés."
+      },
+      "media": {
+        "photo": {
+          "fileTitle": "File:Ducati 500 Pantah.jpg",
+          "pageId": 7698857,
+          "sourceSha1": "68c2e2afed72dcaafe0415ca5f326ba0b5e5f4bb",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Ducati_500_Pantah.jpg/960px-Ducati_500_Pantah.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Ducati_500_Pantah.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Ducati_500_Pantah.jpg",
+          "author": "elenchos from Seattle, USA",
+          "attribution": "",
+          "creditLine": "IMG_4386.JPG",
+          "width": 1280,
+          "height": 960,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY 2.0",
+            "url": "https://creativecommons.org/licenses/by/2.0/",
+            "shareAlike": false,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "checkedAt": "2026-12-30T10:33:36.605748+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Ducati_500_Pantah.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2026-12-30T10:33:36.605748+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1979-ducati-pantah500-ee93fb5642bc-480.webp",
+            "800": "/images/1979-ducati-pantah500-ee93fb5642bc-800.webp",
+            "1600": "/images/1979-ducati-pantah500-ee93fb5642bc-1600.webp"
+          },
+          "image": "/images/1979-ducati-pantah500-ee93fb5642bc-1600.webp",
+          "match": "approximate",
+          "reviewNote": "Ducati 500 Pantah par elenchos from Seattle, USA, vue entière de trois quarts. Livrée bleu clair, apparue en 1980 selon MOTORRAD, et millésime individuel non certifié : illustration de famille, pas de la livrée rouge de 1979. Pas une 600/650 ou TT2 de course ; accessoires non certifiés.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2026-12-30"
+        },
+        "gallery": [
+          {
+            "fileTitle": "File:Ducati 500 Pantah dx.jpg",
+            "pageId": 12248966,
+            "sourceSha1": "32d08682a1bf9592734c5dae4e63699d9d8ca440",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Ducati_500_Pantah_dx.jpg/960px-Ducati_500_Pantah_dx.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Ducati_500_Pantah_dx.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:Ducati_500_Pantah_dx.jpg",
+            "author": "elenchos seattle",
+            "attribution": "",
+            "creditLine": "https://www.flickr.com/photos/elenchos-seattle/3872085063/sizes/o/in/set-72157622065650381/",
+            "width": 1280,
+            "height": 960,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY 2.0",
+              "url": "https://creativecommons.org/licenses/by/2.0/",
+              "shareAlike": false,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "checkedAt": "2026-12-30T10:33:36.605748+00:00",
+            "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Ducati_500_Pantah_dx.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "originalImportedAt": "2026-12-30T10:33:36.605748+00:00",
+            "mediaKind": "photo",
+            "local": {
+              "480": "/images/1979-ducati-pantah500-0b8c95aa9395-480.webp",
+              "800": "/images/1979-ducati-pantah500-0b8c95aa9395-800.webp",
+              "1600": "/images/1979-ducati-pantah500-0b8c95aa9395-1600.webp"
+            },
+            "image": "/images/1979-ducati-pantah500-0b8c95aa9395-1600.webp",
+            "match": "approximate",
+            "reviewNote": "Autre vue de la 500 Pantah bleue par elenchos seattle ; notice couvrant 1979–1983, sans datation individuelle. La plage de la notice ne certifie pas un exemplaire 1979. Livrée et accessoires non attribués à la première version rouge.",
+            "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+            "reviewedAt": "2026-12-30"
+          }
+        ],
+        "photoStatus": "approximate",
+        "photoStatusNote": "Ducati 500 Pantah par elenchos from Seattle, USA, vue entière de trois quarts. Livrée bleu clair, apparue en 1980 selon MOTORRAD, et millésime individuel non certifié : illustration de famille, pas de la livrée rouge de 1979. Pas une 600/650 ou TT2 de course ; accessoires non certifiés."
+      },
+      "historical_manufacturer": null,
+      "documented_construction": {
+        "year": 1979,
+        "earliest": null,
+        "latest": null,
+        "precision": "exact",
+        "source_ids": [
+          "source-ef26cf8b"
+        ],
+        "confidence": "A",
+        "verified": true,
+        "note": "Modèle construit documenté pour 1979 ; cette preuve ne date pas automatiquement le premier prototype ou le début de toute la famille."
+      }
+    },
+    {
+      "id": "1979-yamaha-tz350",
+      "name": "TZ350 — version 1979 de compétition-client",
+      "aliases": [
+        "TZ 350",
+        "TZ350 1979",
+        "Yamaha TZ350 — version 1979 de compétition-client"
+      ],
+      "manufacturer_id": "manufacturer-46c37742",
+      "brand_id": "brand-46c37742",
+      "origin_country": "Japon",
+      "category": "motorcycle",
+      "subcategory": "gasoline",
+      "propulsion": "gasoline",
+      "specializations": [
+        "competition"
+      ],
+      "historical_status": "production",
+      "existence_verified": true,
+      "variant": null,
+      "edition": null,
+      "description": "La Yamaha TZ350 de compétition-client est documentée dans sa version 1979 par le Communication Plaza. Son bicylindre deux-temps en ligne de 347 cm³ à refroidissement liquide reçoit des carburateurs à power jets et une boîte à six rapports. Cette machine de circuit ne doit pas être confondue avec une RD350 routière, une TZ250 ou une TZ750 quatre-cylindres.",
+      "dates": {
+        "design_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "patent_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "prototype_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "production_start_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "production_end_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "commercialization_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        }
+      },
+      "technical": {
+        "engine_type": "Bicylindre en ligne deux-temps",
+        "cylinders": 2,
+        "displacement_cc": 347,
+        "power_hp": 58,
+        "power_kw": 42.7,
+        "torque_nm": null,
+        "cooling": "Liquide",
+        "transmission": null,
+        "gears": 6,
+        "starting": null,
+        "top_speed_kmh": null,
+        "weight_kg": null,
+        "chassis": null,
+        "brakes": null,
+        "length_mm": null,
+        "width_mm": null,
+        "height_mm": null,
+        "wheelbase_mm": null
+      },
+      "production": {
+        "units_built": null,
+        "manufacturing_countries": [],
+        "type": null,
+        "period_note": null,
+        "notes": null
+      },
+      "source_ids": [
+        "source-f52e33f4",
+        "source-179b3cd2",
+        "source-dd782725"
+      ],
+      "evidence": [
+        {
+          "id": "evidence-97cefeb4",
+          "field_path": "documented_construction",
+          "value": {
+            "year": 1979,
+            "earliest": null,
+            "latest": null,
+            "precision": "exact"
+          },
+          "source_ids": [
+            "source-f52e33f4"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-c63be81d",
+          "field_path": "specializations",
+          "value": [
+            "competition"
+          ],
+          "source_ids": [
+            "source-f52e33f4"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-2fa66d19",
+          "field_path": "technical.displacement_cc",
+          "value": 347,
+          "source_ids": [
+            "source-f52e33f4"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-b2fda882",
+          "field_path": "technical.cylinders",
+          "value": 2,
+          "source_ids": [
+            "source-f52e33f4"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-cde56d81",
+          "field_path": "technical.engine_type",
+          "value": "Bicylindre en ligne deux-temps",
+          "source_ids": [
+            "source-f52e33f4"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-7af1a851",
+          "field_path": "technical.cooling",
+          "value": "Liquide",
+          "source_ids": [
+            "source-f52e33f4"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-43433429",
+          "field_path": "technical.gears",
+          "value": 6,
+          "source_ids": [
+            "source-f52e33f4"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-1f5043b4",
+          "field_path": "technical.power_hp",
+          "value": 58,
+          "source_ids": [
+            "source-f52e33f4"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-dfb61f7a",
+          "field_path": "technical.power_kw",
+          "value": 42.7,
+          "source_ids": [
+            "source-f52e33f4"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-51172f33",
+          "field_path": "name",
+          "value": "TZ350 — version 1979 de compétition-client",
+          "source_ids": [
+            "source-f52e33f4"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-285f7225",
+          "field_path": "manufacturer_id",
+          "value": "manufacturer-46c37742",
+          "source_ids": [
+            "source-f52e33f4"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-433d215b",
+          "field_path": "origin_country",
+          "value": "Japon",
+          "source_ids": [
+            "source-f52e33f4"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-855a6f39",
+          "field_path": "existence_verified",
+          "value": true,
+          "source_ids": [
+            "source-f52e33f4"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-ef6150de",
+          "field_path": "historical_status",
+          "value": "production",
+          "source_ids": [
+            "source-f52e33f4"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-2198c335",
+          "field_path": "category",
+          "value": "motorcycle",
+          "source_ids": [
+            "source-f52e33f4"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-45c20bc4",
+          "field_path": "subcategory",
+          "value": "gasoline",
+          "source_ids": [
+            "source-f52e33f4"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-92dcc335",
+          "field_path": "propulsion",
+          "value": "gasoline",
+          "source_ids": [
+            "source-f52e33f4"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        }
+      ],
+      "contradictions": [],
+      "justifications": [
+        {
+          "code": "scope_of_specifications",
+          "note": "Yamaha documente une machine de course 1979 et précise des spécifications du modèle client : 347 cm³, deux cylindres deux-temps à liquide, six rapports, 58 PS/42,7 kW. Ne pas attribuer les chiffres de prototypes usine ou d’autres années TZ350/TZ250/TZ750 ; masse et couple inconnus. La date 1979 concerne la version documentée, pas le début de toute la famille ; premier prototype et bornes de production inconnus. Les couleurs et logos de la machine exposée sont reproduits selon Yamaha et ne prouvent pas une livrée originale conservée. Autre millésime photographié explicitement approximatif.",
+          "source_ids": [
+            "source-f52e33f4"
+          ]
+        }
+      ],
+      "relationships": [],
+      "confidence": {
+        "global": "A",
+        "dates": "A",
+        "technical": "A",
+        "production": "A"
+      },
+      "review": {
+        "status": "verified",
+        "reviewed_at": "2026-12-30",
+        "note": "Validation limitée aux faits renseignés et à l’identité de la version ; valeurs inconnues nulles, sources et dates indépendantes conservées."
+      },
+      "history": [
+        {
+          "at": "2026-12-30",
+          "action": "integrate_1979_1979",
+          "note": "Existence et version documentées avant insertion. Les fiches antérieures ne sont pas réécrites."
+        }
+      ],
+      "legacy": {
+        "id": "1979-yamaha-tz350",
+        "brand": "Yamaha",
+        "model": "TZ350 — version 1979 de compétition-client",
+        "year": null,
+        "endYear": null,
+        "country": "Japon",
+        "category": "Vintage",
+        "description": "La Yamaha TZ350 de compétition-client est documentée dans sa version 1979 par le Communication Plaza. Son bicylindre deux-temps en ligne de 347 cm³ à refroidissement liquide reçoit des carburateurs à power jets et une boîte à six rapports. Cette machine de circuit ne doit pas être confondue avec une RD350 routière, une TZ250 ou une TZ750 quatre-cylindres.",
+        "sourcePage": "https://global.yamaha-motor.com/showroom/cp/collection/racing_tz350/",
+        "photo": {
+          "fileTitle": "File:Yamaha 350 TZ side.JPG",
+          "pageId": 25351780,
+          "sourceSha1": "40621eda7d15d44b1ba88f45a29a841e13769417",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Yamaha_350_TZ_side.JPG/960px-Yamaha_350_TZ_side.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Yamaha_350_TZ_side.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Yamaha_350_TZ_side.JPG",
+          "author": "Neozoon",
+          "attribution": "",
+          "creditLine": "Own work",
+          "width": 4013,
+          "height": 2973,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "checkedAt": "2026-12-30T10:33:36.605748+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Yamaha_350_TZ_side.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2026-12-30T10:33:36.605748+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1979-yamaha-tz350-08f9acef5429-480.webp",
+            "800": "/images/1979-yamaha-tz350-08f9acef5429-800.webp",
+            "1600": "/images/1979-yamaha-tz350-08f9acef5429-1600.webp"
+          },
+          "image": "/images/1979-yamaha-tz350-08f9acef5429-1600.webp",
+          "match": "approximate",
+          "reviewNote": "Yamaha TZ350 donnée 1977 par Neozoon, vue de moto entière au musée, barrière et plaque visibles. Autre millésime que la version documentée 1979 : les 349 cm³ et 63 HP de sa légende ne remplacent pas les 347 cm³ et 58 PS de la notice Yamaha 1979. Cadre et équipements de 1977 non certifiés pour 1979.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2026-12-30"
+        },
+        "image": "/images/1979-yamaha-tz350-08f9acef5429-1600.webp",
+        "gallery": [
+          {
+            "fileTitle": "File:Yamaha 350 TZ - 1978 - Mondial de l'Automobile de Paris 2018 - 001.jpg",
+            "pageId": 82859297,
+            "sourceSha1": "24507118e78a9e6f16ad5f2bf283f40b8722c12b",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Yamaha_350_TZ_-_1978_-_Mondial_de_l%27Automobile_de_Paris_2018_-_001.jpg/960px-Yamaha_350_TZ_-_1978_-_Mondial_de_l%27Automobile_de_Paris_2018_-_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Yamaha_350_TZ_-_1978_-_Mondial_de_l%27Automobile_de_Paris_2018_-_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:Yamaha_350_TZ_-_1978_-_Mondial_de_l%27Automobile_de_Paris_2018_-_001.jpg",
+            "author": "Thesupermat",
+            "attribution": "",
+            "creditLine": "Own work",
+            "width": 5760,
+            "height": 3840,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY-SA 4.0",
+              "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+              "shareAlike": true,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "checkedAt": "2026-12-30T10:33:36.605748+00:00",
+            "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Yamaha_350_TZ_-_1978_-_Mondial_de_l%27Automobile_de_Paris_2018_-_001.jpg/960px-Yamaha_350_TZ_-_1978_-_Mondial_de_l%27Automobile_de_Paris_2018_-_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalImportedAt": "2026-12-30T10:33:36.605748+00:00",
+            "mediaKind": "photo",
+            "local": {
+              "480": "/images/1979-yamaha-tz350-a2ce1aaa5667-480.webp",
+              "800": "/images/1979-yamaha-tz350-a2ce1aaa5667-800.webp",
+              "1600": "/images/1979-yamaha-tz350-a2ce1aaa5667-1600.webp"
+            },
+            "image": "/images/1979-yamaha-tz350-a2ce1aaa5667-1600.webp",
+            "match": "approximate",
+            "reviewNote": "TZ350 donnée 1978 exposée à Paris en 2018, par Thesupermat. Livrée de compétition, autres machines et panneaux visibles ; autre millésime et préparation individuelle non assimilés à la configuration client Yamaha 1979. Pas une YZR350 usine, une TZ250 ou TZ750.",
+            "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+            "reviewedAt": "2026-12-30"
+          }
+        ],
+        "photoStatus": "approximate",
+        "photoStatusNote": "Yamaha TZ350 donnée 1977 par Neozoon, vue de moto entière au musée, barrière et plaque visibles. Autre millésime que la version documentée 1979 : les 349 cm³ et 63 HP de sa légende ne remplacent pas les 347 cm³ et 58 PS de la notice Yamaha 1979. Cadre et équipements de 1977 non certifiés pour 1979."
+      },
+      "media": {
+        "photo": {
+          "fileTitle": "File:Yamaha 350 TZ side.JPG",
+          "pageId": 25351780,
+          "sourceSha1": "40621eda7d15d44b1ba88f45a29a841e13769417",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Yamaha_350_TZ_side.JPG/960px-Yamaha_350_TZ_side.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Yamaha_350_TZ_side.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Yamaha_350_TZ_side.JPG",
+          "author": "Neozoon",
+          "attribution": "",
+          "creditLine": "Own work",
+          "width": 4013,
+          "height": 2973,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "checkedAt": "2026-12-30T10:33:36.605748+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Yamaha_350_TZ_side.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2026-12-30T10:33:36.605748+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1979-yamaha-tz350-08f9acef5429-480.webp",
+            "800": "/images/1979-yamaha-tz350-08f9acef5429-800.webp",
+            "1600": "/images/1979-yamaha-tz350-08f9acef5429-1600.webp"
+          },
+          "image": "/images/1979-yamaha-tz350-08f9acef5429-1600.webp",
+          "match": "approximate",
+          "reviewNote": "Yamaha TZ350 donnée 1977 par Neozoon, vue de moto entière au musée, barrière et plaque visibles. Autre millésime que la version documentée 1979 : les 349 cm³ et 63 HP de sa légende ne remplacent pas les 347 cm³ et 58 PS de la notice Yamaha 1979. Cadre et équipements de 1977 non certifiés pour 1979.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2026-12-30"
+        },
+        "gallery": [
+          {
+            "fileTitle": "File:Yamaha 350 TZ - 1978 - Mondial de l'Automobile de Paris 2018 - 001.jpg",
+            "pageId": 82859297,
+            "sourceSha1": "24507118e78a9e6f16ad5f2bf283f40b8722c12b",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Yamaha_350_TZ_-_1978_-_Mondial_de_l%27Automobile_de_Paris_2018_-_001.jpg/960px-Yamaha_350_TZ_-_1978_-_Mondial_de_l%27Automobile_de_Paris_2018_-_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Yamaha_350_TZ_-_1978_-_Mondial_de_l%27Automobile_de_Paris_2018_-_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:Yamaha_350_TZ_-_1978_-_Mondial_de_l%27Automobile_de_Paris_2018_-_001.jpg",
+            "author": "Thesupermat",
+            "attribution": "",
+            "creditLine": "Own work",
+            "width": 5760,
+            "height": 3840,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY-SA 4.0",
+              "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+              "shareAlike": true,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "checkedAt": "2026-12-30T10:33:36.605748+00:00",
+            "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Yamaha_350_TZ_-_1978_-_Mondial_de_l%27Automobile_de_Paris_2018_-_001.jpg/960px-Yamaha_350_TZ_-_1978_-_Mondial_de_l%27Automobile_de_Paris_2018_-_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalImportedAt": "2026-12-30T10:33:36.605748+00:00",
+            "mediaKind": "photo",
+            "local": {
+              "480": "/images/1979-yamaha-tz350-a2ce1aaa5667-480.webp",
+              "800": "/images/1979-yamaha-tz350-a2ce1aaa5667-800.webp",
+              "1600": "/images/1979-yamaha-tz350-a2ce1aaa5667-1600.webp"
+            },
+            "image": "/images/1979-yamaha-tz350-a2ce1aaa5667-1600.webp",
+            "match": "approximate",
+            "reviewNote": "TZ350 donnée 1978 exposée à Paris en 2018, par Thesupermat. Livrée de compétition, autres machines et panneaux visibles ; autre millésime et préparation individuelle non assimilés à la configuration client Yamaha 1979. Pas une YZR350 usine, une TZ250 ou TZ750.",
+            "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+            "reviewedAt": "2026-12-30"
+          }
+        ],
+        "photoStatus": "approximate",
+        "photoStatusNote": "Yamaha TZ350 donnée 1977 par Neozoon, vue de moto entière au musée, barrière et plaque visibles. Autre millésime que la version documentée 1979 : les 349 cm³ et 63 HP de sa légende ne remplacent pas les 347 cm³ et 58 PS de la notice Yamaha 1979. Cadre et équipements de 1977 non certifiés pour 1979."
+      },
+      "historical_manufacturer": null,
+      "documented_construction": {
+        "year": 1979,
+        "earliest": null,
+        "latest": null,
+        "precision": "exact",
+        "source_ids": [
+          "source-f52e33f4"
+        ],
+        "confidence": "A",
+        "verified": true,
+        "note": "Modèle construit documenté pour 1979 ; cette preuve ne date pas automatiquement le premier prototype ou le début de toute la famille."
+      }
     }
   ],
   "manufacturers": [
@@ -174659,7 +176777,20 @@
         "1978-kawasaki-z1r:historical_status",
         "1978-kawasaki-z1r:category",
         "1978-kawasaki-z1r:subcategory",
-        "1978-kawasaki-z1r:propulsion"
+        "1978-kawasaki-z1r:propulsion",
+        "1979-kawasaki-z1300:documented_construction",
+        "1979-kawasaki-z1300:specializations",
+        "1979-kawasaki-z1300:technical.cylinders",
+        "1979-kawasaki-z1300:technical.cooling",
+        "1979-kawasaki-z1300:technical.transmission",
+        "1979-kawasaki-z1300:name",
+        "1979-kawasaki-z1300:manufacturer_id",
+        "1979-kawasaki-z1300:origin_country",
+        "1979-kawasaki-z1300:existence_verified",
+        "1979-kawasaki-z1300:historical_status",
+        "1979-kawasaki-z1300:category",
+        "1979-kawasaki-z1300:subcategory",
+        "1979-kawasaki-z1300:propulsion"
       ],
       "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
     },
@@ -177598,6 +179729,252 @@
       "reliability": "C",
       "confirmed_fields": [
         "1978-kawasaki-z1r:media"
+      ],
+      "notes": "Droits et identification du fichier, pas une preuve des spécifications mécaniques."
+    },
+    {
+      "id": "source-f5da0096",
+      "url": "https://global.honda/en/CB/history/stories/1979/",
+      "title": "Honda CB Stories — CB900F européenne de millésime 1979 et moteur DOHC quatre soupapes",
+      "organization": "Honda Motor",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-30",
+      "reliability": "A",
+      "type": "archive",
+      "confirmed_fields": [
+        "1979-honda-cb900f:documented_construction",
+        "1979-honda-cb900f:specializations",
+        "1979-honda-cb900f:dates.commercialization_year",
+        "1979-honda-cb900f:name",
+        "1979-honda-cb900f:manufacturer_id",
+        "1979-honda-cb900f:origin_country",
+        "1979-honda-cb900f:existence_verified",
+        "1979-honda-cb900f:historical_status",
+        "1979-honda-cb900f:category",
+        "1979-honda-cb900f:subcategory",
+        "1979-honda-cb900f:propulsion"
+      ],
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    {
+      "id": "source-241a3e71",
+      "url": "https://www.moto-collection.org/moto-collection/fmd-moto-Honda-2712.htm",
+      "title": "Moto-Collection — Honda 900 CB F Bol d’Or 1979, spécifications de la version initiale",
+      "organization": "Moto-Collection",
+      "author": "François-Marie Dumas",
+      "published_at": null,
+      "consulted_at": "2026-12-30",
+      "reliability": "B",
+      "type": "secondary",
+      "confirmed_fields": [
+        "1979-honda-cb900f:technical.displacement_cc",
+        "1979-honda-cb900f:technical.cylinders",
+        "1979-honda-cb900f:technical.engine_type",
+        "1979-honda-cb900f:technical.cooling",
+        "1979-honda-cb900f:technical.gears",
+        "1979-honda-cb900f:technical.transmission",
+        "1979-honda-cb900f:technical.power_hp",
+        "1979-honda-cb900f:technical.weight_kg"
+      ],
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    {
+      "id": "source-b2351610",
+      "title": "File:Honda CB900F 01.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Honda_CB900F_01.jpg",
+      "author": "Reg Mckenna",
+      "organization": "Wikimedia Commons",
+      "published_at": null,
+      "consulted_at": "2026-12-30T10:33:36.605748+00:00",
+      "type": "iconographic",
+      "reliability": "C",
+      "confirmed_fields": [
+        "1979-honda-cb900f:media"
+      ],
+      "notes": "Droits et identification du fichier, pas une preuve des spécifications mécaniques."
+    },
+    {
+      "id": "source-c1b5651d",
+      "title": "File:1982 Honda CB900F Super Sport in Silver, front right.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:1982_Honda_CB900F_Super_Sport_in_Silver,_front_right.jpg",
+      "author": "Mr.choppers",
+      "organization": "Wikimedia Commons",
+      "published_at": null,
+      "consulted_at": "2026-12-30T10:33:36.605748+00:00",
+      "type": "iconographic",
+      "reliability": "C",
+      "confirmed_fields": [
+        "1979-honda-cb900f:media"
+      ],
+      "notes": "Droits et identification du fichier, pas une preuve des spécifications mécaniques."
+    },
+    {
+      "id": "source-6cfa73ff",
+      "url": "https://demomu.de/project/1979-kawasaki-z-1300/",
+      "title": "Deutsches Motorrad Museum — Z1300 allemande 1979 conservée neuve, données spécifiques au marché",
+      "organization": "Deutsches Motorrad Museum",
+      "author": "Jürgen Häffner",
+      "published_at": "2026-05-22",
+      "consulted_at": "2026-12-30",
+      "reliability": "B",
+      "type": "museum",
+      "confirmed_fields": [
+        "1979-kawasaki-z1300:technical.displacement_cc",
+        "1979-kawasaki-z1300:technical.engine_type",
+        "1979-kawasaki-z1300:technical.gears"
+      ],
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    {
+      "id": "source-e15acc38",
+      "title": "File:1979 Kawasaki Z 1300, Deutsches Zweirad- und NSU-Museum Neckarsulm .jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:1979_Kawasaki_Z_1300,_Deutsches_Zweirad-_und_NSU-Museum_Neckarsulm_.jpg",
+      "author": "Zweiradmuseum Neckarsulm",
+      "organization": "Wikimedia Commons",
+      "published_at": null,
+      "consulted_at": "2026-12-30T10:33:36.605748+00:00",
+      "type": "iconographic",
+      "reliability": "C",
+      "confirmed_fields": [
+        "1979-kawasaki-z1300:media"
+      ],
+      "notes": "Droits et identification du fichier, pas une preuve des spécifications mécaniques."
+    },
+    {
+      "id": "source-ef26cf8b",
+      "url": "https://www.ducati.com/ww/en/heritage/1962-1989/500-pantah",
+      "title": "Ducati Heritage — 500 Pantah reconnue en 1979, 498,9 cm³ et courroies Desmo",
+      "organization": "Ducati Motor Holding",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-30",
+      "reliability": "A",
+      "type": "archive",
+      "confirmed_fields": [
+        "1979-ducati-pantah500:documented_construction",
+        "1979-ducati-pantah500:specializations",
+        "1979-ducati-pantah500:technical.displacement_cc",
+        "1979-ducati-pantah500:technical.cylinders",
+        "1979-ducati-pantah500:technical.engine_type",
+        "1979-ducati-pantah500:technical.power_hp",
+        "1979-ducati-pantah500:technical.weight_kg",
+        "1979-ducati-pantah500:name",
+        "1979-ducati-pantah500:manufacturer_id",
+        "1979-ducati-pantah500:origin_country",
+        "1979-ducati-pantah500:existence_verified",
+        "1979-ducati-pantah500:historical_status",
+        "1979-ducati-pantah500:category",
+        "1979-ducati-pantah500:subcategory",
+        "1979-ducati-pantah500:propulsion"
+      ],
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    {
+      "id": "source-810be9bb",
+      "url": "https://www.motorradonline.de/klassiker/auf-achse-ducati-pantah-500-ducati-legende-pantah-500-im-test/",
+      "title": "MOTORRAD Classic — Pantah 500, série rouge 1979 et livrée bleu clair 1980, données de version allemande distinguées",
+      "organization": "MOTORRAD",
+      "author": "Fred Siemer",
+      "published_at": "2012-05-24",
+      "consulted_at": "2026-12-30",
+      "reliability": "B",
+      "type": "specialist_press",
+      "confirmed_fields": [
+        "1979-ducati-pantah500:technical.cooling",
+        "1979-ducati-pantah500:technical.gears",
+        "1979-ducati-pantah500:technical.transmission"
+      ],
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    {
+      "id": "source-7453d26c",
+      "title": "File:Ducati 500 Pantah.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Ducati_500_Pantah.jpg",
+      "author": "elenchos from Seattle, USA",
+      "organization": "Wikimedia Commons",
+      "published_at": null,
+      "consulted_at": "2026-12-30T10:33:36.605748+00:00",
+      "type": "iconographic",
+      "reliability": "C",
+      "confirmed_fields": [
+        "1979-ducati-pantah500:media"
+      ],
+      "notes": "Droits et identification du fichier, pas une preuve des spécifications mécaniques."
+    },
+    {
+      "id": "source-b4316adb",
+      "title": "File:Ducati 500 Pantah dx.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Ducati_500_Pantah_dx.jpg",
+      "author": "elenchos seattle",
+      "organization": "Wikimedia Commons",
+      "published_at": null,
+      "consulted_at": "2026-12-30T10:33:36.605748+00:00",
+      "type": "iconographic",
+      "reliability": "C",
+      "confirmed_fields": [
+        "1979-ducati-pantah500:media"
+      ],
+      "notes": "Droits et identification du fichier, pas une preuve des spécifications mécaniques."
+    },
+    {
+      "id": "source-f52e33f4",
+      "url": "https://global.yamaha-motor.com/showroom/cp/collection/racing_tz350/",
+      "title": "Yamaha Communication Plaza — TZ350 de course-client documentée pour 1979",
+      "organization": "Yamaha Motor",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-30",
+      "reliability": "A",
+      "type": "archive",
+      "confirmed_fields": [
+        "1979-yamaha-tz350:documented_construction",
+        "1979-yamaha-tz350:specializations",
+        "1979-yamaha-tz350:technical.displacement_cc",
+        "1979-yamaha-tz350:technical.cylinders",
+        "1979-yamaha-tz350:technical.engine_type",
+        "1979-yamaha-tz350:technical.cooling",
+        "1979-yamaha-tz350:technical.gears",
+        "1979-yamaha-tz350:technical.power_hp",
+        "1979-yamaha-tz350:technical.power_kw",
+        "1979-yamaha-tz350:name",
+        "1979-yamaha-tz350:manufacturer_id",
+        "1979-yamaha-tz350:origin_country",
+        "1979-yamaha-tz350:existence_verified",
+        "1979-yamaha-tz350:historical_status",
+        "1979-yamaha-tz350:category",
+        "1979-yamaha-tz350:subcategory",
+        "1979-yamaha-tz350:propulsion"
+      ],
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    {
+      "id": "source-179b3cd2",
+      "title": "File:Yamaha 350 TZ side.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Yamaha_350_TZ_side.JPG",
+      "author": "Neozoon",
+      "organization": "Wikimedia Commons",
+      "published_at": null,
+      "consulted_at": "2026-12-30T10:33:36.605748+00:00",
+      "type": "iconographic",
+      "reliability": "C",
+      "confirmed_fields": [
+        "1979-yamaha-tz350:media"
+      ],
+      "notes": "Droits et identification du fichier, pas une preuve des spécifications mécaniques."
+    },
+    {
+      "id": "source-dd782725",
+      "title": "File:Yamaha 350 TZ - 1978 - Mondial de l'Automobile de Paris 2018 - 001.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Yamaha_350_TZ_-_1978_-_Mondial_de_l%27Automobile_de_Paris_2018_-_001.jpg",
+      "author": "Thesupermat",
+      "organization": "Wikimedia Commons",
+      "published_at": null,
+      "consulted_at": "2026-12-30T10:33:36.605748+00:00",
+      "type": "iconographic",
+      "reliability": "C",
+      "confirmed_fields": [
+        "1979-yamaha-tz350:media"
       ],
       "notes": "Droits et identification du fichier, pas une preuve des spécifications mécaniques."
     }
@@ -180601,6 +182978,42 @@
         "construction-1978-1977-suzuki-gs550"
       ],
       "note": "Continuités de construction documentées, sans réécrire les fiches antérieures."
+    },
+    {
+      "at": "2026-12-30T16:41:49.141Z",
+      "action": "insert_vehicle",
+      "vehicle_id": "1979-honda-cb900f"
+    },
+    {
+      "at": "2026-12-30T16:41:49.192Z",
+      "action": "insert_vehicle",
+      "vehicle_id": "1979-kawasaki-z1300"
+    },
+    {
+      "at": "2026-12-30T16:41:49.242Z",
+      "action": "insert_vehicle",
+      "vehicle_id": "1979-ducati-pantah500"
+    },
+    {
+      "at": "2026-12-30T16:41:49.298Z",
+      "action": "insert_vehicle",
+      "vehicle_id": "1979-yamaha-tz350"
+    },
+    {
+      "at": "2026-12-30",
+      "action": "append_research_batch",
+      "batch_id": "historical-1979-v1",
+      "note": "7 références de travail ; les entrées non documentées sont des candidates séparées, pas des véhicules validés."
+    },
+    {
+      "at": "2026-12-30",
+      "action": "append_annual_construction",
+      "attestation_ids": [
+        "construction-1979-1976-bmw-r100rs",
+        "construction-1979-1977-kawasaki-z650",
+        "construction-1979-1978-honda-cbx"
+      ],
+      "note": "Continuités de construction documentées, sans réécrire les fiches antérieures."
     }
   ],
   "legacy_archive": [
@@ -181837,7 +184250,7 @@
       "photoStatusNote": "Document ancien du projet Butler, daté vers 1885 par Commons ; variante précoce, à distinguer de la construction documentée en 1888."
     }
   ],
-  "catalogue_release": "historical-1978-v1",
+  "catalogue_release": "historical-1979-v1",
   "research_batches": [
     {
       "id": "historical-1890-1900-v1",
@@ -311152,6 +313565,120 @@
           ]
         }
       ]
+    },
+    {
+      "id": "historical-1979-v1",
+      "title": "Inventaire annuel 1979",
+      "start": 1979,
+      "end": 1979,
+      "consulted_at": "2026-12-30",
+      "references": [
+        {
+          "reference": "001",
+          "name": "Honda CB900F — première génération européenne",
+          "requested_year": "1979",
+          "region": "Japon",
+          "decision": "added",
+          "assessment": "confirmed",
+          "vehicle_id": "1979-honda-cb900f",
+          "group": "motorcycle",
+          "note": "La Honda CB900F arrive sur le marché européen comme modèle 1979. Son quatre-cylindres de 901 cm³ à double arbre et quatre soupapes par cylindre prolonge l’image sportive acquise par Honda en endurance. Elle reste distincte des CB750F de cylindrée différente et de la Hornet 900 à injection apparue bien plus tard.",
+          "reviewed_at": "2026-12-30",
+          "source_ids": [
+            "source-f5da0096"
+          ]
+        },
+        {
+          "reference": "002",
+          "name": "Kawasaki Z1300 — première série à carburateurs",
+          "requested_year": "1979",
+          "region": "Japon",
+          "decision": "added",
+          "assessment": "confirmed",
+          "vehicle_id": "1979-kawasaki-z1300",
+          "group": "motorcycle",
+          "note": "La Kawasaki Z1300 documentée pour 1979 adopte un imposant six-cylindres en ligne de 1 286 cm³ refroidi par liquide. La transmission par arbre et la boîte à cinq rapports servent une grande routière au programme très différent de celui de la Honda CBX. La première série à carburateurs est distinguée des versions à injection et des Voyager carénées.",
+          "reviewed_at": "2026-12-30",
+          "source_ids": [
+            "source-527aaaab"
+          ]
+        },
+        {
+          "reference": "003",
+          "name": "Ducati 500 SL Pantah — première génération",
+          "requested_year": "1979",
+          "region": "Italie",
+          "decision": "added",
+          "assessment": "confirmed",
+          "vehicle_id": "1979-ducati-pantah500",
+          "group": "motorcycle",
+          "note": "La Ducati 500 Pantah est documentée par le constructeur pour 1979. Son bicylindre en L de 498,9 cm³ associe deux soupapes desmodromiques par cylindre à une commande par courroies et à un cadre en treillis. Cette architecture ouvre une nouvelle famille, distincte des anciens bicylindres à couples coniques et des Pantah 600/650 ultérieures.",
+          "reviewed_at": "2026-12-30",
+          "source_ids": [
+            "source-ef26cf8b"
+          ]
+        },
+        {
+          "reference": "004",
+          "name": "Yamaha TZ350 — version 1979 de compétition-client",
+          "requested_year": "1979",
+          "region": "Japon",
+          "decision": "added",
+          "assessment": "confirmed",
+          "vehicle_id": "1979-yamaha-tz350",
+          "group": "motorcycle",
+          "note": "La Yamaha TZ350 de compétition-client est documentée dans sa version 1979 par le Communication Plaza. Son bicylindre deux-temps en ligne de 347 cm³ à refroidissement liquide reçoit des carburateurs à power jets et une boîte à six rapports. Cette machine de circuit ne doit pas être confondue avec une RD350 routière, une TZ250 ou une TZ750 quatre-cylindres.",
+          "reviewed_at": "2026-12-30",
+          "source_ids": [
+            "source-f52e33f4"
+          ]
+        },
+        {
+          "reference": "005",
+          "name": "R 100 RS — première série à deux amortisseurs",
+          "requested_year": "1979",
+          "region": "Allemagne",
+          "decision": "existing",
+          "assessment": "existing",
+          "vehicle_id": "1976-bmw-r100rs",
+          "group": "motorcycle",
+          "note": "Période vérifiée 1976–1984 comprenant 1979, sans nouvelle fiche de millésime ni copie des caractéristiques initiales.",
+          "reviewed_at": "2026-12-30",
+          "source_ids": [
+            "source-d25b83f9"
+          ]
+        },
+        {
+          "reference": "006",
+          "name": "Z650 B1 — quatre cylindres historique",
+          "requested_year": "1979",
+          "region": "Japon",
+          "decision": "existing",
+          "assessment": "existing",
+          "vehicle_id": "1977-kawasaki-z650",
+          "group": "motorcycle",
+          "note": "Période vérifiée 1976–1983 comprenant 1979, sans nouvelle fiche de millésime ni copie des caractéristiques initiales.",
+          "reviewed_at": "2026-12-30",
+          "source_ids": [
+            "source-349212f2"
+          ]
+        },
+        {
+          "reference": "007",
+          "name": "CBX 1000 — première série six cylindres",
+          "requested_year": "1979",
+          "region": "Japon",
+          "decision": "existing",
+          "assessment": "existing",
+          "vehicle_id": "1978-honda-cbx",
+          "group": "motorcycle",
+          "note": "Période vérifiée 1978–1982 comprenant 1979, sans nouvelle fiche de millésime ni copie des caractéristiques initiales.",
+          "reviewed_at": "2026-12-30",
+          "source_ids": [
+            "source-27d4bdfc"
+          ]
+        }
+      ]
     }
   ],
   "construction_attestations": [
@@ -321059,6 +323586,87 @@
         "road"
       ],
       "note": "Suzuki atteste GS550E à roues moulées en 1978. Même famille conservée sans doublon, sans attribuer ces roues à la GS550 initiale 1977 et sans copier de caractéristiques structurées dans la vue annuelle.",
+      "recorded_at": "2026-12-30"
+    },
+    {
+      "id": "construction-1979-1976-bmw-r100rs",
+      "vehicle_id": "1976-bmw-r100rs",
+      "verified": true,
+      "date": {
+        "year": 1979,
+        "earliest": null,
+        "latest": null,
+        "precision": "exact",
+        "source_ids": [
+          "source-d25b83f9"
+        ],
+        "confidence": "A",
+        "verified": true,
+        "note": "Période vérifiée 1976–1984 comprenant 1979, sans nouvelle fiche de millésime ni copie des caractéristiques initiales."
+      },
+      "source_ids": [
+        "source-d25b83f9"
+      ],
+      "confidence": "A",
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "Période vérifiée 1976–1984 comprenant 1979, sans nouvelle fiche de millésime ni copie des caractéristiques initiales.",
+      "recorded_at": "2026-12-30"
+    },
+    {
+      "id": "construction-1979-1977-kawasaki-z650",
+      "vehicle_id": "1977-kawasaki-z650",
+      "verified": true,
+      "date": {
+        "year": 1979,
+        "earliest": null,
+        "latest": null,
+        "precision": "exact",
+        "source_ids": [
+          "source-349212f2"
+        ],
+        "confidence": "B",
+        "verified": true,
+        "note": "Période vérifiée 1976–1983 comprenant 1979, sans nouvelle fiche de millésime ni copie des caractéristiques initiales."
+      },
+      "source_ids": [
+        "source-349212f2"
+      ],
+      "confidence": "B",
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "Période vérifiée 1976–1983 comprenant 1979, sans nouvelle fiche de millésime ni copie des caractéristiques initiales.",
+      "recorded_at": "2026-12-30"
+    },
+    {
+      "id": "construction-1979-1978-honda-cbx",
+      "vehicle_id": "1978-honda-cbx",
+      "verified": true,
+      "date": {
+        "year": 1979,
+        "earliest": null,
+        "latest": null,
+        "precision": "exact",
+        "source_ids": [
+          "source-27d4bdfc"
+        ],
+        "confidence": "A",
+        "verified": true,
+        "note": "Période vérifiée 1978–1982 comprenant 1979, sans nouvelle fiche de millésime ni copie des caractéristiques initiales."
+      },
+      "source_ids": [
+        "source-27d4bdfc"
+      ],
+      "confidence": "A",
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "Période vérifiée 1978–1982 comprenant 1979, sans nouvelle fiche de millésime ni copie des caractéristiques initiales.",
       "recorded_at": "2026-12-30"
     }
   ]

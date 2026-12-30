@@ -1,0 +1,114 @@
+{
+  "id": "historical-1979-v1",
+  "title": "Inventaire annuel 1979",
+  "start": 1979,
+  "end": 1979,
+  "consulted_at": "2026-12-30",
+  "references": [
+    {
+      "reference": "001",
+      "name": "Honda CB900F — première génération européenne",
+      "requested_year": "1979",
+      "region": "Japon",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1979-honda-cb900f",
+      "group": "motorcycle",
+      "source_keys": [
+        "cb900f"
+      ],
+      "note": "La Honda CB900F arrive sur le marché européen comme modèle 1979. Son quatre-cylindres de 901 cm³ à double arbre et quatre soupapes par cylindre prolonge l’image sportive acquise par Honda en endurance. Elle reste distincte des CB750F de cylindrée différente et de la Hornet 900 à injection apparue bien plus tard.",
+      "reviewed_at": "2026-12-30"
+    },
+    {
+      "reference": "002",
+      "name": "Kawasaki Z1300 — première série à carburateurs",
+      "requested_year": "1979",
+      "region": "Japon",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1979-kawasaki-z1300",
+      "group": "motorcycle",
+      "source_keys": [
+        "z1300"
+      ],
+      "note": "La Kawasaki Z1300 documentée pour 1979 adopte un imposant six-cylindres en ligne de 1 286 cm³ refroidi par liquide. La transmission par arbre et la boîte à cinq rapports servent une grande routière au programme très différent de celui de la Honda CBX. La première série à carburateurs est distinguée des versions à injection et des Voyager carénées.",
+      "reviewed_at": "2026-12-30"
+    },
+    {
+      "reference": "003",
+      "name": "Ducati 500 SL Pantah — première génération",
+      "requested_year": "1979",
+      "region": "Italie",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1979-ducati-pantah500",
+      "group": "motorcycle",
+      "source_keys": [
+        "pantah"
+      ],
+      "note": "La Ducati 500 Pantah est documentée par le constructeur pour 1979. Son bicylindre en L de 498,9 cm³ associe deux soupapes desmodromiques par cylindre à une commande par courroies et à un cadre en treillis. Cette architecture ouvre une nouvelle famille, distincte des anciens bicylindres à couples coniques et des Pantah 600/650 ultérieures.",
+      "reviewed_at": "2026-12-30"
+    },
+    {
+      "reference": "004",
+      "name": "Yamaha TZ350 — version 1979 de compétition-client",
+      "requested_year": "1979",
+      "region": "Japon",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1979-yamaha-tz350",
+      "group": "motorcycle",
+      "source_keys": [
+        "tz350"
+      ],
+      "note": "La Yamaha TZ350 de compétition-client est documentée dans sa version 1979 par le Communication Plaza. Son bicylindre deux-temps en ligne de 347 cm³ à refroidissement liquide reçoit des carburateurs à power jets et une boîte à six rapports. Cette machine de circuit ne doit pas être confondue avec une RD350 routière, une TZ250 ou une TZ750 quatre-cylindres.",
+      "reviewed_at": "2026-12-30"
+    },
+    {
+      "reference": "005",
+      "name": "R 100 RS — première série à deux amortisseurs",
+      "requested_year": "1979",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1976-bmw-r100rs",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-d25b83f9"
+      ],
+      "note": "Période vérifiée 1976–1984 comprenant 1979, sans nouvelle fiche de millésime ni copie des caractéristiques initiales.",
+      "reviewed_at": "2026-12-30"
+    },
+    {
+      "reference": "006",
+      "name": "Z650 B1 — quatre cylindres historique",
+      "requested_year": "1979",
+      "region": "Japon",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1977-kawasaki-z650",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-349212f2"
+      ],
+      "note": "Période vérifiée 1976–1983 comprenant 1979, sans nouvelle fiche de millésime ni copie des caractéristiques initiales.",
+      "reviewed_at": "2026-12-30"
+    },
+    {
+      "reference": "007",
+      "name": "CBX 1000 — première série six cylindres",
+      "requested_year": "1979",
+      "region": "Japon",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1978-honda-cbx",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-27d4bdfc"
+      ],
+      "note": "Période vérifiée 1978–1982 comprenant 1979, sans nouvelle fiche de millésime ni copie des caractéristiques initiales.",
+      "reviewed_at": "2026-12-30"
+    }
+  ]
+}

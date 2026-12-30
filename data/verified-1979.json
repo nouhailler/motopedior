@@ -1,0 +1,322 @@
+{
+  "sources": {
+    "cb900f": {
+      "url": "https://global.honda/en/CB/history/stories/1979/",
+      "title": "Honda CB Stories — CB900F européenne de millésime 1979 et moteur DOHC quatre soupapes",
+      "organization": "Honda Motor",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-30",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "cb900f-dumas": {
+      "url": "https://www.moto-collection.org/moto-collection/fmd-moto-Honda-2712.htm",
+      "title": "Moto-Collection — Honda 900 CB F Bol d’Or 1979, spécifications de la version initiale",
+      "organization": "Moto-Collection",
+      "author": "François-Marie Dumas",
+      "published_at": null,
+      "consulted_at": "2026-12-30",
+      "reliability": "B",
+      "type": "secondary"
+    },
+    "z1300": {
+      "url": "https://www.kawasaki.co.uk/en/about-kawasaki/heritage.html",
+      "title": "Kawasaki Heritage — Z1300 de 1979, six cylindres à liquide et arbre, carburateurs initiaux",
+      "organization": "Kawasaki Motors",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-30",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "z1300-museum": {
+      "url": "https://demomu.de/project/1979-kawasaki-z-1300/",
+      "title": "Deutsches Motorrad Museum — Z1300 allemande 1979 conservée neuve, données spécifiques au marché",
+      "organization": "Deutsches Motorrad Museum",
+      "author": "Jürgen Häffner",
+      "published_at": "2026-05-22",
+      "consulted_at": "2026-12-30",
+      "reliability": "B",
+      "type": "museum"
+    },
+    "pantah": {
+      "url": "https://www.ducati.com/ww/en/heritage/1962-1989/500-pantah",
+      "title": "Ducati Heritage — 500 Pantah reconnue en 1979, 498,9 cm³ et courroies Desmo",
+      "organization": "Ducati Motor Holding",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-30",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "pantah-test": {
+      "url": "https://www.motorradonline.de/klassiker/auf-achse-ducati-pantah-500-ducati-legende-pantah-500-im-test/",
+      "title": "MOTORRAD Classic — Pantah 500, série rouge 1979 et livrée bleu clair 1980, données de version allemande distinguées",
+      "organization": "MOTORRAD",
+      "author": "Fred Siemer",
+      "published_at": "2012-05-24",
+      "consulted_at": "2026-12-30",
+      "reliability": "B",
+      "type": "specialist_press"
+    },
+    "tz350": {
+      "url": "https://global.yamaha-motor.com/showroom/cp/collection/racing_tz350/",
+      "title": "Yamaha Communication Plaza — TZ350 de course-client documentée pour 1979",
+      "organization": "Yamaha Motor",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-30",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "continued-source-d25b83f9": {
+      "url": "https://www.press.bmwgroup.com/deutschland/article/detail/T0457013DE/bmw-motorrad-feiert-50-jahre-bmw-rs-serien-und-wettbewerbsmotorraeder",
+      "title": "BMW PressClub allemand — R100RS, présentation 1976 et production 1976–1984",
+      "organization": "BMW Group",
+      "author": null,
+      "published_at": "2026-04-21",
+      "consulted_at": "2026-12-24",
+      "reliability": "A",
+      "type": "archive",
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    "continued-source-349212f2": {
+      "url": "https://www.oldbikemag.com.au/kawasaki-z650-big-hearted-middleweight/",
+      "title": "Old Bike Australasia — Z650 B1, données initiales et production 1976–1983",
+      "organization": "Old Bike Australasia",
+      "author": "Peter Laverty",
+      "published_at": "2025-11-07",
+      "consulted_at": "2026-12-30",
+      "reliability": "B",
+      "type": "specialist_press",
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    "continued-source-27d4bdfc": {
+      "url": "https://www.honda.com.br/motos/blog/honda-cbx-1050-lendaria-seis-cilindros",
+      "title": "Honda Brésil — CBX six-cylindres lancée début 1978, production 1978–1982",
+      "organization": "Honda Motor",
+      "author": null,
+      "published_at": "2022-04-18",
+      "consulted_at": "2026-12-30",
+      "reliability": "A",
+      "type": "archive",
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    }
+  },
+  "models": [
+    {
+      "id": "1979-honda-cb900f",
+      "manufacturer": "Honda",
+      "brand": "Honda",
+      "name": "CB900F — première génération européenne",
+      "origin_country": "Japon",
+      "status": "production",
+      "description": "La Honda CB900F arrive sur le marché européen comme modèle 1979. Son quatre-cylindres de 901 cm³ à double arbre et quatre soupapes par cylindre prolonge l’image sportive acquise par Honda en endurance. Elle reste distincte des CB750F de cylindrée différente et de la Hornet 900 à injection apparue bien plus tard.",
+      "construction": {
+        "year": 1979,
+        "precision": "exact",
+        "note": "Modèle construit documenté pour 1979 ; cette preuve ne date pas automatiquement le premier prototype ou le début de toute la famille."
+      },
+      "sources": [
+        "cb900f",
+        "cb900f-dumas"
+      ],
+      "technical": {
+        "displacement_cc": 901,
+        "cylinders": 4,
+        "engine_type": "Quatre cylindres en ligne quatre-temps DOHC à quatre soupapes",
+        "cooling": "Air",
+        "gears": 5,
+        "transmission": "Chaîne",
+        "power_hp": 95,
+        "weight_kg": 232
+      },
+      "aliases": [
+        "CB 900 F",
+        "900 CB F",
+        "CB900F Bol d’Or",
+        "CB900F SC01"
+      ],
+      "specializations": [
+        "road"
+      ],
+      "technical_notes": "Honda atteste le modèle européen 1979 et les quatre soupapes DOHC ; Moto-Collection Dumas corrobore 901 cm³, 95 ch, cinq rapports, chaîne et 232 kg À SEC. Ses 250 kg AVEC LES PLEINS ne sont pas la masse sèche. Sa ligne 1979–1980 décrit la version documentée, pas une borne certaine de toute la famille : fin de production inconnue ici. Puissance kW et couple inconnus, aucune conversion créée. Pas de 919 cm³/injection/liquide de Hornet moderne, ni de chiffres RCB/RS1000 de course ; équipements F2/TRAC et fourches ultérieures non généralisés. Premier prototype et présentation laissés inconnus, commercialisation 1979 indépendante.",
+      "technical_sources": {
+        "displacement_cc": "cb900f-dumas",
+        "cylinders": "cb900f-dumas",
+        "engine_type": "cb900f-dumas",
+        "cooling": "cb900f-dumas",
+        "gears": "cb900f-dumas",
+        "transmission": "cb900f-dumas",
+        "power_hp": "cb900f-dumas",
+        "weight_kg": "cb900f-dumas"
+      },
+      "dates": {
+        "commercialization_year": 1979
+      },
+      "date_sources": {
+        "commercialization_year": "cb900f"
+      }
+    },
+    {
+      "id": "1979-kawasaki-z1300",
+      "manufacturer": "Kawasaki",
+      "brand": "Kawasaki",
+      "name": "Z1300 — première série à carburateurs",
+      "origin_country": "Japon",
+      "status": "production",
+      "description": "La Kawasaki Z1300 documentée pour 1979 adopte un imposant six-cylindres en ligne de 1 286 cm³ refroidi par liquide. La transmission par arbre et la boîte à cinq rapports servent une grande routière au programme très différent de celui de la Honda CBX. La première série à carburateurs est distinguée des versions à injection et des Voyager carénées.",
+      "construction": {
+        "year": 1979,
+        "precision": "exact",
+        "note": "Modèle construit documenté pour 1979 ; cette preuve ne date pas automatiquement le premier prototype ou le début de toute la famille."
+      },
+      "sources": [
+        "z1300",
+        "z1300-museum"
+      ],
+      "technical": {
+        "displacement_cc": 1286,
+        "cylinders": 6,
+        "engine_type": "Six cylindres en ligne quatre-temps DOHC",
+        "cooling": "Liquide",
+        "gears": 5,
+        "transmission": "Arbre de transmission"
+      },
+      "aliases": [
+        "Z 1300",
+        "KZ1300",
+        "KZ 1300",
+        "Z1300 A1"
+      ],
+      "specializations": [
+        "road"
+      ],
+      "technical_notes": "Kawasaki Heritage situe Z1300 en 1979, avec trois carburateurs double corps à l’origine, six cylindres à liquide et arbre ; son chiffre de 120 bhp décrit une évolution à injection et ne fixe pas la puissance initiale. Le musée de Neckarsulm documente un exemplaire 1979 jamais utilisé, 1286 cm³, quatre-temps DOHC et cinq rapports. Ses environ 100 PS/106 Nm/317 kg concernent la version allemande ; son texte oppose 120 PS possibles à 130 PS injectés sur d’autres marchés. Puissance, couple et masse génériques laissés inconnus plutôt que mélanger ces périmètres. Pas de Voyager, turbo Godier-Genoud, injection ultérieure ou conversion de masse en livres transférés. Premier prototype, présentation et bornes de toute la série inconnus dans ce lot.",
+      "technical_sources": {
+        "displacement_cc": "z1300-museum",
+        "engine_type": "z1300-museum",
+        "gears": "z1300-museum"
+      }
+    },
+    {
+      "id": "1979-ducati-pantah500",
+      "manufacturer": "Ducati",
+      "brand": "Ducati",
+      "name": "500 SL Pantah — première génération",
+      "origin_country": "Italie",
+      "status": "production",
+      "description": "La Ducati 500 Pantah est documentée par le constructeur pour 1979. Son bicylindre en L de 498,9 cm³ associe deux soupapes desmodromiques par cylindre à une commande par courroies et à un cadre en treillis. Cette architecture ouvre une nouvelle famille, distincte des anciens bicylindres à couples coniques et des Pantah 600/650 ultérieures.",
+      "construction": {
+        "year": 1979,
+        "precision": "exact",
+        "note": "Modèle construit documenté pour 1979 ; cette preuve ne date pas automatiquement le premier prototype ou le début de toute la famille."
+      },
+      "sources": [
+        "pantah",
+        "pantah-test"
+      ],
+      "technical": {
+        "displacement_cc": 498.9,
+        "cylinders": 2,
+        "engine_type": "Bicylindre en L quatre-temps à deux soupapes desmodromiques, arbres commandés par courroies",
+        "cooling": "Air",
+        "gears": 5,
+        "transmission": "Chaîne",
+        "power_hp": 45,
+        "weight_kg": 180
+      },
+      "aliases": [
+        "Pantah 500",
+        "500 Pantah",
+        "500 SL",
+        "500SL Pantah"
+      ],
+      "specializations": [
+        "road"
+      ],
+      "technical_notes": "Ducati Heritage : 498,9 cm³ réels distincts de 500 nominaux, 45 hp à 9050 tr/min, 180 kg À SEC. MOTORRAD corrobore la série rouge en 1979 puis bleu clair en 1980, quatre-temps à air, boîte cinq rapports et chaîne. Ses 46 PS allemands, 202 kg et 50–53 PS estimés de la moto préparée à échappements Conti ne sont pas copiés ; aucune conversion hp/PS/kW inventée. Chronologie de présentation et premier prototype laissés inconnus : la mention de Milan 1977 dans la revue concerne aussi un moteur/monocylindre dérivé et ne date pas automatiquement ce premier exemplaire. Pas de 600/650, TT2 de course ou embrayage hydraulique de version ultérieure transférés. Photo de livrée bleue/année différente explicitement approximative.",
+      "technical_sources": {
+        "cooling": "pantah-test",
+        "gears": "pantah-test",
+        "transmission": "pantah-test"
+      }
+    },
+    {
+      "id": "1979-yamaha-tz350",
+      "manufacturer": "Yamaha",
+      "brand": "Yamaha",
+      "name": "TZ350 — version 1979 de compétition-client",
+      "origin_country": "Japon",
+      "status": "production",
+      "description": "La Yamaha TZ350 de compétition-client est documentée dans sa version 1979 par le Communication Plaza. Son bicylindre deux-temps en ligne de 347 cm³ à refroidissement liquide reçoit des carburateurs à power jets et une boîte à six rapports. Cette machine de circuit ne doit pas être confondue avec une RD350 routière, une TZ250 ou une TZ750 quatre-cylindres.",
+      "construction": {
+        "year": 1979,
+        "precision": "exact",
+        "note": "Modèle construit documenté pour 1979 ; cette preuve ne date pas automatiquement le premier prototype ou le début de toute la famille."
+      },
+      "sources": [
+        "tz350"
+      ],
+      "technical": {
+        "displacement_cc": 347,
+        "cylinders": 2,
+        "engine_type": "Bicylindre en ligne deux-temps",
+        "cooling": "Liquide",
+        "gears": 6,
+        "power_hp": 58,
+        "power_kw": 42.7
+      },
+      "aliases": [
+        "TZ 350",
+        "TZ350 1979"
+      ],
+      "specializations": [
+        "competition"
+      ],
+      "technical_notes": "Yamaha documente une machine de course 1979 et précise des spécifications du modèle client : 347 cm³, deux cylindres deux-temps à liquide, six rapports, 58 PS/42,7 kW. Ne pas attribuer les chiffres de prototypes usine ou d’autres années TZ350/TZ250/TZ750 ; masse et couple inconnus. La date 1979 concerne la version documentée, pas le début de toute la famille ; premier prototype et bornes de production inconnus. Les couleurs et logos de la machine exposée sont reproduits selon Yamaha et ne prouvent pas une livrée originale conservée. Autre millésime photographié explicitement approximatif."
+    }
+  ],
+  "attestations": [
+    {
+      "id": "construction-1979-1976-bmw-r100rs",
+      "vehicle_id": "1976-bmw-r100rs",
+      "year": 1979,
+      "sources": [
+        "continued-source-d25b83f9"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "Période vérifiée 1976–1984 comprenant 1979, sans nouvelle fiche de millésime ni copie des caractéristiques initiales."
+    },
+    {
+      "id": "construction-1979-1977-kawasaki-z650",
+      "vehicle_id": "1977-kawasaki-z650",
+      "year": 1979,
+      "sources": [
+        "continued-source-349212f2"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "Période vérifiée 1976–1983 comprenant 1979, sans nouvelle fiche de millésime ni copie des caractéristiques initiales."
+    },
+    {
+      "id": "construction-1979-1978-honda-cbx",
+      "vehicle_id": "1978-honda-cbx",
+      "year": 1979,
+      "sources": [
+        "continued-source-27d4bdfc"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "Période vérifiée 1978–1982 comprenant 1979, sans nouvelle fiche de millésime ni copie des caractéristiques initiales."
+    }
+  ]
+}

@@ -2,6 +2,13 @@
 
 Ce journal décrit les livraisons du dépôt. Les dates sont celles des changements logiciels, pas les années de construction des motos. Les sources, décisions par modèle et validations historiques restent dans [le journal des inventaires](docs/INVENTORY-CHANGES.md), les [rapports annuels](docs/inventories/) et [CONTEXT.md](CONTEXT.md).
 
+## 2026-12-30 — Lot 1979
+
+- **Quatre fiches** : Honda CB900F, Kawasaki Z1300, Ducati 500 Pantah et Yamaha TZ350 client ; sept photos locales, trois continuités et **393 véhicules**. Pistes et 88 fiches sans photo conservées.
+- Marchés/chiffres Z1300 séparés, masses Honda et Pantah qualifiées, données constructeur distinctes des préparations ; version TZ350 1979 distincte du début de famille et des YZR usine. Champs non corroborés laissés inconnus, réserves de millésimes publiées.
+- Six originaux et un aperçu TZ350 après limite de taille d’import ; 21 WebP sans agrandissement, crédits et licences individuels. Deux Pantah à 1280 px, galerie TZ350 à 960 px, autres sources à 1600 px ; URL originale conservée.
+- Snapshot des 389 véhicules, test 1978 figé, six tests dédiés ; **446 tests JavaScript + cinq Python**, build et restitution de **7 399 616 octets**, quatre parties sous 6 Mio (maximum 2 348 558). Pas de nouvelle recette navigateur/mobile/Lighthouse. **1978 poussé dans 52845fc avant 1979** ; ajouts 1979 initialement locaux, inclus dans la livraison Git avant 1980. [Rapport](docs/inventories/1979.md).
+
 ## 2026-12-30 — Lot 1978
 
 - **Quatre fiches** : Honda CBX 1000, Yamaha SR500, Suzuki GS1000 et Kawasaki Z1-R ; six photos locales, quatre continuités et **389 véhicules**. R100RS/Z650 et évolutions GS750E/GS550E réutilisées sans doublons ; R90S/GX non prolongées sans preuve nouvelle.
