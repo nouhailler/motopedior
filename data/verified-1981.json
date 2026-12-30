@@ -1,0 +1,273 @@
+{
+  "sources": {
+    "cbx400f": {
+      "url": "https://global.honda/jp/news/1981/2811027.html",
+      "title": "Honda — CBX400F NC07, annonce 27 octobre 1981 et vente 17 novembre",
+      "organization": "Honda Motor",
+      "author": null,
+      "published_at": "1981-10-27",
+      "consulted_at": "2026-12-30",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "katana": {
+      "url": "https://www.globalsuzuki.com/motorcycle/smgs/digital-archive/2_bike/ss4_033.php",
+      "title": "Suzuki Digital Archive — seule section GSX1100S Katana 1981",
+      "organization": "Suzuki Motor Corporation",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-30",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "xv750": {
+      "url": "https://global.yamaha-motor.com/showroom/cp/collection/xv750special/",
+      "title": "Yamaha Communication Plaza — XV750 Special, modèle de série 1981",
+      "organization": "Yamaha Motor",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-30",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "gpz1100": {
+      "url": "https://www.kawasaki.info/LG_PDFs/LG_1_22.pdf",
+      "title": "Kawasaki Lime Green 1/2022, p.30 — GPZ1100 B1 millésime 1981, présentée IFMA 1980",
+      "organization": "Kawasaki Motors Europe",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-30",
+      "reliability": "A",
+      "type": "manufacturer_catalog"
+    },
+    "continued-source-d25b83f9": {
+      "url": "https://www.press.bmwgroup.com/deutschland/article/detail/T0457013DE/bmw-motorrad-feiert-50-jahre-bmw-rs-serien-und-wettbewerbsmotorraeder",
+      "title": "BMW PressClub allemand — R100RS, présentation 1976 et production 1976–1984",
+      "organization": "BMW Group",
+      "author": null,
+      "published_at": "2026-04-21",
+      "consulted_at": "2026-12-24",
+      "reliability": "A",
+      "type": "archive",
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    "continued-source-349212f2": {
+      "url": "https://www.oldbikemag.com.au/kawasaki-z650-big-hearted-middleweight/",
+      "title": "Old Bike Australasia — Z650 B1, données initiales et production 1976–1983",
+      "organization": "Old Bike Australasia",
+      "author": "Peter Laverty",
+      "published_at": "2025-11-07",
+      "consulted_at": "2026-12-30",
+      "reliability": "B",
+      "type": "specialist_press",
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    "continued-source-27d4bdfc": {
+      "url": "https://www.honda.com.br/motos/blog/honda-cbx-1050-lendaria-seis-cilindros",
+      "title": "Honda Brésil — CBX six-cylindres lancée début 1978, production 1978–1982",
+      "organization": "Honda Motor",
+      "author": null,
+      "published_at": "2022-04-18",
+      "consulted_at": "2026-12-30",
+      "reliability": "A",
+      "type": "archive",
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    }
+  },
+  "models": [
+    {
+      "id": "1981-honda-cbx400f",
+      "manufacturer": "Honda",
+      "brand": "Honda",
+      "name": "CBX400F — première version NC07",
+      "origin_country": "Japon",
+      "status": "production",
+      "description": "La Honda CBX400F arrive au Japon en novembre 1981. Son quatre-cylindres à air de 399 cm³ reçoit seize soupapes et une boîte à six rapports. Ses freins à disques ventilés inboard et sa suspension arrière Pro-Link accompagnent une silhouette sans carénage.",
+      "construction": {
+        "year": 1981,
+        "precision": "exact",
+        "note": "Modèle de série documenté pour 1981, indépendamment de sa présentation et de son premier prototype."
+      },
+      "sources": [
+        "cbx400f"
+      ],
+      "technical": {
+        "displacement_cc": 399,
+        "cylinders": 4,
+        "engine_type": "Quatre cylindres quatre-temps DOHC à quatre soupapes",
+        "cooling": "Air",
+        "power_hp": 48,
+        "weight_kg": 173,
+        "gears": 6,
+        "starting": "Démarreur électrique"
+      },
+      "aliases": [
+        "CBX 400 F",
+        "CBX400F NC07"
+      ],
+      "specializations": [
+        "road"
+      ],
+      "technical_notes": "Source japonaise : 399 cm³, quatre cylindres à air, 48 PS, six rapports, démarreur électrique. Masse À SEC 173 kg distincte de 189 kg en ordre de marche ; couple 3,4 kg-m non converti en Nm. Annonce le 27 octobre 1981, commercialisation le 17 novembre ; prototype et premier jour de fabrication inconnus. Pas de CBX six cylindres, CBX550F ni de carénage Integra 1982 transférés.",
+      "dates": {
+        "commercialization_year": 1981
+      },
+      "date_sources": {
+        "commercialization_year": "cbx400f"
+      }
+    },
+    {
+      "id": "1981-suzuki-katana",
+      "manufacturer": "Suzuki",
+      "brand": "Suzuki",
+      "name": "GSX1100S Katana — première génération",
+      "origin_country": "Japon",
+      "status": "production",
+      "description": "Dévoilée à Cologne en 1980, la Suzuki GSX1100S Katana entre en production en 1981. Son dessin anguleux accompagne un quatre-cylindres à air de 1 074 cm³ dérivé de la GSX1100E. Elle se distingue des petites Katana et de la réinterprétation moderne lancée en 2019.",
+      "construction": {
+        "year": 1981,
+        "precision": "exact",
+        "note": "Modèle de série documenté pour 1981, indépendamment de sa présentation et de son premier prototype."
+      },
+      "sources": [
+        "katana"
+      ],
+      "technical": {
+        "displacement_cc": 1074,
+        "cylinders": 4,
+        "engine_type": "Quatre cylindres quatre-temps DOHC",
+        "cooling": "Air",
+        "power_hp": 111,
+        "power_kw": 81.6,
+        "torque_nm": 96.1,
+        "weight_kg": 232,
+        "gears": 5
+      },
+      "aliases": [
+        "GSX 1100 S",
+        "GSX1100S KATANA"
+      ],
+      "specializations": [
+        "road"
+      ],
+      "technical_notes": "Section 1981 uniquement : 1074 cm³, quatre cylindres DOHC à air, 111 PS/81,6 kW, 96,1 Nm, cinq rapports, masse 232 kg À SEC. Présentation Cologne 1980 distincte du début de production 1981. Premier prototype inconnu ; pas de fin globale inventée à partir de la dernière série 2000. Ne pas transférer les valeurs de la section 1994 ou 2019, de la 1000 SZ, des 750 à phare escamotable ou de la GSX1100E nue.",
+      "presentation_year": 1980,
+      "presentation_source_key": "katana",
+      "dates": {
+        "production_start_year": 1981
+      },
+      "date_sources": {
+        "production_start_year": "katana"
+      }
+    },
+    {
+      "id": "1981-yamaha-xv750",
+      "manufacturer": "Yamaha",
+      "brand": "Yamaha",
+      "name": "XV750 Special — première génération",
+      "origin_country": "Japon",
+      "status": "production",
+      "description": "La Yamaha XV750 Special de 1981 adopte un nouveau bicylindre en V à 75 degrés. Ce quatre-temps de 748 cm³ entraîne la roue arrière par arbre et bénéficie d’une suspension Monocross. Cette première génération est distinguée des XV de plus forte cylindrée et des versions ultérieures.",
+      "construction": {
+        "year": 1981,
+        "precision": "exact",
+        "note": "Modèle de série documenté pour 1981, indépendamment de sa présentation et de son premier prototype."
+      },
+      "sources": [
+        "xv750"
+      ],
+      "technical": {
+        "displacement_cc": 748,
+        "cylinders": 2,
+        "engine_type": "Bicylindre en V à 75 degrés quatre-temps OHC à deux soupapes",
+        "cooling": "Air",
+        "power_hp": 60,
+        "power_kw": 44.1,
+        "torque_nm": 62.8,
+        "weight_kg": 212
+      },
+      "aliases": [
+        "XV 750 Special",
+        "XV750 Special"
+      ],
+      "specializations": [
+        "road"
+      ],
+      "technical_notes": "Notice Yamaha Production Model 1981 : 748 cm³, V à 75 degrés, quatre-temps OHC deux soupapes à air, 60 PS/44,1 kW, 62,8 Nm, transmission par arbre, Monocross. Poids 212 kg sans qualification sèche/équipée inventée. Nombre de rapports, premier prototype, dates de vente et bornes exactes inconnus. Pas de chiffres XV920/1000/1100 ou de suspension à deux amortisseurs des générations suivantes transférés."
+    },
+    {
+      "id": "1981-kawasaki-gpz1100",
+      "manufacturer": "Kawasaki",
+      "brand": "Kawasaki",
+      "name": "GPz1100 B1 / Z1100GP — millésime 1981",
+      "origin_country": "Japon",
+      "status": "production",
+      "description": "La Kawasaki GPz1100 B1 est présentée à l’IFMA 1980 pour le millésime 1981. Son quatre-cylindres refroidi par air prolonge la Z1000FI avec une injection révisée. La première B1 conserve un phare rectangulaire sans le petit carénage adopté sur la B2 de 1982.",
+      "construction": {
+        "year": 1981,
+        "precision": "exact",
+        "note": "Modèle de série documenté pour 1981, indépendamment de sa présentation et de son premier prototype."
+      },
+      "sources": [
+        "gpz1100"
+      ],
+      "technical": {
+        "cylinders": 4,
+        "engine_type": "Quatre cylindres quatre-temps à deux soupapes, injection",
+        "cooling": "Air"
+      },
+      "aliases": [
+        "GPZ 1100 B1",
+        "Z1100GP",
+        "KZ1100-B1"
+      ],
+      "specializations": [
+        "road"
+      ],
+      "technical_notes": "Archive Kawasaki p.30 : présentation IFMA 1980, millésime de série 1981 B1, injection Bosch révisée, quatre cylindres à deux soupapes et refroidissement à air. 100 PS évoqués dans le contexte du plafonnement volontaire allemand et 91 Nm mentionnés, sans valeur universelle certifiée : puissance et couple structurés inconnus ; cylindrée précise, masse et rapports non établis par cette page. B1 sans petite coque de phare ; B2 1982 avec pare-vent ; ZX1100A 1983 avec demi-carénage et Unitrak. Ne pas transférer 120 PS de la dernière version, chiffres GPZ750/550 ni GPZ1100 à liquide des années 1990. Prototype et bornes exactes inconnus.",
+      "presentation_year": 1980,
+      "presentation_source_key": "gpz1100"
+    }
+  ],
+  "attestations": [
+    {
+      "id": "construction-1981-1976-bmw-r100rs",
+      "vehicle_id": "1976-bmw-r100rs",
+      "year": 1981,
+      "sources": [
+        "continued-source-d25b83f9"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "Période vérifiée 1976–1984 comprenant 1981, sans nouvelle fiche ni caractéristiques initiales projetées."
+    },
+    {
+      "id": "construction-1981-1977-kawasaki-z650",
+      "vehicle_id": "1977-kawasaki-z650",
+      "year": 1981,
+      "sources": [
+        "continued-source-349212f2"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "Période vérifiée 1976–1983 comprenant 1981, sans nouvelle fiche ni caractéristiques initiales projetées."
+    },
+    {
+      "id": "construction-1981-1978-honda-cbx",
+      "vehicle_id": "1978-honda-cbx",
+      "year": 1981,
+      "sources": [
+        "continued-source-27d4bdfc"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "Période vérifiée 1978–1982 comprenant 1981, sans nouvelle fiche ni caractéristiques initiales projetées."
+    }
+  ]
+}

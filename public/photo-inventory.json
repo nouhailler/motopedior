@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T16:50:22.226967+00:00",
+  "generatedAt": "2026-12-30T20:21:58.922275+00:00",
   "models": [
     {
       "modelId": "1",
@@ -59786,6 +59786,1101 @@
               }
             },
             "checkedAt": "2026-12-30T16:50:22.226967+00:00"
+          }
+        }
+      ]
+    },
+    {
+      "modelId": "1981-honda-cbx400f",
+      "brand": "Honda",
+      "model": "CBX400F — première version NC07",
+      "status": "exact",
+      "note": "Honda CBX400F donnée 1981 par Rikita, vue entière de trois quarts au musée. NC07 sans carénage, freins inboard ; la moto voisine n’est pas la moto décrite. Pas une CBX six cylindres, CBX550 ou Integra ; chaque pièce/restauration non certifiée.",
+      "reviewedAt": "2026-12-30",
+      "files": [
+        {
+          "fileTitle": "File:Honda CBX400F.jpg",
+          "match": "exact",
+          "approved": true,
+          "reviewNote": "Honda CBX400F donnée 1981 par Rikita, vue entière de trois quarts au musée. NC07 sans carénage, freins inboard ; la moto voisine n’est pas la moto décrite. Pas une CBX six cylindres, CBX550 ou Integra ; chaque pièce/restauration non certifiée.",
+          "reason": "Licence et auteur identifiés dans extmetadata",
+          "photo": {
+            "fileTitle": "File:Honda CBX400F.jpg",
+            "pageId": 23070469,
+            "query": null,
+            "sourceSha1": "6900b3426a317e5befa0a39384d28bc2af495b95",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Honda_CBX400F.jpg/960px-Honda_CBX400F.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/07/Honda_CBX400F.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:Honda_CBX400F.jpg",
+            "author": "Rikita",
+            "attribution": "",
+            "creditLine": "Own work",
+            "description": "Honda CBX400F (1981)",
+            "width": 1500,
+            "height": 1595,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY-SA 3.0",
+              "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+              "shareAlike": true,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "metadata": {
+              "DateTime": {
+                "value": "2012-12-07 23:20:53",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Honda CBX400F",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Taken with Nikon D90|Self-published work|1980s Honda motorcycles in the Honda Collection Hall|Honda CBX 400",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Honda CBX400F (1981)",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2011-02-18 15:02:36",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Rikita\" title=\"User:Rikita\">Rikita</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 3.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-3.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "checkedAt": "2026-12-30T20:21:58.922275+00:00"
+          }
+        },
+        {
+          "fileTitle": "File:Honda CBX400F in the Honda Collection Hall..JPG",
+          "match": "approximate",
+          "approved": true,
+          "reviewNote": "CBX400F sans carénage au Honda Collection Hall, vue de trois quarts par Rainmaker47. Millésime non certifié dans la légende : illustration de famille, pas preuve d’équipement 1981 ; autres modèles de musée en arrière-plan.",
+          "reason": "Licence et auteur identifiés dans extmetadata",
+          "photo": {
+            "fileTitle": "File:Honda CBX400F in the Honda Collection Hall..JPG",
+            "pageId": 31965122,
+            "query": null,
+            "sourceSha1": "c928136611976bd4797e570382954cd02dca13d0",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Honda_CBX400F_in_the_Honda_Collection_Hall..JPG/960px-Honda_CBX400F_in_the_Honda_Collection_Hall..JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Honda_CBX400F_in_the_Honda_Collection_Hall..JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:Honda_CBX400F_in_the_Honda_Collection_Hall..JPG",
+            "author": "Rainmaker47",
+            "attribution": "",
+            "creditLine": "Own work",
+            "description": "Honda CBX400F in the Honda Collection Hall.",
+            "width": 3872,
+            "height": 2592,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY-SA 3.0",
+              "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+              "shareAlike": true,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "metadata": {
+              "DateTime": {
+                "value": "2014-04-03 05:39:41",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Honda CBX400F in the Honda Collection Hall.",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Taken with Nikon 1 J1|Self-published work|1980s Honda motorcycles in the Honda Collection Hall|Honda CBX 400",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Honda CBX400F in the Honda Collection Hall.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2014-03-31 21:57:46",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Rainmaker47\" title=\"User:Rainmaker47\">Rainmaker47</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 3.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-3.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "checkedAt": "2026-12-30T20:21:58.922275+00:00"
+          }
+        },
+        {
+          "fileTitle": "File:Honda CBX400F Integra.jpg",
+          "match": "none",
+          "approved": false,
+          "reviewNote": "Integra donnée 1985 avec carénage : pas la première NC07 nue 1981.",
+          "reason": "Correspondance non validée",
+          "photo": {
+            "fileTitle": "File:Honda CBX400F Integra.jpg",
+            "pageId": 67154168,
+            "query": null,
+            "sourceSha1": "8ff784fb8bba002f448bbdfc28be195420ef51d2",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Honda_CBX400F_Integra.jpg/960px-Honda_CBX400F_Integra.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/76/Honda_CBX400F_Integra.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:Honda_CBX400F_Integra.jpg",
+            "author": "Rikita",
+            "attribution": "",
+            "creditLine": "Own work",
+            "description": "Honda CBX400F Integra (1985)",
+            "width": 2000,
+            "height": 1506,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY-SA 4.0",
+              "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+              "shareAlike": true,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "metadata": {
+              "DateTime": {
+                "value": "2018-03-08 10:02:32",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Honda CBX400F Integra",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Self-published work|1980s Honda motorcycles in the Honda Collection Hall|Honda CBX 400",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Honda CBX400F Integra (1985)",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2018-03-08 11:38:29",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Rikita\" title=\"User:Rikita\">Rikita</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "checkedAt": "2026-12-30T20:21:58.922275+00:00"
+          }
+        },
+        {
+          "fileTitle": "File:Illegal Vehicle 001.jpg",
+          "match": "none",
+          "approved": false,
+          "reviewNote": "Machine fortement personnalisée ; ne pas illustrer la configuration de série initiale.",
+          "reason": "Correspondance non validée",
+          "photo": {
+            "fileTitle": "File:Illegal Vehicle 001.jpg",
+            "pageId": 34782035,
+            "query": null,
+            "sourceSha1": "26c067f6686ff68d97b897491d870b543f98e412",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Illegal_Vehicle_001.jpg/960px-Illegal_Vehicle_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/08/Illegal_Vehicle_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:Illegal_Vehicle_001.jpg",
+            "author": "Ocdp",
+            "attribution": "",
+            "creditLine": "Own work",
+            "description": "Illegal customized motorcycle",
+            "width": 4288,
+            "height": 2686,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY-SA 3.0",
+              "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+              "shareAlike": true,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "metadata": {
+              "DateTime": {
+                "value": "2014-08-16 15:09:25",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Illegal Vehicle 001",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Taken with Nikon D5000|Motor vehicle crime|Self-published work|Customized bicycles|Honda CBX 400|Zokusha",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Illegal customized motorcycle",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2014-08-16 11:33:15",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Ocdp\" title=\"User:Ocdp\">Ocdp</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 3.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-3.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "checkedAt": "2026-12-30T20:21:58.922275+00:00"
+          }
+        }
+      ]
+    },
+    {
+      "modelId": "1981-suzuki-katana",
+      "brand": "Suzuki",
+      "model": "GSX1100S Katana — première génération",
+      "status": "exact",
+      "note": "GSX1100S Katana donnée 1981 au Suzuki History Museum par Rainmaker47. Première famille 1100, vue de trois quarts ; panneau de musée devant une partie de la roue. Pas une 750 à phare escamotable, 1000 SZ, Yoshimura GSX1135R ou Katana moderne 2019 ; authenticité de chaque pièce non certifiée.",
+      "reviewedAt": "2026-12-30",
+      "files": [
+        {
+          "fileTitle": "File:Suzuki GSX-1100S Katana.JPG",
+          "match": "exact",
+          "approved": true,
+          "reviewNote": "GSX1100S Katana donnée 1981 au Suzuki History Museum par Rainmaker47. Première famille 1100, vue de trois quarts ; panneau de musée devant une partie de la roue. Pas une 750 à phare escamotable, 1000 SZ, Yoshimura GSX1135R ou Katana moderne 2019 ; authenticité de chaque pièce non certifiée.",
+          "reason": "Licence et auteur identifiés dans extmetadata",
+          "photo": {
+            "fileTitle": "File:Suzuki GSX-1100S Katana.JPG",
+            "pageId": 32089188,
+            "query": null,
+            "sourceSha1": "50007155476c1702ce98169e5ba6ba0b4729eb67",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Suzuki_GSX-1100S_Katana.JPG/960px-Suzuki_GSX-1100S_Katana.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/44/Suzuki_GSX-1100S_Katana.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:Suzuki_GSX-1100S_Katana.JPG",
+            "author": "Rainmaker47",
+            "attribution": "",
+            "creditLine": "Own work",
+            "description": "1981 Suzuki GSX-1100S Katana in the Suzuki History Museum.",
+            "width": 3872,
+            "height": 2592,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY-SA 3.0",
+              "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+              "shareAlike": true,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "metadata": {
+              "DateTime": {
+                "value": "2014-04-10 09:24:31",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Suzuki GSX-1100S Katana",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Taken with Nikon 1 J1|Self-published work|Images with extracted images|Motorcycles in the Suzuki History Museum|Suzuki GSX1100S Katana",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "1981 Suzuki GSX-1100S Katana in the Suzuki History Museum.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2014-04-08 02:01:24",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Rainmaker47\" title=\"User:Rainmaker47\">Rainmaker47</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 3.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-3.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "checkedAt": "2026-12-30T20:21:58.922275+00:00"
+          }
+        },
+        {
+          "fileTitle": "File:Suzuki GSX1135R Katana.jpg",
+          "match": "none",
+          "approved": false,
+          "reviewNote": "Préparation Yoshimura GSX1135R, pas la GSX1100S initiale.",
+          "reason": "Correspondance non validée",
+          "photo": {
+            "fileTitle": "File:Suzuki GSX1135R Katana.jpg",
+            "pageId": 4252824,
+            "query": null,
+            "sourceSha1": "2084e96fe58ba9ad0550c70cc27904ea54e42a58",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Suzuki_GSX1135R_Katana.jpg/960px-Suzuki_GSX1135R_Katana.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Suzuki_GSX1135R_Katana.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:Suzuki_GSX1135R_Katana.jpg",
+            "author": "Reg Mckenna",
+            "attribution": "",
+            "creditLine": "originally posted to Flickr as [1]",
+            "description": "Suzuki GSX1135R Yoshimura @ NEC Motorbike and Scooter Show 2007",
+            "width": 2556,
+            "height": 2118,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY 2.0",
+              "url": "https://creativecommons.org/licenses/by/2.0/",
+              "shareAlike": false,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "metadata": {
+              "DateTime": {
+                "value": "2008-06-21 10:45:43",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Suzuki GSX1135R Katana",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Taken with Fujifilm FinePix S7000|Yoshimura|Flickr images uploaded by Flickr upload bot|Suzuki GSX1100S Katana|Motorcycle Live 2007",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Suzuki GSX1135R Yoshimura @ NEC Motorbike and Scooter Show 2007",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2007-12-01 16:28:13",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "originally posted to <b><a href=\"//commons.wikimedia.org/wiki/Flickr\" class=\"mw-redirect\" title=\"Flickr\">Flickr</a></b> as <a rel=\"nofollow\" class=\"external autonumber\" href=\"https://www.flickr.com/photos/89313125@N00/2080393456\">[1]</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/89313125@N00\">Reg Mckenna</a>",
+                "source": "commons-desc-page"
+              },
+              "Permission": {
+                "value": "<table id=\"FlickrReview\" style=\"width:100%; margin:0.3em auto; text-align:start; background-color:var(--background-color-success-subtle,#d5fdf4); padding: 3px; border:1px solid var(--border-color-base,#a2a9b1); color:inherit;\" dir=\"ltr\" lang=\"en\">\n\n<tbody><tr>\n<td><span typeof=\"mw:File\"><span><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Checked_copyright_icon.svg/60px-Checked_copyright_icon.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"50\" height=\"48\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Checked_copyright_icon.svg/120px-Checked_copyright_icon.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"160\" data-file-height=\"153\"></span></span>\n</td>\n<td>This image, which was originally posted to <b><a href=\"https://en.wikipedia.org/wiki/Flickr\" class=\"extiw\" title=\"en:Flickr\">Flickr</a></b>, was uploaded to Commons using <b><a href=\"//commons.wikimedia.org/wiki/User:Flickr_upload_bot\" title=\"User:Flickr upload bot\">Flickr upload bot</a></b> on 21 June 2008, 10:45 by <span id=\"flickr_upload_bot_reviewer\"><b><a href=\"//commons.wikimedia.org/wiki/User:Quatro_Valvole\" title=\"User:Quatro Valvole\">Quatro Valvole</a></b></span>. On that date, it was confirmed to be licensed under the terms of the license indicated.\n</td>\n<td><span typeof=\"mw:File\"><span><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Flickr_dots.svg/60px-Flickr_dots.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"50\" height=\"50\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Flickr_dots.svg/120px-Flickr_dots.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"512\" data-file-height=\"512\"></span></span>\n</td></tr></tbody></table>\n<div class=\"responsive-license-cc layouttemplate licensetpl\" dir=\"ltr\" lang=\"en\"><div class=\"rlicense-icons\"><span class=\"skin-invert\" typeof=\"mw:File\"><span title=\"w:en:Creative Commons\"><img alt=\"w:en:Creative Commons\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/CC_some_rights_reserved.svg/120px-CC_some_rights_reserved.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"90\" height=\"36\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/CC_some_rights_reserved.svg/250px-CC_some_rights_reserved.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"744\" data-file-height=\"300\"></span></span><br>\n<span class=\"skin-invert\" typeof=\"mw:File\"><span title=\"attribution\"><img alt=\"attribution\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Cc-by_new_white.svg/40px-Cc-by_new_white.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"24\" height=\"24\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Cc-by_new_white.svg/60px-Cc-by_new_white.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"64\" data-file-height=\"64\"></span></span></div><div class=\"rlicense-text\"><div class=\"rlicense-declaration\">This file is licensed under the <a href=\"https://en.wikipedia.org/wiki/en:Creative_Commons\" class=\"extiw\" title=\"w:en:Creative Commons\">Creative Commons</a> <a href=\"//creativecommons.org/licenses/by/2.0/deed.en\" class=\"extiw\" title=\"creativecommons:by/2.0/deed.en\">Attribution 2.0 Generic</a> license.</div><div class=\"rlicense-desc\" style=\"text-align:start;\" dir=\"ltr\" lang=\"en\">\n<dl><dd>You are free:\n<ul><li><b>to share</b> – to copy, distribute and transmit the work</li>\n<li><b>to remix</b> – to adapt the work</li></ul></dd>\n<dd>Under the following conditions:\n<ul><li><b>attribution</b> – You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use.</li></ul></dd></dl>\n</div><span class=\"licensetpl_link\" style=\"display:none;\">https://creativecommons.org/licenses/by/2.0</span><span class=\"licensetpl_short\" style=\"display:none;\">CC BY 2.0 </span><span class=\"licensetpl_long\" style=\"display:none;\">Creative Commons Attribution 2.0 </span><span class=\"licensetpl_link_req\" style=\"display:none;\">true</span><span class=\"licensetpl_attr_req\" style=\"display:none;\">true</span></div></div>",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "CC BY 2.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution 2.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by/2.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-2.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "checkedAt": "2026-12-30T20:21:58.922275+00:00"
+          }
+        }
+      ]
+    },
+    {
+      "modelId": "1981-yamaha-xv750",
+      "brand": "Yamaha",
+      "model": "XV750 Special — première génération",
+      "status": "approximate",
+      "note": "Yamaha XV750SE Special par MenowinXXL, vue latérale entière de première génération à arbre et Monocross. Millésime précis non fourni ; sacoches/accessoires et état actuel ne prouvent pas la configuration japonaise 1981. Pas de XV535/920/1100 ou de version ultérieure à deux amortisseurs.",
+      "reviewedAt": "2026-12-30",
+      "files": [
+        {
+          "fileTitle": "File:Yamaha XV 750SE 1.jpg",
+          "match": "approximate",
+          "approved": true,
+          "reviewNote": "Yamaha XV750SE Special par MenowinXXL, vue latérale entière de première génération à arbre et Monocross. Millésime précis non fourni ; sacoches/accessoires et état actuel ne prouvent pas la configuration japonaise 1981. Pas de XV535/920/1100 ou de version ultérieure à deux amortisseurs.",
+          "reason": "Licence et auteur identifiés dans extmetadata",
+          "photo": {
+            "fileTitle": "File:Yamaha XV 750SE 1.jpg",
+            "pageId": 54587017,
+            "query": null,
+            "sourceSha1": "ff7b30d49cb3e8100c42ffd6c78aec0581f7ed5c",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Yamaha_XV_750SE_1.jpg/960px-Yamaha_XV_750SE_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Yamaha_XV_750SE_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:Yamaha_XV_750SE_1.jpg",
+            "author": "MenowinXXL",
+            "attribution": "",
+            "creditLine": "Own work",
+            "description": "Yamaha XV 750SE",
+            "width": 3508,
+            "height": 2480,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY-SA 4.0",
+              "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+              "shareAlike": true,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "metadata": {
+              "DateTime": {
+                "value": "2016-12-29 18:15:53",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Yamaha XV 750SE 1",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Yamaha XV 750 SE|Self-published work|Motorcycles facing left|Red motorcycles",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Yamaha XV 750SE",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2016-10-06",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:MenowinXXL&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:MenowinXXL (page does not exist)\">MenowinXXL</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "checkedAt": "2026-12-30T20:21:58.922275+00:00"
+          }
+        }
+      ]
+    },
+    {
+      "modelId": "1981-kawasaki-gpz1100",
+      "brand": "Kawasaki",
+      "model": "GPz1100 B1 / Z1100GP — millésime 1981",
+      "status": "exact",
+      "note": "Kawasaki Z1100GP B1 donnée 1981, par Ritzel, première GPz1100 sans petit carénage de phare. Vue entière de trois quarts ; environnement extérieur conservé. Pas une B2 carénée 1982, une ZX1100A Unitrak 1983 ni la GPZ1100 à liquide des années 1990 ; équipements/restauration non certifiés.",
+      "reviewedAt": "2026-12-30",
+      "files": [
+        {
+          "fileTitle": "File:Kawasaki Z 1100 GP B1, Bj. 1981.webp",
+          "match": "exact",
+          "approved": true,
+          "reviewNote": "Kawasaki Z1100GP B1 donnée 1981, par Ritzel, première GPz1100 sans petit carénage de phare. Vue entière de trois quarts ; environnement extérieur conservé. Pas une B2 carénée 1982, une ZX1100A Unitrak 1983 ni la GPZ1100 à liquide des années 1990 ; équipements/restauration non certifiés.",
+          "reason": "Licence et auteur identifiés dans extmetadata",
+          "photo": {
+            "fileTitle": "File:Kawasaki Z 1100 GP B1, Bj. 1981.webp",
+            "pageId": 166179060,
+            "query": null,
+            "sourceSha1": "89056489d2ec23bb76c191ee7880137a00cae4ab",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Kawasaki_Z_1100_GP_B1%2C_Bj._1981.webp/960px-Kawasaki_Z_1100_GP_B1%2C_Bj._1981.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Kawasaki_Z_1100_GP_B1%2C_Bj._1981.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:Kawasaki_Z_1100_GP_B1,_Bj._1981.webp",
+            "author": "Ritzel",
+            "attribution": "",
+            "creditLine": "Own work",
+            "description": "Motorcycle",
+            "width": 1440,
+            "height": 1080,
+            "mime": "image/webp",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY 4.0",
+              "url": "https://creativecommons.org/licenses/by/4.0/",
+              "shareAlike": false,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "metadata": {
+              "DateTime": {
+                "value": "2025-05-28 05:23:02",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Kawasaki Z 1100 GP B1, Bj. 1981",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Self-published work|Kawasaki GPZ 1100",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Motorcycle",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2002-05-15",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Ritzel&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Ritzel (page does not exist)\">Ritzel</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "checkedAt": "2026-12-30T20:21:58.922275+00:00"
+          }
+        },
+        {
+          "fileTitle": "File:GPZ 1100 ZX A2.jpg",
+          "match": "none",
+          "approved": false,
+          "reviewNote": "Génération ZX1100A à demi-carénage et Unitrak, pas la B1 1981.",
+          "reason": "Correspondance non validée",
+          "photo": {
+            "fileTitle": "File:GPZ 1100 ZX A2.jpg",
+            "pageId": 26563205,
+            "query": null,
+            "sourceSha1": "dbb9a5328c23b5642579d829b2373a00c6ebc3c7",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/GPZ_1100_ZX_A2.jpg/960px-GPZ_1100_ZX_A2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/66/GPZ_1100_ZX_A2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:GPZ_1100_ZX_A2.jpg",
+            "author": "erak",
+            "attribution": "",
+            "creditLine": "Own work",
+            "description": "GPZ 1100 ZX A2",
+            "width": 4480,
+            "height": 2520,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY-SA 3.0",
+              "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+              "shareAlike": true,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "metadata": {
+              "DateTime": {
+                "value": "2013-06-09 15:41:22",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "GPZ 1100 ZX A2",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Taken with Sanyo Xacti VPC-CG21|Self-published work|Kawasaki GPZ 1100",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "GPZ 1100 ZX A2",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2013-02-28 10:58:30",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Lachasniere&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Lachasniere (page does not exist)\">erak</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 3.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-3.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "checkedAt": "2026-12-30T20:21:58.922275+00:00"
+          }
+        },
+        {
+          "fileTitle": "File:Kawa gpz-1100.jpg",
+          "match": "none",
+          "approved": false,
+          "reviewNote": "Licence non autorisée par la politique de métadonnées ; ne pas publier sans clarification.",
+          "reason": "Correspondance non validée",
+          "photo": {
+            "fileTitle": "File:Kawa gpz-1100.jpg",
+            "pageId": 648560,
+            "query": null,
+            "sourceSha1": "df7b9fd78beedb7cc6941743a98e6ea846eb290c",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Kawa_gpz-1100.jpg/960px-Kawa_gpz-1100.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Kawa_gpz-1100.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:Kawa_gpz-1100.jpg",
+            "author": "",
+            "attribution": "",
+            "creditLine": "",
+            "description": "",
+            "width": 2272,
+            "height": 1704,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "excluded",
+              "reason": "Attribution manquante ou incertaine"
+            },
+            "metadata": {
+              "DateTime": {
+                "value": "2006-03-20 21:15:03",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Kawa gpz-1100",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "GFDL|Taken with Canon PowerShot A80|Files with no machine-readable author|Files with no machine-readable source|License migration completed|Media missing infobox template|Kawasaki GPZ 1100",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 3.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "http://creativecommons.org/licenses/by-sa/3.0/",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-3.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "checkedAt": "2026-12-30T20:21:58.922275+00:00"
           }
         }
       ]

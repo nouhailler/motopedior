@@ -10,7 +10,7 @@ import {appendSeedAdditions} from '../src/history/seed-update.js';
 import {exportJSON,parseInventoryJSON,exportCSV,parseInventoryCSV} from '../src/history/serialization.js';
 const read=async p=>JSON.parse(await readFile(new URL(p,import.meta.url),'utf8'));
 const Y=1980;
-const [before,actual,c,b,photos]=await Promise.all(['../data/migrations/catalogue-393-before-1980.json','../public/inventory.json','../data/verified-1980.json','../data/research-1980.json','../public/motos.json'].map(read));
+const [before,actual,c,b,photos]=await Promise.all(['../data/migrations/catalogue-393-before-1980.json','../data/migrations/catalogue-397-before-1981.json','../data/verified-1980.json','../data/research-1980.json','../public/motos.json'].map(read));
 test('1980 preserves old vehicles and makers and imports idempotently',()=>{
  for(const table of ['vehicles','manufacturers','brands'])assert.deepEqual(actual[table].slice(0,before[table].length),before[table]);
  assert.equal(actual.vehicles.length,397);assert.deepEqual(validateInventory(actual).filter(e=>e.severity==='error'),[]);

@@ -2,6 +2,13 @@
 
 Ce journal décrit les livraisons du dépôt. Les dates sont celles des changements logiciels, pas les années de construction des motos. Les sources, décisions par modèle et validations historiques restent dans [le journal des inventaires](docs/INVENTORY-CHANGES.md), les [rapports annuels](docs/inventories/) et [CONTEXT.md](CONTEXT.md).
 
+## 2026-12-30 — Lot 1981
+
+- Quatre fiches : **Honda CBX400F, Suzuki GSX1100S Katana, Yamaha XV750 Special et Kawasaki GPz1100 B1** ; trois continuités, sept références, **401 véhicules**, cinq photos locales et 15 WebP sans agrandissement. Les 88 fiches sans photo et les anciennes pistes sont conservées.
+- Présentation 1980/série 1981 distinguées pour Katana et GPz ; lancement Honda de novembre séparé de l’annonce d’octobre. Masses sèches qualifiées, chiffres Kawasaki hors périmètre et prototypes inconnus. Yamaha et galerie Honda à millésime non certifié signalées, variantes ultérieures et licence incertaine exclues ; cinq originaux récupérés, crédits/licences individuels.
+- Snapshot 397, test 1980 figé, six tests dédiés ; **458 tests JavaScript + cinq Python**, build et restitution de **7 543 068 octets**, quatre parties sous 6 Mio, maximum 2 339 487. Anciens modèles/sources/médias préservés ; pas de nouvelle recette navigateur/mobile/Lighthouse.
+- **1980 commité et poussé sur main dans 1b60ac8 avant 1981**. Ajouts **1981, initialement locaux, inclus dans la livraison Git avant 1982**. [Rapport](docs/inventories/1981.md).
+
 ## 2026-12-30 — Lot 1980
 
 - **Quatre fiches** : Honda CB250RS, Yamaha RZ250, Suzuki GSX1100E et Yamaha XT250 ; six nouvelles photos locales, six attestations sur fiches existantes et **397 véhicules**. **BMW R80 G/S id8 réutilisée sans doublon**, vue annuelle 1980 documentée sans changer sa revue globale ni hériter de ses anciennes caractéristiques.

@@ -265,3 +265,8 @@ Quatre fiches : Honda CB900F, Kawasaki Z1300, Ducati 500 Pantah et Yamaha TZ350 
 ## 1980 — 30 décembre 2026
 
 Quatre fiches : Honda CB250RS, Yamaha RZ250, Suzuki GSX1100E et Yamaha XT250 ; six photos créditées, six attestations existantes et **397 véhicules**. BMW R80 G/S id8 réutilisée sans doublon : preuve annuelle 1980, revue globale et données brutes inchangées, photo 1981 signalée. Dates RZ, versions RS/RS-Z, conflits Suzuki et générations XT distingués. Snapshot des 393 véhicules, six tests dédiés, anciens modèles/médias préservés. **452 tests JavaScript et cinq Python**, build et restitution de **7 477 185 octets** depuis quatre parties sous 6 Mio. **1979 poussé dans 7d72368 avant 1980** ; ajouts 1980, initialement locaux, inclus dans la livraison Git avant 1981. [Sources, crédits et limites](inventories/1980.md).
+
+
+## 1981 — 30 décembre 2026
+
+Quatre fiches : Honda CBX400F, Suzuki GSX1100S Katana, Yamaha XV750 Special et Kawasaki GPz1100 B1 ; cinq photos créditées, trois continuités et **401 véhicules**. Présentation/série/lancement distincts, masses qualifiées, versions et millésimes de photos explicités ; chiffres non établis inconnus. Cinq originaux et 15 WebP sans agrandissement, anciens modèles/médias et pistes préservés. Snapshot des 397 véhicules, test 1980 figé, six tests dédiés ; **458 tests JavaScript et cinq Python**, build et restitution de **7 543 068 octets** depuis quatre parties sous 6 Mio chacune. **1980 poussé sur main dans 1b60ac8 avant 1981** ; ajouts **1981, initialement locaux, inclus dans la livraison Git avant 1982**. [Sources, crédits et limites](inventories/1981.md).

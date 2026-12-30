@@ -5281,5 +5281,89 @@
         "note": "XT250 moderne 2008, pas la première génération 1980 ; ne pas substituer le seul nom de modèle à l’identification de génération."
       }
     ]
+  },
+  "1981-honda-cbx400f": {
+    "reviewedAt": "2026-12-30",
+    "note": "Honda CBX400F donnée 1981 par Rikita, vue entière de trois quarts au musée. NC07 sans carénage, freins inboard ; la moto voisine n’est pas la moto décrite. Pas une CBX six cylindres, CBX550 ou Integra ; chaque pièce/restauration non certifiée.",
+    "photos": [
+      {
+        "fileTitle": "File:Honda CBX400F.jpg",
+        "approved": true,
+        "match": "exact",
+        "note": "Honda CBX400F donnée 1981 par Rikita, vue entière de trois quarts au musée. NC07 sans carénage, freins inboard ; la moto voisine n’est pas la moto décrite. Pas une CBX six cylindres, CBX550 ou Integra ; chaque pièce/restauration non certifiée."
+      },
+      {
+        "fileTitle": "File:Honda CBX400F in the Honda Collection Hall..JPG",
+        "approved": true,
+        "match": "approximate",
+        "note": "CBX400F sans carénage au Honda Collection Hall, vue de trois quarts par Rainmaker47. Millésime non certifié dans la légende : illustration de famille, pas preuve d’équipement 1981 ; autres modèles de musée en arrière-plan."
+      },
+      {
+        "fileTitle": "File:Honda CBX400F Integra.jpg",
+        "approved": false,
+        "match": "none",
+        "note": "Integra donnée 1985 avec carénage : pas la première NC07 nue 1981."
+      },
+      {
+        "fileTitle": "File:Illegal Vehicle 001.jpg",
+        "approved": false,
+        "match": "none",
+        "note": "Machine fortement personnalisée ; ne pas illustrer la configuration de série initiale."
+      }
+    ]
+  },
+  "1981-suzuki-katana": {
+    "reviewedAt": "2026-12-30",
+    "note": "GSX1100S Katana donnée 1981 au Suzuki History Museum par Rainmaker47. Première famille 1100, vue de trois quarts ; panneau de musée devant une partie de la roue. Pas une 750 à phare escamotable, 1000 SZ, Yoshimura GSX1135R ou Katana moderne 2019 ; authenticité de chaque pièce non certifiée.",
+    "photos": [
+      {
+        "fileTitle": "File:Suzuki GSX-1100S Katana.JPG",
+        "approved": true,
+        "match": "exact",
+        "note": "GSX1100S Katana donnée 1981 au Suzuki History Museum par Rainmaker47. Première famille 1100, vue de trois quarts ; panneau de musée devant une partie de la roue. Pas une 750 à phare escamotable, 1000 SZ, Yoshimura GSX1135R ou Katana moderne 2019 ; authenticité de chaque pièce non certifiée."
+      },
+      {
+        "fileTitle": "File:Suzuki GSX1135R Katana.jpg",
+        "approved": false,
+        "match": "none",
+        "note": "Préparation Yoshimura GSX1135R, pas la GSX1100S initiale."
+      }
+    ]
+  },
+  "1981-yamaha-xv750": {
+    "reviewedAt": "2026-12-30",
+    "note": "Yamaha XV750SE Special par MenowinXXL, vue latérale entière de première génération à arbre et Monocross. Millésime précis non fourni ; sacoches/accessoires et état actuel ne prouvent pas la configuration japonaise 1981. Pas de XV535/920/1100 ou de version ultérieure à deux amortisseurs.",
+    "photos": [
+      {
+        "fileTitle": "File:Yamaha XV 750SE 1.jpg",
+        "approved": true,
+        "match": "approximate",
+        "note": "Yamaha XV750SE Special par MenowinXXL, vue latérale entière de première génération à arbre et Monocross. Millésime précis non fourni ; sacoches/accessoires et état actuel ne prouvent pas la configuration japonaise 1981. Pas de XV535/920/1100 ou de version ultérieure à deux amortisseurs."
+      }
+    ]
+  },
+  "1981-kawasaki-gpz1100": {
+    "reviewedAt": "2026-12-30",
+    "note": "Kawasaki Z1100GP B1 donnée 1981, par Ritzel, première GPz1100 sans petit carénage de phare. Vue entière de trois quarts ; environnement extérieur conservé. Pas une B2 carénée 1982, une ZX1100A Unitrak 1983 ni la GPZ1100 à liquide des années 1990 ; équipements/restauration non certifiés.",
+    "photos": [
+      {
+        "fileTitle": "File:Kawasaki Z 1100 GP B1, Bj. 1981.webp",
+        "approved": true,
+        "match": "exact",
+        "note": "Kawasaki Z1100GP B1 donnée 1981, par Ritzel, première GPz1100 sans petit carénage de phare. Vue entière de trois quarts ; environnement extérieur conservé. Pas une B2 carénée 1982, une ZX1100A Unitrak 1983 ni la GPZ1100 à liquide des années 1990 ; équipements/restauration non certifiés."
+      },
+      {
+        "fileTitle": "File:GPZ 1100 ZX A2.jpg",
+        "approved": false,
+        "match": "none",
+        "note": "Génération ZX1100A à demi-carénage et Unitrak, pas la B1 1981."
+      },
+      {
+        "fileTitle": "File:Kawa gpz-1100.jpg",
+        "approved": false,
+        "match": "none",
+        "note": "Licence non autorisée par la politique de métadonnées ; ne pas publier sans clarification."
+      }
+    ]
   }
 }

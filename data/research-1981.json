@@ -1,0 +1,114 @@
+{
+  "id": "historical-1981-v1",
+  "title": "Inventaire annuel 1981",
+  "start": 1981,
+  "end": 1981,
+  "consulted_at": "2026-12-30",
+  "references": [
+    {
+      "reference": "001",
+      "name": "Honda CBX400F — première version NC07",
+      "requested_year": "1981",
+      "region": "Japon",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1981-honda-cbx400f",
+      "group": "motorcycle",
+      "source_keys": [
+        "cbx400f"
+      ],
+      "note": "La Honda CBX400F arrive au Japon en novembre 1981. Son quatre-cylindres à air de 399 cm³ reçoit seize soupapes et une boîte à six rapports. Ses freins à disques ventilés inboard et sa suspension arrière Pro-Link accompagnent une silhouette sans carénage.",
+      "reviewed_at": "2026-12-30"
+    },
+    {
+      "reference": "002",
+      "name": "Suzuki GSX1100S Katana — première génération",
+      "requested_year": "1981",
+      "region": "Japon",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1981-suzuki-katana",
+      "group": "motorcycle",
+      "source_keys": [
+        "katana"
+      ],
+      "note": "Dévoilée à Cologne en 1980, la Suzuki GSX1100S Katana entre en production en 1981. Son dessin anguleux accompagne un quatre-cylindres à air de 1 074 cm³ dérivé de la GSX1100E. Elle se distingue des petites Katana et de la réinterprétation moderne lancée en 2019.",
+      "reviewed_at": "2026-12-30"
+    },
+    {
+      "reference": "003",
+      "name": "Yamaha XV750 Special — première génération",
+      "requested_year": "1981",
+      "region": "Japon",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1981-yamaha-xv750",
+      "group": "motorcycle",
+      "source_keys": [
+        "xv750"
+      ],
+      "note": "La Yamaha XV750 Special de 1981 adopte un nouveau bicylindre en V à 75 degrés. Ce quatre-temps de 748 cm³ entraîne la roue arrière par arbre et bénéficie d’une suspension Monocross. Cette première génération est distinguée des XV de plus forte cylindrée et des versions ultérieures.",
+      "reviewed_at": "2026-12-30"
+    },
+    {
+      "reference": "004",
+      "name": "Kawasaki GPz1100 B1 / Z1100GP — millésime 1981",
+      "requested_year": "1981",
+      "region": "Japon",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1981-kawasaki-gpz1100",
+      "group": "motorcycle",
+      "source_keys": [
+        "gpz1100"
+      ],
+      "note": "La Kawasaki GPz1100 B1 est présentée à l’IFMA 1980 pour le millésime 1981. Son quatre-cylindres refroidi par air prolonge la Z1000FI avec une injection révisée. La première B1 conserve un phare rectangulaire sans le petit carénage adopté sur la B2 de 1982.",
+      "reviewed_at": "2026-12-30"
+    },
+    {
+      "reference": "005",
+      "name": "R 100 RS — première série à deux amortisseurs",
+      "requested_year": "1981",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1976-bmw-r100rs",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-d25b83f9"
+      ],
+      "note": "Période vérifiée 1976–1984 comprenant 1981, sans nouvelle fiche ni caractéristiques initiales projetées.",
+      "reviewed_at": "2026-12-30"
+    },
+    {
+      "reference": "006",
+      "name": "Z650 B1 — quatre cylindres historique",
+      "requested_year": "1981",
+      "region": "Japon",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1977-kawasaki-z650",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-349212f2"
+      ],
+      "note": "Période vérifiée 1976–1983 comprenant 1981, sans nouvelle fiche ni caractéristiques initiales projetées.",
+      "reviewed_at": "2026-12-30"
+    },
+    {
+      "reference": "007",
+      "name": "CBX 1000 — première série six cylindres",
+      "requested_year": "1981",
+      "region": "Japon",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1978-honda-cbx",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-27d4bdfc"
+      ],
+      "note": "Période vérifiée 1978–1982 comprenant 1981, sans nouvelle fiche ni caractéristiques initiales projetées.",
+      "reviewed_at": "2026-12-30"
+    }
+  ]
+}

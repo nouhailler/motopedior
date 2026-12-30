@@ -159926,6 +159926,2022 @@
         "verified": true,
         "note": "Modèle construit documenté pour 1980 ; présentation, vente et premier prototype restent indépendants."
       }
+    },
+    {
+      "id": "1981-honda-cbx400f",
+      "name": "CBX400F — première version NC07",
+      "aliases": [
+        "CBX 400 F",
+        "CBX400F NC07",
+        "Honda CBX400F — première version NC07"
+      ],
+      "manufacturer_id": "manufacturer-bb251b59",
+      "brand_id": "brand-bb251b59",
+      "origin_country": "Japon",
+      "category": "motorcycle",
+      "subcategory": "gasoline",
+      "propulsion": "gasoline",
+      "specializations": [
+        "road"
+      ],
+      "historical_status": "production",
+      "existence_verified": true,
+      "variant": null,
+      "edition": null,
+      "description": "La Honda CBX400F arrive au Japon en novembre 1981. Son quatre-cylindres à air de 399 cm³ reçoit seize soupapes et une boîte à six rapports. Ses freins à disques ventilés inboard et sa suspension arrière Pro-Link accompagnent une silhouette sans carénage.",
+      "dates": {
+        "design_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "patent_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "prototype_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "production_start_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "production_end_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "commercialization_year": {
+          "year": 1981,
+          "earliest": null,
+          "latest": null,
+          "precision": "exact",
+          "source_ids": [
+            "source-6e64948d"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "Date de commercialisation indépendante de la construction de cet exemplaire."
+        }
+      },
+      "technical": {
+        "engine_type": "Quatre cylindres quatre-temps DOHC à quatre soupapes",
+        "cylinders": 4,
+        "displacement_cc": 399,
+        "power_hp": 48,
+        "power_kw": null,
+        "torque_nm": null,
+        "cooling": "Air",
+        "transmission": null,
+        "gears": 6,
+        "starting": "Démarreur électrique",
+        "top_speed_kmh": null,
+        "weight_kg": 173,
+        "chassis": null,
+        "brakes": null,
+        "length_mm": null,
+        "width_mm": null,
+        "height_mm": null,
+        "wheelbase_mm": null
+      },
+      "production": {
+        "units_built": null,
+        "manufacturing_countries": [],
+        "type": null,
+        "period_note": null,
+        "notes": null
+      },
+      "source_ids": [
+        "source-6e64948d",
+        "source-7401117d",
+        "source-56cfea09"
+      ],
+      "evidence": [
+        {
+          "id": "evidence-c8e892bc",
+          "field_path": "documented_construction",
+          "value": {
+            "year": 1981,
+            "earliest": null,
+            "latest": null,
+            "precision": "exact"
+          },
+          "source_ids": [
+            "source-6e64948d"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-456d7b05",
+          "field_path": "specializations",
+          "value": [
+            "road"
+          ],
+          "source_ids": [
+            "source-6e64948d"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-da8ac7f3",
+          "field_path": "dates.commercialization_year",
+          "value": {
+            "year": 1981,
+            "precision": "exact"
+          },
+          "source_ids": [
+            "source-6e64948d"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-fa770c33",
+          "field_path": "technical.displacement_cc",
+          "value": 399,
+          "source_ids": [
+            "source-6e64948d"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-2c84d929",
+          "field_path": "technical.cylinders",
+          "value": 4,
+          "source_ids": [
+            "source-6e64948d"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-d0c70662",
+          "field_path": "technical.engine_type",
+          "value": "Quatre cylindres quatre-temps DOHC à quatre soupapes",
+          "source_ids": [
+            "source-6e64948d"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-188fe9e1",
+          "field_path": "technical.cooling",
+          "value": "Air",
+          "source_ids": [
+            "source-6e64948d"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-ec2d885c",
+          "field_path": "technical.power_hp",
+          "value": 48,
+          "source_ids": [
+            "source-6e64948d"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-ab89823c",
+          "field_path": "technical.weight_kg",
+          "value": 173,
+          "source_ids": [
+            "source-6e64948d"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-2e88cdb8",
+          "field_path": "technical.gears",
+          "value": 6,
+          "source_ids": [
+            "source-6e64948d"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-32d80768",
+          "field_path": "technical.starting",
+          "value": "Démarreur électrique",
+          "source_ids": [
+            "source-6e64948d"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-6cb8be3f",
+          "field_path": "name",
+          "value": "CBX400F — première version NC07",
+          "source_ids": [
+            "source-6e64948d"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-d74618d4",
+          "field_path": "manufacturer_id",
+          "value": "manufacturer-bb251b59",
+          "source_ids": [
+            "source-6e64948d"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-455389f0",
+          "field_path": "origin_country",
+          "value": "Japon",
+          "source_ids": [
+            "source-6e64948d"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-27582fd0",
+          "field_path": "existence_verified",
+          "value": true,
+          "source_ids": [
+            "source-6e64948d"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-7c93239d",
+          "field_path": "historical_status",
+          "value": "production",
+          "source_ids": [
+            "source-6e64948d"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-37e1af8",
+          "field_path": "category",
+          "value": "motorcycle",
+          "source_ids": [
+            "source-6e64948d"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-b2ed611b",
+          "field_path": "subcategory",
+          "value": "gasoline",
+          "source_ids": [
+            "source-6e64948d"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-87158aa0",
+          "field_path": "propulsion",
+          "value": "gasoline",
+          "source_ids": [
+            "source-6e64948d"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        }
+      ],
+      "contradictions": [],
+      "justifications": [
+        {
+          "code": "scope_of_specifications",
+          "note": "Source japonaise : 399 cm³, quatre cylindres à air, 48 PS, six rapports, démarreur électrique. Masse À SEC 173 kg distincte de 189 kg en ordre de marche ; couple 3,4 kg-m non converti en Nm. Annonce le 27 octobre 1981, commercialisation le 17 novembre ; prototype et premier jour de fabrication inconnus. Pas de CBX six cylindres, CBX550F ni de carénage Integra 1982 transférés.",
+          "source_ids": [
+            "source-6e64948d"
+          ]
+        }
+      ],
+      "relationships": [],
+      "confidence": {
+        "global": "A",
+        "dates": "A",
+        "technical": "A",
+        "production": "A"
+      },
+      "review": {
+        "status": "verified",
+        "reviewed_at": "2026-12-30",
+        "note": "Validation limitée aux faits renseignés et à l’identité de la version ; valeurs inconnues nulles, sources et dates indépendantes conservées."
+      },
+      "history": [
+        {
+          "at": "2026-12-30",
+          "action": "integrate_1981_1981",
+          "note": "Existence et version documentées avant insertion. Les fiches antérieures ne sont pas réécrites."
+        }
+      ],
+      "legacy": {
+        "id": "1981-honda-cbx400f",
+        "brand": "Honda",
+        "model": "CBX400F — première version NC07",
+        "year": null,
+        "endYear": null,
+        "country": "Japon",
+        "category": "Vintage",
+        "description": "La Honda CBX400F arrive au Japon en novembre 1981. Son quatre-cylindres à air de 399 cm³ reçoit seize soupapes et une boîte à six rapports. Ses freins à disques ventilés inboard et sa suspension arrière Pro-Link accompagnent une silhouette sans carénage.",
+        "sourcePage": "https://global.honda/jp/news/1981/2811027.html",
+        "photo": {
+          "fileTitle": "File:Honda CBX400F.jpg",
+          "pageId": 23070469,
+          "sourceSha1": "6900b3426a317e5befa0a39384d28bc2af495b95",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Honda_CBX400F.jpg/960px-Honda_CBX400F.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/07/Honda_CBX400F.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Honda_CBX400F.jpg",
+          "author": "Rikita",
+          "attribution": "",
+          "creditLine": "Own work",
+          "width": 1500,
+          "height": 1595,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "checkedAt": "2026-12-30T20:21:58.922275+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/0/07/Honda_CBX400F.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2026-12-30T20:20:47.386910+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1981-honda-cbx400f-a9329881bc48-480.webp",
+            "800": "/images/1981-honda-cbx400f-a9329881bc48-800.webp",
+            "1600": "/images/1981-honda-cbx400f-a9329881bc48-1600.webp"
+          },
+          "image": "/images/1981-honda-cbx400f-a9329881bc48-1600.webp",
+          "match": "exact",
+          "reviewNote": "Honda CBX400F donnée 1981 par Rikita, vue entière de trois quarts au musée. NC07 sans carénage, freins inboard ; la moto voisine n’est pas la moto décrite. Pas une CBX six cylindres, CBX550 ou Integra ; chaque pièce/restauration non certifiée.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2026-12-30"
+        },
+        "image": "/images/1981-honda-cbx400f-a9329881bc48-1600.webp",
+        "gallery": [
+          {
+            "fileTitle": "File:Honda CBX400F in the Honda Collection Hall..JPG",
+            "pageId": 31965122,
+            "sourceSha1": "c928136611976bd4797e570382954cd02dca13d0",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Honda_CBX400F_in_the_Honda_Collection_Hall..JPG/960px-Honda_CBX400F_in_the_Honda_Collection_Hall..JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Honda_CBX400F_in_the_Honda_Collection_Hall..JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:Honda_CBX400F_in_the_Honda_Collection_Hall..JPG",
+            "author": "Rainmaker47",
+            "attribution": "",
+            "creditLine": "Own work",
+            "width": 3872,
+            "height": 2592,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY-SA 3.0",
+              "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+              "shareAlike": true,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "checkedAt": "2026-12-30T20:21:58.922275+00:00",
+            "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Honda_CBX400F_in_the_Honda_Collection_Hall..JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "originalImportedAt": "2026-12-30T20:20:47.386910+00:00",
+            "mediaKind": "photo",
+            "local": {
+              "480": "/images/1981-honda-cbx400f-bfa80f181d7c-480.webp",
+              "800": "/images/1981-honda-cbx400f-bfa80f181d7c-800.webp",
+              "1600": "/images/1981-honda-cbx400f-bfa80f181d7c-1600.webp"
+            },
+            "image": "/images/1981-honda-cbx400f-bfa80f181d7c-1600.webp",
+            "match": "approximate",
+            "reviewNote": "CBX400F sans carénage au Honda Collection Hall, vue de trois quarts par Rainmaker47. Millésime non certifié dans la légende : illustration de famille, pas preuve d’équipement 1981 ; autres modèles de musée en arrière-plan.",
+            "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+            "reviewedAt": "2026-12-30"
+          }
+        ],
+        "photoStatus": "exact",
+        "photoStatusNote": "Honda CBX400F donnée 1981 par Rikita, vue entière de trois quarts au musée. NC07 sans carénage, freins inboard ; la moto voisine n’est pas la moto décrite. Pas une CBX six cylindres, CBX550 ou Integra ; chaque pièce/restauration non certifiée."
+      },
+      "media": {
+        "photo": {
+          "fileTitle": "File:Honda CBX400F.jpg",
+          "pageId": 23070469,
+          "sourceSha1": "6900b3426a317e5befa0a39384d28bc2af495b95",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Honda_CBX400F.jpg/960px-Honda_CBX400F.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/07/Honda_CBX400F.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Honda_CBX400F.jpg",
+          "author": "Rikita",
+          "attribution": "",
+          "creditLine": "Own work",
+          "width": 1500,
+          "height": 1595,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "checkedAt": "2026-12-30T20:21:58.922275+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/0/07/Honda_CBX400F.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2026-12-30T20:20:47.386910+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1981-honda-cbx400f-a9329881bc48-480.webp",
+            "800": "/images/1981-honda-cbx400f-a9329881bc48-800.webp",
+            "1600": "/images/1981-honda-cbx400f-a9329881bc48-1600.webp"
+          },
+          "image": "/images/1981-honda-cbx400f-a9329881bc48-1600.webp",
+          "match": "exact",
+          "reviewNote": "Honda CBX400F donnée 1981 par Rikita, vue entière de trois quarts au musée. NC07 sans carénage, freins inboard ; la moto voisine n’est pas la moto décrite. Pas une CBX six cylindres, CBX550 ou Integra ; chaque pièce/restauration non certifiée.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2026-12-30"
+        },
+        "gallery": [
+          {
+            "fileTitle": "File:Honda CBX400F in the Honda Collection Hall..JPG",
+            "pageId": 31965122,
+            "sourceSha1": "c928136611976bd4797e570382954cd02dca13d0",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Honda_CBX400F_in_the_Honda_Collection_Hall..JPG/960px-Honda_CBX400F_in_the_Honda_Collection_Hall..JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Honda_CBX400F_in_the_Honda_Collection_Hall..JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:Honda_CBX400F_in_the_Honda_Collection_Hall..JPG",
+            "author": "Rainmaker47",
+            "attribution": "",
+            "creditLine": "Own work",
+            "width": 3872,
+            "height": 2592,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY-SA 3.0",
+              "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+              "shareAlike": true,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "checkedAt": "2026-12-30T20:21:58.922275+00:00",
+            "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Honda_CBX400F_in_the_Honda_Collection_Hall..JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "originalImportedAt": "2026-12-30T20:20:47.386910+00:00",
+            "mediaKind": "photo",
+            "local": {
+              "480": "/images/1981-honda-cbx400f-bfa80f181d7c-480.webp",
+              "800": "/images/1981-honda-cbx400f-bfa80f181d7c-800.webp",
+              "1600": "/images/1981-honda-cbx400f-bfa80f181d7c-1600.webp"
+            },
+            "image": "/images/1981-honda-cbx400f-bfa80f181d7c-1600.webp",
+            "match": "approximate",
+            "reviewNote": "CBX400F sans carénage au Honda Collection Hall, vue de trois quarts par Rainmaker47. Millésime non certifié dans la légende : illustration de famille, pas preuve d’équipement 1981 ; autres modèles de musée en arrière-plan.",
+            "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+            "reviewedAt": "2026-12-30"
+          }
+        ],
+        "photoStatus": "exact",
+        "photoStatusNote": "Honda CBX400F donnée 1981 par Rikita, vue entière de trois quarts au musée. NC07 sans carénage, freins inboard ; la moto voisine n’est pas la moto décrite. Pas une CBX six cylindres, CBX550 ou Integra ; chaque pièce/restauration non certifiée."
+      },
+      "historical_manufacturer": null,
+      "documented_construction": {
+        "year": 1981,
+        "earliest": null,
+        "latest": null,
+        "precision": "exact",
+        "source_ids": [
+          "source-6e64948d"
+        ],
+        "confidence": "A",
+        "verified": true,
+        "note": "Modèle de série documenté pour 1981, indépendamment de sa présentation et de son premier prototype."
+      }
+    },
+    {
+      "id": "1981-suzuki-katana",
+      "name": "GSX1100S Katana — première génération",
+      "aliases": [
+        "GSX 1100 S",
+        "GSX1100S KATANA",
+        "Suzuki GSX1100S Katana — première génération"
+      ],
+      "manufacturer_id": "manufacturer-61894fc0",
+      "brand_id": "brand-61894fc0",
+      "origin_country": "Japon",
+      "category": "motorcycle",
+      "subcategory": "gasoline",
+      "propulsion": "gasoline",
+      "specializations": [
+        "road"
+      ],
+      "historical_status": "production",
+      "existence_verified": true,
+      "variant": null,
+      "edition": null,
+      "description": "Dévoilée à Cologne en 1980, la Suzuki GSX1100S Katana entre en production en 1981. Son dessin anguleux accompagne un quatre-cylindres à air de 1 074 cm³ dérivé de la GSX1100E. Elle se distingue des petites Katana et de la réinterprétation moderne lancée en 2019.",
+      "dates": {
+        "design_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "patent_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "prototype_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "production_start_year": {
+          "year": 1981,
+          "earliest": null,
+          "latest": null,
+          "precision": "exact",
+          "source_ids": [
+            "source-45b85a50"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "Modèle de série documenté pour 1981, indépendamment de sa présentation et de son premier prototype."
+        },
+        "production_end_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "commercialization_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        }
+      },
+      "technical": {
+        "engine_type": "Quatre cylindres quatre-temps DOHC",
+        "cylinders": 4,
+        "displacement_cc": 1074,
+        "power_hp": 111,
+        "power_kw": 81.6,
+        "torque_nm": 96.1,
+        "cooling": "Air",
+        "transmission": null,
+        "gears": 5,
+        "starting": null,
+        "top_speed_kmh": null,
+        "weight_kg": 232,
+        "chassis": null,
+        "brakes": null,
+        "length_mm": null,
+        "width_mm": null,
+        "height_mm": null,
+        "wheelbase_mm": null
+      },
+      "production": {
+        "units_built": null,
+        "manufacturing_countries": [],
+        "type": null,
+        "period_note": null,
+        "notes": null
+      },
+      "source_ids": [
+        "source-45b85a50",
+        "source-24c5e670"
+      ],
+      "evidence": [
+        {
+          "id": "evidence-900cd200",
+          "field_path": "documented_construction",
+          "value": {
+            "year": 1981,
+            "earliest": null,
+            "latest": null,
+            "precision": "exact"
+          },
+          "source_ids": [
+            "source-45b85a50"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-7dd5e599",
+          "field_path": "specializations",
+          "value": [
+            "road"
+          ],
+          "source_ids": [
+            "source-45b85a50"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-9b7ea065",
+          "field_path": "dates.production_start_year",
+          "value": {
+            "year": 1981,
+            "precision": "exact"
+          },
+          "source_ids": [
+            "source-45b85a50"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-52df7c72",
+          "field_path": "presentation_date",
+          "value": {
+            "year": 1980,
+            "precision": "exact"
+          },
+          "source_ids": [
+            "source-45b85a50"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-348c4bae",
+          "field_path": "technical.displacement_cc",
+          "value": 1074,
+          "source_ids": [
+            "source-45b85a50"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-19992d95",
+          "field_path": "technical.cylinders",
+          "value": 4,
+          "source_ids": [
+            "source-45b85a50"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-ae53b472",
+          "field_path": "technical.engine_type",
+          "value": "Quatre cylindres quatre-temps DOHC",
+          "source_ids": [
+            "source-45b85a50"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-8e6b429d",
+          "field_path": "technical.cooling",
+          "value": "Air",
+          "source_ids": [
+            "source-45b85a50"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-9ed0c1d1",
+          "field_path": "technical.power_hp",
+          "value": 111,
+          "source_ids": [
+            "source-45b85a50"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-f0110751",
+          "field_path": "technical.power_kw",
+          "value": 81.6,
+          "source_ids": [
+            "source-45b85a50"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-3c03e46e",
+          "field_path": "technical.torque_nm",
+          "value": 96.1,
+          "source_ids": [
+            "source-45b85a50"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-897ba3ae",
+          "field_path": "technical.weight_kg",
+          "value": 232,
+          "source_ids": [
+            "source-45b85a50"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-d7f4f70d",
+          "field_path": "technical.gears",
+          "value": 5,
+          "source_ids": [
+            "source-45b85a50"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-249e992b",
+          "field_path": "name",
+          "value": "GSX1100S Katana — première génération",
+          "source_ids": [
+            "source-45b85a50"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-799f2a75",
+          "field_path": "manufacturer_id",
+          "value": "manufacturer-61894fc0",
+          "source_ids": [
+            "source-45b85a50"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-fab44ac4",
+          "field_path": "origin_country",
+          "value": "Japon",
+          "source_ids": [
+            "source-45b85a50"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-95d0a30c",
+          "field_path": "existence_verified",
+          "value": true,
+          "source_ids": [
+            "source-45b85a50"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-c393dcd9",
+          "field_path": "historical_status",
+          "value": "production",
+          "source_ids": [
+            "source-45b85a50"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-3fa597a4",
+          "field_path": "category",
+          "value": "motorcycle",
+          "source_ids": [
+            "source-45b85a50"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-6c9700df",
+          "field_path": "subcategory",
+          "value": "gasoline",
+          "source_ids": [
+            "source-45b85a50"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-cd2bcf3c",
+          "field_path": "propulsion",
+          "value": "gasoline",
+          "source_ids": [
+            "source-45b85a50"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        }
+      ],
+      "contradictions": [],
+      "justifications": [
+        {
+          "code": "scope_of_specifications",
+          "note": "Section 1981 uniquement : 1074 cm³, quatre cylindres DOHC à air, 111 PS/81,6 kW, 96,1 Nm, cinq rapports, masse 232 kg À SEC. Présentation Cologne 1980 distincte du début de production 1981. Premier prototype inconnu ; pas de fin globale inventée à partir de la dernière série 2000. Ne pas transférer les valeurs de la section 1994 ou 2019, de la 1000 SZ, des 750 à phare escamotable ou de la GSX1100E nue.",
+          "source_ids": [
+            "source-45b85a50"
+          ]
+        }
+      ],
+      "relationships": [],
+      "confidence": {
+        "global": "A",
+        "dates": "A",
+        "technical": "A",
+        "production": "A"
+      },
+      "review": {
+        "status": "verified",
+        "reviewed_at": "2026-12-30",
+        "note": "Validation limitée aux faits renseignés et à l’identité de la version ; valeurs inconnues nulles, sources et dates indépendantes conservées."
+      },
+      "history": [
+        {
+          "at": "2026-12-30",
+          "action": "integrate_1981_1981",
+          "note": "Existence et version documentées avant insertion. Les fiches antérieures ne sont pas réécrites."
+        }
+      ],
+      "legacy": {
+        "id": "1981-suzuki-katana",
+        "brand": "Suzuki",
+        "model": "GSX1100S Katana — première génération",
+        "year": null,
+        "endYear": null,
+        "country": "Japon",
+        "category": "Vintage",
+        "description": "Dévoilée à Cologne en 1980, la Suzuki GSX1100S Katana entre en production en 1981. Son dessin anguleux accompagne un quatre-cylindres à air de 1 074 cm³ dérivé de la GSX1100E. Elle se distingue des petites Katana et de la réinterprétation moderne lancée en 2019.",
+        "sourcePage": "https://www.globalsuzuki.com/motorcycle/smgs/digital-archive/2_bike/ss4_033.php",
+        "photo": {
+          "fileTitle": "File:Suzuki GSX-1100S Katana.JPG",
+          "pageId": 32089188,
+          "sourceSha1": "50007155476c1702ce98169e5ba6ba0b4729eb67",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Suzuki_GSX-1100S_Katana.JPG/960px-Suzuki_GSX-1100S_Katana.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/44/Suzuki_GSX-1100S_Katana.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Suzuki_GSX-1100S_Katana.JPG",
+          "author": "Rainmaker47",
+          "attribution": "",
+          "creditLine": "Own work",
+          "width": 3872,
+          "height": 2592,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "checkedAt": "2026-12-30T20:21:58.922275+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/4/44/Suzuki_GSX-1100S_Katana.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2026-12-30T20:21:58.922275+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1981-suzuki-katana-f57982380f80-480.webp",
+            "800": "/images/1981-suzuki-katana-f57982380f80-800.webp",
+            "1600": "/images/1981-suzuki-katana-f57982380f80-1600.webp"
+          },
+          "image": "/images/1981-suzuki-katana-f57982380f80-1600.webp",
+          "match": "exact",
+          "reviewNote": "GSX1100S Katana donnée 1981 au Suzuki History Museum par Rainmaker47. Première famille 1100, vue de trois quarts ; panneau de musée devant une partie de la roue. Pas une 750 à phare escamotable, 1000 SZ, Yoshimura GSX1135R ou Katana moderne 2019 ; authenticité de chaque pièce non certifiée.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2026-12-30"
+        },
+        "image": "/images/1981-suzuki-katana-f57982380f80-1600.webp",
+        "gallery": [],
+        "photoStatus": "exact",
+        "photoStatusNote": "GSX1100S Katana donnée 1981 au Suzuki History Museum par Rainmaker47. Première famille 1100, vue de trois quarts ; panneau de musée devant une partie de la roue. Pas une 750 à phare escamotable, 1000 SZ, Yoshimura GSX1135R ou Katana moderne 2019 ; authenticité de chaque pièce non certifiée."
+      },
+      "media": {
+        "photo": {
+          "fileTitle": "File:Suzuki GSX-1100S Katana.JPG",
+          "pageId": 32089188,
+          "sourceSha1": "50007155476c1702ce98169e5ba6ba0b4729eb67",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Suzuki_GSX-1100S_Katana.JPG/960px-Suzuki_GSX-1100S_Katana.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/44/Suzuki_GSX-1100S_Katana.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Suzuki_GSX-1100S_Katana.JPG",
+          "author": "Rainmaker47",
+          "attribution": "",
+          "creditLine": "Own work",
+          "width": 3872,
+          "height": 2592,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "checkedAt": "2026-12-30T20:21:58.922275+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/4/44/Suzuki_GSX-1100S_Katana.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2026-12-30T20:21:58.922275+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1981-suzuki-katana-f57982380f80-480.webp",
+            "800": "/images/1981-suzuki-katana-f57982380f80-800.webp",
+            "1600": "/images/1981-suzuki-katana-f57982380f80-1600.webp"
+          },
+          "image": "/images/1981-suzuki-katana-f57982380f80-1600.webp",
+          "match": "exact",
+          "reviewNote": "GSX1100S Katana donnée 1981 au Suzuki History Museum par Rainmaker47. Première famille 1100, vue de trois quarts ; panneau de musée devant une partie de la roue. Pas une 750 à phare escamotable, 1000 SZ, Yoshimura GSX1135R ou Katana moderne 2019 ; authenticité de chaque pièce non certifiée.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2026-12-30"
+        },
+        "gallery": [],
+        "photoStatus": "exact",
+        "photoStatusNote": "GSX1100S Katana donnée 1981 au Suzuki History Museum par Rainmaker47. Première famille 1100, vue de trois quarts ; panneau de musée devant une partie de la roue. Pas une 750 à phare escamotable, 1000 SZ, Yoshimura GSX1135R ou Katana moderne 2019 ; authenticité de chaque pièce non certifiée."
+      },
+      "historical_manufacturer": null,
+      "documented_construction": {
+        "year": 1981,
+        "earliest": null,
+        "latest": null,
+        "precision": "exact",
+        "source_ids": [
+          "source-45b85a50"
+        ],
+        "confidence": "A",
+        "verified": true,
+        "note": "Modèle de série documenté pour 1981, indépendamment de sa présentation et de son premier prototype."
+      },
+      "presentation_date": {
+        "year": 1980,
+        "earliest": null,
+        "latest": null,
+        "precision": "exact",
+        "source_ids": [
+          "source-45b85a50"
+        ],
+        "confidence": "A",
+        "verified": true,
+        "note": "Présentation publique distincte de la date de fabrication de l’exemplaire."
+      }
+    },
+    {
+      "id": "1981-yamaha-xv750",
+      "name": "XV750 Special — première génération",
+      "aliases": [
+        "XV 750 Special",
+        "XV750 Special",
+        "Yamaha XV750 Special — première génération"
+      ],
+      "manufacturer_id": "manufacturer-46c37742",
+      "brand_id": "brand-46c37742",
+      "origin_country": "Japon",
+      "category": "motorcycle",
+      "subcategory": "gasoline",
+      "propulsion": "gasoline",
+      "specializations": [
+        "road"
+      ],
+      "historical_status": "production",
+      "existence_verified": true,
+      "variant": null,
+      "edition": null,
+      "description": "La Yamaha XV750 Special de 1981 adopte un nouveau bicylindre en V à 75 degrés. Ce quatre-temps de 748 cm³ entraîne la roue arrière par arbre et bénéficie d’une suspension Monocross. Cette première génération est distinguée des XV de plus forte cylindrée et des versions ultérieures.",
+      "dates": {
+        "design_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "patent_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "prototype_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "production_start_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "production_end_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "commercialization_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        }
+      },
+      "technical": {
+        "engine_type": "Bicylindre en V à 75 degrés quatre-temps OHC à deux soupapes",
+        "cylinders": 2,
+        "displacement_cc": 748,
+        "power_hp": 60,
+        "power_kw": 44.1,
+        "torque_nm": 62.8,
+        "cooling": "Air",
+        "transmission": null,
+        "gears": null,
+        "starting": null,
+        "top_speed_kmh": null,
+        "weight_kg": 212,
+        "chassis": null,
+        "brakes": null,
+        "length_mm": null,
+        "width_mm": null,
+        "height_mm": null,
+        "wheelbase_mm": null
+      },
+      "production": {
+        "units_built": null,
+        "manufacturing_countries": [],
+        "type": null,
+        "period_note": null,
+        "notes": null
+      },
+      "source_ids": [
+        "source-dda209ce",
+        "source-5d1dde28"
+      ],
+      "evidence": [
+        {
+          "id": "evidence-d5a62df0",
+          "field_path": "documented_construction",
+          "value": {
+            "year": 1981,
+            "earliest": null,
+            "latest": null,
+            "precision": "exact"
+          },
+          "source_ids": [
+            "source-dda209ce"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-4f2822c9",
+          "field_path": "specializations",
+          "value": [
+            "road"
+          ],
+          "source_ids": [
+            "source-dda209ce"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-4a30489d",
+          "field_path": "technical.displacement_cc",
+          "value": 748,
+          "source_ids": [
+            "source-dda209ce"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-f462c953",
+          "field_path": "technical.cylinders",
+          "value": 2,
+          "source_ids": [
+            "source-dda209ce"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-b748f417",
+          "field_path": "technical.engine_type",
+          "value": "Bicylindre en V à 75 degrés quatre-temps OHC à deux soupapes",
+          "source_ids": [
+            "source-dda209ce"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-e9cc612d",
+          "field_path": "technical.cooling",
+          "value": "Air",
+          "source_ids": [
+            "source-dda209ce"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-4ad25702",
+          "field_path": "technical.power_hp",
+          "value": 60,
+          "source_ids": [
+            "source-dda209ce"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-1cd188eb",
+          "field_path": "technical.power_kw",
+          "value": 44.1,
+          "source_ids": [
+            "source-dda209ce"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-3399fc26",
+          "field_path": "technical.torque_nm",
+          "value": 62.8,
+          "source_ids": [
+            "source-dda209ce"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-e1513ca4",
+          "field_path": "technical.weight_kg",
+          "value": 212,
+          "source_ids": [
+            "source-dda209ce"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-b497b997",
+          "field_path": "name",
+          "value": "XV750 Special — première génération",
+          "source_ids": [
+            "source-dda209ce"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-9b37af34",
+          "field_path": "manufacturer_id",
+          "value": "manufacturer-46c37742",
+          "source_ids": [
+            "source-dda209ce"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-23e46314",
+          "field_path": "origin_country",
+          "value": "Japon",
+          "source_ids": [
+            "source-dda209ce"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-fd410f3c",
+          "field_path": "existence_verified",
+          "value": true,
+          "source_ids": [
+            "source-dda209ce"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-4d0d0aa9",
+          "field_path": "historical_status",
+          "value": "production",
+          "source_ids": [
+            "source-dda209ce"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-75e56074",
+          "field_path": "category",
+          "value": "motorcycle",
+          "source_ids": [
+            "source-dda209ce"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-e0a59f8f",
+          "field_path": "subcategory",
+          "value": "gasoline",
+          "source_ids": [
+            "source-dda209ce"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-5a09828c",
+          "field_path": "propulsion",
+          "value": "gasoline",
+          "source_ids": [
+            "source-dda209ce"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        }
+      ],
+      "contradictions": [],
+      "justifications": [
+        {
+          "code": "scope_of_specifications",
+          "note": "Notice Yamaha Production Model 1981 : 748 cm³, V à 75 degrés, quatre-temps OHC deux soupapes à air, 60 PS/44,1 kW, 62,8 Nm, transmission par arbre, Monocross. Poids 212 kg sans qualification sèche/équipée inventée. Nombre de rapports, premier prototype, dates de vente et bornes exactes inconnus. Pas de chiffres XV920/1000/1100 ou de suspension à deux amortisseurs des générations suivantes transférés.",
+          "source_ids": [
+            "source-dda209ce"
+          ]
+        }
+      ],
+      "relationships": [],
+      "confidence": {
+        "global": "A",
+        "dates": "A",
+        "technical": "A",
+        "production": "A"
+      },
+      "review": {
+        "status": "verified",
+        "reviewed_at": "2026-12-30",
+        "note": "Validation limitée aux faits renseignés et à l’identité de la version ; valeurs inconnues nulles, sources et dates indépendantes conservées."
+      },
+      "history": [
+        {
+          "at": "2026-12-30",
+          "action": "integrate_1981_1981",
+          "note": "Existence et version documentées avant insertion. Les fiches antérieures ne sont pas réécrites."
+        }
+      ],
+      "legacy": {
+        "id": "1981-yamaha-xv750",
+        "brand": "Yamaha",
+        "model": "XV750 Special — première génération",
+        "year": null,
+        "endYear": null,
+        "country": "Japon",
+        "category": "Vintage",
+        "description": "La Yamaha XV750 Special de 1981 adopte un nouveau bicylindre en V à 75 degrés. Ce quatre-temps de 748 cm³ entraîne la roue arrière par arbre et bénéficie d’une suspension Monocross. Cette première génération est distinguée des XV de plus forte cylindrée et des versions ultérieures.",
+        "sourcePage": "https://global.yamaha-motor.com/showroom/cp/collection/xv750special/",
+        "photo": {
+          "fileTitle": "File:Yamaha XV 750SE 1.jpg",
+          "pageId": 54587017,
+          "sourceSha1": "ff7b30d49cb3e8100c42ffd6c78aec0581f7ed5c",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Yamaha_XV_750SE_1.jpg/960px-Yamaha_XV_750SE_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Yamaha_XV_750SE_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Yamaha_XV_750SE_1.jpg",
+          "author": "MenowinXXL",
+          "attribution": "",
+          "creditLine": "Own work",
+          "width": 3508,
+          "height": 2480,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "checkedAt": "2026-12-30T20:21:58.922275+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Yamaha_XV_750SE_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2026-12-30T20:20:47.386910+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1981-yamaha-xv750-751157df8864-480.webp",
+            "800": "/images/1981-yamaha-xv750-751157df8864-800.webp",
+            "1600": "/images/1981-yamaha-xv750-751157df8864-1600.webp"
+          },
+          "image": "/images/1981-yamaha-xv750-751157df8864-1600.webp",
+          "match": "approximate",
+          "reviewNote": "Yamaha XV750SE Special par MenowinXXL, vue latérale entière de première génération à arbre et Monocross. Millésime précis non fourni ; sacoches/accessoires et état actuel ne prouvent pas la configuration japonaise 1981. Pas de XV535/920/1100 ou de version ultérieure à deux amortisseurs.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2026-12-30"
+        },
+        "image": "/images/1981-yamaha-xv750-751157df8864-1600.webp",
+        "gallery": [],
+        "photoStatus": "approximate",
+        "photoStatusNote": "Yamaha XV750SE Special par MenowinXXL, vue latérale entière de première génération à arbre et Monocross. Millésime précis non fourni ; sacoches/accessoires et état actuel ne prouvent pas la configuration japonaise 1981. Pas de XV535/920/1100 ou de version ultérieure à deux amortisseurs."
+      },
+      "media": {
+        "photo": {
+          "fileTitle": "File:Yamaha XV 750SE 1.jpg",
+          "pageId": 54587017,
+          "sourceSha1": "ff7b30d49cb3e8100c42ffd6c78aec0581f7ed5c",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Yamaha_XV_750SE_1.jpg/960px-Yamaha_XV_750SE_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Yamaha_XV_750SE_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Yamaha_XV_750SE_1.jpg",
+          "author": "MenowinXXL",
+          "attribution": "",
+          "creditLine": "Own work",
+          "width": 3508,
+          "height": 2480,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "checkedAt": "2026-12-30T20:21:58.922275+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Yamaha_XV_750SE_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2026-12-30T20:20:47.386910+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1981-yamaha-xv750-751157df8864-480.webp",
+            "800": "/images/1981-yamaha-xv750-751157df8864-800.webp",
+            "1600": "/images/1981-yamaha-xv750-751157df8864-1600.webp"
+          },
+          "image": "/images/1981-yamaha-xv750-751157df8864-1600.webp",
+          "match": "approximate",
+          "reviewNote": "Yamaha XV750SE Special par MenowinXXL, vue latérale entière de première génération à arbre et Monocross. Millésime précis non fourni ; sacoches/accessoires et état actuel ne prouvent pas la configuration japonaise 1981. Pas de XV535/920/1100 ou de version ultérieure à deux amortisseurs.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2026-12-30"
+        },
+        "gallery": [],
+        "photoStatus": "approximate",
+        "photoStatusNote": "Yamaha XV750SE Special par MenowinXXL, vue latérale entière de première génération à arbre et Monocross. Millésime précis non fourni ; sacoches/accessoires et état actuel ne prouvent pas la configuration japonaise 1981. Pas de XV535/920/1100 ou de version ultérieure à deux amortisseurs."
+      },
+      "historical_manufacturer": null,
+      "documented_construction": {
+        "year": 1981,
+        "earliest": null,
+        "latest": null,
+        "precision": "exact",
+        "source_ids": [
+          "source-dda209ce"
+        ],
+        "confidence": "A",
+        "verified": true,
+        "note": "Modèle de série documenté pour 1981, indépendamment de sa présentation et de son premier prototype."
+      }
+    },
+    {
+      "id": "1981-kawasaki-gpz1100",
+      "name": "GPz1100 B1 / Z1100GP — millésime 1981",
+      "aliases": [
+        "GPZ 1100 B1",
+        "Z1100GP",
+        "KZ1100-B1",
+        "Kawasaki GPz1100 B1 / Z1100GP — millésime 1981"
+      ],
+      "manufacturer_id": "manufacturer-bae46131",
+      "brand_id": "brand-bae46131",
+      "origin_country": "Japon",
+      "category": "motorcycle",
+      "subcategory": "gasoline",
+      "propulsion": "gasoline",
+      "specializations": [
+        "road"
+      ],
+      "historical_status": "production",
+      "existence_verified": true,
+      "variant": null,
+      "edition": null,
+      "description": "La Kawasaki GPz1100 B1 est présentée à l’IFMA 1980 pour le millésime 1981. Son quatre-cylindres refroidi par air prolonge la Z1000FI avec une injection révisée. La première B1 conserve un phare rectangulaire sans le petit carénage adopté sur la B2 de 1982.",
+      "dates": {
+        "design_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "patent_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "prototype_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "production_start_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "production_end_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "commercialization_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        }
+      },
+      "technical": {
+        "engine_type": "Quatre cylindres quatre-temps à deux soupapes, injection",
+        "cylinders": 4,
+        "displacement_cc": null,
+        "power_hp": null,
+        "power_kw": null,
+        "torque_nm": null,
+        "cooling": "Air",
+        "transmission": null,
+        "gears": null,
+        "starting": null,
+        "top_speed_kmh": null,
+        "weight_kg": null,
+        "chassis": null,
+        "brakes": null,
+        "length_mm": null,
+        "width_mm": null,
+        "height_mm": null,
+        "wheelbase_mm": null
+      },
+      "production": {
+        "units_built": null,
+        "manufacturing_countries": [],
+        "type": null,
+        "period_note": null,
+        "notes": null
+      },
+      "source_ids": [
+        "source-caa21dda",
+        "source-8deed437"
+      ],
+      "evidence": [
+        {
+          "id": "evidence-22761edc",
+          "field_path": "documented_construction",
+          "value": {
+            "year": 1981,
+            "earliest": null,
+            "latest": null,
+            "precision": "exact"
+          },
+          "source_ids": [
+            "source-caa21dda"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-80f52865",
+          "field_path": "specializations",
+          "value": [
+            "road"
+          ],
+          "source_ids": [
+            "source-caa21dda"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-b2a6e0ae",
+          "field_path": "presentation_date",
+          "value": {
+            "year": 1980,
+            "precision": "exact"
+          },
+          "source_ids": [
+            "source-caa21dda"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-58e4c689",
+          "field_path": "technical.cylinders",
+          "value": 4,
+          "source_ids": [
+            "source-caa21dda"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-b457cfd1",
+          "field_path": "technical.engine_type",
+          "value": "Quatre cylindres quatre-temps à deux soupapes, injection",
+          "source_ids": [
+            "source-caa21dda"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-84e2a081",
+          "field_path": "technical.cooling",
+          "value": "Air",
+          "source_ids": [
+            "source-caa21dda"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-bd9bb6a2",
+          "field_path": "name",
+          "value": "GPz1100 B1 / Z1100GP — millésime 1981",
+          "source_ids": [
+            "source-caa21dda"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-e61c070f",
+          "field_path": "manufacturer_id",
+          "value": "manufacturer-bae46131",
+          "source_ids": [
+            "source-caa21dda"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-623b42d0",
+          "field_path": "origin_country",
+          "value": "Japon",
+          "source_ids": [
+            "source-caa21dda"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-8941ccf0",
+          "field_path": "existence_verified",
+          "value": true,
+          "source_ids": [
+            "source-caa21dda"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-ffb4db3d",
+          "field_path": "historical_status",
+          "value": "production",
+          "source_ids": [
+            "source-caa21dda"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-81a918d8",
+          "field_path": "category",
+          "value": "motorcycle",
+          "source_ids": [
+            "source-caa21dda"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-7159d7fb",
+          "field_path": "subcategory",
+          "value": "gasoline",
+          "source_ids": [
+            "source-caa21dda"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        },
+        {
+          "id": "evidence-a06ce380",
+          "field_path": "propulsion",
+          "value": "gasoline",
+          "source_ids": [
+            "source-caa21dda"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-30"
+        }
+      ],
+      "contradictions": [],
+      "justifications": [
+        {
+          "code": "scope_of_specifications",
+          "note": "Archive Kawasaki p.30 : présentation IFMA 1980, millésime de série 1981 B1, injection Bosch révisée, quatre cylindres à deux soupapes et refroidissement à air. 100 PS évoqués dans le contexte du plafonnement volontaire allemand et 91 Nm mentionnés, sans valeur universelle certifiée : puissance et couple structurés inconnus ; cylindrée précise, masse et rapports non établis par cette page. B1 sans petite coque de phare ; B2 1982 avec pare-vent ; ZX1100A 1983 avec demi-carénage et Unitrak. Ne pas transférer 120 PS de la dernière version, chiffres GPZ750/550 ni GPZ1100 à liquide des années 1990. Prototype et bornes exactes inconnus.",
+          "source_ids": [
+            "source-caa21dda"
+          ]
+        }
+      ],
+      "relationships": [],
+      "confidence": {
+        "global": "A",
+        "dates": "A",
+        "technical": "A",
+        "production": "A"
+      },
+      "review": {
+        "status": "verified",
+        "reviewed_at": "2026-12-30",
+        "note": "Validation limitée aux faits renseignés et à l’identité de la version ; valeurs inconnues nulles, sources et dates indépendantes conservées."
+      },
+      "history": [
+        {
+          "at": "2026-12-30",
+          "action": "integrate_1981_1981",
+          "note": "Existence et version documentées avant insertion. Les fiches antérieures ne sont pas réécrites."
+        }
+      ],
+      "legacy": {
+        "id": "1981-kawasaki-gpz1100",
+        "brand": "Kawasaki",
+        "model": "GPz1100 B1 / Z1100GP — millésime 1981",
+        "year": null,
+        "endYear": null,
+        "country": "Japon",
+        "category": "Vintage",
+        "description": "La Kawasaki GPz1100 B1 est présentée à l’IFMA 1980 pour le millésime 1981. Son quatre-cylindres refroidi par air prolonge la Z1000FI avec une injection révisée. La première B1 conserve un phare rectangulaire sans le petit carénage adopté sur la B2 de 1982.",
+        "sourcePage": "https://www.kawasaki.info/LG_PDFs/LG_1_22.pdf",
+        "photo": {
+          "fileTitle": "File:Kawasaki Z 1100 GP B1, Bj. 1981.webp",
+          "pageId": 166179060,
+          "sourceSha1": "89056489d2ec23bb76c191ee7880137a00cae4ab",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Kawasaki_Z_1100_GP_B1%2C_Bj._1981.webp/960px-Kawasaki_Z_1100_GP_B1%2C_Bj._1981.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Kawasaki_Z_1100_GP_B1%2C_Bj._1981.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Kawasaki_Z_1100_GP_B1,_Bj._1981.webp",
+          "author": "Ritzel",
+          "attribution": "",
+          "creditLine": "Own work",
+          "width": 1440,
+          "height": 1080,
+          "mime": "image/webp",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY 4.0",
+            "url": "https://creativecommons.org/licenses/by/4.0/",
+            "shareAlike": false,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "checkedAt": "2026-12-30T20:21:58.922275+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Kawasaki_Z_1100_GP_B1%2C_Bj._1981.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2026-12-30T20:20:47.386910+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1981-kawasaki-gpz1100-b1b6cd19238f-480.webp",
+            "800": "/images/1981-kawasaki-gpz1100-b1b6cd19238f-800.webp",
+            "1600": "/images/1981-kawasaki-gpz1100-b1b6cd19238f-1600.webp"
+          },
+          "image": "/images/1981-kawasaki-gpz1100-b1b6cd19238f-1600.webp",
+          "match": "exact",
+          "reviewNote": "Kawasaki Z1100GP B1 donnée 1981, par Ritzel, première GPz1100 sans petit carénage de phare. Vue entière de trois quarts ; environnement extérieur conservé. Pas une B2 carénée 1982, une ZX1100A Unitrak 1983 ni la GPZ1100 à liquide des années 1990 ; équipements/restauration non certifiés.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2026-12-30"
+        },
+        "image": "/images/1981-kawasaki-gpz1100-b1b6cd19238f-1600.webp",
+        "gallery": [],
+        "photoStatus": "exact",
+        "photoStatusNote": "Kawasaki Z1100GP B1 donnée 1981, par Ritzel, première GPz1100 sans petit carénage de phare. Vue entière de trois quarts ; environnement extérieur conservé. Pas une B2 carénée 1982, une ZX1100A Unitrak 1983 ni la GPZ1100 à liquide des années 1990 ; équipements/restauration non certifiés."
+      },
+      "media": {
+        "photo": {
+          "fileTitle": "File:Kawasaki Z 1100 GP B1, Bj. 1981.webp",
+          "pageId": 166179060,
+          "sourceSha1": "89056489d2ec23bb76c191ee7880137a00cae4ab",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Kawasaki_Z_1100_GP_B1%2C_Bj._1981.webp/960px-Kawasaki_Z_1100_GP_B1%2C_Bj._1981.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Kawasaki_Z_1100_GP_B1%2C_Bj._1981.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Kawasaki_Z_1100_GP_B1,_Bj._1981.webp",
+          "author": "Ritzel",
+          "attribution": "",
+          "creditLine": "Own work",
+          "width": 1440,
+          "height": 1080,
+          "mime": "image/webp",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY 4.0",
+            "url": "https://creativecommons.org/licenses/by/4.0/",
+            "shareAlike": false,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "checkedAt": "2026-12-30T20:21:58.922275+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Kawasaki_Z_1100_GP_B1%2C_Bj._1981.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2026-12-30T20:20:47.386910+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1981-kawasaki-gpz1100-b1b6cd19238f-480.webp",
+            "800": "/images/1981-kawasaki-gpz1100-b1b6cd19238f-800.webp",
+            "1600": "/images/1981-kawasaki-gpz1100-b1b6cd19238f-1600.webp"
+          },
+          "image": "/images/1981-kawasaki-gpz1100-b1b6cd19238f-1600.webp",
+          "match": "exact",
+          "reviewNote": "Kawasaki Z1100GP B1 donnée 1981, par Ritzel, première GPz1100 sans petit carénage de phare. Vue entière de trois quarts ; environnement extérieur conservé. Pas une B2 carénée 1982, une ZX1100A Unitrak 1983 ni la GPZ1100 à liquide des années 1990 ; équipements/restauration non certifiés.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2026-12-30"
+        },
+        "gallery": [],
+        "photoStatus": "exact",
+        "photoStatusNote": "Kawasaki Z1100GP B1 donnée 1981, par Ritzel, première GPz1100 sans petit carénage de phare. Vue entière de trois quarts ; environnement extérieur conservé. Pas une B2 carénée 1982, une ZX1100A Unitrak 1983 ni la GPZ1100 à liquide des années 1990 ; équipements/restauration non certifiés."
+      },
+      "historical_manufacturer": null,
+      "documented_construction": {
+        "year": 1981,
+        "earliest": null,
+        "latest": null,
+        "precision": "exact",
+        "source_ids": [
+          "source-caa21dda"
+        ],
+        "confidence": "A",
+        "verified": true,
+        "note": "Modèle de série documenté pour 1981, indépendamment de sa présentation et de son premier prototype."
+      },
+      "presentation_date": {
+        "year": 1980,
+        "earliest": null,
+        "latest": null,
+        "precision": "exact",
+        "source_ids": [
+          "source-caa21dda"
+        ],
+        "confidence": "A",
+        "verified": true,
+        "note": "Présentation publique distincte de la date de fabrication de l’exemplaire."
+      }
     }
   ],
   "manufacturers": [
@@ -182333,6 +184349,209 @@
       "type": "archive",
       "confirmed_fields": [],
       "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    {
+      "id": "source-6e64948d",
+      "url": "https://global.honda/jp/news/1981/2811027.html",
+      "title": "Honda — CBX400F NC07, annonce 27 octobre 1981 et vente 17 novembre",
+      "organization": "Honda Motor",
+      "author": null,
+      "published_at": "1981-10-27",
+      "consulted_at": "2026-12-30",
+      "reliability": "A",
+      "type": "archive",
+      "confirmed_fields": [
+        "1981-honda-cbx400f:documented_construction",
+        "1981-honda-cbx400f:specializations",
+        "1981-honda-cbx400f:dates.commercialization_year",
+        "1981-honda-cbx400f:technical.displacement_cc",
+        "1981-honda-cbx400f:technical.cylinders",
+        "1981-honda-cbx400f:technical.engine_type",
+        "1981-honda-cbx400f:technical.cooling",
+        "1981-honda-cbx400f:technical.power_hp",
+        "1981-honda-cbx400f:technical.weight_kg",
+        "1981-honda-cbx400f:technical.gears",
+        "1981-honda-cbx400f:technical.starting",
+        "1981-honda-cbx400f:name",
+        "1981-honda-cbx400f:manufacturer_id",
+        "1981-honda-cbx400f:origin_country",
+        "1981-honda-cbx400f:existence_verified",
+        "1981-honda-cbx400f:historical_status",
+        "1981-honda-cbx400f:category",
+        "1981-honda-cbx400f:subcategory",
+        "1981-honda-cbx400f:propulsion"
+      ],
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    {
+      "id": "source-7401117d",
+      "title": "File:Honda CBX400F.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Honda_CBX400F.jpg",
+      "author": "Rikita",
+      "organization": "Wikimedia Commons",
+      "published_at": null,
+      "consulted_at": "2026-12-30T20:21:58.922275+00:00",
+      "type": "iconographic",
+      "reliability": "C",
+      "confirmed_fields": [
+        "1981-honda-cbx400f:media"
+      ],
+      "notes": "Droits et identification du fichier, pas une preuve des spécifications mécaniques."
+    },
+    {
+      "id": "source-56cfea09",
+      "title": "File:Honda CBX400F in the Honda Collection Hall..JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Honda_CBX400F_in_the_Honda_Collection_Hall..JPG",
+      "author": "Rainmaker47",
+      "organization": "Wikimedia Commons",
+      "published_at": null,
+      "consulted_at": "2026-12-30T20:21:58.922275+00:00",
+      "type": "iconographic",
+      "reliability": "C",
+      "confirmed_fields": [
+        "1981-honda-cbx400f:media"
+      ],
+      "notes": "Droits et identification du fichier, pas une preuve des spécifications mécaniques."
+    },
+    {
+      "id": "source-45b85a50",
+      "url": "https://www.globalsuzuki.com/motorcycle/smgs/digital-archive/2_bike/ss4_033.php",
+      "title": "Suzuki Digital Archive — seule section GSX1100S Katana 1981",
+      "organization": "Suzuki Motor Corporation",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-30",
+      "reliability": "A",
+      "type": "archive",
+      "confirmed_fields": [
+        "1981-suzuki-katana:documented_construction",
+        "1981-suzuki-katana:specializations",
+        "1981-suzuki-katana:dates.production_start_year",
+        "1981-suzuki-katana:presentation_date",
+        "1981-suzuki-katana:technical.displacement_cc",
+        "1981-suzuki-katana:technical.cylinders",
+        "1981-suzuki-katana:technical.engine_type",
+        "1981-suzuki-katana:technical.cooling",
+        "1981-suzuki-katana:technical.power_hp",
+        "1981-suzuki-katana:technical.power_kw",
+        "1981-suzuki-katana:technical.torque_nm",
+        "1981-suzuki-katana:technical.weight_kg",
+        "1981-suzuki-katana:technical.gears",
+        "1981-suzuki-katana:name",
+        "1981-suzuki-katana:manufacturer_id",
+        "1981-suzuki-katana:origin_country",
+        "1981-suzuki-katana:existence_verified",
+        "1981-suzuki-katana:historical_status",
+        "1981-suzuki-katana:category",
+        "1981-suzuki-katana:subcategory",
+        "1981-suzuki-katana:propulsion"
+      ],
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    {
+      "id": "source-24c5e670",
+      "title": "File:Suzuki GSX-1100S Katana.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Suzuki_GSX-1100S_Katana.JPG",
+      "author": "Rainmaker47",
+      "organization": "Wikimedia Commons",
+      "published_at": null,
+      "consulted_at": "2026-12-30T20:21:58.922275+00:00",
+      "type": "iconographic",
+      "reliability": "C",
+      "confirmed_fields": [
+        "1981-suzuki-katana:media"
+      ],
+      "notes": "Droits et identification du fichier, pas une preuve des spécifications mécaniques."
+    },
+    {
+      "id": "source-dda209ce",
+      "url": "https://global.yamaha-motor.com/showroom/cp/collection/xv750special/",
+      "title": "Yamaha Communication Plaza — XV750 Special, modèle de série 1981",
+      "organization": "Yamaha Motor",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-30",
+      "reliability": "A",
+      "type": "archive",
+      "confirmed_fields": [
+        "1981-yamaha-xv750:documented_construction",
+        "1981-yamaha-xv750:specializations",
+        "1981-yamaha-xv750:technical.displacement_cc",
+        "1981-yamaha-xv750:technical.cylinders",
+        "1981-yamaha-xv750:technical.engine_type",
+        "1981-yamaha-xv750:technical.cooling",
+        "1981-yamaha-xv750:technical.power_hp",
+        "1981-yamaha-xv750:technical.power_kw",
+        "1981-yamaha-xv750:technical.torque_nm",
+        "1981-yamaha-xv750:technical.weight_kg",
+        "1981-yamaha-xv750:name",
+        "1981-yamaha-xv750:manufacturer_id",
+        "1981-yamaha-xv750:origin_country",
+        "1981-yamaha-xv750:existence_verified",
+        "1981-yamaha-xv750:historical_status",
+        "1981-yamaha-xv750:category",
+        "1981-yamaha-xv750:subcategory",
+        "1981-yamaha-xv750:propulsion"
+      ],
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    {
+      "id": "source-5d1dde28",
+      "title": "File:Yamaha XV 750SE 1.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Yamaha_XV_750SE_1.jpg",
+      "author": "MenowinXXL",
+      "organization": "Wikimedia Commons",
+      "published_at": null,
+      "consulted_at": "2026-12-30T20:21:58.922275+00:00",
+      "type": "iconographic",
+      "reliability": "C",
+      "confirmed_fields": [
+        "1981-yamaha-xv750:media"
+      ],
+      "notes": "Droits et identification du fichier, pas une preuve des spécifications mécaniques."
+    },
+    {
+      "id": "source-caa21dda",
+      "url": "https://www.kawasaki.info/LG_PDFs/LG_1_22.pdf",
+      "title": "Kawasaki Lime Green 1/2022, p.30 — GPZ1100 B1 millésime 1981, présentée IFMA 1980",
+      "organization": "Kawasaki Motors Europe",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-30",
+      "reliability": "A",
+      "type": "manufacturer_catalog",
+      "confirmed_fields": [
+        "1981-kawasaki-gpz1100:documented_construction",
+        "1981-kawasaki-gpz1100:specializations",
+        "1981-kawasaki-gpz1100:presentation_date",
+        "1981-kawasaki-gpz1100:technical.cylinders",
+        "1981-kawasaki-gpz1100:technical.engine_type",
+        "1981-kawasaki-gpz1100:technical.cooling",
+        "1981-kawasaki-gpz1100:name",
+        "1981-kawasaki-gpz1100:manufacturer_id",
+        "1981-kawasaki-gpz1100:origin_country",
+        "1981-kawasaki-gpz1100:existence_verified",
+        "1981-kawasaki-gpz1100:historical_status",
+        "1981-kawasaki-gpz1100:category",
+        "1981-kawasaki-gpz1100:subcategory",
+        "1981-kawasaki-gpz1100:propulsion"
+      ],
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    {
+      "id": "source-8deed437",
+      "title": "File:Kawasaki Z 1100 GP B1, Bj. 1981.webp",
+      "url": "https://commons.wikimedia.org/wiki/File:Kawasaki_Z_1100_GP_B1,_Bj._1981.webp",
+      "author": "Ritzel",
+      "organization": "Wikimedia Commons",
+      "published_at": null,
+      "consulted_at": "2026-12-30T20:21:58.922275+00:00",
+      "type": "iconographic",
+      "reliability": "C",
+      "confirmed_fields": [
+        "1981-kawasaki-gpz1100:media"
+      ],
+      "notes": "Droits et identification du fichier, pas une preuve des spécifications mécaniques."
     }
   ],
   "redirects": {},
@@ -185409,6 +187628,42 @@
         "construction-1980-8"
       ],
       "note": "Continuités de construction documentées, sans réécrire les fiches antérieures."
+    },
+    {
+      "at": "2026-12-30T20:22:10.970Z",
+      "action": "insert_vehicle",
+      "vehicle_id": "1981-honda-cbx400f"
+    },
+    {
+      "at": "2026-12-30T20:22:11.024Z",
+      "action": "insert_vehicle",
+      "vehicle_id": "1981-suzuki-katana"
+    },
+    {
+      "at": "2026-12-30T20:22:11.082Z",
+      "action": "insert_vehicle",
+      "vehicle_id": "1981-yamaha-xv750"
+    },
+    {
+      "at": "2026-12-30T20:22:11.136Z",
+      "action": "insert_vehicle",
+      "vehicle_id": "1981-kawasaki-gpz1100"
+    },
+    {
+      "at": "2026-12-30",
+      "action": "append_research_batch",
+      "batch_id": "historical-1981-v1",
+      "note": "7 références de travail ; les entrées non documentées sont des candidates séparées, pas des véhicules validés."
+    },
+    {
+      "at": "2026-12-30",
+      "action": "append_annual_construction",
+      "attestation_ids": [
+        "construction-1981-1976-bmw-r100rs",
+        "construction-1981-1977-kawasaki-z650",
+        "construction-1981-1978-honda-cbx"
+      ],
+      "note": "Continuités de construction documentées, sans réécrire les fiches antérieures."
     }
   ],
   "legacy_archive": [
@@ -186645,7 +188900,7 @@
       "photoStatusNote": "Document ancien du projet Butler, daté vers 1885 par Commons ; variante précoce, à distinguer de la construction documentée en 1888."
     }
   ],
-  "catalogue_release": "historical-1980-v1",
+  "catalogue_release": "historical-1981-v1",
   "research_batches": [
     {
       "id": "historical-1890-1900-v1",
@@ -316233,6 +318488,120 @@
           ]
         }
       ]
+    },
+    {
+      "id": "historical-1981-v1",
+      "title": "Inventaire annuel 1981",
+      "start": 1981,
+      "end": 1981,
+      "consulted_at": "2026-12-30",
+      "references": [
+        {
+          "reference": "001",
+          "name": "Honda CBX400F — première version NC07",
+          "requested_year": "1981",
+          "region": "Japon",
+          "decision": "added",
+          "assessment": "confirmed",
+          "vehicle_id": "1981-honda-cbx400f",
+          "group": "motorcycle",
+          "note": "La Honda CBX400F arrive au Japon en novembre 1981. Son quatre-cylindres à air de 399 cm³ reçoit seize soupapes et une boîte à six rapports. Ses freins à disques ventilés inboard et sa suspension arrière Pro-Link accompagnent une silhouette sans carénage.",
+          "reviewed_at": "2026-12-30",
+          "source_ids": [
+            "source-6e64948d"
+          ]
+        },
+        {
+          "reference": "002",
+          "name": "Suzuki GSX1100S Katana — première génération",
+          "requested_year": "1981",
+          "region": "Japon",
+          "decision": "added",
+          "assessment": "confirmed",
+          "vehicle_id": "1981-suzuki-katana",
+          "group": "motorcycle",
+          "note": "Dévoilée à Cologne en 1980, la Suzuki GSX1100S Katana entre en production en 1981. Son dessin anguleux accompagne un quatre-cylindres à air de 1 074 cm³ dérivé de la GSX1100E. Elle se distingue des petites Katana et de la réinterprétation moderne lancée en 2019.",
+          "reviewed_at": "2026-12-30",
+          "source_ids": [
+            "source-45b85a50"
+          ]
+        },
+        {
+          "reference": "003",
+          "name": "Yamaha XV750 Special — première génération",
+          "requested_year": "1981",
+          "region": "Japon",
+          "decision": "added",
+          "assessment": "confirmed",
+          "vehicle_id": "1981-yamaha-xv750",
+          "group": "motorcycle",
+          "note": "La Yamaha XV750 Special de 1981 adopte un nouveau bicylindre en V à 75 degrés. Ce quatre-temps de 748 cm³ entraîne la roue arrière par arbre et bénéficie d’une suspension Monocross. Cette première génération est distinguée des XV de plus forte cylindrée et des versions ultérieures.",
+          "reviewed_at": "2026-12-30",
+          "source_ids": [
+            "source-dda209ce"
+          ]
+        },
+        {
+          "reference": "004",
+          "name": "Kawasaki GPz1100 B1 / Z1100GP — millésime 1981",
+          "requested_year": "1981",
+          "region": "Japon",
+          "decision": "added",
+          "assessment": "confirmed",
+          "vehicle_id": "1981-kawasaki-gpz1100",
+          "group": "motorcycle",
+          "note": "La Kawasaki GPz1100 B1 est présentée à l’IFMA 1980 pour le millésime 1981. Son quatre-cylindres refroidi par air prolonge la Z1000FI avec une injection révisée. La première B1 conserve un phare rectangulaire sans le petit carénage adopté sur la B2 de 1982.",
+          "reviewed_at": "2026-12-30",
+          "source_ids": [
+            "source-caa21dda"
+          ]
+        },
+        {
+          "reference": "005",
+          "name": "R 100 RS — première série à deux amortisseurs",
+          "requested_year": "1981",
+          "region": "Allemagne",
+          "decision": "existing",
+          "assessment": "existing",
+          "vehicle_id": "1976-bmw-r100rs",
+          "group": "motorcycle",
+          "note": "Période vérifiée 1976–1984 comprenant 1981, sans nouvelle fiche ni caractéristiques initiales projetées.",
+          "reviewed_at": "2026-12-30",
+          "source_ids": [
+            "source-d25b83f9"
+          ]
+        },
+        {
+          "reference": "006",
+          "name": "Z650 B1 — quatre cylindres historique",
+          "requested_year": "1981",
+          "region": "Japon",
+          "decision": "existing",
+          "assessment": "existing",
+          "vehicle_id": "1977-kawasaki-z650",
+          "group": "motorcycle",
+          "note": "Période vérifiée 1976–1983 comprenant 1981, sans nouvelle fiche ni caractéristiques initiales projetées.",
+          "reviewed_at": "2026-12-30",
+          "source_ids": [
+            "source-349212f2"
+          ]
+        },
+        {
+          "reference": "007",
+          "name": "CBX 1000 — première série six cylindres",
+          "requested_year": "1981",
+          "region": "Japon",
+          "decision": "existing",
+          "assessment": "existing",
+          "vehicle_id": "1978-honda-cbx",
+          "group": "motorcycle",
+          "note": "Période vérifiée 1978–1982 comprenant 1981, sans nouvelle fiche ni caractéristiques initiales projetées.",
+          "reviewed_at": "2026-12-30",
+          "source_ids": [
+            "source-27d4bdfc"
+          ]
+        }
+      ]
     }
   ],
   "construction_attestations": [
@@ -326384,6 +328753,87 @@
         "off_road"
       ],
       "note": "BMW Group atteste le lancement et la construction de la R80 G/S en 1980. Identifiant 8 existant conservé, aucune nouvelle fiche. Sa revue globale et ses anciennes assertions restent inchangées ; la vue annuelle est vérifiée et sans caractéristiques héritées. La photo existante est donnée 1981, pas une preuve d’équipement 1980. Pas de R80 GS Paralever ou préparation Dakar transférée.",
+      "recorded_at": "2026-12-30"
+    },
+    {
+      "id": "construction-1981-1976-bmw-r100rs",
+      "vehicle_id": "1976-bmw-r100rs",
+      "verified": true,
+      "date": {
+        "year": 1981,
+        "earliest": null,
+        "latest": null,
+        "precision": "exact",
+        "source_ids": [
+          "source-d25b83f9"
+        ],
+        "confidence": "A",
+        "verified": true,
+        "note": "Période vérifiée 1976–1984 comprenant 1981, sans nouvelle fiche ni caractéristiques initiales projetées."
+      },
+      "source_ids": [
+        "source-d25b83f9"
+      ],
+      "confidence": "A",
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "Période vérifiée 1976–1984 comprenant 1981, sans nouvelle fiche ni caractéristiques initiales projetées.",
+      "recorded_at": "2026-12-30"
+    },
+    {
+      "id": "construction-1981-1977-kawasaki-z650",
+      "vehicle_id": "1977-kawasaki-z650",
+      "verified": true,
+      "date": {
+        "year": 1981,
+        "earliest": null,
+        "latest": null,
+        "precision": "exact",
+        "source_ids": [
+          "source-349212f2"
+        ],
+        "confidence": "B",
+        "verified": true,
+        "note": "Période vérifiée 1976–1983 comprenant 1981, sans nouvelle fiche ni caractéristiques initiales projetées."
+      },
+      "source_ids": [
+        "source-349212f2"
+      ],
+      "confidence": "B",
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "Période vérifiée 1976–1983 comprenant 1981, sans nouvelle fiche ni caractéristiques initiales projetées.",
+      "recorded_at": "2026-12-30"
+    },
+    {
+      "id": "construction-1981-1978-honda-cbx",
+      "vehicle_id": "1978-honda-cbx",
+      "verified": true,
+      "date": {
+        "year": 1981,
+        "earliest": null,
+        "latest": null,
+        "precision": "exact",
+        "source_ids": [
+          "source-27d4bdfc"
+        ],
+        "confidence": "A",
+        "verified": true,
+        "note": "Période vérifiée 1978–1982 comprenant 1981, sans nouvelle fiche ni caractéristiques initiales projetées."
+      },
+      "source_ids": [
+        "source-27d4bdfc"
+      ],
+      "confidence": "A",
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "Période vérifiée 1978–1982 comprenant 1981, sans nouvelle fiche ni caractéristiques initiales projetées.",
       "recorded_at": "2026-12-30"
     }
   ]
