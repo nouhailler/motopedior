@@ -2,6 +2,12 @@
 
 Ce journal décrit les livraisons du dépôt. Les dates sont celles des changements logiciels, pas les années de construction des motos. Les sources, décisions par modèle et validations historiques restent dans [le journal des inventaires](docs/INVENTORY-CHANGES.md), les [rapports annuels](docs/inventories/) et [CONTEXT.md](CONTEXT.md).
 
+## 2026-12-31 — Lot 1982
+
+- **Honda VF750S Sabre, Honda CX500 Turbo, Yamaha XJ650 Turbo, BMW R80 ST** ; 5 photos créditées, 15 WebP, 3 continuités et **405 véhicules**. Sabre japonaise séparée de Magna/V65 ; masses sèches et équipées distinguées. XJ650 Turbo à carburateurs et marché export 1982 distincts des chiffres photo 1983. CX datée par exemplaire de musée, première fabrication inconnue et contradictions documentées. R80 ST distincte de G/S id8, notice BMW avec mention IA recoupée par un club indépendant.
+- Snapshot des 401 véhicules, test 1981 figé, anciennes fiches/médias et pistes conservées. **464 tests JavaScript + cinq Python**, 69 modules sans double comptage du test ciblé. Build et restitution intégrale de **7 612 363 octets**, quatre parties précachées, maximum **2 334 786 octets** sous 6 Mio par ressource. Métadonnées v1.1.0 / 405 motos. Pas de nouvelle recette navigateur/mobile/Lighthouse ni score annoncé.
+- **1981 poussé dans 76add63 avant 1982**. Ajouts 1982, initialement locaux, inclus dans la livraison Git avant 1983. [Rapport](docs/inventories/1982.md).
+
 ## 2026-12-30 — Lot 1981
 
 - Quatre fiches : **Honda CBX400F, Suzuki GSX1100S Katana, Yamaha XV750 Special et Kawasaki GPz1100 B1** ; trois continuités, sept références, **401 véhicules**, cinq photos locales et 15 WebP sans agrandissement. Les 88 fiches sans photo et les anciennes pistes sont conservées.

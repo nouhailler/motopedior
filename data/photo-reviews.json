@@ -5365,5 +5365,77 @@
         "note": "Licence non autorisée par la politique de métadonnées ; ne pas publier sans clarification."
       }
     ]
+  },
+  "1982-honda-vf750s": {
+    "reviewedAt": "2026-12-31",
+    "note": "VF750 Sabre donnée 1982 au Honda Collection Hall, par Rikita, vue entière. V4 routière sans carénage ; la moto voisine n’est pas le modèle décrit. Éclairage de musée en contre-jour, authenticité de chaque pièce non certifiée. Pas une V65, Magna ou Interceptor.",
+    "photos": [
+      {
+        "fileTitle": "File:Honda VF750 saber.jpg",
+        "approved": true,
+        "match": "exact",
+        "note": "VF750 Sabre donnée 1982 au Honda Collection Hall, par Rikita, vue entière. V4 routière sans carénage ; la moto voisine n’est pas le modèle décrit. Éclairage de musée en contre-jour, authenticité de chaque pièce non certifiée. Pas une V65, Magna ou Interceptor."
+      },
+      {
+        "fileTitle": "File:Honda Sabre V4.JPG",
+        "approved": false,
+        "match": "none",
+        "note": "V65 de plus grosse cylindrée avec carénage adaptable, pas la VF750S 1982."
+      }
+    ]
+  },
+  "1982-honda-cx500turbo": {
+    "reviewedAt": "2026-12-31",
+    "note": "CX500 Turbo donnée 1981–1982 au Deutsches Zweiradmuseum Neckarsulm, vue latérale entière sur fond sombre. Plage de millésime et configuration de musée signalées ; ne prouve pas une première construction en 1982. Pas une CX650 Turbo ni une CX atmosphérique.",
+    "photos": [
+      {
+        "fileTitle": "File:1981-1982 Honda CX 500 Turbo.jpg",
+        "approved": true,
+        "match": "approximate",
+        "note": "CX500 Turbo donnée 1981–1982 au Deutsches Zweiradmuseum Neckarsulm, vue latérale entière sur fond sombre. Plage de millésime et configuration de musée signalées ; ne prouve pas une première construction en 1982. Pas une CX650 Turbo ni une CX atmosphérique."
+      },
+      {
+        "fileTitle": "File:Honda CX500 Turbo.jpg",
+        "approved": true,
+        "match": "approximate",
+        "note": "CX500 Turbo donnée 1981 au Honda Collection Hall, par Rikita, vue entière de trois quarts. Autre date annoncée que l’exemplaire 1982 documenté ; la légende n’est pas convertie en prototype ni en début de série. Pas de chiffres CX650 transférés."
+      },
+      {
+        "fileTitle": "File:Honda CX 500 turbo.JPG",
+        "approved": false,
+        "match": "none",
+        "note": "Licence non autorisée par les métadonnées, pas de publication sans clarification."
+      }
+    ]
+  },
+  "1982-yamaha-xj650turbo": {
+    "reviewedAt": "2026-12-31",
+    "note": "XJ650L Seca Turbo export donnée 1983, par Mr.choppers, vue entière de trois quarts. Autre millésime ; 90 horsepower/255 kg de sa notice non transférés aux chiffres Yamaha export 1982. Casque sur la selle et CX650 Turbo voisine conservés ; pas une preuve de configuration initiale.",
+    "photos": [
+      {
+        "fileTitle": "File:1983 Yamaha XJ650L Seca Turbo at Greenwich, front right.jpg",
+        "approved": true,
+        "match": "approximate",
+        "note": "XJ650L Seca Turbo export donnée 1983, par Mr.choppers, vue entière de trois quarts. Autre millésime ; 90 horsepower/255 kg de sa notice non transférés aux chiffres Yamaha export 1982. Casque sur la selle et CX650 Turbo voisine conservés ; pas une preuve de configuration initiale."
+      }
+    ]
+  },
+  "1982-bmw-r80st": {
+    "reviewedAt": "2026-12-31",
+    "note": "BMW R80 ST donnée modèle 1982 photographié en juin 1983, par Jimmykreislauf. Vue latérale avec porte-bagages proche du bord, aspect photographique d’époque ; année de prise de vue séparée du millésime annoncé. Pas une G/S id8, GS Paralever ou R80 Monolever ultérieure ; chaque accessoire non certifié.",
+    "photos": [
+      {
+        "fileTitle": "File:000 1983 OGAR5 BMW 80ST.jpg",
+        "approved": true,
+        "match": "exact",
+        "note": "BMW R80 ST donnée modèle 1982 photographié en juin 1983, par Jimmykreislauf. Vue latérale avec porte-bagages proche du bord, aspect photographique d’époque ; année de prise de vue séparée du millésime annoncé. Pas une G/S id8, GS Paralever ou R80 Monolever ultérieure ; chaque accessoire non certifié."
+      },
+      {
+        "fileTitle": "File:R80st seitel.jpg",
+        "approved": false,
+        "match": "none",
+        "note": "Exemplaire donné 1984 ; vue du modèle 1982 privilégiée."
+      }
+    ]
   }
 }

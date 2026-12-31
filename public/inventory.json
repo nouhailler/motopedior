@@ -161942,6 +161942,2008 @@
         "verified": true,
         "note": "Présentation publique distincte de la date de fabrication de l’exemplaire."
       }
+    },
+    {
+      "id": "1982-honda-vf750s",
+      "name": "VF750S Sabre — première version japonaise",
+      "aliases": [
+        "VF750 Sabre",
+        "VF 750 S",
+        "V45 Sabre",
+        "Honda VF750S Sabre — première version japonaise"
+      ],
+      "manufacturer_id": "manufacturer-bb251b59",
+      "brand_id": "brand-bb251b59",
+      "origin_country": "Japon",
+      "category": "motorcycle",
+      "subcategory": "gasoline",
+      "propulsion": "gasoline",
+      "specializations": [
+        "road"
+      ],
+      "historical_status": "production",
+      "existence_verified": true,
+      "variant": null,
+      "edition": null,
+      "description": "La Honda VF750 Sabre est commercialisée au Japon le 1er avril 1982. Son V4 à liquide de 748 cm³ et ses équipements électroniques marquent une nouvelle direction pour la marque. Sa configuration routière et sa suspension Pro-Link sont distinguées de celles de la Magna custom et de la VF750F sportive.",
+      "dates": {
+        "design_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "patent_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "prototype_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "production_start_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "production_end_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "commercialization_year": {
+          "year": 1982,
+          "earliest": null,
+          "latest": null,
+          "precision": "exact",
+          "source_ids": [
+            "source-47177c06"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "Date de commercialisation indépendante de la construction de cet exemplaire."
+        }
+      },
+      "technical": {
+        "engine_type": "V4 à 90 degrés quatre-temps DOHC à quatre soupapes",
+        "cylinders": 4,
+        "displacement_cc": 748,
+        "power_hp": 72,
+        "power_kw": null,
+        "torque_nm": null,
+        "cooling": "Liquide",
+        "transmission": null,
+        "gears": 6,
+        "starting": "Démarreur électrique",
+        "top_speed_kmh": null,
+        "weight_kg": 224,
+        "chassis": null,
+        "brakes": null,
+        "length_mm": null,
+        "width_mm": null,
+        "height_mm": null,
+        "wheelbase_mm": null
+      },
+      "production": {
+        "units_built": null,
+        "manufacturing_countries": [],
+        "type": null,
+        "period_note": null,
+        "notes": null
+      },
+      "source_ids": [
+        "source-47177c06",
+        "source-eb892852"
+      ],
+      "evidence": [
+        {
+          "id": "evidence-a4db671c",
+          "field_path": "documented_construction",
+          "value": {
+            "year": 1982,
+            "earliest": null,
+            "latest": null,
+            "precision": "exact"
+          },
+          "source_ids": [
+            "source-47177c06"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-81529870",
+          "field_path": "specializations",
+          "value": [
+            "road"
+          ],
+          "source_ids": [
+            "source-47177c06"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-8c13959",
+          "field_path": "dates.commercialization_year",
+          "value": {
+            "year": 1982,
+            "precision": "exact"
+          },
+          "source_ids": [
+            "source-47177c06"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-4c946536",
+          "field_path": "technical.displacement_cc",
+          "value": 748,
+          "source_ids": [
+            "source-47177c06"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-5a05262",
+          "field_path": "technical.cylinders",
+          "value": 4,
+          "source_ids": [
+            "source-47177c06"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-2efb5dd7",
+          "field_path": "technical.engine_type",
+          "value": "V4 à 90 degrés quatre-temps DOHC à quatre soupapes",
+          "source_ids": [
+            "source-47177c06"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-601afe9f",
+          "field_path": "technical.cooling",
+          "value": "Liquide",
+          "source_ids": [
+            "source-47177c06"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-7d572c92",
+          "field_path": "technical.power_hp",
+          "value": 72,
+          "source_ids": [
+            "source-47177c06"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-2510d72b",
+          "field_path": "technical.gears",
+          "value": 6,
+          "source_ids": [
+            "source-47177c06"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-b5f01617",
+          "field_path": "technical.starting",
+          "value": "Démarreur électrique",
+          "source_ids": [
+            "source-47177c06"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-d0ee3c76",
+          "field_path": "technical.weight_kg",
+          "value": 224,
+          "source_ids": [
+            "source-47177c06"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-79b573d9",
+          "field_path": "name",
+          "value": "VF750S Sabre — première version japonaise",
+          "source_ids": [
+            "source-47177c06"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-975b6157",
+          "field_path": "manufacturer_id",
+          "value": "manufacturer-bb251b59",
+          "source_ids": [
+            "source-47177c06"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-8745b8e1",
+          "field_path": "origin_country",
+          "value": "Japon",
+          "source_ids": [
+            "source-47177c06"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-2339d86b",
+          "field_path": "existence_verified",
+          "value": true,
+          "source_ids": [
+            "source-47177c06"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-831e23ac",
+          "field_path": "historical_status",
+          "value": "production",
+          "source_ids": [
+            "source-47177c06"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-e927e4eb",
+          "field_path": "category",
+          "value": "motorcycle",
+          "source_ids": [
+            "source-47177c06"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-3a7aa93a",
+          "field_path": "subcategory",
+          "value": "gasoline",
+          "source_ids": [
+            "source-47177c06"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-2ea604db",
+          "field_path": "propulsion",
+          "value": "gasoline",
+          "source_ids": [
+            "source-47177c06"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        }
+      ],
+      "contradictions": [],
+      "justifications": [
+        {
+          "code": "scope_of_specifications",
+          "note": "Source japonaise : annonce 24 mars, vente 1er avril 1982, 748 cm³, V4 liquide seize soupapes, 72 PS, cinq rapports PLUS sixième surmultipliée OD, démarreur électrique. Masse Sabre 224 kg À SEC distincte de 242 kg en ordre de marche ; valeurs entre parenthèses Magna 219/236 kg non transférées. Couple 6,1 kg-m non converti en Nm, kW inconnus. Ne pas copier V65 de 1100 cm³, Magna custom, VF750F Interceptor, VFR ou équipement de carénage adaptable. Prototype et première fabrication inconnus.",
+          "source_ids": [
+            "source-47177c06"
+          ]
+        }
+      ],
+      "relationships": [],
+      "confidence": {
+        "global": "A",
+        "dates": "A",
+        "technical": "A",
+        "production": "A"
+      },
+      "review": {
+        "status": "verified",
+        "reviewed_at": "2026-12-31",
+        "note": "Validation limitée aux faits renseignés et à l’identité de la version ; valeurs inconnues nulles, sources et dates indépendantes conservées."
+      },
+      "history": [
+        {
+          "at": "2026-12-31",
+          "action": "integrate_1982_1982",
+          "note": "Existence et version documentées avant insertion. Les fiches antérieures ne sont pas réécrites."
+        }
+      ],
+      "legacy": {
+        "id": "1982-honda-vf750s",
+        "brand": "Honda",
+        "model": "VF750S Sabre — première version japonaise",
+        "year": null,
+        "endYear": null,
+        "country": "Japon",
+        "category": "Vintage",
+        "description": "La Honda VF750 Sabre est commercialisée au Japon le 1er avril 1982. Son V4 à liquide de 748 cm³ et ses équipements électroniques marquent une nouvelle direction pour la marque. Sa configuration routière et sa suspension Pro-Link sont distinguées de celles de la Magna custom et de la VF750F sportive.",
+        "sourcePage": "https://global.honda/jp/news/1982/2820324.html",
+        "photo": {
+          "fileTitle": "File:Honda VF750 saber.jpg",
+          "pageId": 176259085,
+          "sourceSha1": "de86e76cb9f86d54b84461d4a20d689392a373c0",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Honda_VF750_saber.jpg/960px-Honda_VF750_saber.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/10/Honda_VF750_saber.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Honda_VF750_saber.jpg",
+          "author": "Rikita",
+          "attribution": "",
+          "creditLine": "Own work",
+          "width": 6016,
+          "height": 4016,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY 4.0",
+            "url": "https://creativecommons.org/licenses/by/4.0/",
+            "shareAlike": false,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "checkedAt": "2026-12-31T16:44:02.052189+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/1/10/Honda_VF750_saber.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2026-12-31T16:44:02.052189+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1982-honda-vf750s-e832de6baacb-480.webp",
+            "800": "/images/1982-honda-vf750s-e832de6baacb-800.webp",
+            "1600": "/images/1982-honda-vf750s-e832de6baacb-1600.webp"
+          },
+          "image": "/images/1982-honda-vf750s-e832de6baacb-1600.webp",
+          "match": "exact",
+          "reviewNote": "VF750 Sabre donnée 1982 au Honda Collection Hall, par Rikita, vue entière. V4 routière sans carénage ; la moto voisine n’est pas le modèle décrit. Éclairage de musée en contre-jour, authenticité de chaque pièce non certifiée. Pas une V65, Magna ou Interceptor.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2026-12-31"
+        },
+        "image": "/images/1982-honda-vf750s-e832de6baacb-1600.webp",
+        "gallery": [],
+        "photoStatus": "exact",
+        "photoStatusNote": "VF750 Sabre donnée 1982 au Honda Collection Hall, par Rikita, vue entière. V4 routière sans carénage ; la moto voisine n’est pas le modèle décrit. Éclairage de musée en contre-jour, authenticité de chaque pièce non certifiée. Pas une V65, Magna ou Interceptor."
+      },
+      "media": {
+        "photo": {
+          "fileTitle": "File:Honda VF750 saber.jpg",
+          "pageId": 176259085,
+          "sourceSha1": "de86e76cb9f86d54b84461d4a20d689392a373c0",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Honda_VF750_saber.jpg/960px-Honda_VF750_saber.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/10/Honda_VF750_saber.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Honda_VF750_saber.jpg",
+          "author": "Rikita",
+          "attribution": "",
+          "creditLine": "Own work",
+          "width": 6016,
+          "height": 4016,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY 4.0",
+            "url": "https://creativecommons.org/licenses/by/4.0/",
+            "shareAlike": false,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "checkedAt": "2026-12-31T16:44:02.052189+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/1/10/Honda_VF750_saber.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2026-12-31T16:44:02.052189+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1982-honda-vf750s-e832de6baacb-480.webp",
+            "800": "/images/1982-honda-vf750s-e832de6baacb-800.webp",
+            "1600": "/images/1982-honda-vf750s-e832de6baacb-1600.webp"
+          },
+          "image": "/images/1982-honda-vf750s-e832de6baacb-1600.webp",
+          "match": "exact",
+          "reviewNote": "VF750 Sabre donnée 1982 au Honda Collection Hall, par Rikita, vue entière. V4 routière sans carénage ; la moto voisine n’est pas le modèle décrit. Éclairage de musée en contre-jour, authenticité de chaque pièce non certifiée. Pas une V65, Magna ou Interceptor.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2026-12-31"
+        },
+        "gallery": [],
+        "photoStatus": "exact",
+        "photoStatusNote": "VF750 Sabre donnée 1982 au Honda Collection Hall, par Rikita, vue entière. V4 routière sans carénage ; la moto voisine n’est pas le modèle décrit. Éclairage de musée en contre-jour, authenticité de chaque pièce non certifiée. Pas une V65, Magna ou Interceptor."
+      },
+      "historical_manufacturer": null,
+      "documented_construction": {
+        "year": 1982,
+        "earliest": null,
+        "latest": null,
+        "precision": "exact",
+        "source_ids": [
+          "source-47177c06"
+        ],
+        "confidence": "A",
+        "verified": true,
+        "note": "Construction attestée pour 1982, sans déduction du premier prototype ou du début mondial de série."
+      }
+    },
+    {
+      "id": "1982-honda-cx500turbo",
+      "name": "CX500 Turbo — série documentée en 1982",
+      "aliases": [
+        "CX 500 Turbo",
+        "CX500TC",
+        "Honda CX500 Turbo — série documentée en 1982"
+      ],
+      "manufacturer_id": "manufacturer-bb251b59",
+      "brand_id": "brand-bb251b59",
+      "origin_country": "Japon",
+      "category": "motorcycle",
+      "subcategory": "gasoline",
+      "propulsion": "gasoline",
+      "specializations": [
+        "road"
+      ],
+      "historical_status": "production",
+      "existence_verified": true,
+      "variant": null,
+      "edition": null,
+      "description": "La Honda CX500 Turbo associe un bicylindre en V refroidi par liquide à la suralimentation et à une injection pilotée électroniquement. Un exemplaire construit en 1982 est documenté par le Science Museum Group. Le grand carénage et la partie-cycle spécifique distinguent cette machine de la CX500 atmosphérique et de la CX650 Turbo suivante.",
+      "dates": {
+        "design_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "patent_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "prototype_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "production_start_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "production_end_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "commercialization_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        }
+      },
+      "technical": {
+        "engine_type": "Bicylindre en V à 80 degrés quatre-temps OHV, turbo et injection",
+        "cylinders": 2,
+        "displacement_cc": 497,
+        "power_hp": null,
+        "power_kw": null,
+        "torque_nm": null,
+        "cooling": "Liquide",
+        "transmission": null,
+        "gears": null,
+        "starting": null,
+        "top_speed_kmh": null,
+        "weight_kg": null,
+        "chassis": null,
+        "brakes": null,
+        "length_mm": null,
+        "width_mm": null,
+        "height_mm": null,
+        "wheelbase_mm": null
+      },
+      "production": {
+        "units_built": null,
+        "manufacturing_countries": [],
+        "type": null,
+        "period_note": null,
+        "notes": null
+      },
+      "source_ids": [
+        "source-a9901e1b",
+        "source-8bd8e2f2",
+        "source-3752674e",
+        "source-79d804c7",
+        "source-2d9666dd"
+      ],
+      "evidence": [
+        {
+          "id": "evidence-ffd8a847",
+          "field_path": "documented_construction",
+          "value": {
+            "year": 1982,
+            "earliest": null,
+            "latest": null,
+            "precision": "exact"
+          },
+          "source_ids": [
+            "source-a9901e1b"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-f2e07a1",
+          "field_path": "specializations",
+          "value": [
+            "road"
+          ],
+          "source_ids": [
+            "source-a9901e1b"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-4e87bfbc",
+          "field_path": "technical.displacement_cc",
+          "value": 497,
+          "source_ids": [
+            "source-a9901e1b"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-1bac3eeb",
+          "field_path": "technical.cylinders",
+          "value": 2,
+          "source_ids": [
+            "source-a9901e1b"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-d33dd426",
+          "field_path": "technical.engine_type",
+          "value": "Bicylindre en V à 80 degrés quatre-temps OHV, turbo et injection",
+          "source_ids": [
+            "source-a9901e1b"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-1d063e0",
+          "field_path": "technical.cooling",
+          "value": "Liquide",
+          "source_ids": [
+            "source-a9901e1b"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-67a32a4e",
+          "field_path": "name",
+          "value": "CX500 Turbo — série documentée en 1982",
+          "source_ids": [
+            "source-a9901e1b"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-6e603410",
+          "field_path": "manufacturer_id",
+          "value": "manufacturer-bb251b59",
+          "source_ids": [
+            "source-a9901e1b"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-65322efc",
+          "field_path": "origin_country",
+          "value": "Japon",
+          "source_ids": [
+            "source-a9901e1b"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-f1c1a744",
+          "field_path": "existence_verified",
+          "value": true,
+          "source_ids": [
+            "source-a9901e1b"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-ca9406e1",
+          "field_path": "historical_status",
+          "value": "production",
+          "source_ids": [
+            "source-a9901e1b"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-67e1acec",
+          "field_path": "category",
+          "value": "motorcycle",
+          "source_ids": [
+            "source-a9901e1b"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-24d4f667",
+          "field_path": "subcategory",
+          "value": "gasoline",
+          "source_ids": [
+            "source-a9901e1b"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-3a00ff44",
+          "field_path": "propulsion",
+          "value": "gasoline",
+          "source_ids": [
+            "source-a9901e1b"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        }
+      ],
+      "contradictions": [],
+      "justifications": [
+        {
+          "code": "scope_of_specifications",
+          "note": "Science Museum : fabrication de l’exemplaire 1982, pas preuve du premier début mondial ; certains composants retirés pour sectionnement, masse objet 243 kg non transférée comme poids sec de série. St Francis : tableau 497 cm³, OHV V80 à liquide ; prose 495 cm³ et compression 7,2 contre tableau 7,1 conservées comme incohérences. 497 recoupé avec Wikipédia C, jamais 500 nominal ni 674/673 de CX650. Puissance 82 hp et masse 571 lb à demi-réservoir contextualisées, non universalisées ni converties. Présentation alléguée Cologne 1980 et légendes photo 1981 ne deviennent pas un prototype/une première construction certifiés. Boîte, dates initiales et fin de série inconnues dans ce lot.",
+          "source_ids": [
+            "source-a9901e1b",
+            "source-8bd8e2f2",
+            "source-3752674e"
+          ]
+        }
+      ],
+      "relationships": [],
+      "confidence": {
+        "global": "A",
+        "dates": "A",
+        "technical": "A",
+        "production": "A"
+      },
+      "review": {
+        "status": "verified",
+        "reviewed_at": "2026-12-31",
+        "note": "Validation limitée aux faits renseignés et à l’identité de la version ; valeurs inconnues nulles, sources et dates indépendantes conservées."
+      },
+      "history": [
+        {
+          "at": "2026-12-31",
+          "action": "integrate_1982_1982",
+          "note": "Existence et version documentées avant insertion. Les fiches antérieures ne sont pas réécrites."
+        }
+      ],
+      "legacy": {
+        "id": "1982-honda-cx500turbo",
+        "brand": "Honda",
+        "model": "CX500 Turbo — série documentée en 1982",
+        "year": null,
+        "endYear": null,
+        "country": "Japon",
+        "category": "Vintage",
+        "description": "La Honda CX500 Turbo associe un bicylindre en V refroidi par liquide à la suralimentation et à une injection pilotée électroniquement. Un exemplaire construit en 1982 est documenté par le Science Museum Group. Le grand carénage et la partie-cycle spécifique distinguent cette machine de la CX500 atmosphérique et de la CX650 Turbo suivante.",
+        "sourcePage": "https://collection.sciencemuseumgroup.org.uk/objects/co24586/honda-cx500-turbo-motorcycle",
+        "photo": {
+          "fileTitle": "File:1981-1982 Honda CX 500 Turbo.jpg",
+          "pageId": 104398760,
+          "sourceSha1": "18d94a1ae2bb19bb050704ca1899f7fee785ca99",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/1981-1982_Honda_CX_500_Turbo.jpg/960px-1981-1982_Honda_CX_500_Turbo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a2/1981-1982_Honda_CX_500_Turbo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:1981-1982_Honda_CX_500_Turbo.jpg",
+          "author": "Zweiradmuseum Neckarsulm",
+          "attribution": "",
+          "creditLine": "Own work",
+          "width": 2048,
+          "height": 1366,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "checkedAt": "2026-12-31T16:44:02.052189+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a2/1981-1982_Honda_CX_500_Turbo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2026-12-31T16:44:02.052189+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1982-honda-cx500turbo-4be06871b940-480.webp",
+            "800": "/images/1982-honda-cx500turbo-4be06871b940-800.webp",
+            "1600": "/images/1982-honda-cx500turbo-4be06871b940-1600.webp"
+          },
+          "image": "/images/1982-honda-cx500turbo-4be06871b940-1600.webp",
+          "match": "approximate",
+          "reviewNote": "CX500 Turbo donnée 1981–1982 au Deutsches Zweiradmuseum Neckarsulm, vue latérale entière sur fond sombre. Plage de millésime et configuration de musée signalées ; ne prouve pas une première construction en 1982. Pas une CX650 Turbo ni une CX atmosphérique.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2026-12-31"
+        },
+        "image": "/images/1982-honda-cx500turbo-4be06871b940-1600.webp",
+        "gallery": [
+          {
+            "fileTitle": "File:Honda CX500 Turbo.jpg",
+            "pageId": 13799480,
+            "sourceSha1": "1507734675b096384b00daec887cefe61079173d",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Honda_CX500_Turbo.jpg/960px-Honda_CX500_Turbo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/29/Honda_CX500_Turbo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:Honda_CX500_Turbo.jpg",
+            "author": "Rikita",
+            "attribution": "",
+            "creditLine": "Own work",
+            "width": 1500,
+            "height": 1590,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY-SA 3.0",
+              "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+              "shareAlike": true,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "checkedAt": "2026-12-31T16:44:02.052189+00:00",
+            "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/2/29/Honda_CX500_Turbo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "originalImportedAt": "2026-12-31T16:44:02.052189+00:00",
+            "mediaKind": "photo",
+            "local": {
+              "480": "/images/1982-honda-cx500turbo-50f9e2094a4c-480.webp",
+              "800": "/images/1982-honda-cx500turbo-50f9e2094a4c-800.webp",
+              "1600": "/images/1982-honda-cx500turbo-50f9e2094a4c-1600.webp"
+            },
+            "image": "/images/1982-honda-cx500turbo-50f9e2094a4c-1600.webp",
+            "match": "approximate",
+            "reviewNote": "CX500 Turbo donnée 1981 au Honda Collection Hall, par Rikita, vue entière de trois quarts. Autre date annoncée que l’exemplaire 1982 documenté ; la légende n’est pas convertie en prototype ni en début de série. Pas de chiffres CX650 transférés.",
+            "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+            "reviewedAt": "2026-12-31"
+          }
+        ],
+        "photoStatus": "approximate",
+        "photoStatusNote": "CX500 Turbo donnée 1981–1982 au Deutsches Zweiradmuseum Neckarsulm, vue latérale entière sur fond sombre. Plage de millésime et configuration de musée signalées ; ne prouve pas une première construction en 1982. Pas une CX650 Turbo ni une CX atmosphérique."
+      },
+      "media": {
+        "photo": {
+          "fileTitle": "File:1981-1982 Honda CX 500 Turbo.jpg",
+          "pageId": 104398760,
+          "sourceSha1": "18d94a1ae2bb19bb050704ca1899f7fee785ca99",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/1981-1982_Honda_CX_500_Turbo.jpg/960px-1981-1982_Honda_CX_500_Turbo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a2/1981-1982_Honda_CX_500_Turbo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:1981-1982_Honda_CX_500_Turbo.jpg",
+          "author": "Zweiradmuseum Neckarsulm",
+          "attribution": "",
+          "creditLine": "Own work",
+          "width": 2048,
+          "height": 1366,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "checkedAt": "2026-12-31T16:44:02.052189+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a2/1981-1982_Honda_CX_500_Turbo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2026-12-31T16:44:02.052189+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1982-honda-cx500turbo-4be06871b940-480.webp",
+            "800": "/images/1982-honda-cx500turbo-4be06871b940-800.webp",
+            "1600": "/images/1982-honda-cx500turbo-4be06871b940-1600.webp"
+          },
+          "image": "/images/1982-honda-cx500turbo-4be06871b940-1600.webp",
+          "match": "approximate",
+          "reviewNote": "CX500 Turbo donnée 1981–1982 au Deutsches Zweiradmuseum Neckarsulm, vue latérale entière sur fond sombre. Plage de millésime et configuration de musée signalées ; ne prouve pas une première construction en 1982. Pas une CX650 Turbo ni une CX atmosphérique.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2026-12-31"
+        },
+        "gallery": [
+          {
+            "fileTitle": "File:Honda CX500 Turbo.jpg",
+            "pageId": 13799480,
+            "sourceSha1": "1507734675b096384b00daec887cefe61079173d",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Honda_CX500_Turbo.jpg/960px-Honda_CX500_Turbo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/29/Honda_CX500_Turbo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:Honda_CX500_Turbo.jpg",
+            "author": "Rikita",
+            "attribution": "",
+            "creditLine": "Own work",
+            "width": 1500,
+            "height": 1590,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY-SA 3.0",
+              "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+              "shareAlike": true,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "checkedAt": "2026-12-31T16:44:02.052189+00:00",
+            "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/2/29/Honda_CX500_Turbo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "originalImportedAt": "2026-12-31T16:44:02.052189+00:00",
+            "mediaKind": "photo",
+            "local": {
+              "480": "/images/1982-honda-cx500turbo-50f9e2094a4c-480.webp",
+              "800": "/images/1982-honda-cx500turbo-50f9e2094a4c-800.webp",
+              "1600": "/images/1982-honda-cx500turbo-50f9e2094a4c-1600.webp"
+            },
+            "image": "/images/1982-honda-cx500turbo-50f9e2094a4c-1600.webp",
+            "match": "approximate",
+            "reviewNote": "CX500 Turbo donnée 1981 au Honda Collection Hall, par Rikita, vue entière de trois quarts. Autre date annoncée que l’exemplaire 1982 documenté ; la légende n’est pas convertie en prototype ni en début de série. Pas de chiffres CX650 transférés.",
+            "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+            "reviewedAt": "2026-12-31"
+          }
+        ],
+        "photoStatus": "approximate",
+        "photoStatusNote": "CX500 Turbo donnée 1981–1982 au Deutsches Zweiradmuseum Neckarsulm, vue latérale entière sur fond sombre. Plage de millésime et configuration de musée signalées ; ne prouve pas une première construction en 1982. Pas une CX650 Turbo ni une CX atmosphérique."
+      },
+      "historical_manufacturer": null,
+      "documented_construction": {
+        "year": 1982,
+        "earliest": null,
+        "latest": null,
+        "precision": "exact",
+        "source_ids": [
+          "source-a9901e1b"
+        ],
+        "confidence": "A",
+        "verified": true,
+        "note": "Construction attestée pour 1982, sans déduction du premier prototype ou du début mondial de série."
+      }
+    },
+    {
+      "id": "1982-yamaha-xj650turbo",
+      "name": "XJ650 Turbo — modèle export 1982",
+      "aliases": [
+        "XJ 650 Turbo",
+        "XJ650T",
+        "Yamaha XJ650 Turbo — modèle export 1982"
+      ],
+      "manufacturer_id": "manufacturer-46c37742",
+      "brand_id": "brand-46c37742",
+      "origin_country": "Japon",
+      "category": "motorcycle",
+      "subcategory": "gasoline",
+      "propulsion": "gasoline",
+      "specializations": [
+        "road"
+      ],
+      "historical_status": "production",
+      "existence_verified": true,
+      "variant": null,
+      "edition": null,
+      "description": "La Yamaha XJ650 Turbo de 1982 est une routière carénée à quatre cylindres suralimentés. Son moteur de 653 cm³ conserve le refroidissement à air et des carburateurs, contrairement à plusieurs concurrentes à injection. Sa présentation au salon de Tokyo en 1981 est distinguée de la série export documentée pour 1982.",
+      "dates": {
+        "design_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "patent_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "prototype_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "production_start_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "production_end_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "commercialization_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        }
+      },
+      "technical": {
+        "engine_type": "Quatre cylindres en ligne quatre-temps DOHC deux soupapes, turbo à carburateurs",
+        "cylinders": 4,
+        "displacement_cc": 653,
+        "power_hp": 85,
+        "power_kw": 62.5,
+        "torque_nm": 73.6,
+        "cooling": "Air",
+        "transmission": null,
+        "gears": null,
+        "starting": null,
+        "top_speed_kmh": null,
+        "weight_kg": 225,
+        "chassis": null,
+        "brakes": null,
+        "length_mm": null,
+        "width_mm": null,
+        "height_mm": null,
+        "wheelbase_mm": null
+      },
+      "production": {
+        "units_built": null,
+        "manufacturing_countries": [],
+        "type": null,
+        "period_note": null,
+        "notes": null
+      },
+      "source_ids": [
+        "source-2ed029e0",
+        "source-4b3d4a86"
+      ],
+      "evidence": [
+        {
+          "id": "evidence-5b1e1ab1",
+          "field_path": "documented_construction",
+          "value": {
+            "year": 1982,
+            "earliest": null,
+            "latest": null,
+            "precision": "exact"
+          },
+          "source_ids": [
+            "source-2ed029e0"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-469ca2eb",
+          "field_path": "specializations",
+          "value": [
+            "road"
+          ],
+          "source_ids": [
+            "source-2ed029e0"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-9d97b37d",
+          "field_path": "presentation_date",
+          "value": {
+            "year": 1981,
+            "precision": "exact"
+          },
+          "source_ids": [
+            "source-2ed029e0"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-1cb2ee38",
+          "field_path": "technical.displacement_cc",
+          "value": 653,
+          "source_ids": [
+            "source-2ed029e0"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-5e5b47ff",
+          "field_path": "technical.cylinders",
+          "value": 4,
+          "source_ids": [
+            "source-2ed029e0"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-ae63443f",
+          "field_path": "technical.engine_type",
+          "value": "Quatre cylindres en ligne quatre-temps DOHC deux soupapes, turbo à carburateurs",
+          "source_ids": [
+            "source-2ed029e0"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-5ee269f",
+          "field_path": "technical.cooling",
+          "value": "Air",
+          "source_ids": [
+            "source-2ed029e0"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-f0a4793d",
+          "field_path": "technical.power_hp",
+          "value": 85,
+          "source_ids": [
+            "source-2ed029e0"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-69b2f365",
+          "field_path": "technical.power_kw",
+          "value": 62.5,
+          "source_ids": [
+            "source-2ed029e0"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-c099640c",
+          "field_path": "technical.torque_nm",
+          "value": 73.6,
+          "source_ids": [
+            "source-2ed029e0"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-b388ba8",
+          "field_path": "technical.weight_kg",
+          "value": 225,
+          "source_ids": [
+            "source-2ed029e0"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-6103762e",
+          "field_path": "name",
+          "value": "XJ650 Turbo — modèle export 1982",
+          "source_ids": [
+            "source-2ed029e0"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-46915492",
+          "field_path": "manufacturer_id",
+          "value": "manufacturer-46c37742",
+          "source_ids": [
+            "source-2ed029e0"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-4253afc2",
+          "field_path": "origin_country",
+          "value": "Japon",
+          "source_ids": [
+            "source-2ed029e0"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-3e8c5ce",
+          "field_path": "existence_verified",
+          "value": true,
+          "source_ids": [
+            "source-2ed029e0"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-c6d86c07",
+          "field_path": "historical_status",
+          "value": "production",
+          "source_ids": [
+            "source-2ed029e0"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-9a7b552",
+          "field_path": "category",
+          "value": "motorcycle",
+          "source_ids": [
+            "source-2ed029e0"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-d84bb10d",
+          "field_path": "subcategory",
+          "value": "gasoline",
+          "source_ids": [
+            "source-2ed029e0"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-2a8786e2",
+          "field_path": "propulsion",
+          "value": "gasoline",
+          "source_ids": [
+            "source-2ed029e0"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        }
+      ],
+      "contradictions": [],
+      "justifications": [
+        {
+          "code": "scope_of_specifications",
+          "note": "Yamaha : Production Model 1982 EXPORT, 653 cm³, quatre cylindres DOHC deux soupapes à air, turbo à carburateurs, 85 PS/62,5 kW, 73,6 Nm, poids 225 kg sans qualification sèche/équipée inventée. Présentation Tokyo 1981 distincte de construction 1982 ; premier prototype et bornes exactes inconnus. Ne pas copier les 90 horsepower/255 kg de la photo export 1983, une XJ650 atmosphérique ou le système turbo à injection montré séparément au salon. Boîte inconnue dans ce lot.",
+          "source_ids": [
+            "source-2ed029e0"
+          ]
+        }
+      ],
+      "relationships": [],
+      "confidence": {
+        "global": "A",
+        "dates": "A",
+        "technical": "A",
+        "production": "A"
+      },
+      "review": {
+        "status": "verified",
+        "reviewed_at": "2026-12-31",
+        "note": "Validation limitée aux faits renseignés et à l’identité de la version ; valeurs inconnues nulles, sources et dates indépendantes conservées."
+      },
+      "history": [
+        {
+          "at": "2026-12-31",
+          "action": "integrate_1982_1982",
+          "note": "Existence et version documentées avant insertion. Les fiches antérieures ne sont pas réécrites."
+        }
+      ],
+      "legacy": {
+        "id": "1982-yamaha-xj650turbo",
+        "brand": "Yamaha",
+        "model": "XJ650 Turbo — modèle export 1982",
+        "year": null,
+        "endYear": null,
+        "country": "Japon",
+        "category": "Vintage",
+        "description": "La Yamaha XJ650 Turbo de 1982 est une routière carénée à quatre cylindres suralimentés. Son moteur de 653 cm³ conserve le refroidissement à air et des carburateurs, contrairement à plusieurs concurrentes à injection. Sa présentation au salon de Tokyo en 1981 est distinguée de la série export documentée pour 1982.",
+        "sourcePage": "https://global.yamaha-motor.com/showroom/cp/collection/xj650turbo/",
+        "photo": {
+          "fileTitle": "File:1983 Yamaha XJ650L Seca Turbo at Greenwich, front right.jpg",
+          "pageId": 139163176,
+          "sourceSha1": "ab71581cf300ba57cbe003ea5ba5acbd4d2735bc",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/1983_Yamaha_XJ650L_Seca_Turbo_at_Greenwich%2C_front_right.jpg/960px-1983_Yamaha_XJ650L_Seca_Turbo_at_Greenwich%2C_front_right.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cd/1983_Yamaha_XJ650L_Seca_Turbo_at_Greenwich%2C_front_right.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:1983_Yamaha_XJ650L_Seca_Turbo_at_Greenwich,_front_right.jpg",
+          "author": "Mr.choppers",
+          "attribution": "",
+          "creditLine": "Own work",
+          "width": 3801,
+          "height": 3142,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "checkedAt": "2026-12-31T16:44:02.052189+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cd/1983_Yamaha_XJ650L_Seca_Turbo_at_Greenwich%2C_front_right.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2026-12-31T16:44:02.052189+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1982-yamaha-xj650turbo-8cf0c62632ed-480.webp",
+            "800": "/images/1982-yamaha-xj650turbo-8cf0c62632ed-800.webp",
+            "1600": "/images/1982-yamaha-xj650turbo-8cf0c62632ed-1600.webp"
+          },
+          "image": "/images/1982-yamaha-xj650turbo-8cf0c62632ed-1600.webp",
+          "match": "approximate",
+          "reviewNote": "XJ650L Seca Turbo export donnée 1983, par Mr.choppers, vue entière de trois quarts. Autre millésime ; 90 horsepower/255 kg de sa notice non transférés aux chiffres Yamaha export 1982. Casque sur la selle et CX650 Turbo voisine conservés ; pas une preuve de configuration initiale.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2026-12-31"
+        },
+        "image": "/images/1982-yamaha-xj650turbo-8cf0c62632ed-1600.webp",
+        "gallery": [],
+        "photoStatus": "approximate",
+        "photoStatusNote": "XJ650L Seca Turbo export donnée 1983, par Mr.choppers, vue entière de trois quarts. Autre millésime ; 90 horsepower/255 kg de sa notice non transférés aux chiffres Yamaha export 1982. Casque sur la selle et CX650 Turbo voisine conservés ; pas une preuve de configuration initiale."
+      },
+      "media": {
+        "photo": {
+          "fileTitle": "File:1983 Yamaha XJ650L Seca Turbo at Greenwich, front right.jpg",
+          "pageId": 139163176,
+          "sourceSha1": "ab71581cf300ba57cbe003ea5ba5acbd4d2735bc",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/1983_Yamaha_XJ650L_Seca_Turbo_at_Greenwich%2C_front_right.jpg/960px-1983_Yamaha_XJ650L_Seca_Turbo_at_Greenwich%2C_front_right.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cd/1983_Yamaha_XJ650L_Seca_Turbo_at_Greenwich%2C_front_right.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:1983_Yamaha_XJ650L_Seca_Turbo_at_Greenwich,_front_right.jpg",
+          "author": "Mr.choppers",
+          "attribution": "",
+          "creditLine": "Own work",
+          "width": 3801,
+          "height": 3142,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "checkedAt": "2026-12-31T16:44:02.052189+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cd/1983_Yamaha_XJ650L_Seca_Turbo_at_Greenwich%2C_front_right.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2026-12-31T16:44:02.052189+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1982-yamaha-xj650turbo-8cf0c62632ed-480.webp",
+            "800": "/images/1982-yamaha-xj650turbo-8cf0c62632ed-800.webp",
+            "1600": "/images/1982-yamaha-xj650turbo-8cf0c62632ed-1600.webp"
+          },
+          "image": "/images/1982-yamaha-xj650turbo-8cf0c62632ed-1600.webp",
+          "match": "approximate",
+          "reviewNote": "XJ650L Seca Turbo export donnée 1983, par Mr.choppers, vue entière de trois quarts. Autre millésime ; 90 horsepower/255 kg de sa notice non transférés aux chiffres Yamaha export 1982. Casque sur la selle et CX650 Turbo voisine conservés ; pas une preuve de configuration initiale.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2026-12-31"
+        },
+        "gallery": [],
+        "photoStatus": "approximate",
+        "photoStatusNote": "XJ650L Seca Turbo export donnée 1983, par Mr.choppers, vue entière de trois quarts. Autre millésime ; 90 horsepower/255 kg de sa notice non transférés aux chiffres Yamaha export 1982. Casque sur la selle et CX650 Turbo voisine conservés ; pas une preuve de configuration initiale."
+      },
+      "historical_manufacturer": null,
+      "documented_construction": {
+        "year": 1982,
+        "earliest": null,
+        "latest": null,
+        "precision": "exact",
+        "source_ids": [
+          "source-2ed029e0"
+        ],
+        "confidence": "A",
+        "verified": true,
+        "note": "Construction attestée pour 1982, sans déduction du premier prototype ou du début mondial de série."
+      },
+      "presentation_date": {
+        "year": 1981,
+        "earliest": null,
+        "latest": null,
+        "precision": "exact",
+        "source_ids": [
+          "source-2ed029e0"
+        ],
+        "confidence": "A",
+        "verified": true,
+        "note": "Présentation publique distincte de la date de fabrication de l’exemplaire."
+      }
+    },
+    {
+      "id": "1982-bmw-r80st",
+      "name": "R80 ST — routière Monolever",
+      "aliases": [
+        "R 80 ST",
+        "R80ST",
+        "BMW R80 ST — routière Monolever"
+      ],
+      "manufacturer_id": "manufacturer-b877221d",
+      "brand_id": "brand-b877221d",
+      "origin_country": "Allemagne",
+      "category": "motorcycle",
+      "subcategory": "gasoline",
+      "propulsion": "gasoline",
+      "specializations": [
+        "road"
+      ],
+      "historical_status": "production",
+      "existence_verified": true,
+      "variant": null,
+      "edition": null,
+      "description": "La BMW R80 ST est une routière construite de 1982 à 1984, apparentée à la R80 G/S. Sa roue avant de 19 pouces et ses réglages de partie-cycle privilégient la route. Le bicylindre à plat et la suspension arrière Monolever restent distincts de la G/S tout-terrain et des modèles Paralever ultérieurs.",
+      "dates": {
+        "design_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "patent_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "prototype_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "production_start_year": {
+          "year": 1982,
+          "earliest": null,
+          "latest": null,
+          "precision": "exact",
+          "source_ids": [
+            "source-6a9721e1"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "Construction attestée pour 1982, sans déduction du premier prototype ou du début mondial de série."
+        },
+        "production_end_year": {
+          "year": 1984,
+          "earliest": null,
+          "latest": null,
+          "precision": "exact",
+          "source_ids": [
+            "source-6a9721e1"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "Construction attestée pour 1982, sans déduction du premier prototype ou du début mondial de série."
+        },
+        "commercialization_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        }
+      },
+      "technical": {
+        "engine_type": "Bicylindre à plat quatre-temps OHV à deux soupapes",
+        "cylinders": 2,
+        "displacement_cc": 797.5,
+        "power_hp": 50,
+        "power_kw": 37,
+        "torque_nm": null,
+        "cooling": "Air",
+        "transmission": null,
+        "gears": 5,
+        "starting": null,
+        "top_speed_kmh": null,
+        "weight_kg": null,
+        "chassis": null,
+        "brakes": null,
+        "length_mm": null,
+        "width_mm": null,
+        "height_mm": null,
+        "wheelbase_mm": null
+      },
+      "production": {
+        "units_built": null,
+        "manufacturing_countries": [],
+        "type": null,
+        "period_note": null,
+        "notes": null
+      },
+      "source_ids": [
+        "source-6a9721e1",
+        "source-aade0d99",
+        "source-c1fec051",
+        "source-ec80d8c7"
+      ],
+      "evidence": [
+        {
+          "id": "evidence-a40b9f9e",
+          "field_path": "documented_construction",
+          "value": {
+            "year": 1982,
+            "earliest": null,
+            "latest": null,
+            "precision": "exact"
+          },
+          "source_ids": [
+            "source-6a9721e1"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-8b4c6aa2",
+          "field_path": "specializations",
+          "value": [
+            "road"
+          ],
+          "source_ids": [
+            "source-6a9721e1"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-e5c39753",
+          "field_path": "dates.production_start_year",
+          "value": {
+            "year": 1982,
+            "precision": "exact"
+          },
+          "source_ids": [
+            "source-6a9721e1"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-fd7a7bd6",
+          "field_path": "dates.production_end_year",
+          "value": {
+            "year": 1984,
+            "precision": "exact"
+          },
+          "source_ids": [
+            "source-6a9721e1"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-4b9a9899",
+          "field_path": "technical.displacement_cc",
+          "value": 797.5,
+          "source_ids": [
+            "source-6a9721e1"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-654bd06e",
+          "field_path": "technical.cylinders",
+          "value": 2,
+          "source_ids": [
+            "source-6a9721e1"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-3ece4a3b",
+          "field_path": "technical.engine_type",
+          "value": "Bicylindre à plat quatre-temps OHV à deux soupapes",
+          "source_ids": [
+            "source-6a9721e1"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-6d5f0c74",
+          "field_path": "technical.cooling",
+          "value": "Air",
+          "source_ids": [
+            "source-6a9721e1"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-f7ec67a4",
+          "field_path": "technical.gears",
+          "value": 5,
+          "source_ids": [
+            "source-6a9721e1"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-3e88eb50",
+          "field_path": "technical.power_hp",
+          "value": 50,
+          "source_ids": [
+            "source-6a9721e1"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-140b3f99",
+          "field_path": "technical.power_kw",
+          "value": 37,
+          "source_ids": [
+            "source-6a9721e1"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-c424810d",
+          "field_path": "name",
+          "value": "R80 ST — routière Monolever",
+          "source_ids": [
+            "source-6a9721e1"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-5aaab5f2",
+          "field_path": "manufacturer_id",
+          "value": "manufacturer-b877221d",
+          "source_ids": [
+            "source-6a9721e1"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-74824a69",
+          "field_path": "origin_country",
+          "value": "Allemagne",
+          "source_ids": [
+            "source-6a9721e1"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-7e3c1a0d",
+          "field_path": "existence_verified",
+          "value": true,
+          "source_ids": [
+            "source-6a9721e1"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-518a6182",
+          "field_path": "historical_status",
+          "value": "production",
+          "source_ids": [
+            "source-6a9721e1"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-94d6c5e9",
+          "field_path": "category",
+          "value": "motorcycle",
+          "source_ids": [
+            "source-6a9721e1"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-ffaee840",
+          "field_path": "subcategory",
+          "value": "gasoline",
+          "source_ids": [
+            "source-6a9721e1"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-dd4ad989",
+          "field_path": "propulsion",
+          "value": "gasoline",
+          "source_ids": [
+            "source-6a9721e1"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        }
+      ],
+      "contradictions": [],
+      "justifications": [
+        {
+          "code": "scope_of_specifications",
+          "note": "Période 1982–1984 recoupée entre club B et BMW Classic A. Page BMW signale explicitement un contenu créé avec IA : ne pas l’utiliser seule, limites éditoriales conservées. BMW 797,5 cm³/37 kW (50 hp), club 798 arrondis/50 HP/cinq rapports ; valeurs sans conversion hp/PS inventée. Architecture quatre-temps à air complétée par Wikipédia C. Poids club 198 kg non qualifié contre Wikipédia sec : masse structurée inconnue, pas de qualification déduite. Alésage club 84,4 contre 84,8 ailleurs non transféré. Pas de R80 G/S id8, GS Paralever ou R80 routière ultérieure fusionnée. Prototype et premier jour de fabrication inconnus.",
+          "source_ids": [
+            "source-6a9721e1",
+            "source-aade0d99",
+            "source-c1fec051"
+          ]
+        }
+      ],
+      "relationships": [],
+      "confidence": {
+        "global": "B",
+        "dates": "B",
+        "technical": "B",
+        "production": "B"
+      },
+      "review": {
+        "status": "verified",
+        "reviewed_at": "2026-12-31",
+        "note": "Validation limitée aux faits renseignés et à l’identité de la version ; valeurs inconnues nulles, sources et dates indépendantes conservées."
+      },
+      "history": [
+        {
+          "at": "2026-12-31",
+          "action": "integrate_1982_1982",
+          "note": "Existence et version documentées avant insertion. Les fiches antérieures ne sont pas réécrites."
+        }
+      ],
+      "legacy": {
+        "id": "1982-bmw-r80st",
+        "brand": "BMW",
+        "model": "R80 ST — routière Monolever",
+        "year": null,
+        "endYear": null,
+        "country": "Allemagne",
+        "category": "Vintage",
+        "description": "La BMW R80 ST est une routière construite de 1982 à 1984, apparentée à la R80 G/S. Sa roue avant de 19 pouces et ses réglages de partie-cycle privilégient la route. Le bicylindre à plat et la suspension arrière Monolever restent distincts de la G/S tout-terrain et des modèles Paralever ultérieurs.",
+        "sourcePage": "https://vintagebmw.org/model-lookup/?model=R80ST&model_info=BMW+R80ST+documentation+and+specifications",
+        "photo": {
+          "fileTitle": "File:000 1983 OGAR5 BMW 80ST.jpg",
+          "pageId": 49087375,
+          "sourceSha1": "9346c5a536e3b54a63d754eef229916c22a39867",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/000_1983_OGAR5_BMW_80ST.jpg/960px-000_1983_OGAR5_BMW_80ST.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/be/000_1983_OGAR5_BMW_80ST.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:000_1983_OGAR5_BMW_80ST.jpg",
+          "author": "Jimmykreislauf",
+          "attribution": "",
+          "creditLine": "Own work",
+          "width": 1743,
+          "height": 1201,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "checkedAt": "2026-12-31T16:44:02.052189+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/b/be/000_1983_OGAR5_BMW_80ST.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2026-12-31T16:44:02.052189+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1982-bmw-r80st-0427a0afd863-480.webp",
+            "800": "/images/1982-bmw-r80st-0427a0afd863-800.webp",
+            "1600": "/images/1982-bmw-r80st-0427a0afd863-1600.webp"
+          },
+          "image": "/images/1982-bmw-r80st-0427a0afd863-1600.webp",
+          "match": "exact",
+          "reviewNote": "BMW R80 ST donnée modèle 1982 photographié en juin 1983, par Jimmykreislauf. Vue latérale avec porte-bagages proche du bord, aspect photographique d’époque ; année de prise de vue séparée du millésime annoncé. Pas une G/S id8, GS Paralever ou R80 Monolever ultérieure ; chaque accessoire non certifié.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2026-12-31"
+        },
+        "image": "/images/1982-bmw-r80st-0427a0afd863-1600.webp",
+        "gallery": [],
+        "photoStatus": "exact",
+        "photoStatusNote": "BMW R80 ST donnée modèle 1982 photographié en juin 1983, par Jimmykreislauf. Vue latérale avec porte-bagages proche du bord, aspect photographique d’époque ; année de prise de vue séparée du millésime annoncé. Pas une G/S id8, GS Paralever ou R80 Monolever ultérieure ; chaque accessoire non certifié."
+      },
+      "media": {
+        "photo": {
+          "fileTitle": "File:000 1983 OGAR5 BMW 80ST.jpg",
+          "pageId": 49087375,
+          "sourceSha1": "9346c5a536e3b54a63d754eef229916c22a39867",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/000_1983_OGAR5_BMW_80ST.jpg/960px-000_1983_OGAR5_BMW_80ST.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/be/000_1983_OGAR5_BMW_80ST.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:000_1983_OGAR5_BMW_80ST.jpg",
+          "author": "Jimmykreislauf",
+          "attribution": "",
+          "creditLine": "Own work",
+          "width": 1743,
+          "height": 1201,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "checkedAt": "2026-12-31T16:44:02.052189+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/b/be/000_1983_OGAR5_BMW_80ST.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2026-12-31T16:44:02.052189+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1982-bmw-r80st-0427a0afd863-480.webp",
+            "800": "/images/1982-bmw-r80st-0427a0afd863-800.webp",
+            "1600": "/images/1982-bmw-r80st-0427a0afd863-1600.webp"
+          },
+          "image": "/images/1982-bmw-r80st-0427a0afd863-1600.webp",
+          "match": "exact",
+          "reviewNote": "BMW R80 ST donnée modèle 1982 photographié en juin 1983, par Jimmykreislauf. Vue latérale avec porte-bagages proche du bord, aspect photographique d’époque ; année de prise de vue séparée du millésime annoncé. Pas une G/S id8, GS Paralever ou R80 Monolever ultérieure ; chaque accessoire non certifié.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2026-12-31"
+        },
+        "gallery": [],
+        "photoStatus": "exact",
+        "photoStatusNote": "BMW R80 ST donnée modèle 1982 photographié en juin 1983, par Jimmykreislauf. Vue latérale avec porte-bagages proche du bord, aspect photographique d’époque ; année de prise de vue séparée du millésime annoncé. Pas une G/S id8, GS Paralever ou R80 Monolever ultérieure ; chaque accessoire non certifié."
+      },
+      "historical_manufacturer": null,
+      "documented_construction": {
+        "year": 1982,
+        "earliest": null,
+        "latest": null,
+        "precision": "exact",
+        "source_ids": [
+          "source-6a9721e1"
+        ],
+        "confidence": "B",
+        "verified": true,
+        "note": "Construction attestée pour 1982, sans déduction du premier prototype ou du début mondial de série."
+      }
     }
   ],
   "manufacturers": [
@@ -184552,6 +186554,260 @@
         "1981-kawasaki-gpz1100:media"
       ],
       "notes": "Droits et identification du fichier, pas une preuve des spécifications mécaniques."
+    },
+    {
+      "id": "source-47177c06",
+      "url": "https://global.honda/jp/news/1982/2820324.html",
+      "title": "Honda — VF750 Sabre et Magna, communiqué du 24 mars 1982",
+      "organization": "Honda Motor",
+      "author": null,
+      "published_at": "1982-03-24",
+      "consulted_at": "2026-12-31",
+      "reliability": "A",
+      "type": "archive",
+      "confirmed_fields": [
+        "1982-honda-vf750s:documented_construction",
+        "1982-honda-vf750s:specializations",
+        "1982-honda-vf750s:dates.commercialization_year",
+        "1982-honda-vf750s:technical.displacement_cc",
+        "1982-honda-vf750s:technical.cylinders",
+        "1982-honda-vf750s:technical.engine_type",
+        "1982-honda-vf750s:technical.cooling",
+        "1982-honda-vf750s:technical.power_hp",
+        "1982-honda-vf750s:technical.gears",
+        "1982-honda-vf750s:technical.starting",
+        "1982-honda-vf750s:technical.weight_kg",
+        "1982-honda-vf750s:name",
+        "1982-honda-vf750s:manufacturer_id",
+        "1982-honda-vf750s:origin_country",
+        "1982-honda-vf750s:existence_verified",
+        "1982-honda-vf750s:historical_status",
+        "1982-honda-vf750s:category",
+        "1982-honda-vf750s:subcategory",
+        "1982-honda-vf750s:propulsion"
+      ],
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    {
+      "id": "source-eb892852",
+      "title": "File:Honda VF750 saber.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Honda_VF750_saber.jpg",
+      "author": "Rikita",
+      "organization": "Wikimedia Commons",
+      "published_at": null,
+      "consulted_at": "2026-12-31T16:44:02.052189+00:00",
+      "type": "iconographic",
+      "reliability": "C",
+      "confirmed_fields": [
+        "1982-honda-vf750s:media"
+      ],
+      "notes": "Droits et identification du fichier, pas une preuve des spécifications mécaniques."
+    },
+    {
+      "id": "source-a9901e1b",
+      "url": "https://collection.sciencemuseumgroup.org.uk/objects/co24586/honda-cx500-turbo-motorcycle",
+      "title": "Science Museum Group — CX500 Turbo construite en 1982, objet 1982-1069",
+      "organization": "Science Museum Group",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-31",
+      "reliability": "A",
+      "type": "museum",
+      "confirmed_fields": [
+        "1982-honda-cx500turbo:documented_construction",
+        "1982-honda-cx500turbo:specializations",
+        "1982-honda-cx500turbo:technical.displacement_cc",
+        "1982-honda-cx500turbo:technical.cylinders",
+        "1982-honda-cx500turbo:technical.engine_type",
+        "1982-honda-cx500turbo:technical.cooling",
+        "1982-honda-cx500turbo:name",
+        "1982-honda-cx500turbo:manufacturer_id",
+        "1982-honda-cx500turbo:origin_country",
+        "1982-honda-cx500turbo:existence_verified",
+        "1982-honda-cx500turbo:historical_status",
+        "1982-honda-cx500turbo:category",
+        "1982-honda-cx500turbo:subcategory",
+        "1982-honda-cx500turbo:propulsion"
+      ],
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    {
+      "id": "source-8bd8e2f2",
+      "url": "https://stfrancismotorcyclemuseum.org/1982-honda-cx500-turbo",
+      "title": "St Francis Motorcycle Museum — CX500TC 1982, tableau et contradictions internes",
+      "organization": "St Francis Motorcycle Museum",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-31",
+      "reliability": "B",
+      "type": "museum",
+      "confirmed_fields": [],
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    {
+      "id": "source-3752674e",
+      "url": "https://en.wikipedia.org/wiki/Honda_CX_series",
+      "title": "Wikipédia — famille CX, complément de cylindrée et architecture, pas preuve principale de construction",
+      "organization": "Wikipédia",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-31",
+      "reliability": "C",
+      "type": "secondary",
+      "confirmed_fields": [],
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    {
+      "id": "source-79d804c7",
+      "title": "File:1981-1982 Honda CX 500 Turbo.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:1981-1982_Honda_CX_500_Turbo.jpg",
+      "author": "Zweiradmuseum Neckarsulm",
+      "organization": "Wikimedia Commons",
+      "published_at": null,
+      "consulted_at": "2026-12-31T16:44:02.052189+00:00",
+      "type": "iconographic",
+      "reliability": "C",
+      "confirmed_fields": [
+        "1982-honda-cx500turbo:media"
+      ],
+      "notes": "Droits et identification du fichier, pas une preuve des spécifications mécaniques."
+    },
+    {
+      "id": "source-2d9666dd",
+      "title": "File:Honda CX500 Turbo.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Honda_CX500_Turbo.jpg",
+      "author": "Rikita",
+      "organization": "Wikimedia Commons",
+      "published_at": null,
+      "consulted_at": "2026-12-31T16:44:02.052189+00:00",
+      "type": "iconographic",
+      "reliability": "C",
+      "confirmed_fields": [
+        "1982-honda-cx500turbo:media"
+      ],
+      "notes": "Droits et identification du fichier, pas une preuve des spécifications mécaniques."
+    },
+    {
+      "id": "source-2ed029e0",
+      "url": "https://global.yamaha-motor.com/showroom/cp/collection/xj650turbo/",
+      "title": "Yamaha Communication Plaza — XJ650 Turbo, modèle de série export 1982",
+      "organization": "Yamaha Motor",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-31",
+      "reliability": "A",
+      "type": "archive",
+      "confirmed_fields": [
+        "1982-yamaha-xj650turbo:documented_construction",
+        "1982-yamaha-xj650turbo:specializations",
+        "1982-yamaha-xj650turbo:presentation_date",
+        "1982-yamaha-xj650turbo:technical.displacement_cc",
+        "1982-yamaha-xj650turbo:technical.cylinders",
+        "1982-yamaha-xj650turbo:technical.engine_type",
+        "1982-yamaha-xj650turbo:technical.cooling",
+        "1982-yamaha-xj650turbo:technical.power_hp",
+        "1982-yamaha-xj650turbo:technical.power_kw",
+        "1982-yamaha-xj650turbo:technical.torque_nm",
+        "1982-yamaha-xj650turbo:technical.weight_kg",
+        "1982-yamaha-xj650turbo:name",
+        "1982-yamaha-xj650turbo:manufacturer_id",
+        "1982-yamaha-xj650turbo:origin_country",
+        "1982-yamaha-xj650turbo:existence_verified",
+        "1982-yamaha-xj650turbo:historical_status",
+        "1982-yamaha-xj650turbo:category",
+        "1982-yamaha-xj650turbo:subcategory",
+        "1982-yamaha-xj650turbo:propulsion"
+      ],
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    {
+      "id": "source-4b3d4a86",
+      "title": "File:1983 Yamaha XJ650L Seca Turbo at Greenwich, front right.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:1983_Yamaha_XJ650L_Seca_Turbo_at_Greenwich,_front_right.jpg",
+      "author": "Mr.choppers",
+      "organization": "Wikimedia Commons",
+      "published_at": null,
+      "consulted_at": "2026-12-31T16:44:02.052189+00:00",
+      "type": "iconographic",
+      "reliability": "C",
+      "confirmed_fields": [
+        "1982-yamaha-xj650turbo:media"
+      ],
+      "notes": "Droits et identification du fichier, pas une preuve des spécifications mécaniques."
+    },
+    {
+      "id": "source-6a9721e1",
+      "url": "https://vintagebmw.org/model-lookup/?model=R80ST&model_info=BMW+R80ST+documentation+and+specifications",
+      "title": "Vintage BMW Motorcycle Owners — R80ST, millésimes de production 1982–1984",
+      "organization": "Vintage BMW Motorcycle Owners",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-31",
+      "reliability": "B",
+      "type": "secondary",
+      "confirmed_fields": [
+        "1982-bmw-r80st:documented_construction",
+        "1982-bmw-r80st:specializations",
+        "1982-bmw-r80st:dates.production_start_year",
+        "1982-bmw-r80st:dates.production_end_year",
+        "1982-bmw-r80st:technical.displacement_cc",
+        "1982-bmw-r80st:technical.cylinders",
+        "1982-bmw-r80st:technical.engine_type",
+        "1982-bmw-r80st:technical.cooling",
+        "1982-bmw-r80st:technical.gears",
+        "1982-bmw-r80st:technical.power_hp",
+        "1982-bmw-r80st:technical.power_kw",
+        "1982-bmw-r80st:name",
+        "1982-bmw-r80st:manufacturer_id",
+        "1982-bmw-r80st:origin_country",
+        "1982-bmw-r80st:existence_verified",
+        "1982-bmw-r80st:historical_status",
+        "1982-bmw-r80st:category",
+        "1982-bmw-r80st:subcategory",
+        "1982-bmw-r80st:propulsion"
+      ],
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    {
+      "id": "source-aade0d99",
+      "url": "https://www.bmwgroup-classic.com/en/models/bmw-motorcycle-classics/product-description-page.md-638-1.bmw-r-80-st.html",
+      "title": "BMW Classic — R80 ST 1982–1984 ; contenu annoncé créé avec IA, recoupé",
+      "organization": "BMW Group",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-31",
+      "reliability": "A",
+      "type": "archive",
+      "confirmed_fields": [],
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    {
+      "id": "source-c1fec051",
+      "url": "https://fr.wikipedia.org/wiki/BMW_R_80_ST",
+      "title": "Wikipédia — R80 ST, complément architecture et réserves de poids",
+      "organization": "Wikipédia",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-31",
+      "reliability": "C",
+      "type": "secondary",
+      "confirmed_fields": [],
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    {
+      "id": "source-ec80d8c7",
+      "title": "File:000 1983 OGAR5 BMW 80ST.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:000_1983_OGAR5_BMW_80ST.jpg",
+      "author": "Jimmykreislauf",
+      "organization": "Wikimedia Commons",
+      "published_at": null,
+      "consulted_at": "2026-12-31T16:44:02.052189+00:00",
+      "type": "iconographic",
+      "reliability": "C",
+      "confirmed_fields": [
+        "1982-bmw-r80st:media"
+      ],
+      "notes": "Droits et identification du fichier, pas une preuve des spécifications mécaniques."
     }
   ],
   "redirects": {},
@@ -187664,6 +189920,42 @@
         "construction-1981-1978-honda-cbx"
       ],
       "note": "Continuités de construction documentées, sans réécrire les fiches antérieures."
+    },
+    {
+      "at": "2026-12-31T16:46:59.067Z",
+      "action": "insert_vehicle",
+      "vehicle_id": "1982-honda-vf750s"
+    },
+    {
+      "at": "2026-12-31T16:46:59.122Z",
+      "action": "insert_vehicle",
+      "vehicle_id": "1982-honda-cx500turbo"
+    },
+    {
+      "at": "2026-12-31T16:46:59.175Z",
+      "action": "insert_vehicle",
+      "vehicle_id": "1982-yamaha-xj650turbo"
+    },
+    {
+      "at": "2026-12-31T16:46:59.229Z",
+      "action": "insert_vehicle",
+      "vehicle_id": "1982-bmw-r80st"
+    },
+    {
+      "at": "2026-12-31",
+      "action": "append_research_batch",
+      "batch_id": "historical-1982-v1",
+      "note": "7 références de travail ; les entrées non documentées sont des candidates séparées, pas des véhicules validés."
+    },
+    {
+      "at": "2026-12-31",
+      "action": "append_annual_construction",
+      "attestation_ids": [
+        "construction-1982-1976-bmw-r100rs",
+        "construction-1982-1977-kawasaki-z650",
+        "construction-1982-1978-honda-cbx"
+      ],
+      "note": "Continuités de construction documentées, sans réécrire les fiches antérieures."
     }
   ],
   "legacy_archive": [
@@ -188900,7 +191192,7 @@
       "photoStatusNote": "Document ancien du projet Butler, daté vers 1885 par Commons ; variante précoce, à distinguer de la construction documentée en 1888."
     }
   ],
-  "catalogue_release": "historical-1981-v1",
+  "catalogue_release": "historical-1982-v1",
   "research_batches": [
     {
       "id": "historical-1890-1900-v1",
@@ -318602,6 +320894,120 @@
           ]
         }
       ]
+    },
+    {
+      "id": "historical-1982-v1",
+      "title": "Inventaire annuel 1982",
+      "start": 1982,
+      "end": 1982,
+      "consulted_at": "2026-12-31",
+      "references": [
+        {
+          "reference": "001",
+          "name": "Honda VF750S Sabre — première version japonaise",
+          "requested_year": "1982",
+          "region": "Japon",
+          "decision": "added",
+          "assessment": "confirmed",
+          "vehicle_id": "1982-honda-vf750s",
+          "group": "motorcycle",
+          "note": "La Honda VF750 Sabre est commercialisée au Japon le 1er avril 1982. Son V4 à liquide de 748 cm³ et ses équipements électroniques marquent une nouvelle direction pour la marque. Sa configuration routière et sa suspension Pro-Link sont distinguées de celles de la Magna custom et de la VF750F sportive.",
+          "reviewed_at": "2026-12-31",
+          "source_ids": [
+            "source-47177c06"
+          ]
+        },
+        {
+          "reference": "002",
+          "name": "Honda CX500 Turbo — série documentée en 1982",
+          "requested_year": "1982",
+          "region": "Japon",
+          "decision": "added",
+          "assessment": "confirmed",
+          "vehicle_id": "1982-honda-cx500turbo",
+          "group": "motorcycle",
+          "note": "La Honda CX500 Turbo associe un bicylindre en V refroidi par liquide à la suralimentation et à une injection pilotée électroniquement. Un exemplaire construit en 1982 est documenté par le Science Museum Group. Le grand carénage et la partie-cycle spécifique distinguent cette machine de la CX500 atmosphérique et de la CX650 Turbo suivante.",
+          "reviewed_at": "2026-12-31",
+          "source_ids": [
+            "source-a9901e1b"
+          ]
+        },
+        {
+          "reference": "003",
+          "name": "Yamaha XJ650 Turbo — modèle export 1982",
+          "requested_year": "1982",
+          "region": "Japon",
+          "decision": "added",
+          "assessment": "confirmed",
+          "vehicle_id": "1982-yamaha-xj650turbo",
+          "group": "motorcycle",
+          "note": "La Yamaha XJ650 Turbo de 1982 est une routière carénée à quatre cylindres suralimentés. Son moteur de 653 cm³ conserve le refroidissement à air et des carburateurs, contrairement à plusieurs concurrentes à injection. Sa présentation au salon de Tokyo en 1981 est distinguée de la série export documentée pour 1982.",
+          "reviewed_at": "2026-12-31",
+          "source_ids": [
+            "source-2ed029e0"
+          ]
+        },
+        {
+          "reference": "004",
+          "name": "BMW R80 ST — routière Monolever",
+          "requested_year": "1982",
+          "region": "Allemagne",
+          "decision": "added",
+          "assessment": "confirmed",
+          "vehicle_id": "1982-bmw-r80st",
+          "group": "motorcycle",
+          "note": "La BMW R80 ST est une routière construite de 1982 à 1984, apparentée à la R80 G/S. Sa roue avant de 19 pouces et ses réglages de partie-cycle privilégient la route. Le bicylindre à plat et la suspension arrière Monolever restent distincts de la G/S tout-terrain et des modèles Paralever ultérieurs.",
+          "reviewed_at": "2026-12-31",
+          "source_ids": [
+            "source-6a9721e1"
+          ]
+        },
+        {
+          "reference": "005",
+          "name": "R 100 RS — première série à deux amortisseurs",
+          "requested_year": "1982",
+          "region": "Allemagne",
+          "decision": "existing",
+          "assessment": "existing",
+          "vehicle_id": "1976-bmw-r100rs",
+          "group": "motorcycle",
+          "note": "Période vérifiée 1976–1984 comprenant 1982, sans nouvelle fiche ni caractéristiques initiales projetées.",
+          "reviewed_at": "2026-12-31",
+          "source_ids": [
+            "source-d25b83f9"
+          ]
+        },
+        {
+          "reference": "006",
+          "name": "Z650 B1 — quatre cylindres historique",
+          "requested_year": "1982",
+          "region": "Japon",
+          "decision": "existing",
+          "assessment": "existing",
+          "vehicle_id": "1977-kawasaki-z650",
+          "group": "motorcycle",
+          "note": "Période vérifiée 1976–1983 comprenant 1982, sans nouvelle fiche ni caractéristiques initiales projetées.",
+          "reviewed_at": "2026-12-31",
+          "source_ids": [
+            "source-349212f2"
+          ]
+        },
+        {
+          "reference": "007",
+          "name": "CBX 1000 — première série six cylindres",
+          "requested_year": "1982",
+          "region": "Japon",
+          "decision": "existing",
+          "assessment": "existing",
+          "vehicle_id": "1978-honda-cbx",
+          "group": "motorcycle",
+          "note": "Période vérifiée 1978–1982 comprenant 1982, sans nouvelle fiche ni caractéristiques initiales projetées.",
+          "reviewed_at": "2026-12-31",
+          "source_ids": [
+            "source-27d4bdfc"
+          ]
+        }
+      ]
     }
   ],
   "construction_attestations": [
@@ -328835,6 +331241,87 @@
       ],
       "note": "Période vérifiée 1978–1982 comprenant 1981, sans nouvelle fiche ni caractéristiques initiales projetées.",
       "recorded_at": "2026-12-30"
+    },
+    {
+      "id": "construction-1982-1976-bmw-r100rs",
+      "vehicle_id": "1976-bmw-r100rs",
+      "verified": true,
+      "date": {
+        "year": 1982,
+        "earliest": null,
+        "latest": null,
+        "precision": "exact",
+        "source_ids": [
+          "source-d25b83f9"
+        ],
+        "confidence": "A",
+        "verified": true,
+        "note": "Période vérifiée 1976–1984 comprenant 1982, sans nouvelle fiche ni caractéristiques initiales projetées."
+      },
+      "source_ids": [
+        "source-d25b83f9"
+      ],
+      "confidence": "A",
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "Période vérifiée 1976–1984 comprenant 1982, sans nouvelle fiche ni caractéristiques initiales projetées.",
+      "recorded_at": "2026-12-31"
+    },
+    {
+      "id": "construction-1982-1977-kawasaki-z650",
+      "vehicle_id": "1977-kawasaki-z650",
+      "verified": true,
+      "date": {
+        "year": 1982,
+        "earliest": null,
+        "latest": null,
+        "precision": "exact",
+        "source_ids": [
+          "source-349212f2"
+        ],
+        "confidence": "B",
+        "verified": true,
+        "note": "Période vérifiée 1976–1983 comprenant 1982, sans nouvelle fiche ni caractéristiques initiales projetées."
+      },
+      "source_ids": [
+        "source-349212f2"
+      ],
+      "confidence": "B",
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "Période vérifiée 1976–1983 comprenant 1982, sans nouvelle fiche ni caractéristiques initiales projetées.",
+      "recorded_at": "2026-12-31"
+    },
+    {
+      "id": "construction-1982-1978-honda-cbx",
+      "vehicle_id": "1978-honda-cbx",
+      "verified": true,
+      "date": {
+        "year": 1982,
+        "earliest": null,
+        "latest": null,
+        "precision": "exact",
+        "source_ids": [
+          "source-27d4bdfc"
+        ],
+        "confidence": "A",
+        "verified": true,
+        "note": "Période vérifiée 1978–1982 comprenant 1982, sans nouvelle fiche ni caractéristiques initiales projetées."
+      },
+      "source_ids": [
+        "source-27d4bdfc"
+      ],
+      "confidence": "A",
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "Période vérifiée 1978–1982 comprenant 1982, sans nouvelle fiche ni caractéristiques initiales projetées.",
+      "recorded_at": "2026-12-31"
     }
   ]
 }

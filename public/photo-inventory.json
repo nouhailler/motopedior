@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T20:21:58.922275+00:00",
+  "generatedAt": "2026-12-31T16:44:02.052189+00:00",
   "models": [
     {
       "modelId": "1",
@@ -60881,6 +60881,904 @@
               }
             },
             "checkedAt": "2026-12-30T20:21:58.922275+00:00"
+          }
+        }
+      ]
+    },
+    {
+      "modelId": "1982-honda-vf750s",
+      "brand": "Honda",
+      "model": "VF750S Sabre — première version japonaise",
+      "status": "exact",
+      "note": "VF750 Sabre donnée 1982 au Honda Collection Hall, par Rikita, vue entière. V4 routière sans carénage ; la moto voisine n’est pas le modèle décrit. Éclairage de musée en contre-jour, authenticité de chaque pièce non certifiée. Pas une V65, Magna ou Interceptor.",
+      "reviewedAt": "2026-12-31",
+      "files": [
+        {
+          "fileTitle": "File:Honda VF750 saber.jpg",
+          "match": "exact",
+          "approved": true,
+          "reviewNote": "VF750 Sabre donnée 1982 au Honda Collection Hall, par Rikita, vue entière. V4 routière sans carénage ; la moto voisine n’est pas le modèle décrit. Éclairage de musée en contre-jour, authenticité de chaque pièce non certifiée. Pas une V65, Magna ou Interceptor.",
+          "reason": "Licence et auteur identifiés dans extmetadata",
+          "photo": {
+            "fileTitle": "File:Honda VF750 saber.jpg",
+            "pageId": 176259085,
+            "query": null,
+            "sourceSha1": "de86e76cb9f86d54b84461d4a20d689392a373c0",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Honda_VF750_saber.jpg/960px-Honda_VF750_saber.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/10/Honda_VF750_saber.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:Honda_VF750_saber.jpg",
+            "author": "Rikita",
+            "attribution": "",
+            "creditLine": "Own work",
+            "description": "Honda VF750 saber 1982 ,at the Honda Collection Hall",
+            "width": 6016,
+            "height": 4016,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY 4.0",
+              "url": "https://creativecommons.org/licenses/by/4.0/",
+              "shareAlike": false,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "metadata": {
+              "DateTime": {
+                "value": "2025-10-07 10:13:58",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Honda VF750 saber",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Self-published work|1980s Honda motorcycles in the Honda Collection Hall|Honda VF750S",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Honda VF750 saber 1982 ,at the Honda Collection Hall",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2025-09-25 10:18:45",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Rikita\" title=\"User:Rikita\">Rikita</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "checkedAt": "2026-12-31T16:44:02.052189+00:00"
+          }
+        },
+        {
+          "fileTitle": "File:Honda Sabre V4.JPG",
+          "match": "none",
+          "approved": false,
+          "reviewNote": "V65 de plus grosse cylindrée avec carénage adaptable, pas la VF750S 1982.",
+          "reason": "Correspondance non validée",
+          "photo": {
+            "fileTitle": "File:Honda Sabre V4.JPG",
+            "pageId": 6919060,
+            "query": null,
+            "sourceSha1": "dc7bcd98c78d943152788a998a728b832fddc817",
+            "thumbnailUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Honda_Sabre_V4.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Honda_Sabre_V4.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:Honda_Sabre_V4.JPG",
+            "author": "Pi3832 at English Wikipedia",
+            "attribution": "",
+            "creditLine": "Transferred from en.wikipedia to Commons by Off2riorob using CommonsHelper .",
+            "description": "V65 Sabre with Rifle fairing, photographed at Hunt's Lodge in 2006 by Michael J. Freeman -- Pi3832 19:24, 24 July 2006 (UTC)",
+            "width": 835,
+            "height": 637,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "Public domain",
+              "url": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+              "shareAlike": false,
+              "attributionRequired": false,
+              "reason": "Domaine public ou CC0 identifié dans extmetadata"
+            },
+            "metadata": {
+              "DateTime": {
+                "value": "2009-06-01 17:52:48",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Honda Sabre V4",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "PD-user|Honda VF750S",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "V65 Sabre with Rifle fairing, photographed at <a rel=\"nofollow\" class=\"external text\" href=\"http://www.huntslodge.com/\">Hunt's Lodge</a> in 2006 by Michael J. Freeman --<a href=\"https://en.wikipedia.org/wiki/User:Pi3832\" class=\"extiw\" title=\"en:User:Pi3832\">Pi3832</a> 19:24, 24 July 2006 (UTC)",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "24 July 2006 (original upload date)",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<bdi lang=\"en\" dir=\"ltr\">Transferred from <span class=\"plainlinks\"><a class=\"external text\" data-mw-original-href=\"//en.wikipedia.org\" href=\"https://en.wikipedia.org\">en.wikipedia</a></span> to Commons by <a href=\"//commons.wikimedia.org/wiki/User:Off2riorob\" title=\"User:Off2riorob\">Off2riorob</a> using <a href=\"https://iw.toolforge.org/commonshelper/\" class=\"extiw\" title=\"toollabs:commonshelper/\">CommonsHelper</a>.</bdi>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"https://en.wikipedia.org/wiki/User:Pi3832\" class=\"extiw\" title=\"wikipedia:User:Pi3832\">Pi3832</a> at <a href=\"https://en.wikipedia.org/wiki/\" class=\"extiw\" title=\"wikipedia:\">English Wikipedia</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "checkedAt": "2026-12-31T16:44:02.052189+00:00"
+          }
+        }
+      ]
+    },
+    {
+      "modelId": "1982-honda-cx500turbo",
+      "brand": "Honda",
+      "model": "CX500 Turbo — série documentée en 1982",
+      "status": "approximate",
+      "note": "CX500 Turbo donnée 1981–1982 au Deutsches Zweiradmuseum Neckarsulm, vue latérale entière sur fond sombre. Plage de millésime et configuration de musée signalées ; ne prouve pas une première construction en 1982. Pas une CX650 Turbo ni une CX atmosphérique.",
+      "reviewedAt": "2026-12-31",
+      "files": [
+        {
+          "fileTitle": "File:1981-1982 Honda CX 500 Turbo.jpg",
+          "match": "approximate",
+          "approved": true,
+          "reviewNote": "CX500 Turbo donnée 1981–1982 au Deutsches Zweiradmuseum Neckarsulm, vue latérale entière sur fond sombre. Plage de millésime et configuration de musée signalées ; ne prouve pas une première construction en 1982. Pas une CX650 Turbo ni une CX atmosphérique.",
+          "reason": "Licence et auteur identifiés dans extmetadata",
+          "photo": {
+            "fileTitle": "File:1981-1982 Honda CX 500 Turbo.jpg",
+            "pageId": 104398760,
+            "query": null,
+            "sourceSha1": "18d94a1ae2bb19bb050704ca1899f7fee785ca99",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/1981-1982_Honda_CX_500_Turbo.jpg/960px-1981-1982_Honda_CX_500_Turbo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a2/1981-1982_Honda_CX_500_Turbo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:1981-1982_Honda_CX_500_Turbo.jpg",
+            "author": "Zweiradmuseum Neckarsulm",
+            "attribution": "",
+            "creditLine": "Own work",
+            "description": "1981-1982 Honda CX 500 Turbo im Deutschen Zweirad- und NSU-Museum Neckarsulm",
+            "width": 2048,
+            "height": 1366,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY-SA 4.0",
+              "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+              "shareAlike": true,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "metadata": {
+              "DateTime": {
+                "value": "2021-04-26 12:24:31",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "1981-1982 Honda CX 500 Turbo",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Self-published work|1981 motorcycles|1980s motorcycles in the Deutsches Zweirad- und NSU-Museum|Honda CX500 Turbo",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "1981-1982 Honda CX 500 Turbo im Deutschen Zweirad- und NSU-Museum Neckarsulm",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2021-04-26",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Zweiradmuseum_Neckarsulm&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Zweiradmuseum Neckarsulm (page does not exist)\">Zweiradmuseum Neckarsulm</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "checkedAt": "2026-12-31T16:44:02.052189+00:00"
+          }
+        },
+        {
+          "fileTitle": "File:Honda CX500 Turbo.jpg",
+          "match": "approximate",
+          "approved": true,
+          "reviewNote": "CX500 Turbo donnée 1981 au Honda Collection Hall, par Rikita, vue entière de trois quarts. Autre date annoncée que l’exemplaire 1982 documenté ; la légende n’est pas convertie en prototype ni en début de série. Pas de chiffres CX650 transférés.",
+          "reason": "Licence et auteur identifiés dans extmetadata",
+          "photo": {
+            "fileTitle": "File:Honda CX500 Turbo.jpg",
+            "pageId": 13799480,
+            "query": null,
+            "sourceSha1": "1507734675b096384b00daec887cefe61079173d",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Honda_CX500_Turbo.jpg/960px-Honda_CX500_Turbo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/29/Honda_CX500_Turbo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:Honda_CX500_Turbo.jpg",
+            "author": "Rikita",
+            "attribution": "",
+            "creditLine": "Own work",
+            "description": "Honda CX500 TURBO (1981) at the Honda Collection Hall",
+            "width": 1500,
+            "height": 1590,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY-SA 3.0",
+              "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+              "shareAlike": true,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "metadata": {
+              "DateTime": {
+                "value": "2011-02-24 13:55:17",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Honda CX500 Turbo",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "GFDL|Taken with Nikon D90|License migration redundant|Self-published work|1980s Honda motorcycles in the Honda Collection Hall|1981 Honda vehicles|Honda CX500 Turbo",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Honda CX500 TURBO (1981) at the Honda Collection Hall",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2011-02-18",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Rikita\" title=\"User:Rikita\">Rikita</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 3.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-3.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "checkedAt": "2026-12-31T16:44:02.052189+00:00"
+          }
+        },
+        {
+          "fileTitle": "File:Honda CX 500 turbo.JPG",
+          "match": "none",
+          "approved": false,
+          "reviewNote": "Licence non autorisée par les métadonnées, pas de publication sans clarification.",
+          "reason": "Correspondance non validée",
+          "photo": {
+            "fileTitle": "File:Honda CX 500 turbo.JPG",
+            "pageId": 648145,
+            "query": null,
+            "sourceSha1": "8d664fc38038a46d5be104739d1f8a5b24f2f49d",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Honda_CX_500_turbo.JPG/960px-Honda_CX_500_turbo.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/70/Honda_CX_500_turbo.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:Honda_CX_500_turbo.JPG",
+            "author": "",
+            "attribution": "",
+            "creditLine": "",
+            "description": "",
+            "width": 2272,
+            "height": 1704,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "excluded",
+              "reason": "Attribution manquante ou incertaine"
+            },
+            "metadata": {
+              "DateTime": {
+                "value": "2006-03-20 20:07:57",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Honda CX 500 turbo",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "GFDL|Taken with Canon PowerShot A80|Files with no machine-readable author|Files with no machine-readable source|License migration completed|Media missing infobox template|Honda CX500 Turbo",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 3.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "http://creativecommons.org/licenses/by-sa/3.0/",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-3.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "checkedAt": "2026-12-31T16:44:02.052189+00:00"
+          }
+        }
+      ]
+    },
+    {
+      "modelId": "1982-yamaha-xj650turbo",
+      "brand": "Yamaha",
+      "model": "XJ650 Turbo — modèle export 1982",
+      "status": "approximate",
+      "note": "XJ650L Seca Turbo export donnée 1983, par Mr.choppers, vue entière de trois quarts. Autre millésime ; 90 horsepower/255 kg de sa notice non transférés aux chiffres Yamaha export 1982. Casque sur la selle et CX650 Turbo voisine conservés ; pas une preuve de configuration initiale.",
+      "reviewedAt": "2026-12-31",
+      "files": [
+        {
+          "fileTitle": "File:1983 Yamaha XJ650L Seca Turbo at Greenwich, front right.jpg",
+          "match": "approximate",
+          "approved": true,
+          "reviewNote": "XJ650L Seca Turbo export donnée 1983, par Mr.choppers, vue entière de trois quarts. Autre millésime ; 90 horsepower/255 kg de sa notice non transférés aux chiffres Yamaha export 1982. Casque sur la selle et CX650 Turbo voisine conservés ; pas une preuve de configuration initiale.",
+          "reason": "Licence et auteur identifiés dans extmetadata",
+          "photo": {
+            "fileTitle": "File:1983 Yamaha XJ650L Seca Turbo at Greenwich, front right.jpg",
+            "pageId": 139163176,
+            "query": null,
+            "sourceSha1": "ab71581cf300ba57cbe003ea5ba5acbd4d2735bc",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/1983_Yamaha_XJ650L_Seca_Turbo_at_Greenwich%2C_front_right.jpg/960px-1983_Yamaha_XJ650L_Seca_Turbo_at_Greenwich%2C_front_right.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cd/1983_Yamaha_XJ650L_Seca_Turbo_at_Greenwich%2C_front_right.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:1983_Yamaha_XJ650L_Seca_Turbo_at_Greenwich,_front_right.jpg",
+            "author": "Mr.choppers",
+            "attribution": "",
+            "creditLine": "Own work",
+            "description": "A 1983 Yamaha XJ650L Turbo with 0.5 miles on the odometer, seen at the 2023 Greenwich Concours d'Elegance. 90 horsepower and 255kg, carburetted turbo which did not light the market on the fire. No quicker than a 750, weighed as much as an 1100, with the additional problem of significant turbo lag. About 6,500 were built in 1982 and 1,500 more for the second and final year it was available.",
+            "width": 3801,
+            "height": 3142,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY-SA 3.0",
+              "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+              "shareAlike": true,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "metadata": {
+              "DateTime": {
+                "value": "2023-10-19 03:51:10",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "1983 Yamaha XJ650L Seca Turbo at Greenwich, front right",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "GFDL|License migration redundant|Self-published work|2023 Greenwich Concours d'Elegance|Own work - files by User:Mr.choppers 2023|Files with coordinates missing SDC location of creation|Yamaha XJ650 Turbo|1983 Yamaha motorcycles",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "GPSLatitude": {
+                "value": "41.018211",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "-73.625729",
+                "source": "commons-desc-page"
+              },
+              "GPSMapDatum": {
+                "value": "WGS-84",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "A 1983 Yamaha XJ650L Turbo with 0.5 miles on the odometer, seen at the 2023 Greenwich Concours d'Elegance. 90 horsepower and 255kg, carburetted turbo which did not light the market on the fire. No quicker than a 750, weighed as much as an 1100, with the additional problem of significant turbo lag. About 6,500 were built in 1982 and 1,500 more for the second and final year it was available.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2023-06-03",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Mr.choppers\" title=\"User:Mr.choppers\">Mr.choppers</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 3.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-3.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "checkedAt": "2026-12-31T16:44:02.052189+00:00"
+          }
+        }
+      ]
+    },
+    {
+      "modelId": "1982-bmw-r80st",
+      "brand": "BMW",
+      "model": "R80 ST — routière Monolever",
+      "status": "exact",
+      "note": "BMW R80 ST donnée modèle 1982 photographié en juin 1983, par Jimmykreislauf. Vue latérale avec porte-bagages proche du bord, aspect photographique d’époque ; année de prise de vue séparée du millésime annoncé. Pas une G/S id8, GS Paralever ou R80 Monolever ultérieure ; chaque accessoire non certifié.",
+      "reviewedAt": "2026-12-31",
+      "files": [
+        {
+          "fileTitle": "File:000 1983 OGAR5 BMW 80ST.jpg",
+          "match": "exact",
+          "approved": true,
+          "reviewNote": "BMW R80 ST donnée modèle 1982 photographié en juin 1983, par Jimmykreislauf. Vue latérale avec porte-bagages proche du bord, aspect photographique d’époque ; année de prise de vue séparée du millésime annoncé. Pas une G/S id8, GS Paralever ou R80 Monolever ultérieure ; chaque accessoire non certifié.",
+          "reason": "Licence et auteur identifiés dans extmetadata",
+          "photo": {
+            "fileTitle": "File:000 1983 OGAR5 BMW 80ST.jpg",
+            "pageId": 49087375,
+            "query": null,
+            "sourceSha1": "9346c5a536e3b54a63d754eef229916c22a39867",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/000_1983_OGAR5_BMW_80ST.jpg/960px-000_1983_OGAR5_BMW_80ST.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/be/000_1983_OGAR5_BMW_80ST.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:000_1983_OGAR5_BMW_80ST.jpg",
+            "author": "Jimmykreislauf",
+            "attribution": "",
+            "creditLine": "Own work",
+            "description": "BMW R 80 S/T, 1982 model as in June 1983",
+            "width": 1743,
+            "height": 1201,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY-SA 4.0",
+              "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+              "shareAlike": true,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "metadata": {
+              "DateTime": {
+                "value": "2016-05-29 10:36:53",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "000 1983 OGAR5 BMW 80ST",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Self-published work|Files with coordinates missing SDC location of creation (48° N, 7° E)|BMW R80ST",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "GPSLatitude": {
+                "value": "48.456389",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "7.920833",
+                "source": "commons-desc-page"
+              },
+              "GPSMapDatum": {
+                "value": "WGS-84",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "BMW R 80 S/T, 1982 model as in June 1983",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "1983-06-01",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Jimmykreislauf\" title=\"User:Jimmykreislauf\">Jimmykreislauf</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "checkedAt": "2026-12-31T16:44:02.052189+00:00"
+          }
+        },
+        {
+          "fileTitle": "File:R80st seitel.jpg",
+          "match": "none",
+          "approved": false,
+          "reviewNote": "Exemplaire donné 1984 ; vue du modèle 1982 privilégiée.",
+          "reason": "Correspondance non validée",
+          "photo": {
+            "fileTitle": "File:R80st seitel.jpg",
+            "pageId": 11225082,
+            "query": null,
+            "sourceSha1": "7b34566d7a0edd965fd83660580f5522b9b390f7",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/R80st_seitel.jpg/960px-R80st_seitel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/51/R80st_seitel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:R80st_seitel.jpg",
+            "author": "Coerdt",
+            "attribution": "",
+            "creditLine": "Self-photographed",
+            "description": "BMW R80 ST, Bj. 1984",
+            "width": 3456,
+            "height": 2304,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY-SA 3.0",
+              "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+              "shareAlike": true,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "metadata": {
+              "DateTime": {
+                "value": "2014-07-30 06:12:27",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "R80st seitel",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "GFDL|Taken with Canon EOS 350D|License migration not eligible|BMW R80ST",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "BMW R80 ST, Bj. 1984",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2006-04-23",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\">Self-photographed</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"https://de.wikipedia.org/wiki/Benutzer:Coerdt\" class=\"extiw\" title=\"de:Benutzer:Coerdt\">Coerdt</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 3.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-3.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "checkedAt": "2026-12-31T16:44:02.052189+00:00"
           }
         }
       ]

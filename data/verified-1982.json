@@ -1,0 +1,316 @@
+{
+  "sources": {
+    "vf750s": {
+      "url": "https://global.honda/jp/news/1982/2820324.html",
+      "title": "Honda — VF750 Sabre et Magna, communiqué du 24 mars 1982",
+      "organization": "Honda Motor",
+      "author": null,
+      "published_at": "1982-03-24",
+      "consulted_at": "2026-12-31",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "cx-made": {
+      "url": "https://collection.sciencemuseumgroup.org.uk/objects/co24586/honda-cx500-turbo-motorcycle",
+      "title": "Science Museum Group — CX500 Turbo construite en 1982, objet 1982-1069",
+      "organization": "Science Museum Group",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-31",
+      "reliability": "A",
+      "type": "museum"
+    },
+    "cx-spec": {
+      "url": "https://stfrancismotorcyclemuseum.org/1982-honda-cx500-turbo",
+      "title": "St Francis Motorcycle Museum — CX500TC 1982, tableau et contradictions internes",
+      "organization": "St Francis Motorcycle Museum",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-31",
+      "reliability": "B",
+      "type": "museum"
+    },
+    "cx-wiki": {
+      "url": "https://en.wikipedia.org/wiki/Honda_CX_series",
+      "title": "Wikipédia — famille CX, complément de cylindrée et architecture, pas preuve principale de construction",
+      "organization": "Wikipédia",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-31",
+      "reliability": "C",
+      "type": "secondary"
+    },
+    "xj650": {
+      "url": "https://global.yamaha-motor.com/showroom/cp/collection/xj650turbo/",
+      "title": "Yamaha Communication Plaza — XJ650 Turbo, modèle de série export 1982",
+      "organization": "Yamaha Motor",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-31",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "r80st-club": {
+      "url": "https://vintagebmw.org/model-lookup/?model=R80ST&model_info=BMW+R80ST+documentation+and+specifications",
+      "title": "Vintage BMW Motorcycle Owners — R80ST, millésimes de production 1982–1984",
+      "organization": "Vintage BMW Motorcycle Owners",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-31",
+      "reliability": "B",
+      "type": "secondary"
+    },
+    "r80st-bmw": {
+      "url": "https://www.bmwgroup-classic.com/en/models/bmw-motorcycle-classics/product-description-page.md-638-1.bmw-r-80-st.html",
+      "title": "BMW Classic — R80 ST 1982–1984 ; contenu annoncé créé avec IA, recoupé",
+      "organization": "BMW Group",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-31",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "r80st-wiki": {
+      "url": "https://fr.wikipedia.org/wiki/BMW_R_80_ST",
+      "title": "Wikipédia — R80 ST, complément architecture et réserves de poids",
+      "organization": "Wikipédia",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-31",
+      "reliability": "C",
+      "type": "secondary"
+    },
+    "continued-source-d25b83f9": {
+      "url": "https://www.press.bmwgroup.com/deutschland/article/detail/T0457013DE/bmw-motorrad-feiert-50-jahre-bmw-rs-serien-und-wettbewerbsmotorraeder",
+      "title": "BMW PressClub allemand — R100RS, présentation 1976 et production 1976–1984",
+      "organization": "BMW Group",
+      "author": null,
+      "published_at": "2026-04-21",
+      "consulted_at": "2026-12-24",
+      "reliability": "A",
+      "type": "archive",
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    "continued-source-349212f2": {
+      "url": "https://www.oldbikemag.com.au/kawasaki-z650-big-hearted-middleweight/",
+      "title": "Old Bike Australasia — Z650 B1, données initiales et production 1976–1983",
+      "organization": "Old Bike Australasia",
+      "author": "Peter Laverty",
+      "published_at": "2025-11-07",
+      "consulted_at": "2026-12-30",
+      "reliability": "B",
+      "type": "specialist_press",
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    "continued-source-27d4bdfc": {
+      "url": "https://www.honda.com.br/motos/blog/honda-cbx-1050-lendaria-seis-cilindros",
+      "title": "Honda Brésil — CBX six-cylindres lancée début 1978, production 1978–1982",
+      "organization": "Honda Motor",
+      "author": null,
+      "published_at": "2022-04-18",
+      "consulted_at": "2026-12-30",
+      "reliability": "A",
+      "type": "archive",
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    }
+  },
+  "models": [
+    {
+      "id": "1982-honda-vf750s",
+      "manufacturer": "Honda",
+      "brand": "Honda",
+      "name": "VF750S Sabre — première version japonaise",
+      "origin_country": "Japon",
+      "status": "production",
+      "description": "La Honda VF750 Sabre est commercialisée au Japon le 1er avril 1982. Son V4 à liquide de 748 cm³ et ses équipements électroniques marquent une nouvelle direction pour la marque. Sa configuration routière et sa suspension Pro-Link sont distinguées de celles de la Magna custom et de la VF750F sportive.",
+      "construction": {
+        "year": 1982,
+        "precision": "exact",
+        "note": "Construction attestée pour 1982, sans déduction du premier prototype ou du début mondial de série."
+      },
+      "sources": [
+        "vf750s"
+      ],
+      "technical": {
+        "displacement_cc": 748,
+        "cylinders": 4,
+        "engine_type": "V4 à 90 degrés quatre-temps DOHC à quatre soupapes",
+        "cooling": "Liquide",
+        "power_hp": 72,
+        "gears": 6,
+        "starting": "Démarreur électrique",
+        "weight_kg": 224
+      },
+      "aliases": [
+        "VF750 Sabre",
+        "VF 750 S",
+        "V45 Sabre"
+      ],
+      "specializations": [
+        "road"
+      ],
+      "technical_notes": "Source japonaise : annonce 24 mars, vente 1er avril 1982, 748 cm³, V4 liquide seize soupapes, 72 PS, cinq rapports PLUS sixième surmultipliée OD, démarreur électrique. Masse Sabre 224 kg À SEC distincte de 242 kg en ordre de marche ; valeurs entre parenthèses Magna 219/236 kg non transférées. Couple 6,1 kg-m non converti en Nm, kW inconnus. Ne pas copier V65 de 1100 cm³, Magna custom, VF750F Interceptor, VFR ou équipement de carénage adaptable. Prototype et première fabrication inconnus.",
+      "dates": {
+        "commercialization_year": 1982
+      },
+      "date_sources": {
+        "commercialization_year": "vf750s"
+      }
+    },
+    {
+      "id": "1982-honda-cx500turbo",
+      "manufacturer": "Honda",
+      "brand": "Honda",
+      "name": "CX500 Turbo — série documentée en 1982",
+      "origin_country": "Japon",
+      "status": "production",
+      "description": "La Honda CX500 Turbo associe un bicylindre en V refroidi par liquide à la suralimentation et à une injection pilotée électroniquement. Un exemplaire construit en 1982 est documenté par le Science Museum Group. Le grand carénage et la partie-cycle spécifique distinguent cette machine de la CX500 atmosphérique et de la CX650 Turbo suivante.",
+      "construction": {
+        "year": 1982,
+        "precision": "exact",
+        "note": "Construction attestée pour 1982, sans déduction du premier prototype ou du début mondial de série."
+      },
+      "sources": [
+        "cx-made",
+        "cx-spec",
+        "cx-wiki"
+      ],
+      "technical": {
+        "displacement_cc": 497,
+        "cylinders": 2,
+        "engine_type": "Bicylindre en V à 80 degrés quatre-temps OHV, turbo et injection",
+        "cooling": "Liquide"
+      },
+      "aliases": [
+        "CX 500 Turbo",
+        "CX500TC"
+      ],
+      "specializations": [
+        "road"
+      ],
+      "technical_notes": "Science Museum : fabrication de l’exemplaire 1982, pas preuve du premier début mondial ; certains composants retirés pour sectionnement, masse objet 243 kg non transférée comme poids sec de série. St Francis : tableau 497 cm³, OHV V80 à liquide ; prose 495 cm³ et compression 7,2 contre tableau 7,1 conservées comme incohérences. 497 recoupé avec Wikipédia C, jamais 500 nominal ni 674/673 de CX650. Puissance 82 hp et masse 571 lb à demi-réservoir contextualisées, non universalisées ni converties. Présentation alléguée Cologne 1980 et légendes photo 1981 ne deviennent pas un prototype/une première construction certifiés. Boîte, dates initiales et fin de série inconnues dans ce lot."
+    },
+    {
+      "id": "1982-yamaha-xj650turbo",
+      "manufacturer": "Yamaha",
+      "brand": "Yamaha",
+      "name": "XJ650 Turbo — modèle export 1982",
+      "origin_country": "Japon",
+      "status": "production",
+      "description": "La Yamaha XJ650 Turbo de 1982 est une routière carénée à quatre cylindres suralimentés. Son moteur de 653 cm³ conserve le refroidissement à air et des carburateurs, contrairement à plusieurs concurrentes à injection. Sa présentation au salon de Tokyo en 1981 est distinguée de la série export documentée pour 1982.",
+      "construction": {
+        "year": 1982,
+        "precision": "exact",
+        "note": "Construction attestée pour 1982, sans déduction du premier prototype ou du début mondial de série."
+      },
+      "sources": [
+        "xj650"
+      ],
+      "technical": {
+        "displacement_cc": 653,
+        "cylinders": 4,
+        "engine_type": "Quatre cylindres en ligne quatre-temps DOHC deux soupapes, turbo à carburateurs",
+        "cooling": "Air",
+        "power_hp": 85,
+        "power_kw": 62.5,
+        "torque_nm": 73.6,
+        "weight_kg": 225
+      },
+      "aliases": [
+        "XJ 650 Turbo",
+        "XJ650T"
+      ],
+      "specializations": [
+        "road"
+      ],
+      "technical_notes": "Yamaha : Production Model 1982 EXPORT, 653 cm³, quatre cylindres DOHC deux soupapes à air, turbo à carburateurs, 85 PS/62,5 kW, 73,6 Nm, poids 225 kg sans qualification sèche/équipée inventée. Présentation Tokyo 1981 distincte de construction 1982 ; premier prototype et bornes exactes inconnus. Ne pas copier les 90 horsepower/255 kg de la photo export 1983, une XJ650 atmosphérique ou le système turbo à injection montré séparément au salon. Boîte inconnue dans ce lot.",
+      "presentation_year": 1981,
+      "presentation_source_key": "xj650"
+    },
+    {
+      "id": "1982-bmw-r80st",
+      "manufacturer": "BMW",
+      "brand": "BMW",
+      "name": "R80 ST — routière Monolever",
+      "origin_country": "Allemagne",
+      "status": "production",
+      "description": "La BMW R80 ST est une routière construite de 1982 à 1984, apparentée à la R80 G/S. Sa roue avant de 19 pouces et ses réglages de partie-cycle privilégient la route. Le bicylindre à plat et la suspension arrière Monolever restent distincts de la G/S tout-terrain et des modèles Paralever ultérieurs.",
+      "construction": {
+        "year": 1982,
+        "precision": "exact",
+        "note": "Construction attestée pour 1982, sans déduction du premier prototype ou du début mondial de série."
+      },
+      "sources": [
+        "r80st-club",
+        "r80st-bmw",
+        "r80st-wiki"
+      ],
+      "technical": {
+        "displacement_cc": 797.5,
+        "cylinders": 2,
+        "engine_type": "Bicylindre à plat quatre-temps OHV à deux soupapes",
+        "cooling": "Air",
+        "gears": 5,
+        "power_hp": 50,
+        "power_kw": 37
+      },
+      "aliases": [
+        "R 80 ST",
+        "R80ST"
+      ],
+      "specializations": [
+        "road"
+      ],
+      "technical_notes": "Période 1982–1984 recoupée entre club B et BMW Classic A. Page BMW signale explicitement un contenu créé avec IA : ne pas l’utiliser seule, limites éditoriales conservées. BMW 797,5 cm³/37 kW (50 hp), club 798 arrondis/50 HP/cinq rapports ; valeurs sans conversion hp/PS inventée. Architecture quatre-temps à air complétée par Wikipédia C. Poids club 198 kg non qualifié contre Wikipédia sec : masse structurée inconnue, pas de qualification déduite. Alésage club 84,4 contre 84,8 ailleurs non transféré. Pas de R80 G/S id8, GS Paralever ou R80 routière ultérieure fusionnée. Prototype et premier jour de fabrication inconnus.",
+      "dates": {
+        "production_start_year": 1982,
+        "production_end_year": 1984
+      },
+      "date_sources": {
+        "production_start_year": "r80st-club",
+        "production_end_year": "r80st-club"
+      }
+    }
+  ],
+  "attestations": [
+    {
+      "id": "construction-1982-1976-bmw-r100rs",
+      "vehicle_id": "1976-bmw-r100rs",
+      "year": 1982,
+      "sources": [
+        "continued-source-d25b83f9"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "Période vérifiée 1976–1984 comprenant 1982, sans nouvelle fiche ni caractéristiques initiales projetées."
+    },
+    {
+      "id": "construction-1982-1977-kawasaki-z650",
+      "vehicle_id": "1977-kawasaki-z650",
+      "year": 1982,
+      "sources": [
+        "continued-source-349212f2"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "Période vérifiée 1976–1983 comprenant 1982, sans nouvelle fiche ni caractéristiques initiales projetées."
+    },
+    {
+      "id": "construction-1982-1978-honda-cbx",
+      "vehicle_id": "1978-honda-cbx",
+      "year": 1982,
+      "sources": [
+        "continued-source-27d4bdfc"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "Période vérifiée 1978–1982 comprenant 1982, sans nouvelle fiche ni caractéristiques initiales projetées."
+    }
+  ]
+}

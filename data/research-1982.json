@@ -1,0 +1,114 @@
+{
+  "id": "historical-1982-v1",
+  "title": "Inventaire annuel 1982",
+  "start": 1982,
+  "end": 1982,
+  "consulted_at": "2026-12-31",
+  "references": [
+    {
+      "reference": "001",
+      "name": "Honda VF750S Sabre — première version japonaise",
+      "requested_year": "1982",
+      "region": "Japon",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1982-honda-vf750s",
+      "group": "motorcycle",
+      "source_keys": [
+        "vf750s"
+      ],
+      "note": "La Honda VF750 Sabre est commercialisée au Japon le 1er avril 1982. Son V4 à liquide de 748 cm³ et ses équipements électroniques marquent une nouvelle direction pour la marque. Sa configuration routière et sa suspension Pro-Link sont distinguées de celles de la Magna custom et de la VF750F sportive.",
+      "reviewed_at": "2026-12-31"
+    },
+    {
+      "reference": "002",
+      "name": "Honda CX500 Turbo — série documentée en 1982",
+      "requested_year": "1982",
+      "region": "Japon",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1982-honda-cx500turbo",
+      "group": "motorcycle",
+      "source_keys": [
+        "cx-made"
+      ],
+      "note": "La Honda CX500 Turbo associe un bicylindre en V refroidi par liquide à la suralimentation et à une injection pilotée électroniquement. Un exemplaire construit en 1982 est documenté par le Science Museum Group. Le grand carénage et la partie-cycle spécifique distinguent cette machine de la CX500 atmosphérique et de la CX650 Turbo suivante.",
+      "reviewed_at": "2026-12-31"
+    },
+    {
+      "reference": "003",
+      "name": "Yamaha XJ650 Turbo — modèle export 1982",
+      "requested_year": "1982",
+      "region": "Japon",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1982-yamaha-xj650turbo",
+      "group": "motorcycle",
+      "source_keys": [
+        "xj650"
+      ],
+      "note": "La Yamaha XJ650 Turbo de 1982 est une routière carénée à quatre cylindres suralimentés. Son moteur de 653 cm³ conserve le refroidissement à air et des carburateurs, contrairement à plusieurs concurrentes à injection. Sa présentation au salon de Tokyo en 1981 est distinguée de la série export documentée pour 1982.",
+      "reviewed_at": "2026-12-31"
+    },
+    {
+      "reference": "004",
+      "name": "BMW R80 ST — routière Monolever",
+      "requested_year": "1982",
+      "region": "Allemagne",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1982-bmw-r80st",
+      "group": "motorcycle",
+      "source_keys": [
+        "r80st-club"
+      ],
+      "note": "La BMW R80 ST est une routière construite de 1982 à 1984, apparentée à la R80 G/S. Sa roue avant de 19 pouces et ses réglages de partie-cycle privilégient la route. Le bicylindre à plat et la suspension arrière Monolever restent distincts de la G/S tout-terrain et des modèles Paralever ultérieurs.",
+      "reviewed_at": "2026-12-31"
+    },
+    {
+      "reference": "005",
+      "name": "R 100 RS — première série à deux amortisseurs",
+      "requested_year": "1982",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1976-bmw-r100rs",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-d25b83f9"
+      ],
+      "note": "Période vérifiée 1976–1984 comprenant 1982, sans nouvelle fiche ni caractéristiques initiales projetées.",
+      "reviewed_at": "2026-12-31"
+    },
+    {
+      "reference": "006",
+      "name": "Z650 B1 — quatre cylindres historique",
+      "requested_year": "1982",
+      "region": "Japon",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1977-kawasaki-z650",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-349212f2"
+      ],
+      "note": "Période vérifiée 1976–1983 comprenant 1982, sans nouvelle fiche ni caractéristiques initiales projetées.",
+      "reviewed_at": "2026-12-31"
+    },
+    {
+      "reference": "007",
+      "name": "CBX 1000 — première série six cylindres",
+      "requested_year": "1982",
+      "region": "Japon",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1978-honda-cbx",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-27d4bdfc"
+      ],
+      "note": "Période vérifiée 1978–1982 comprenant 1982, sans nouvelle fiche ni caractéristiques initiales projetées.",
+      "reviewed_at": "2026-12-31"
+    }
+  ]
+}
