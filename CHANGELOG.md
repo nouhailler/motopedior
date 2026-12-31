@@ -2,6 +2,12 @@
 
 Ce journal décrit les livraisons du dépôt. Les dates sont celles des changements logiciels, pas les années de construction des motos. Les sources, décisions par modèle et validations historiques restent dans [le journal des inventaires](docs/INVENTORY-CHANGES.md), les [rapports annuels](docs/inventories/) et [CONTEXT.md](CONTEXT.md).
 
+## 2026-12-31 — Lot 1983
+
+- **Honda MVX250F, Suzuki RG250 Gamma, Yamaha RZ250R, BMW K100** ; 5 photos créditées, 15 WebP, 3 continuités et **409 véhicules**. MVX V3 routière distincte de NS500 usine ; RG250 Gamma initiale et RZ250R YPVS distinguées des générations voisines ; K100 nue à quatre cylindres longitudinaux distincte des RS, K75 et versions seize soupapes. Dates, marchés et réserves photographiques conservés.
+- Snapshot des 405 véhicules, test 1982 figé, anciennes fiches/médias et pistes conservées. **470 tests JavaScript + cinq Python**, 70 modules sans double comptage du test ciblé. Build et restitution intégrale de **7 680 732 octets**, quatre parties précachées, maximum **2 330 957 octets** sous 6 Mio par ressource. Métadonnées v1.1.0 / 409 motos. Pas de nouvelle recette navigateur/mobile/Lighthouse ni score annoncé.
+- **1982 poussé dans 25fdd0d avant 1983**. Ajouts **1983, initialement locaux, inclus dans la livraison Git avant 1984**. [Rapport](docs/inventories/1983.md).
+
 ## 2026-12-31 — Lot 1982
 
 - **Honda VF750S Sabre, Honda CX500 Turbo, Yamaha XJ650 Turbo, BMW R80 ST** ; 5 photos créditées, 15 WebP, 3 continuités et **405 véhicules**. Sabre japonaise séparée de Magna/V65 ; masses sèches et équipées distinguées. XJ650 Turbo à carburateurs et marché export 1982 distincts des chiffres photo 1983. CX datée par exemplaire de musée, première fabrication inconnue et contradictions documentées. R80 ST distincte de G/S id8, notice BMW avec mention IA recoupée par un club indépendant.

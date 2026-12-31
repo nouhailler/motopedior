@@ -1,0 +1,114 @@
+{
+  "id": "historical-1983-v1",
+  "title": "Inventaire annuel 1983",
+  "start": 1983,
+  "end": 1983,
+  "consulted_at": "2026-12-31",
+  "references": [
+    {
+      "reference": "001",
+      "name": "Honda MVX250F — première version MC09",
+      "requested_year": "1983",
+      "region": "Japon",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1983-honda-mvx250f",
+      "group": "motorcycle",
+      "source_keys": [
+        "mvx250f"
+      ],
+      "note": "La Honda MVX250F est lancée au Japon en février 1983. Son moteur deux-temps à trois cylindres en V de 249 cm³ offre une architecture routière peu commune. La suspension Pro-Link et le frein avant inboard accompagnent une machine distincte de la NS500 de Grand Prix dont elle revendique l’inspiration.",
+      "reviewed_at": "2026-12-31"
+    },
+    {
+      "reference": "002",
+      "name": "Suzuki RG250 Gamma — première génération",
+      "requested_year": "1983",
+      "region": "Japon",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1983-suzuki-rg250gamma",
+      "group": "motorcycle",
+      "source_keys": [
+        "rg250gamma"
+      ],
+      "note": "La Suzuki RG250 Gamma de 1983 transpose une silhouette de compétition sur la route. Son bicylindre deux-temps à liquide s’associe à un cadre aluminium ALBOX et à la suspension Full-Floater. Elle reste distincte de la RG250E à air et des RGV250 à moteur en V apparues ensuite.",
+      "reviewed_at": "2026-12-31"
+    },
+    {
+      "reference": "003",
+      "name": "Yamaha RZ250R — première génération YPVS",
+      "requested_year": "1983",
+      "region": "Japon",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1983-yamaha-rz250r",
+      "group": "motorcycle",
+      "source_keys": [
+        "rz250r"
+      ],
+      "note": "La Yamaha RZ250R de 1983 succède à la première RZ250 avec une nouvelle génération de moteur et de partie-cycle. Son bicylindre deux-temps à liquide de 247 cm³ adopte le système YPVS de commande à l’échappement. Le nouveau cadre et la suspension Monocross à biellettes accompagnent une puissance annoncée de 43 PS.",
+      "reviewed_at": "2026-12-31"
+    },
+    {
+      "reference": "004",
+      "name": "BMW K100 — première génération nue à deux soupapes",
+      "requested_year": "1983",
+      "region": "Allemagne",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1983-bmw-k100",
+      "group": "motorcycle",
+      "source_keys": [
+        "k100-club"
+      ],
+      "note": "La BMW K100 apparaît en 1983 avec un quatre-cylindres longitudinal couché de 987 cm³. Le moteur à liquide, la boîte et le bras arrière forment un ensemble compact associé à une transmission par arbre. Cette fiche concerne la version nue initiale à deux soupapes par cylindre, distincte des RS, RT et évolutions ultérieures.",
+      "reviewed_at": "2026-12-31"
+    },
+    {
+      "reference": "005",
+      "name": "R 100 RS — première série à deux amortisseurs",
+      "requested_year": "1983",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1976-bmw-r100rs",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-d25b83f9"
+      ],
+      "note": "Période vérifiée 1976–1984 comprenant 1983, sans nouvelle fiche ni caractéristiques initiales projetées.",
+      "reviewed_at": "2026-12-31"
+    },
+    {
+      "reference": "006",
+      "name": "Z650 B1 — quatre cylindres historique",
+      "requested_year": "1983",
+      "region": "Japon",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1977-kawasaki-z650",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-349212f2"
+      ],
+      "note": "Période vérifiée 1976–1983 comprenant 1983, sans nouvelle fiche ni caractéristiques initiales projetées.",
+      "reviewed_at": "2026-12-31"
+    },
+    {
+      "reference": "007",
+      "name": "R80 ST — routière Monolever",
+      "requested_year": "1983",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1982-bmw-r80st",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-6a9721e1"
+      ],
+      "note": "Période vérifiée 1982–1984 comprenant 1983, sans nouvelle fiche ni caractéristiques initiales projetées.",
+      "reviewed_at": "2026-12-31"
+    }
+  ]
+}

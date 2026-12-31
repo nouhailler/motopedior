@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T16:44:02.052189+00:00",
+  "generatedAt": "2026-12-31T16:50:21.869268+00:00",
   "models": [
     {
       "modelId": "1",
@@ -61779,6 +61779,1122 @@
               }
             },
             "checkedAt": "2026-12-31T16:44:02.052189+00:00"
+          }
+        }
+      ]
+    },
+    {
+      "modelId": "1983-honda-mvx250f",
+      "brand": "Honda",
+      "model": "MVX250F — première version MC09",
+      "status": "exact",
+      "note": "Honda MVX250F donnée 1983, par Rikita, vue entière au musée. V3 routière et frein avant inboard visibles ; la moto voisine n’est pas le modèle décrit. Authenticité de chaque pièce non certifiée, pas NS500 de Grand Prix ni NSR250 bicylindre.",
+      "reviewedAt": "2026-12-31",
+      "files": [
+        {
+          "fileTitle": "File:Honda MVX250F.jpg",
+          "match": "exact",
+          "approved": true,
+          "reviewNote": "Honda MVX250F donnée 1983, par Rikita, vue entière au musée. V3 routière et frein avant inboard visibles ; la moto voisine n’est pas le modèle décrit. Authenticité de chaque pièce non certifiée, pas NS500 de Grand Prix ni NSR250 bicylindre.",
+          "reason": "Licence et auteur identifiés dans extmetadata",
+          "photo": {
+            "fileTitle": "File:Honda MVX250F.jpg",
+            "pageId": 13402563,
+            "query": null,
+            "sourceSha1": "0bc2ca96136dff706e30f95b9c1173027de76477",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Honda_MVX250F.jpg/960px-Honda_MVX250F.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/35/Honda_MVX250F.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:Honda_MVX250F.jpg",
+            "author": "Rikita",
+            "attribution": "",
+            "creditLine": "Own work",
+            "description": "Honda MVX250F (1983)",
+            "width": 1500,
+            "height": 1164,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY-SA 3.0",
+              "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+              "shareAlike": true,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "metadata": {
+              "DateTime": {
+                "value": "2011-02-19 08:18:56",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Honda MVX250F",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "GFDL|Taken with Nikon D90|License migration redundant|Honda MVX250F|Self-published work|1980s Honda motorcycles in the Honda Collection Hall",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Honda MVX250F (1983)",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2011-08-18",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Rikita\" title=\"User:Rikita\">Rikita</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 3.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-3.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "checkedAt": "2026-12-31T16:50:21.869268+00:00"
+          }
+        },
+        {
+          "fileTitle": "File:Honda Motorcycles MVX250.JPG",
+          "match": "approximate",
+          "approved": true,
+          "reviewNote": "Trois MVX250F données 1983, par Winton Tuck, domaine public explicitement déclaré. Moto au premier plan entière ; autre exemplaire/livrée et habillage bas, marché et accessoires non certifiés comme version japonaise initiale. Vue de groupe réservée à la galerie.",
+          "reason": "Domaine public ou CC0 identifié dans extmetadata",
+          "photo": {
+            "fileTitle": "File:Honda Motorcycles MVX250.JPG",
+            "pageId": 7422215,
+            "query": null,
+            "sourceSha1": "1b84eeab76c4a3f7d78c8cd429d43b22187c60fc",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Honda_Motorcycles_MVX250.JPG/960px-Honda_Motorcycles_MVX250.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/14/Honda_Motorcycles_MVX250.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:Honda_Motorcycles_MVX250.JPG",
+            "author": "Winton Tuck",
+            "attribution": "",
+            "creditLine": "I took photo myself",
+            "description": "1983 Honda MVX250F",
+            "width": 1280,
+            "height": 960,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "Public domain",
+              "url": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+              "shareAlike": false,
+              "attributionRequired": false,
+              "reason": "Domaine public ou CC0 identifié dans extmetadata"
+            },
+            "metadata": {
+              "DateTime": {
+                "value": "2009-07-30 05:03:18",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Honda Motorcycles MVX250",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Honda MVX250F|Self-published work|PD-self|Groups of motorcycles|1983 Honda motorcycles",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "1983 Honda MVX250F",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2009-07-30",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "I took photo myself",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "Winton Tuck",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "checkedAt": "2026-12-31T16:50:21.869268+00:00"
+          }
+        },
+        {
+          "fileTitle": "File:Motorcycles-Honda-MVX250F-Conrod-Piston 01.JPG",
+          "match": "none",
+          "approved": false,
+          "reviewNote": "Pièces démontées, pas vue de moto entière pour l’expérience visuelle ; source technique éventuelle, non publiée ici.",
+          "reason": "Correspondance non validée",
+          "photo": {
+            "fileTitle": "File:Motorcycles-Honda-MVX250F-Conrod-Piston 01.JPG",
+            "pageId": 11183612,
+            "query": null,
+            "sourceSha1": "f0be85f3e640f4c28f6fee9132522201c1bc3d65",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Motorcycles-Honda-MVX250F-Conrod-Piston_01.JPG/960px-Motorcycles-Honda-MVX250F-Conrod-Piston_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Motorcycles-Honda-MVX250F-Conrod-Piston_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:Motorcycles-Honda-MVX250F-Conrod-Piston_01.JPG",
+            "author": "TuckerBag",
+            "attribution": "",
+            "creditLine": "Own work",
+            "description": "The 2 types of piston and conrod used in the Honda MVX250F motorcycle",
+            "width": 1280,
+            "height": 960,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "Public domain",
+              "url": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+              "shareAlike": false,
+              "attributionRequired": false,
+              "reason": "Domaine public ou CC0 identifié dans extmetadata"
+            },
+            "metadata": {
+              "DateTime": {
+                "value": "2010-08-15 04:09:34",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Motorcycles-Honda-MVX250F-Conrod-Piston 01",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Connecting rods|Honda MVX250F|Self-published work|PD-self|V3 motorcycle engines|Honda motorcycle engines|Internal combustion engine pistons",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "The 2 types of piston and conrod used in the Honda MVX250F motorcycle",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2010-08-15",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:TuckerBag&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:TuckerBag (page does not exist)\">TuckerBag</a>",
+                "source": "commons-desc-page"
+              },
+              "Permission": {
+                "value": "<table class=\"licensetpl\" style=\"display:none\">\n<tbody><tr>\n<td><span class=\"licensetpl_short\">Public domain</span><span class=\"licensetpl_long\">Public domain</span><span class=\"licensetpl_link_req\">false</span><span class=\"licensetpl_attr_req\">false</span>\n</td></tr></tbody></table>\n<table style=\"width: 100%; clear: both; margin: 0.5em auto; background-color: var(--background-color-progressive-subtle, #f7f8ff); color: var(--color-base, #202122); border: var(--border-subtle, 2px solid #8888aa); border-spacing: 8px; padding: 0px;\" dir=\"ltr\" class=\"layouttemplate\" lang=\"en\">\n<tbody><tr>\n<td><span typeof=\"mw:File\"><span title=\"Public domain\"><img alt=\"Public domain\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/PD-icon.svg/120px-PD-icon.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"64\" height=\"64\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/PD-icon.svg/250px-PD-icon.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"196\" data-file-height=\"196\"></span></span>\n</td>\n<td>I, the copyright holder of this work, release this work into the <b><a href=\"https://en.wikipedia.org/wiki/en:public_domain\" class=\"extiw\" title=\"w:en:public domain\">public domain</a></b>. This applies worldwide.<br><small>In some countries this may not be legally possible; if so:</small><br><i>I grant anyone the right to use this work <b>for any purpose</b>, without any conditions, unless such conditions are required by law.</i>\n</td></tr></tbody></table>",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "checkedAt": "2026-12-31T16:50:21.869268+00:00"
+          }
+        }
+      ]
+    },
+    {
+      "modelId": "1983-suzuki-rg250gamma",
+      "brand": "Suzuki",
+      "model": "RG250 Gamma — première génération",
+      "status": "exact",
+      "note": "Suzuki RG250 Gamma donnée 1983, par Rikita, vue entière de trois quarts au musée. Première famille à cadre ALBOX et demi-carénage ; pas RG250E à air, RGV250 V-twin ultérieure, Walter Wolf 1985/1986 ni réplique Pepsi. Chaque pièce/restauration non certifiée.",
+      "reviewedAt": "2026-12-31",
+      "files": [
+        {
+          "fileTitle": "File:Suzuki RG250 Gamma.jpg",
+          "match": "exact",
+          "approved": true,
+          "reviewNote": "Suzuki RG250 Gamma donnée 1983, par Rikita, vue entière de trois quarts au musée. Première famille à cadre ALBOX et demi-carénage ; pas RG250E à air, RGV250 V-twin ultérieure, Walter Wolf 1985/1986 ni réplique Pepsi. Chaque pièce/restauration non certifiée.",
+          "reason": "Licence et auteur identifiés dans extmetadata",
+          "photo": {
+            "fileTitle": "File:Suzuki RG250 Gamma.jpg",
+            "pageId": 13380862,
+            "query": null,
+            "sourceSha1": "4089a139c67b500a7abdd82f5ebd6b9398d3c361",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Suzuki_RG250_Gamma.jpg/960px-Suzuki_RG250_Gamma.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Suzuki_RG250_Gamma.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:Suzuki_RG250_Gamma.jpg",
+            "author": "Rikita",
+            "attribution": "",
+            "creditLine": "Own work",
+            "description": "Suzuki RG250 Gamma (1983)",
+            "width": 1500,
+            "height": 1380,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY-SA 3.0",
+              "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+              "shareAlike": true,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "metadata": {
+              "DateTime": {
+                "value": "2011-02-19 01:32:45",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Suzuki RG250 Gamma",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "GFDL|Taken with Nikon D90|License migration redundant|Suzuki RG250 Gamma|Self-published work|1980s motorcycles in the Honda Collection Hall",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Suzuki RG250 Gamma (1983)",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2011-02-18",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Rikita\" title=\"User:Rikita\">Rikita</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 3.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-3.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "checkedAt": "2026-12-31T16:50:21.869268+00:00"
+          }
+        },
+        {
+          "fileTitle": "File:Suzuki RG250 Gamma Walter Wolf.jpg",
+          "match": "none",
+          "approved": false,
+          "reviewNote": "Version donnée 1985, pas la première 1983 ; photo initiale disponible privilégiée.",
+          "reason": "Correspondance non validée",
+          "photo": {
+            "fileTitle": "File:Suzuki RG250 Gamma Walter Wolf.jpg",
+            "pageId": 157323473,
+            "query": null,
+            "sourceSha1": "ff2f1f6c33111c52808512c457a735fca1cd1460",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Suzuki_RG250_Gamma_Walter_Wolf.jpg/960px-Suzuki_RG250_Gamma_Walter_Wolf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Suzuki_RG250_Gamma_Walter_Wolf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:Suzuki_RG250_Gamma_Walter_Wolf.jpg",
+            "author": "Rikita",
+            "attribution": "",
+            "creditLine": "Own work",
+            "description": "1985年型スズキRG250Γ ウォルターウルフカラー（ホンダ・コレクションホールにて撮影）",
+            "width": 5693,
+            "height": 3800,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY 4.0",
+              "url": "https://creativecommons.org/licenses/by/4.0/",
+              "shareAlike": false,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "metadata": {
+              "DateTime": {
+                "value": "2024-12-30 13:21:28",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Suzuki RG250 Gamma Walter Wolf",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Walter Wolf Racing|Suzuki RG250 Gamma|Self-published work|1980s motorcycles in the Honda Collection Hall",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "1985年型スズキRG250Γ ウォルターウルフカラー（ホンダ・コレクションホールにて撮影）",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2024-10-11 15:36:15",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Rikita\" title=\"User:Rikita\">Rikita</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "checkedAt": "2026-12-31T16:50:21.869268+00:00"
+          }
+        }
+      ]
+    },
+    {
+      "modelId": "1983-yamaha-rz250r",
+      "brand": "Yamaha",
+      "model": "RZ250R — première génération YPVS",
+      "status": "approximate",
+      "note": "RZ250R 1XG explicitement donnée 1987, par Kuro8124, vue latérale entière de la famille YPVS. Autre millésime et évolution : ne représente pas une configuration 1983 certifiée ; chiffres 43 PS/145 kg de la notice 1983 ne sont pas déduits de cet exemplaire. Pas la RZ250 sans YPVS 1980 ni une RZ350 ; approbation limitée à cette fiche RZ250R, ancien rejet pour RZ250 1980 conservé.",
+      "reviewedAt": "2026-12-31",
+      "files": [
+        {
+          "fileTitle": "File:YAMAHA RZ250R 1987.jpg",
+          "match": "approximate",
+          "approved": true,
+          "reviewNote": "RZ250R 1XG explicitement donnée 1987, par Kuro8124, vue latérale entière de la famille YPVS. Autre millésime et évolution : ne représente pas une configuration 1983 certifiée ; chiffres 43 PS/145 kg de la notice 1983 ne sont pas déduits de cet exemplaire. Pas la RZ250 sans YPVS 1980 ni une RZ350 ; approbation limitée à cette fiche RZ250R, ancien rejet pour RZ250 1980 conservé.",
+          "reason": "Licence et auteur identifiés dans extmetadata",
+          "photo": {
+            "fileTitle": "File:YAMAHA RZ250R 1987.jpg",
+            "pageId": 22360415,
+            "query": null,
+            "sourceSha1": "2999315ac08237f1355d2631c0e7ab5330dd99ff",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/YAMAHA_RZ250R_1987.jpg/960px-YAMAHA_RZ250R_1987.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/95/YAMAHA_RZ250R_1987.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:YAMAHA_RZ250R_1987.jpg",
+            "author": "Kuro8124",
+            "attribution": "",
+            "creditLine": "Own work",
+            "description": "ヤマハRZ250R(1XG) '1987年モデル。 Yamaha RZ250R(1XG) 1987 Japan",
+            "width": 1600,
+            "height": 1200,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY-SA 3.0",
+              "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+              "shareAlike": true,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "metadata": {
+              "DateTime": {
+                "value": "2012-10-25 10:03:16",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "YAMAHA RZ250R 1987",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Self-published work|Yamaha RZ",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "ヤマハRZ250R(1XG) '1987年モデル。\nYamaha RZ250R(1XG) 1987 Japan",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2010-05-21",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Kuro8124\" title=\"User:Kuro8124\">Kuro8124</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 3.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-3.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "checkedAt": "2026-12-31T16:50:21.869268+00:00"
+          }
+        },
+        {
+          "fileTitle": "File:Yamaha RZ250 2.jpg",
+          "match": "none",
+          "approved": false,
+          "reviewNote": "RZ250 première génération 1980 sans YPVS, déjà associée à sa propre fiche ; ne pas la substituer à sa successeure RZ250R.",
+          "reason": "Correspondance non validée",
+          "photo": {
+            "fileTitle": "File:Yamaha RZ250 2.jpg",
+            "pageId": 13533168,
+            "query": null,
+            "sourceSha1": "9f9f790c436e1bd89a448ac4024a22b573049eac",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Yamaha_RZ250_2.jpg/960px-Yamaha_RZ250_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Yamaha_RZ250_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:Yamaha_RZ250_2.jpg",
+            "author": "Rikita",
+            "attribution": "",
+            "creditLine": "Own work",
+            "description": "Yamaha RZ250 (1980)",
+            "width": 1500,
+            "height": 1254,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY-SA 3.0",
+              "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+              "shareAlike": true,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "metadata": {
+              "DateTime": {
+                "value": "2011-02-21 00:35:33",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Yamaha RZ250 2",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "GFDL|Taken with Nikon D90|License migration redundant|Self-published work|1980s motorcycles in the Honda Collection Hall|Yamaha RZ",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Yamaha RZ250 (1980)",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2011-02-18",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Rikita\" title=\"User:Rikita\">Rikita</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 3.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-3.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "checkedAt": "2026-12-31T16:50:21.869268+00:00"
+          }
+        }
+      ]
+    },
+    {
+      "modelId": "1983-bmw-k100",
+      "brand": "BMW",
+      "model": "K100 — première génération nue à deux soupapes",
+      "status": "approximate",
+      "note": "BMW K100 nue au BMW Museum en mai 2025, par Wikisympathisant. Quatre cylindres longitudinaux et roues de première famille ; millésime de l’exemplaire non certifié, reflets de vitrine et présentation suspendue conservés. Pas K100RS carénée, K75 trois cylindres, K1100 ou café racer ; pas de dates/équipement 1983 déduits de la seule prise de vue 2025.",
+      "reviewedAt": "2026-12-31",
+      "files": [
+        {
+          "fileTitle": "File:BMW K100 in the BMW Museum 2025-05.jpg",
+          "match": "approximate",
+          "approved": true,
+          "reviewNote": "BMW K100 nue au BMW Museum en mai 2025, par Wikisympathisant. Quatre cylindres longitudinaux et roues de première famille ; millésime de l’exemplaire non certifié, reflets de vitrine et présentation suspendue conservés. Pas K100RS carénée, K75 trois cylindres, K1100 ou café racer ; pas de dates/équipement 1983 déduits de la seule prise de vue 2025.",
+          "reason": "Licence et auteur identifiés dans extmetadata",
+          "photo": {
+            "fileTitle": "File:BMW K100 in the BMW Museum 2025-05.jpg",
+            "pageId": 166077367,
+            "query": null,
+            "sourceSha1": "e4ef4a0d2a1e3214f4076bc08e8550d44bd1b610",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/BMW_K100_in_the_BMW_Museum_2025-05.jpg/960px-BMW_K100_in_the_BMW_Museum_2025-05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/21/BMW_K100_in_the_BMW_Museum_2025-05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:BMW_K100_in_the_BMW_Museum_2025-05.jpg",
+            "author": "Wikisympathisant",
+            "attribution": "",
+            "creditLine": "Own work",
+            "description": "BMW K100 im BMW Museum, Mai 2025",
+            "width": 5184,
+            "height": 3456,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY-SA 4.0",
+              "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+              "shareAlike": true,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "metadata": {
+              "DateTime": {
+                "value": "2025-05-26 16:32:26",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "BMW K100 in the BMW Museum 2025-05",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "BMW K100|Self-published work|1980s motorcycles in the BMW-Museum|Photographs by User:Wikisympathisant",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "BMW K100 im BMW Museum, Mai 2025",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2025-05-23 13:04:31",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Wikisympathisant\" title=\"User:Wikisympathisant\">Wikisympathisant</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "checkedAt": "2026-12-31T16:50:21.869268+00:00"
+          }
+        },
+        {
+          "fileTitle": "File:BMW K100 1985@Motodays 2015.jpg",
+          "match": "none",
+          "approved": false,
+          "reviewNote": "Préparation café racer donnée 1985 avec partie-cycle modifiée, pas la K100 nue de série initiale.",
+          "reason": "Correspondance non validée",
+          "photo": {
+            "fileTitle": "File:BMW K100 1985@Motodays 2015.jpg",
+            "pageId": 38772189,
+            "query": null,
+            "sourceSha1": "d221a20a65459b376a151f7e363da7df4c78e1a6",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/BMW_K100_1985%40Motodays_2015.jpg/960px-BMW_K100_1985%40Motodays_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9e/BMW_K100_1985%40Motodays_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:BMW_K100_1985@Motodays_2015.jpg",
+            "author": "Nicholas Gemini",
+            "attribution": "",
+            "creditLine": "Own work",
+            "description": "Motodays 2015",
+            "width": 3000,
+            "height": 4000,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY-SA 4.0",
+              "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+              "shareAlike": true,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "metadata": {
+              "DateTime": {
+                "value": "2015-03-07 13:09:53",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "BMW K100 1985@Motodays 2015",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Taken with Sony DSC-W310|BMW K100|Self-published work|Photographs by Nicholas Frisardi aka Nicholas Gemini|Motodays 2015",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "GPSLatitude": {
+                "value": "41.807896",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "12.328597",
+                "source": "commons-desc-page"
+              },
+              "GPSMapDatum": {
+                "value": "WGS-84",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Motodays 2015",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2015-03-07 10:22:50",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Nicholas_Gemini\" title=\"User:Nicholas Gemini\">Nicholas Gemini</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "checkedAt": "2026-12-31T16:50:21.869268+00:00"
+          }
+        },
+        {
+          "fileTitle": "File:Rat Bike02.JPG",
+          "match": "none",
+          "approved": false,
+          "reviewNote": "K1100 transformée en attelage selon légende, pas K100 de série.",
+          "reason": "Correspondance non validée",
+          "photo": {
+            "fileTitle": "File:Rat Bike02.JPG",
+            "pageId": 1992558,
+            "query": null,
+            "sourceSha1": "610c6e47634d43e6156b837d622a74c78afbfab5",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Rat_Bike02.JPG/960px-Rat_Bike02.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/31/Rat_Bike02.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:Rat_Bike02.JPG",
+            "author": "Piero at Dutch Wikipedia",
+            "attribution": "",
+            "creditLine": "Transferred from nl.wikipedia to Commons.",
+            "description": "BMW K 1100 4-Zylinder (Gespann-Umbau).",
+            "width": 2048,
+            "height": 1536,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "Public domain",
+              "url": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+              "shareAlike": false,
+              "attributionRequired": false,
+              "reason": "Domaine public ou CC0 identifié dans extmetadata"
+            },
+            "metadata": {
+              "DateTime": {
+                "value": "2007-04-24 07:46:01",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Rat Bike02",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Taken with Sony DSC-P72|PD-user|BMW K100",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "BMW K 1100 4-Zylinder (Gespann-Umbau).",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "24 June 2006 (original upload date)",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<bdi lang=\"en\" dir=\"ltr\">Transferred from <span class=\"plainlinks\"><a class=\"external text\" data-mw-original-href=\"//nl.wikipedia.org\" href=\"https://nl.wikipedia.org\">nl.wikipedia</a></span> to Commons.</bdi>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"https://en.wikipedia.org/wiki/nl:User:Piero\" class=\"extiw\" title=\"w:nl:User:Piero\">Piero</a> at <a href=\"https://en.wikipedia.org/wiki/nl:\" class=\"extiw\" title=\"w:nl:\">Dutch Wikipedia</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "checkedAt": "2026-12-31T16:50:21.869268+00:00"
           }
         }
       ]

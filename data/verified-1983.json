@@ -1,0 +1,298 @@
+{
+  "sources": {
+    "mvx250f": {
+      "url": "https://global.honda/jp/news/1983/2830119.html",
+      "title": "Honda — MVX250F MC09, annonce 19 janvier 1983 et vente 1er février",
+      "organization": "Honda Motor",
+      "author": null,
+      "published_at": "1983-01-19",
+      "consulted_at": "2026-12-31",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "rg250gamma": {
+      "url": "https://www.globalsuzuki.com/motorcycle/smgs/digital-archive/2_bike/ss2_009.php",
+      "title": "Suzuki Digital Archive — seule section RG250 Gamma 1983, pas RG250E ni RGV250",
+      "organization": "Suzuki Motor Corporation",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-31",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "rz250r": {
+      "url": "https://global.yamaha-motor.com/showroom/cp/collection/rz250r/",
+      "title": "Yamaha Communication Plaza — RZ250R de série 1983, successeur YPVS de RZ250",
+      "organization": "Yamaha Motor",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-31",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "k100-club": {
+      "url": "https://vintagebmw.org/model-lookup/?model=K100&model_info=BMW+K100+documentation+and+specifications",
+      "title": "Vintage BMW Motorcycle Owners — K100 nue deux soupapes, production 1983–1990",
+      "organization": "Vintage BMW Motorcycle Owners",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-31",
+      "reliability": "B",
+      "type": "secondary"
+    },
+    "k100-bmw": {
+      "url": "https://www.bmwgroup-classic.com/en/models/bmw-motorcycle-classics/product-description-page.md-640-1.bmw-k-100.html",
+      "title": "BMW Classic — K100 1983–1990, contenu signalé créé avec IA, recoupé",
+      "organization": "BMW Group",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-31",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "k100-wiki": {
+      "url": "https://en.wikipedia.org/wiki/BMW_K100",
+      "title": "Wikipédia — BMW K100, architecture à liquide, complément de la version deux soupapes",
+      "organization": "Wikipédia",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-31",
+      "reliability": "C",
+      "type": "secondary"
+    },
+    "continued-source-d25b83f9": {
+      "url": "https://www.press.bmwgroup.com/deutschland/article/detail/T0457013DE/bmw-motorrad-feiert-50-jahre-bmw-rs-serien-und-wettbewerbsmotorraeder",
+      "title": "BMW PressClub allemand — R100RS, présentation 1976 et production 1976–1984",
+      "organization": "BMW Group",
+      "author": null,
+      "published_at": "2026-04-21",
+      "consulted_at": "2026-12-24",
+      "reliability": "A",
+      "type": "archive",
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    "continued-source-349212f2": {
+      "url": "https://www.oldbikemag.com.au/kawasaki-z650-big-hearted-middleweight/",
+      "title": "Old Bike Australasia — Z650 B1, données initiales et production 1976–1983",
+      "organization": "Old Bike Australasia",
+      "author": "Peter Laverty",
+      "published_at": "2025-11-07",
+      "consulted_at": "2026-12-30",
+      "reliability": "B",
+      "type": "specialist_press",
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    "continued-source-6a9721e1": {
+      "url": "https://vintagebmw.org/model-lookup/?model=R80ST&model_info=BMW+R80ST+documentation+and+specifications",
+      "title": "Vintage BMW Motorcycle Owners — R80ST, millésimes de production 1982–1984",
+      "organization": "Vintage BMW Motorcycle Owners",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-31",
+      "reliability": "B",
+      "type": "secondary",
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    }
+  },
+  "models": [
+    {
+      "id": "1983-honda-mvx250f",
+      "manufacturer": "Honda",
+      "brand": "Honda",
+      "name": "MVX250F — première version MC09",
+      "origin_country": "Japon",
+      "status": "production",
+      "description": "La Honda MVX250F est lancée au Japon en février 1983. Son moteur deux-temps à trois cylindres en V de 249 cm³ offre une architecture routière peu commune. La suspension Pro-Link et le frein avant inboard accompagnent une machine distincte de la NS500 de Grand Prix dont elle revendique l’inspiration.",
+      "construction": {
+        "year": 1983,
+        "precision": "exact",
+        "note": "Modèle de série documenté pour 1983, sans déduire un premier prototype."
+      },
+      "sources": [
+        "mvx250f"
+      ],
+      "technical": {
+        "displacement_cc": 249,
+        "cylinders": 3,
+        "engine_type": "Trois cylindres en V à 90 degrés deux-temps",
+        "cooling": "Liquide",
+        "power_hp": 40,
+        "weight_kg": 138,
+        "gears": 6,
+        "starting": "Kick"
+      },
+      "aliases": [
+        "MVX 250 F",
+        "MVX250F MC09"
+      ],
+      "specializations": [
+        "road"
+      ],
+      "technical_notes": "Source Honda japonaise : annonce 19 janvier, vente 1er février 1983, 249 cm³ V3 à 90 degrés deux-temps à liquide, 40 PS, six rapports, kick. Masse 138 kg À SEC distincte de 155 kg en ordre de marche ; couple 3,2 kg-m non converti, kW inconnus. Le GP NS500 V3 de 1982 n’est ni la même moto ni un prototype routier daté par déduction ; pas de puissance GP ni de chiffres NS250/NSR250 bicylindres transférés. Premier prototype et bornes de fabrication inconnus.",
+      "dates": {
+        "commercialization_year": 1983
+      },
+      "date_sources": {
+        "commercialization_year": "mvx250f"
+      }
+    },
+    {
+      "id": "1983-suzuki-rg250gamma",
+      "manufacturer": "Suzuki",
+      "brand": "Suzuki",
+      "name": "RG250 Gamma — première génération",
+      "origin_country": "Japon",
+      "status": "production",
+      "description": "La Suzuki RG250 Gamma de 1983 transpose une silhouette de compétition sur la route. Son bicylindre deux-temps à liquide s’associe à un cadre aluminium ALBOX et à la suspension Full-Floater. Elle reste distincte de la RG250E à air et des RGV250 à moteur en V apparues ensuite.",
+      "construction": {
+        "year": 1983,
+        "precision": "exact",
+        "note": "Modèle de série documenté pour 1983, sans déduire un premier prototype."
+      },
+      "sources": [
+        "rg250gamma"
+      ],
+      "technical": {
+        "displacement_cc": 247,
+        "cylinders": 2,
+        "engine_type": "Bicylindre deux-temps à liquide, SIPC",
+        "cooling": "Liquide",
+        "power_hp": 45,
+        "power_kw": 33.1,
+        "torque_nm": 37.3,
+        "gears": 6,
+        "weight_kg": 131
+      },
+      "aliases": [
+        "RG250Γ",
+        "RG 250 Gamma",
+        "RG250 Gamma 1983"
+      ],
+      "specializations": [
+        "road"
+      ],
+      "technical_notes": "Seule section 1983 Suzuki : 247 cm³ réels malgré 250 nominal dans la prose, deux cylindres deux-temps à liquide, SIPC, 45 PS/33,1 kW, 37,3 Nm, six rapports, 131 kg À SEC. Cadre ALBOX aluminium et Full-Floater. Ne pas copier les 30 PS/128 kg sec de la section RG250E 1978 ni les 249 cm³/V-twin/cassette des RGV250 1988 ou SP 1996. Disposition en ligne non déduite du seul tableau deux cylindres. Prototype, présentation et bornes exactes inconnus dans ce lot."
+    },
+    {
+      "id": "1983-yamaha-rz250r",
+      "manufacturer": "Yamaha",
+      "brand": "Yamaha",
+      "name": "RZ250R — première génération YPVS",
+      "origin_country": "Japon",
+      "status": "production",
+      "description": "La Yamaha RZ250R de 1983 succède à la première RZ250 avec une nouvelle génération de moteur et de partie-cycle. Son bicylindre deux-temps à liquide de 247 cm³ adopte le système YPVS de commande à l’échappement. Le nouveau cadre et la suspension Monocross à biellettes accompagnent une puissance annoncée de 43 PS.",
+      "construction": {
+        "year": 1983,
+        "precision": "exact",
+        "note": "Modèle de série documenté pour 1983, sans déduire un premier prototype."
+      },
+      "sources": [
+        "rz250r"
+      ],
+      "technical": {
+        "displacement_cc": 247,
+        "cylinders": 2,
+        "engine_type": "Bicylindre en ligne deux-temps YPVS",
+        "cooling": "Liquide",
+        "power_hp": 43,
+        "power_kw": 31.6,
+        "torque_nm": 33.3,
+        "weight_kg": 145
+      },
+      "aliases": [
+        "RZ 250 R",
+        "RZ250R YPVS 1983"
+      ],
+      "specializations": [
+        "road"
+      ],
+      "technical_notes": "Yamaha modèle de série 1983 : 247 cm³, bicylindre en ligne deux-temps à liquide, YPVS, 43 PS/31,6 kW, 33,3 Nm, poids 145 kg sans qualification sèche/équipée inventée. Constructeur dit explicitement successeur de RZ250 : nouvelle génération, pas doublon du modèle 1980 35 PS. Pas de 350 cm³, 45 PS des versions ultérieures, carénage ou équipement déduit d’une photo donnée 1987. Boîte, prototype et bornes exactes inconnus dans cette notice."
+    },
+    {
+      "id": "1983-bmw-k100",
+      "manufacturer": "BMW",
+      "brand": "BMW",
+      "name": "K100 — première génération nue à deux soupapes",
+      "origin_country": "Allemagne",
+      "status": "production",
+      "description": "La BMW K100 apparaît en 1983 avec un quatre-cylindres longitudinal couché de 987 cm³. Le moteur à liquide, la boîte et le bras arrière forment un ensemble compact associé à une transmission par arbre. Cette fiche concerne la version nue initiale à deux soupapes par cylindre, distincte des RS, RT et évolutions ultérieures.",
+      "construction": {
+        "year": 1983,
+        "precision": "exact",
+        "note": "Modèle de série documenté pour 1983, sans déduire un premier prototype."
+      },
+      "sources": [
+        "k100-club",
+        "k100-bmw",
+        "k100-wiki"
+      ],
+      "technical": {
+        "displacement_cc": 987,
+        "cylinders": 4,
+        "engine_type": "Quatre cylindres longitudinaux quatre-temps DOHC à deux soupapes, injection",
+        "cooling": "Liquide",
+        "power_hp": 90,
+        "power_kw": 66,
+        "gears": 5
+      },
+      "aliases": [
+        "K 100",
+        "K100 2-valve",
+        "K100 naked"
+      ],
+      "specializations": [
+        "road"
+      ],
+      "technical_notes": "Période 1983–1990 et 987 cm³/quatre cylindres DOHC deux soupapes/cinq rapports/90 HP recoupés club B et BMW Classic A. BMW précise 66 kW (90 hp), sans conversion hp/PS ajoutée. Page Classic signale du contenu créé avec IA : ne pas utiliser seule. Wikipédia C complète refroidissement liquide et architecture quatre-temps ; pas preuve principale de construction. Poids club 239 kg puis 240 à partir de 1987 non qualifiés, masse structurée inconnue avant brochure de version. Pas de RS carénée, K75 trois cylindres, K100 seize soupapes/Paralever/ABS tardif, K1 ou café racer transférés. La plage Wikipédia 1982–1992 concerne un périmètre de famille plus large et ne remplace pas 1983–1990 de la K100 nue ; son montage expérimental à moteur Peugeot 104 cité pour 1977 ne devient pas le premier prototype de cette version. Premier prototype et date exacte de présentation inconnus.",
+      "dates": {
+        "production_start_year": 1983,
+        "production_end_year": 1990
+      },
+      "date_sources": {
+        "production_start_year": "k100-club",
+        "production_end_year": "k100-club"
+      }
+    }
+  ],
+  "attestations": [
+    {
+      "id": "construction-1983-1976-bmw-r100rs",
+      "vehicle_id": "1976-bmw-r100rs",
+      "year": 1983,
+      "sources": [
+        "continued-source-d25b83f9"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "Période vérifiée 1976–1984 comprenant 1983, sans nouvelle fiche ni caractéristiques initiales projetées."
+    },
+    {
+      "id": "construction-1983-1977-kawasaki-z650",
+      "vehicle_id": "1977-kawasaki-z650",
+      "year": 1983,
+      "sources": [
+        "continued-source-349212f2"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "Période vérifiée 1976–1983 comprenant 1983, sans nouvelle fiche ni caractéristiques initiales projetées."
+    },
+    {
+      "id": "construction-1983-1982-bmw-r80st",
+      "vehicle_id": "1982-bmw-r80st",
+      "year": 1983,
+      "sources": [
+        "continued-source-6a9721e1"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "Période vérifiée 1982–1984 comprenant 1983, sans nouvelle fiche ni caractéristiques initiales projetées."
+    }
+  ]
+}

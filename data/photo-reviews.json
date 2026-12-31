@@ -5437,5 +5437,89 @@
         "note": "Exemplaire donné 1984 ; vue du modèle 1982 privilégiée."
       }
     ]
+  },
+  "1983-honda-mvx250f": {
+    "reviewedAt": "2026-12-31",
+    "note": "Honda MVX250F donnée 1983, par Rikita, vue entière au musée. V3 routière et frein avant inboard visibles ; la moto voisine n’est pas le modèle décrit. Authenticité de chaque pièce non certifiée, pas NS500 de Grand Prix ni NSR250 bicylindre.",
+    "photos": [
+      {
+        "fileTitle": "File:Honda MVX250F.jpg",
+        "approved": true,
+        "match": "exact",
+        "note": "Honda MVX250F donnée 1983, par Rikita, vue entière au musée. V3 routière et frein avant inboard visibles ; la moto voisine n’est pas le modèle décrit. Authenticité de chaque pièce non certifiée, pas NS500 de Grand Prix ni NSR250 bicylindre."
+      },
+      {
+        "fileTitle": "File:Honda Motorcycles MVX250.JPG",
+        "approved": true,
+        "match": "approximate",
+        "note": "Trois MVX250F données 1983, par Winton Tuck, domaine public explicitement déclaré. Moto au premier plan entière ; autre exemplaire/livrée et habillage bas, marché et accessoires non certifiés comme version japonaise initiale. Vue de groupe réservée à la galerie."
+      },
+      {
+        "fileTitle": "File:Motorcycles-Honda-MVX250F-Conrod-Piston 01.JPG",
+        "approved": false,
+        "match": "none",
+        "note": "Pièces démontées, pas vue de moto entière pour l’expérience visuelle ; source technique éventuelle, non publiée ici."
+      }
+    ]
+  },
+  "1983-suzuki-rg250gamma": {
+    "reviewedAt": "2026-12-31",
+    "note": "Suzuki RG250 Gamma donnée 1983, par Rikita, vue entière de trois quarts au musée. Première famille à cadre ALBOX et demi-carénage ; pas RG250E à air, RGV250 V-twin ultérieure, Walter Wolf 1985/1986 ni réplique Pepsi. Chaque pièce/restauration non certifiée.",
+    "photos": [
+      {
+        "fileTitle": "File:Suzuki RG250 Gamma.jpg",
+        "approved": true,
+        "match": "exact",
+        "note": "Suzuki RG250 Gamma donnée 1983, par Rikita, vue entière de trois quarts au musée. Première famille à cadre ALBOX et demi-carénage ; pas RG250E à air, RGV250 V-twin ultérieure, Walter Wolf 1985/1986 ni réplique Pepsi. Chaque pièce/restauration non certifiée."
+      },
+      {
+        "fileTitle": "File:Suzuki RG250 Gamma Walter Wolf.jpg",
+        "approved": false,
+        "match": "none",
+        "note": "Version donnée 1985, pas la première 1983 ; photo initiale disponible privilégiée."
+      }
+    ]
+  },
+  "1983-yamaha-rz250r": {
+    "reviewedAt": "2026-12-31",
+    "note": "RZ250R 1XG explicitement donnée 1987, par Kuro8124, vue latérale entière de la famille YPVS. Autre millésime et évolution : ne représente pas une configuration 1983 certifiée ; chiffres 43 PS/145 kg de la notice 1983 ne sont pas déduits de cet exemplaire. Pas la RZ250 sans YPVS 1980 ni une RZ350 ; approbation limitée à cette fiche RZ250R, ancien rejet pour RZ250 1980 conservé.",
+    "photos": [
+      {
+        "fileTitle": "File:YAMAHA RZ250R 1987.jpg",
+        "approved": true,
+        "match": "approximate",
+        "note": "RZ250R 1XG explicitement donnée 1987, par Kuro8124, vue latérale entière de la famille YPVS. Autre millésime et évolution : ne représente pas une configuration 1983 certifiée ; chiffres 43 PS/145 kg de la notice 1983 ne sont pas déduits de cet exemplaire. Pas la RZ250 sans YPVS 1980 ni une RZ350 ; approbation limitée à cette fiche RZ250R, ancien rejet pour RZ250 1980 conservé."
+      },
+      {
+        "fileTitle": "File:Yamaha RZ250 2.jpg",
+        "approved": false,
+        "match": "none",
+        "note": "RZ250 première génération 1980 sans YPVS, déjà associée à sa propre fiche ; ne pas la substituer à sa successeure RZ250R."
+      }
+    ]
+  },
+  "1983-bmw-k100": {
+    "reviewedAt": "2026-12-31",
+    "note": "BMW K100 nue au BMW Museum en mai 2025, par Wikisympathisant. Quatre cylindres longitudinaux et roues de première famille ; millésime de l’exemplaire non certifié, reflets de vitrine et présentation suspendue conservés. Pas K100RS carénée, K75 trois cylindres, K1100 ou café racer ; pas de dates/équipement 1983 déduits de la seule prise de vue 2025.",
+    "photos": [
+      {
+        "fileTitle": "File:BMW K100 in the BMW Museum 2025-05.jpg",
+        "approved": true,
+        "match": "approximate",
+        "note": "BMW K100 nue au BMW Museum en mai 2025, par Wikisympathisant. Quatre cylindres longitudinaux et roues de première famille ; millésime de l’exemplaire non certifié, reflets de vitrine et présentation suspendue conservés. Pas K100RS carénée, K75 trois cylindres, K1100 ou café racer ; pas de dates/équipement 1983 déduits de la seule prise de vue 2025."
+      },
+      {
+        "fileTitle": "File:BMW K100 1985@Motodays 2015.jpg",
+        "approved": false,
+        "match": "none",
+        "note": "Préparation café racer donnée 1985 avec partie-cycle modifiée, pas la K100 nue de série initiale."
+      },
+      {
+        "fileTitle": "File:Rat Bike02.JPG",
+        "approved": false,
+        "match": "none",
+        "note": "K1100 transformée en attelage selon légende, pas K100 de série."
+      }
+    ]
   }
 }

@@ -163944,6 +163944,2038 @@
         "verified": true,
         "note": "Construction attestée pour 1982, sans déduction du premier prototype ou du début mondial de série."
       }
+    },
+    {
+      "id": "1983-honda-mvx250f",
+      "name": "MVX250F — première version MC09",
+      "aliases": [
+        "MVX 250 F",
+        "MVX250F MC09",
+        "Honda MVX250F — première version MC09"
+      ],
+      "manufacturer_id": "manufacturer-bb251b59",
+      "brand_id": "brand-bb251b59",
+      "origin_country": "Japon",
+      "category": "motorcycle",
+      "subcategory": "gasoline",
+      "propulsion": "gasoline",
+      "specializations": [
+        "road"
+      ],
+      "historical_status": "production",
+      "existence_verified": true,
+      "variant": null,
+      "edition": null,
+      "description": "La Honda MVX250F est lancée au Japon en février 1983. Son moteur deux-temps à trois cylindres en V de 249 cm³ offre une architecture routière peu commune. La suspension Pro-Link et le frein avant inboard accompagnent une machine distincte de la NS500 de Grand Prix dont elle revendique l’inspiration.",
+      "dates": {
+        "design_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "patent_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "prototype_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "production_start_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "production_end_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "commercialization_year": {
+          "year": 1983,
+          "earliest": null,
+          "latest": null,
+          "precision": "exact",
+          "source_ids": [
+            "source-95e3c184"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "Date de commercialisation indépendante de la construction de cet exemplaire."
+        }
+      },
+      "technical": {
+        "engine_type": "Trois cylindres en V à 90 degrés deux-temps",
+        "cylinders": 3,
+        "displacement_cc": 249,
+        "power_hp": 40,
+        "power_kw": null,
+        "torque_nm": null,
+        "cooling": "Liquide",
+        "transmission": null,
+        "gears": 6,
+        "starting": "Kick",
+        "top_speed_kmh": null,
+        "weight_kg": 138,
+        "chassis": null,
+        "brakes": null,
+        "length_mm": null,
+        "width_mm": null,
+        "height_mm": null,
+        "wheelbase_mm": null
+      },
+      "production": {
+        "units_built": null,
+        "manufacturing_countries": [],
+        "type": null,
+        "period_note": null,
+        "notes": null
+      },
+      "source_ids": [
+        "source-95e3c184",
+        "source-5784d212",
+        "source-380d087d"
+      ],
+      "evidence": [
+        {
+          "id": "evidence-16db2053",
+          "field_path": "documented_construction",
+          "value": {
+            "year": 1983,
+            "earliest": null,
+            "latest": null,
+            "precision": "exact"
+          },
+          "source_ids": [
+            "source-95e3c184"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-e904e61a",
+          "field_path": "specializations",
+          "value": [
+            "road"
+          ],
+          "source_ids": [
+            "source-95e3c184"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-91252f8e",
+          "field_path": "dates.commercialization_year",
+          "value": {
+            "year": 1983,
+            "precision": "exact"
+          },
+          "source_ids": [
+            "source-95e3c184"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-860640e8",
+          "field_path": "technical.displacement_cc",
+          "value": 249,
+          "source_ids": [
+            "source-95e3c184"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-9157c699",
+          "field_path": "technical.cylinders",
+          "value": 3,
+          "source_ids": [
+            "source-95e3c184"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-e49eb66a",
+          "field_path": "technical.engine_type",
+          "value": "Trois cylindres en V à 90 degrés deux-temps",
+          "source_ids": [
+            "source-95e3c184"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-2db6f41d",
+          "field_path": "technical.cooling",
+          "value": "Liquide",
+          "source_ids": [
+            "source-95e3c184"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-6d6f9fa1",
+          "field_path": "technical.power_hp",
+          "value": 40,
+          "source_ids": [
+            "source-95e3c184"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-5fbf5bdc",
+          "field_path": "technical.weight_kg",
+          "value": 138,
+          "source_ids": [
+            "source-95e3c184"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-180ba0d5",
+          "field_path": "technical.gears",
+          "value": 6,
+          "source_ids": [
+            "source-95e3c184"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-3bfdeee1",
+          "field_path": "technical.starting",
+          "value": "Kick",
+          "source_ids": [
+            "source-95e3c184"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-f2688cea",
+          "field_path": "name",
+          "value": "MVX250F — première version MC09",
+          "source_ids": [
+            "source-95e3c184"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-f142838d",
+          "field_path": "manufacturer_id",
+          "value": "manufacturer-bb251b59",
+          "source_ids": [
+            "source-95e3c184"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-df58433f",
+          "field_path": "origin_country",
+          "value": "Japon",
+          "source_ids": [
+            "source-95e3c184"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-84451cf5",
+          "field_path": "existence_verified",
+          "value": true,
+          "source_ids": [
+            "source-95e3c184"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-e42003ba",
+          "field_path": "historical_status",
+          "value": "production",
+          "source_ids": [
+            "source-95e3c184"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-61323ac1",
+          "field_path": "category",
+          "value": "motorcycle",
+          "source_ids": [
+            "source-95e3c184"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-f509e2d8",
+          "field_path": "subcategory",
+          "value": "gasoline",
+          "source_ids": [
+            "source-95e3c184"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-6a99ccc1",
+          "field_path": "propulsion",
+          "value": "gasoline",
+          "source_ids": [
+            "source-95e3c184"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        }
+      ],
+      "contradictions": [],
+      "justifications": [
+        {
+          "code": "scope_of_specifications",
+          "note": "Source Honda japonaise : annonce 19 janvier, vente 1er février 1983, 249 cm³ V3 à 90 degrés deux-temps à liquide, 40 PS, six rapports, kick. Masse 138 kg À SEC distincte de 155 kg en ordre de marche ; couple 3,2 kg-m non converti, kW inconnus. Le GP NS500 V3 de 1982 n’est ni la même moto ni un prototype routier daté par déduction ; pas de puissance GP ni de chiffres NS250/NSR250 bicylindres transférés. Premier prototype et bornes de fabrication inconnus.",
+          "source_ids": [
+            "source-95e3c184"
+          ]
+        }
+      ],
+      "relationships": [],
+      "confidence": {
+        "global": "A",
+        "dates": "A",
+        "technical": "A",
+        "production": "A"
+      },
+      "review": {
+        "status": "verified",
+        "reviewed_at": "2026-12-31",
+        "note": "Validation limitée aux faits renseignés et à l’identité de la version ; valeurs inconnues nulles, sources et dates indépendantes conservées."
+      },
+      "history": [
+        {
+          "at": "2026-12-31",
+          "action": "integrate_1983_1983",
+          "note": "Existence et version documentées avant insertion. Les fiches antérieures ne sont pas réécrites."
+        }
+      ],
+      "legacy": {
+        "id": "1983-honda-mvx250f",
+        "brand": "Honda",
+        "model": "MVX250F — première version MC09",
+        "year": null,
+        "endYear": null,
+        "country": "Japon",
+        "category": "Vintage",
+        "description": "La Honda MVX250F est lancée au Japon en février 1983. Son moteur deux-temps à trois cylindres en V de 249 cm³ offre une architecture routière peu commune. La suspension Pro-Link et le frein avant inboard accompagnent une machine distincte de la NS500 de Grand Prix dont elle revendique l’inspiration.",
+        "sourcePage": "https://global.honda/jp/news/1983/2830119.html",
+        "photo": {
+          "fileTitle": "File:Honda MVX250F.jpg",
+          "pageId": 13402563,
+          "sourceSha1": "0bc2ca96136dff706e30f95b9c1173027de76477",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Honda_MVX250F.jpg/960px-Honda_MVX250F.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/35/Honda_MVX250F.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Honda_MVX250F.jpg",
+          "author": "Rikita",
+          "attribution": "",
+          "creditLine": "Own work",
+          "width": 1500,
+          "height": 1164,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "checkedAt": "2026-12-31T16:50:21.869268+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/3/35/Honda_MVX250F.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2026-12-31T16:50:21.869268+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1983-honda-mvx250f-8febf96b87bc-480.webp",
+            "800": "/images/1983-honda-mvx250f-8febf96b87bc-800.webp",
+            "1600": "/images/1983-honda-mvx250f-8febf96b87bc-1600.webp"
+          },
+          "image": "/images/1983-honda-mvx250f-8febf96b87bc-1600.webp",
+          "match": "exact",
+          "reviewNote": "Honda MVX250F donnée 1983, par Rikita, vue entière au musée. V3 routière et frein avant inboard visibles ; la moto voisine n’est pas le modèle décrit. Authenticité de chaque pièce non certifiée, pas NS500 de Grand Prix ni NSR250 bicylindre.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2026-12-31"
+        },
+        "image": "/images/1983-honda-mvx250f-8febf96b87bc-1600.webp",
+        "gallery": [
+          {
+            "fileTitle": "File:Honda Motorcycles MVX250.JPG",
+            "pageId": 7422215,
+            "sourceSha1": "1b84eeab76c4a3f7d78c8cd429d43b22187c60fc",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Honda_Motorcycles_MVX250.JPG/960px-Honda_Motorcycles_MVX250.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/14/Honda_Motorcycles_MVX250.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:Honda_Motorcycles_MVX250.JPG",
+            "author": "Winton Tuck",
+            "attribution": "",
+            "creditLine": "I took photo myself",
+            "width": 1280,
+            "height": 960,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "Public domain",
+              "url": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+              "shareAlike": false,
+              "attributionRequired": false,
+              "reason": "Domaine public ou CC0 identifié dans extmetadata"
+            },
+            "checkedAt": "2026-12-31T16:50:21.869268+00:00",
+            "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/1/14/Honda_Motorcycles_MVX250.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "originalImportedAt": "2026-12-31T16:50:21.869268+00:00",
+            "mediaKind": "photo",
+            "local": {
+              "480": "/images/1983-honda-mvx250f-dc68ed6c2104-480.webp",
+              "800": "/images/1983-honda-mvx250f-dc68ed6c2104-800.webp",
+              "1600": "/images/1983-honda-mvx250f-dc68ed6c2104-1600.webp"
+            },
+            "image": "/images/1983-honda-mvx250f-dc68ed6c2104-1600.webp",
+            "match": "approximate",
+            "reviewNote": "Trois MVX250F données 1983, par Winton Tuck, domaine public explicitement déclaré. Moto au premier plan entière ; autre exemplaire/livrée et habillage bas, marché et accessoires non certifiés comme version japonaise initiale. Vue de groupe réservée à la galerie.",
+            "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+            "reviewedAt": "2026-12-31"
+          }
+        ],
+        "photoStatus": "exact",
+        "photoStatusNote": "Honda MVX250F donnée 1983, par Rikita, vue entière au musée. V3 routière et frein avant inboard visibles ; la moto voisine n’est pas le modèle décrit. Authenticité de chaque pièce non certifiée, pas NS500 de Grand Prix ni NSR250 bicylindre."
+      },
+      "media": {
+        "photo": {
+          "fileTitle": "File:Honda MVX250F.jpg",
+          "pageId": 13402563,
+          "sourceSha1": "0bc2ca96136dff706e30f95b9c1173027de76477",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Honda_MVX250F.jpg/960px-Honda_MVX250F.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/35/Honda_MVX250F.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Honda_MVX250F.jpg",
+          "author": "Rikita",
+          "attribution": "",
+          "creditLine": "Own work",
+          "width": 1500,
+          "height": 1164,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "checkedAt": "2026-12-31T16:50:21.869268+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/3/35/Honda_MVX250F.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2026-12-31T16:50:21.869268+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1983-honda-mvx250f-8febf96b87bc-480.webp",
+            "800": "/images/1983-honda-mvx250f-8febf96b87bc-800.webp",
+            "1600": "/images/1983-honda-mvx250f-8febf96b87bc-1600.webp"
+          },
+          "image": "/images/1983-honda-mvx250f-8febf96b87bc-1600.webp",
+          "match": "exact",
+          "reviewNote": "Honda MVX250F donnée 1983, par Rikita, vue entière au musée. V3 routière et frein avant inboard visibles ; la moto voisine n’est pas le modèle décrit. Authenticité de chaque pièce non certifiée, pas NS500 de Grand Prix ni NSR250 bicylindre.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2026-12-31"
+        },
+        "gallery": [
+          {
+            "fileTitle": "File:Honda Motorcycles MVX250.JPG",
+            "pageId": 7422215,
+            "sourceSha1": "1b84eeab76c4a3f7d78c8cd429d43b22187c60fc",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Honda_Motorcycles_MVX250.JPG/960px-Honda_Motorcycles_MVX250.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/14/Honda_Motorcycles_MVX250.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:Honda_Motorcycles_MVX250.JPG",
+            "author": "Winton Tuck",
+            "attribution": "",
+            "creditLine": "I took photo myself",
+            "width": 1280,
+            "height": 960,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "Public domain",
+              "url": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+              "shareAlike": false,
+              "attributionRequired": false,
+              "reason": "Domaine public ou CC0 identifié dans extmetadata"
+            },
+            "checkedAt": "2026-12-31T16:50:21.869268+00:00",
+            "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/1/14/Honda_Motorcycles_MVX250.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "originalImportedAt": "2026-12-31T16:50:21.869268+00:00",
+            "mediaKind": "photo",
+            "local": {
+              "480": "/images/1983-honda-mvx250f-dc68ed6c2104-480.webp",
+              "800": "/images/1983-honda-mvx250f-dc68ed6c2104-800.webp",
+              "1600": "/images/1983-honda-mvx250f-dc68ed6c2104-1600.webp"
+            },
+            "image": "/images/1983-honda-mvx250f-dc68ed6c2104-1600.webp",
+            "match": "approximate",
+            "reviewNote": "Trois MVX250F données 1983, par Winton Tuck, domaine public explicitement déclaré. Moto au premier plan entière ; autre exemplaire/livrée et habillage bas, marché et accessoires non certifiés comme version japonaise initiale. Vue de groupe réservée à la galerie.",
+            "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+            "reviewedAt": "2026-12-31"
+          }
+        ],
+        "photoStatus": "exact",
+        "photoStatusNote": "Honda MVX250F donnée 1983, par Rikita, vue entière au musée. V3 routière et frein avant inboard visibles ; la moto voisine n’est pas le modèle décrit. Authenticité de chaque pièce non certifiée, pas NS500 de Grand Prix ni NSR250 bicylindre."
+      },
+      "historical_manufacturer": null,
+      "documented_construction": {
+        "year": 1983,
+        "earliest": null,
+        "latest": null,
+        "precision": "exact",
+        "source_ids": [
+          "source-95e3c184"
+        ],
+        "confidence": "A",
+        "verified": true,
+        "note": "Modèle de série documenté pour 1983, sans déduire un premier prototype."
+      }
+    },
+    {
+      "id": "1983-suzuki-rg250gamma",
+      "name": "RG250 Gamma — première génération",
+      "aliases": [
+        "RG250Γ",
+        "RG 250 Gamma",
+        "RG250 Gamma 1983",
+        "Suzuki RG250 Gamma — première génération"
+      ],
+      "manufacturer_id": "manufacturer-61894fc0",
+      "brand_id": "brand-61894fc0",
+      "origin_country": "Japon",
+      "category": "motorcycle",
+      "subcategory": "gasoline",
+      "propulsion": "gasoline",
+      "specializations": [
+        "road"
+      ],
+      "historical_status": "production",
+      "existence_verified": true,
+      "variant": null,
+      "edition": null,
+      "description": "La Suzuki RG250 Gamma de 1983 transpose une silhouette de compétition sur la route. Son bicylindre deux-temps à liquide s’associe à un cadre aluminium ALBOX et à la suspension Full-Floater. Elle reste distincte de la RG250E à air et des RGV250 à moteur en V apparues ensuite.",
+      "dates": {
+        "design_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "patent_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "prototype_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "production_start_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "production_end_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "commercialization_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        }
+      },
+      "technical": {
+        "engine_type": "Bicylindre deux-temps à liquide, SIPC",
+        "cylinders": 2,
+        "displacement_cc": 247,
+        "power_hp": 45,
+        "power_kw": 33.1,
+        "torque_nm": 37.3,
+        "cooling": "Liquide",
+        "transmission": null,
+        "gears": 6,
+        "starting": null,
+        "top_speed_kmh": null,
+        "weight_kg": 131,
+        "chassis": null,
+        "brakes": null,
+        "length_mm": null,
+        "width_mm": null,
+        "height_mm": null,
+        "wheelbase_mm": null
+      },
+      "production": {
+        "units_built": null,
+        "manufacturing_countries": [],
+        "type": null,
+        "period_note": null,
+        "notes": null
+      },
+      "source_ids": [
+        "source-8c6185af",
+        "source-a8fa4c83"
+      ],
+      "evidence": [
+        {
+          "id": "evidence-e049f4f1",
+          "field_path": "documented_construction",
+          "value": {
+            "year": 1983,
+            "earliest": null,
+            "latest": null,
+            "precision": "exact"
+          },
+          "source_ids": [
+            "source-8c6185af"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-1cc038",
+          "field_path": "specializations",
+          "value": [
+            "road"
+          ],
+          "source_ids": [
+            "source-8c6185af"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-ed3700e0",
+          "field_path": "technical.displacement_cc",
+          "value": 247,
+          "source_ids": [
+            "source-8c6185af"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-94d3afb8",
+          "field_path": "technical.cylinders",
+          "value": 2,
+          "source_ids": [
+            "source-8c6185af"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-dba63335",
+          "field_path": "technical.engine_type",
+          "value": "Bicylindre deux-temps à liquide, SIPC",
+          "source_ids": [
+            "source-8c6185af"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-2fbbcbe7",
+          "field_path": "technical.cooling",
+          "value": "Liquide",
+          "source_ids": [
+            "source-8c6185af"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-8c0d40c0",
+          "field_path": "technical.power_hp",
+          "value": 45,
+          "source_ids": [
+            "source-8c6185af"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-1675257a",
+          "field_path": "technical.power_kw",
+          "value": 33.1,
+          "source_ids": [
+            "source-8c6185af"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-8be21c54",
+          "field_path": "technical.torque_nm",
+          "value": 37.3,
+          "source_ids": [
+            "source-8c6185af"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-23e72c53",
+          "field_path": "technical.gears",
+          "value": 6,
+          "source_ids": [
+            "source-8c6185af"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-ab3cdbb5",
+          "field_path": "technical.weight_kg",
+          "value": 131,
+          "source_ids": [
+            "source-8c6185af"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-1cd8b8b0",
+          "field_path": "name",
+          "value": "RG250 Gamma — première génération",
+          "source_ids": [
+            "source-8c6185af"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-b774fb8a",
+          "field_path": "manufacturer_id",
+          "value": "manufacturer-61894fc0",
+          "source_ids": [
+            "source-8c6185af"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-9756c999",
+          "field_path": "origin_country",
+          "value": "Japon",
+          "source_ids": [
+            "source-8c6185af"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-362fc1e3",
+          "field_path": "existence_verified",
+          "value": true,
+          "source_ids": [
+            "source-8c6185af"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-2bb6d2d4",
+          "field_path": "historical_status",
+          "value": "production",
+          "source_ids": [
+            "source-8c6185af"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-484a4e53",
+          "field_path": "category",
+          "value": "motorcycle",
+          "source_ids": [
+            "source-8c6185af"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-1079ff62",
+          "field_path": "subcategory",
+          "value": "gasoline",
+          "source_ids": [
+            "source-8c6185af"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-2681723",
+          "field_path": "propulsion",
+          "value": "gasoline",
+          "source_ids": [
+            "source-8c6185af"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        }
+      ],
+      "contradictions": [],
+      "justifications": [
+        {
+          "code": "scope_of_specifications",
+          "note": "Seule section 1983 Suzuki : 247 cm³ réels malgré 250 nominal dans la prose, deux cylindres deux-temps à liquide, SIPC, 45 PS/33,1 kW, 37,3 Nm, six rapports, 131 kg À SEC. Cadre ALBOX aluminium et Full-Floater. Ne pas copier les 30 PS/128 kg sec de la section RG250E 1978 ni les 249 cm³/V-twin/cassette des RGV250 1988 ou SP 1996. Disposition en ligne non déduite du seul tableau deux cylindres. Prototype, présentation et bornes exactes inconnus dans ce lot.",
+          "source_ids": [
+            "source-8c6185af"
+          ]
+        }
+      ],
+      "relationships": [],
+      "confidence": {
+        "global": "A",
+        "dates": "A",
+        "technical": "A",
+        "production": "A"
+      },
+      "review": {
+        "status": "verified",
+        "reviewed_at": "2026-12-31",
+        "note": "Validation limitée aux faits renseignés et à l’identité de la version ; valeurs inconnues nulles, sources et dates indépendantes conservées."
+      },
+      "history": [
+        {
+          "at": "2026-12-31",
+          "action": "integrate_1983_1983",
+          "note": "Existence et version documentées avant insertion. Les fiches antérieures ne sont pas réécrites."
+        }
+      ],
+      "legacy": {
+        "id": "1983-suzuki-rg250gamma",
+        "brand": "Suzuki",
+        "model": "RG250 Gamma — première génération",
+        "year": null,
+        "endYear": null,
+        "country": "Japon",
+        "category": "Vintage",
+        "description": "La Suzuki RG250 Gamma de 1983 transpose une silhouette de compétition sur la route. Son bicylindre deux-temps à liquide s’associe à un cadre aluminium ALBOX et à la suspension Full-Floater. Elle reste distincte de la RG250E à air et des RGV250 à moteur en V apparues ensuite.",
+        "sourcePage": "https://www.globalsuzuki.com/motorcycle/smgs/digital-archive/2_bike/ss2_009.php",
+        "photo": {
+          "fileTitle": "File:Suzuki RG250 Gamma.jpg",
+          "pageId": 13380862,
+          "sourceSha1": "4089a139c67b500a7abdd82f5ebd6b9398d3c361",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Suzuki_RG250_Gamma.jpg/960px-Suzuki_RG250_Gamma.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Suzuki_RG250_Gamma.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Suzuki_RG250_Gamma.jpg",
+          "author": "Rikita",
+          "attribution": "",
+          "creditLine": "Own work",
+          "width": 1500,
+          "height": 1380,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "checkedAt": "2026-12-31T16:50:21.869268+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Suzuki_RG250_Gamma.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2026-12-31T16:50:21.869268+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1983-suzuki-rg250gamma-40b440c43e29-480.webp",
+            "800": "/images/1983-suzuki-rg250gamma-40b440c43e29-800.webp",
+            "1600": "/images/1983-suzuki-rg250gamma-40b440c43e29-1600.webp"
+          },
+          "image": "/images/1983-suzuki-rg250gamma-40b440c43e29-1600.webp",
+          "match": "exact",
+          "reviewNote": "Suzuki RG250 Gamma donnée 1983, par Rikita, vue entière de trois quarts au musée. Première famille à cadre ALBOX et demi-carénage ; pas RG250E à air, RGV250 V-twin ultérieure, Walter Wolf 1985/1986 ni réplique Pepsi. Chaque pièce/restauration non certifiée.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2026-12-31"
+        },
+        "image": "/images/1983-suzuki-rg250gamma-40b440c43e29-1600.webp",
+        "gallery": [],
+        "photoStatus": "exact",
+        "photoStatusNote": "Suzuki RG250 Gamma donnée 1983, par Rikita, vue entière de trois quarts au musée. Première famille à cadre ALBOX et demi-carénage ; pas RG250E à air, RGV250 V-twin ultérieure, Walter Wolf 1985/1986 ni réplique Pepsi. Chaque pièce/restauration non certifiée."
+      },
+      "media": {
+        "photo": {
+          "fileTitle": "File:Suzuki RG250 Gamma.jpg",
+          "pageId": 13380862,
+          "sourceSha1": "4089a139c67b500a7abdd82f5ebd6b9398d3c361",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Suzuki_RG250_Gamma.jpg/960px-Suzuki_RG250_Gamma.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Suzuki_RG250_Gamma.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Suzuki_RG250_Gamma.jpg",
+          "author": "Rikita",
+          "attribution": "",
+          "creditLine": "Own work",
+          "width": 1500,
+          "height": 1380,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "checkedAt": "2026-12-31T16:50:21.869268+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Suzuki_RG250_Gamma.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2026-12-31T16:50:21.869268+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1983-suzuki-rg250gamma-40b440c43e29-480.webp",
+            "800": "/images/1983-suzuki-rg250gamma-40b440c43e29-800.webp",
+            "1600": "/images/1983-suzuki-rg250gamma-40b440c43e29-1600.webp"
+          },
+          "image": "/images/1983-suzuki-rg250gamma-40b440c43e29-1600.webp",
+          "match": "exact",
+          "reviewNote": "Suzuki RG250 Gamma donnée 1983, par Rikita, vue entière de trois quarts au musée. Première famille à cadre ALBOX et demi-carénage ; pas RG250E à air, RGV250 V-twin ultérieure, Walter Wolf 1985/1986 ni réplique Pepsi. Chaque pièce/restauration non certifiée.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2026-12-31"
+        },
+        "gallery": [],
+        "photoStatus": "exact",
+        "photoStatusNote": "Suzuki RG250 Gamma donnée 1983, par Rikita, vue entière de trois quarts au musée. Première famille à cadre ALBOX et demi-carénage ; pas RG250E à air, RGV250 V-twin ultérieure, Walter Wolf 1985/1986 ni réplique Pepsi. Chaque pièce/restauration non certifiée."
+      },
+      "historical_manufacturer": null,
+      "documented_construction": {
+        "year": 1983,
+        "earliest": null,
+        "latest": null,
+        "precision": "exact",
+        "source_ids": [
+          "source-8c6185af"
+        ],
+        "confidence": "A",
+        "verified": true,
+        "note": "Modèle de série documenté pour 1983, sans déduire un premier prototype."
+      }
+    },
+    {
+      "id": "1983-yamaha-rz250r",
+      "name": "RZ250R — première génération YPVS",
+      "aliases": [
+        "RZ 250 R",
+        "RZ250R YPVS 1983",
+        "Yamaha RZ250R — première génération YPVS"
+      ],
+      "manufacturer_id": "manufacturer-46c37742",
+      "brand_id": "brand-46c37742",
+      "origin_country": "Japon",
+      "category": "motorcycle",
+      "subcategory": "gasoline",
+      "propulsion": "gasoline",
+      "specializations": [
+        "road"
+      ],
+      "historical_status": "production",
+      "existence_verified": true,
+      "variant": null,
+      "edition": null,
+      "description": "La Yamaha RZ250R de 1983 succède à la première RZ250 avec une nouvelle génération de moteur et de partie-cycle. Son bicylindre deux-temps à liquide de 247 cm³ adopte le système YPVS de commande à l’échappement. Le nouveau cadre et la suspension Monocross à biellettes accompagnent une puissance annoncée de 43 PS.",
+      "dates": {
+        "design_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "patent_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "prototype_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "production_start_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "production_end_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "commercialization_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        }
+      },
+      "technical": {
+        "engine_type": "Bicylindre en ligne deux-temps YPVS",
+        "cylinders": 2,
+        "displacement_cc": 247,
+        "power_hp": 43,
+        "power_kw": 31.6,
+        "torque_nm": 33.3,
+        "cooling": "Liquide",
+        "transmission": null,
+        "gears": null,
+        "starting": null,
+        "top_speed_kmh": null,
+        "weight_kg": 145,
+        "chassis": null,
+        "brakes": null,
+        "length_mm": null,
+        "width_mm": null,
+        "height_mm": null,
+        "wheelbase_mm": null
+      },
+      "production": {
+        "units_built": null,
+        "manufacturing_countries": [],
+        "type": null,
+        "period_note": null,
+        "notes": null
+      },
+      "source_ids": [
+        "source-cb7220b4",
+        "source-18f9201e"
+      ],
+      "evidence": [
+        {
+          "id": "evidence-ceab5d5f",
+          "field_path": "documented_construction",
+          "value": {
+            "year": 1983,
+            "earliest": null,
+            "latest": null,
+            "precision": "exact"
+          },
+          "source_ids": [
+            "source-cb7220b4"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-34c87e66",
+          "field_path": "specializations",
+          "value": [
+            "road"
+          ],
+          "source_ids": [
+            "source-cb7220b4"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-4aead44e",
+          "field_path": "technical.displacement_cc",
+          "value": 247,
+          "source_ids": [
+            "source-cb7220b4"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-760004d2",
+          "field_path": "technical.cylinders",
+          "value": 2,
+          "source_ids": [
+            "source-cb7220b4"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-a94dc93d",
+          "field_path": "technical.engine_type",
+          "value": "Bicylindre en ligne deux-temps YPVS",
+          "source_ids": [
+            "source-cb7220b4"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-438f6161",
+          "field_path": "technical.cooling",
+          "value": "Liquide",
+          "source_ids": [
+            "source-cb7220b4"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-bf6aa55c",
+          "field_path": "technical.power_hp",
+          "value": 43,
+          "source_ids": [
+            "source-cb7220b4"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-1a400abb",
+          "field_path": "technical.power_kw",
+          "value": 31.6,
+          "source_ids": [
+            "source-cb7220b4"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-7a319f22",
+          "field_path": "technical.torque_nm",
+          "value": 33.3,
+          "source_ids": [
+            "source-cb7220b4"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-cf777140",
+          "field_path": "technical.weight_kg",
+          "value": 145,
+          "source_ids": [
+            "source-cb7220b4"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-83ae70e6",
+          "field_path": "name",
+          "value": "RZ250R — première génération YPVS",
+          "source_ids": [
+            "source-cb7220b4"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-85aaf55",
+          "field_path": "manufacturer_id",
+          "value": "manufacturer-46c37742",
+          "source_ids": [
+            "source-cb7220b4"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-1511c00b",
+          "field_path": "origin_country",
+          "value": "Japon",
+          "source_ids": [
+            "source-cb7220b4"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-90b0bb09",
+          "field_path": "existence_verified",
+          "value": true,
+          "source_ids": [
+            "source-cb7220b4"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-ac568fce",
+          "field_path": "historical_status",
+          "value": "production",
+          "source_ids": [
+            "source-cb7220b4"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-4eb6b6a5",
+          "field_path": "category",
+          "value": "motorcycle",
+          "source_ids": [
+            "source-cb7220b4"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-9c882d54",
+          "field_path": "subcategory",
+          "value": "gasoline",
+          "source_ids": [
+            "source-cb7220b4"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-fbef4ea5",
+          "field_path": "propulsion",
+          "value": "gasoline",
+          "source_ids": [
+            "source-cb7220b4"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        }
+      ],
+      "contradictions": [],
+      "justifications": [
+        {
+          "code": "scope_of_specifications",
+          "note": "Yamaha modèle de série 1983 : 247 cm³, bicylindre en ligne deux-temps à liquide, YPVS, 43 PS/31,6 kW, 33,3 Nm, poids 145 kg sans qualification sèche/équipée inventée. Constructeur dit explicitement successeur de RZ250 : nouvelle génération, pas doublon du modèle 1980 35 PS. Pas de 350 cm³, 45 PS des versions ultérieures, carénage ou équipement déduit d’une photo donnée 1987. Boîte, prototype et bornes exactes inconnus dans cette notice.",
+          "source_ids": [
+            "source-cb7220b4"
+          ]
+        }
+      ],
+      "relationships": [],
+      "confidence": {
+        "global": "A",
+        "dates": "A",
+        "technical": "A",
+        "production": "A"
+      },
+      "review": {
+        "status": "verified",
+        "reviewed_at": "2026-12-31",
+        "note": "Validation limitée aux faits renseignés et à l’identité de la version ; valeurs inconnues nulles, sources et dates indépendantes conservées."
+      },
+      "history": [
+        {
+          "at": "2026-12-31",
+          "action": "integrate_1983_1983",
+          "note": "Existence et version documentées avant insertion. Les fiches antérieures ne sont pas réécrites."
+        }
+      ],
+      "legacy": {
+        "id": "1983-yamaha-rz250r",
+        "brand": "Yamaha",
+        "model": "RZ250R — première génération YPVS",
+        "year": null,
+        "endYear": null,
+        "country": "Japon",
+        "category": "Vintage",
+        "description": "La Yamaha RZ250R de 1983 succède à la première RZ250 avec une nouvelle génération de moteur et de partie-cycle. Son bicylindre deux-temps à liquide de 247 cm³ adopte le système YPVS de commande à l’échappement. Le nouveau cadre et la suspension Monocross à biellettes accompagnent une puissance annoncée de 43 PS.",
+        "sourcePage": "https://global.yamaha-motor.com/showroom/cp/collection/rz250r/",
+        "photo": {
+          "fileTitle": "File:YAMAHA RZ250R 1987.jpg",
+          "pageId": 22360415,
+          "sourceSha1": "2999315ac08237f1355d2631c0e7ab5330dd99ff",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/YAMAHA_RZ250R_1987.jpg/960px-YAMAHA_RZ250R_1987.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/95/YAMAHA_RZ250R_1987.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:YAMAHA_RZ250R_1987.jpg",
+          "author": "Kuro8124",
+          "attribution": "",
+          "creditLine": "Own work",
+          "width": 1600,
+          "height": 1200,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "checkedAt": "2026-12-31T16:50:21.869268+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/9/95/YAMAHA_RZ250R_1987.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2026-12-31T16:50:21.869268+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1983-yamaha-rz250r-06a1e4a1e3d9-480.webp",
+            "800": "/images/1983-yamaha-rz250r-06a1e4a1e3d9-800.webp",
+            "1600": "/images/1983-yamaha-rz250r-06a1e4a1e3d9-1600.webp"
+          },
+          "image": "/images/1983-yamaha-rz250r-06a1e4a1e3d9-1600.webp",
+          "match": "approximate",
+          "reviewNote": "RZ250R 1XG explicitement donnée 1987, par Kuro8124, vue latérale entière de la famille YPVS. Autre millésime et évolution : ne représente pas une configuration 1983 certifiée ; chiffres 43 PS/145 kg de la notice 1983 ne sont pas déduits de cet exemplaire. Pas la RZ250 sans YPVS 1980 ni une RZ350 ; approbation limitée à cette fiche RZ250R, ancien rejet pour RZ250 1980 conservé.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2026-12-31"
+        },
+        "image": "/images/1983-yamaha-rz250r-06a1e4a1e3d9-1600.webp",
+        "gallery": [],
+        "photoStatus": "approximate",
+        "photoStatusNote": "RZ250R 1XG explicitement donnée 1987, par Kuro8124, vue latérale entière de la famille YPVS. Autre millésime et évolution : ne représente pas une configuration 1983 certifiée ; chiffres 43 PS/145 kg de la notice 1983 ne sont pas déduits de cet exemplaire. Pas la RZ250 sans YPVS 1980 ni une RZ350 ; approbation limitée à cette fiche RZ250R, ancien rejet pour RZ250 1980 conservé."
+      },
+      "media": {
+        "photo": {
+          "fileTitle": "File:YAMAHA RZ250R 1987.jpg",
+          "pageId": 22360415,
+          "sourceSha1": "2999315ac08237f1355d2631c0e7ab5330dd99ff",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/YAMAHA_RZ250R_1987.jpg/960px-YAMAHA_RZ250R_1987.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/95/YAMAHA_RZ250R_1987.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:YAMAHA_RZ250R_1987.jpg",
+          "author": "Kuro8124",
+          "attribution": "",
+          "creditLine": "Own work",
+          "width": 1600,
+          "height": 1200,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "checkedAt": "2026-12-31T16:50:21.869268+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/9/95/YAMAHA_RZ250R_1987.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2026-12-31T16:50:21.869268+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1983-yamaha-rz250r-06a1e4a1e3d9-480.webp",
+            "800": "/images/1983-yamaha-rz250r-06a1e4a1e3d9-800.webp",
+            "1600": "/images/1983-yamaha-rz250r-06a1e4a1e3d9-1600.webp"
+          },
+          "image": "/images/1983-yamaha-rz250r-06a1e4a1e3d9-1600.webp",
+          "match": "approximate",
+          "reviewNote": "RZ250R 1XG explicitement donnée 1987, par Kuro8124, vue latérale entière de la famille YPVS. Autre millésime et évolution : ne représente pas une configuration 1983 certifiée ; chiffres 43 PS/145 kg de la notice 1983 ne sont pas déduits de cet exemplaire. Pas la RZ250 sans YPVS 1980 ni une RZ350 ; approbation limitée à cette fiche RZ250R, ancien rejet pour RZ250 1980 conservé.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2026-12-31"
+        },
+        "gallery": [],
+        "photoStatus": "approximate",
+        "photoStatusNote": "RZ250R 1XG explicitement donnée 1987, par Kuro8124, vue latérale entière de la famille YPVS. Autre millésime et évolution : ne représente pas une configuration 1983 certifiée ; chiffres 43 PS/145 kg de la notice 1983 ne sont pas déduits de cet exemplaire. Pas la RZ250 sans YPVS 1980 ni une RZ350 ; approbation limitée à cette fiche RZ250R, ancien rejet pour RZ250 1980 conservé."
+      },
+      "historical_manufacturer": null,
+      "documented_construction": {
+        "year": 1983,
+        "earliest": null,
+        "latest": null,
+        "precision": "exact",
+        "source_ids": [
+          "source-cb7220b4"
+        ],
+        "confidence": "A",
+        "verified": true,
+        "note": "Modèle de série documenté pour 1983, sans déduire un premier prototype."
+      }
+    },
+    {
+      "id": "1983-bmw-k100",
+      "name": "K100 — première génération nue à deux soupapes",
+      "aliases": [
+        "K 100",
+        "K100 2-valve",
+        "K100 naked",
+        "BMW K100 — première génération nue à deux soupapes"
+      ],
+      "manufacturer_id": "manufacturer-b877221d",
+      "brand_id": "brand-b877221d",
+      "origin_country": "Allemagne",
+      "category": "motorcycle",
+      "subcategory": "gasoline",
+      "propulsion": "gasoline",
+      "specializations": [
+        "road"
+      ],
+      "historical_status": "production",
+      "existence_verified": true,
+      "variant": null,
+      "edition": null,
+      "description": "La BMW K100 apparaît en 1983 avec un quatre-cylindres longitudinal couché de 987 cm³. Le moteur à liquide, la boîte et le bras arrière forment un ensemble compact associé à une transmission par arbre. Cette fiche concerne la version nue initiale à deux soupapes par cylindre, distincte des RS, RT et évolutions ultérieures.",
+      "dates": {
+        "design_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "patent_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "prototype_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "production_start_year": {
+          "year": 1983,
+          "earliest": null,
+          "latest": null,
+          "precision": "exact",
+          "source_ids": [
+            "source-fef80d83"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "Modèle de série documenté pour 1983, sans déduire un premier prototype."
+        },
+        "production_end_year": {
+          "year": 1990,
+          "earliest": null,
+          "latest": null,
+          "precision": "exact",
+          "source_ids": [
+            "source-fef80d83"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "Modèle de série documenté pour 1983, sans déduire un premier prototype."
+        },
+        "commercialization_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        }
+      },
+      "technical": {
+        "engine_type": "Quatre cylindres longitudinaux quatre-temps DOHC à deux soupapes, injection",
+        "cylinders": 4,
+        "displacement_cc": 987,
+        "power_hp": 90,
+        "power_kw": 66,
+        "torque_nm": null,
+        "cooling": "Liquide",
+        "transmission": null,
+        "gears": 5,
+        "starting": null,
+        "top_speed_kmh": null,
+        "weight_kg": null,
+        "chassis": null,
+        "brakes": null,
+        "length_mm": null,
+        "width_mm": null,
+        "height_mm": null,
+        "wheelbase_mm": null
+      },
+      "production": {
+        "units_built": null,
+        "manufacturing_countries": [],
+        "type": null,
+        "period_note": null,
+        "notes": null
+      },
+      "source_ids": [
+        "source-fef80d83",
+        "source-55d8930",
+        "source-774d0dbd",
+        "source-5064d95c"
+      ],
+      "evidence": [
+        {
+          "id": "evidence-dc23fb89",
+          "field_path": "documented_construction",
+          "value": {
+            "year": 1983,
+            "earliest": null,
+            "latest": null,
+            "precision": "exact"
+          },
+          "source_ids": [
+            "source-fef80d83"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-115fcaf0",
+          "field_path": "specializations",
+          "value": [
+            "road"
+          ],
+          "source_ids": [
+            "source-fef80d83"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-64e9f934",
+          "field_path": "dates.production_start_year",
+          "value": {
+            "year": 1983,
+            "precision": "exact"
+          },
+          "source_ids": [
+            "source-fef80d83"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-79a95073",
+          "field_path": "dates.production_end_year",
+          "value": {
+            "year": 1990,
+            "precision": "exact"
+          },
+          "source_ids": [
+            "source-fef80d83"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-b78f5d7d",
+          "field_path": "technical.displacement_cc",
+          "value": 987,
+          "source_ids": [
+            "source-fef80d83"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-e2b5d9e2",
+          "field_path": "technical.cylinders",
+          "value": 4,
+          "source_ids": [
+            "source-fef80d83"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-af14a1df",
+          "field_path": "technical.engine_type",
+          "value": "Quatre cylindres longitudinaux quatre-temps DOHC à deux soupapes, injection",
+          "source_ids": [
+            "source-fef80d83"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-2d484a1f",
+          "field_path": "technical.cooling",
+          "value": "Liquide",
+          "source_ids": [
+            "source-fef80d83"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-dc53e8d2",
+          "field_path": "technical.power_hp",
+          "value": 90,
+          "source_ids": [
+            "source-fef80d83"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-d931aed",
+          "field_path": "technical.power_kw",
+          "value": 66,
+          "source_ids": [
+            "source-fef80d83"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-2914e83e",
+          "field_path": "technical.gears",
+          "value": 5,
+          "source_ids": [
+            "source-fef80d83"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-8b8afbcb",
+          "field_path": "name",
+          "value": "K100 — première génération nue à deux soupapes",
+          "source_ids": [
+            "source-fef80d83"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-de1b34b8",
+          "field_path": "manufacturer_id",
+          "value": "manufacturer-b877221d",
+          "source_ids": [
+            "source-fef80d83"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-ed367d47",
+          "field_path": "origin_country",
+          "value": "Allemagne",
+          "source_ids": [
+            "source-fef80d83"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-22a16beb",
+          "field_path": "existence_verified",
+          "value": true,
+          "source_ids": [
+            "source-fef80d83"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-202dc22c",
+          "field_path": "historical_status",
+          "value": "production",
+          "source_ids": [
+            "source-fef80d83"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-c63d6c6b",
+          "field_path": "category",
+          "value": "motorcycle",
+          "source_ids": [
+            "source-fef80d83"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-c35ef7ba",
+          "field_path": "subcategory",
+          "value": "gasoline",
+          "source_ids": [
+            "source-fef80d83"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-bbb8c5b",
+          "field_path": "propulsion",
+          "value": "gasoline",
+          "source_ids": [
+            "source-fef80d83"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        }
+      ],
+      "contradictions": [],
+      "justifications": [
+        {
+          "code": "scope_of_specifications",
+          "note": "Période 1983–1990 et 987 cm³/quatre cylindres DOHC deux soupapes/cinq rapports/90 HP recoupés club B et BMW Classic A. BMW précise 66 kW (90 hp), sans conversion hp/PS ajoutée. Page Classic signale du contenu créé avec IA : ne pas utiliser seule. Wikipédia C complète refroidissement liquide et architecture quatre-temps ; pas preuve principale de construction. Poids club 239 kg puis 240 à partir de 1987 non qualifiés, masse structurée inconnue avant brochure de version. Pas de RS carénée, K75 trois cylindres, K100 seize soupapes/Paralever/ABS tardif, K1 ou café racer transférés. La plage Wikipédia 1982–1992 concerne un périmètre de famille plus large et ne remplace pas 1983–1990 de la K100 nue ; son montage expérimental à moteur Peugeot 104 cité pour 1977 ne devient pas le premier prototype de cette version. Premier prototype et date exacte de présentation inconnus.",
+          "source_ids": [
+            "source-fef80d83",
+            "source-55d8930",
+            "source-774d0dbd"
+          ]
+        }
+      ],
+      "relationships": [],
+      "confidence": {
+        "global": "B",
+        "dates": "B",
+        "technical": "B",
+        "production": "B"
+      },
+      "review": {
+        "status": "verified",
+        "reviewed_at": "2026-12-31",
+        "note": "Validation limitée aux faits renseignés et à l’identité de la version ; valeurs inconnues nulles, sources et dates indépendantes conservées."
+      },
+      "history": [
+        {
+          "at": "2026-12-31",
+          "action": "integrate_1983_1983",
+          "note": "Existence et version documentées avant insertion. Les fiches antérieures ne sont pas réécrites."
+        }
+      ],
+      "legacy": {
+        "id": "1983-bmw-k100",
+        "brand": "BMW",
+        "model": "K100 — première génération nue à deux soupapes",
+        "year": null,
+        "endYear": null,
+        "country": "Allemagne",
+        "category": "Vintage",
+        "description": "La BMW K100 apparaît en 1983 avec un quatre-cylindres longitudinal couché de 987 cm³. Le moteur à liquide, la boîte et le bras arrière forment un ensemble compact associé à une transmission par arbre. Cette fiche concerne la version nue initiale à deux soupapes par cylindre, distincte des RS, RT et évolutions ultérieures.",
+        "sourcePage": "https://vintagebmw.org/model-lookup/?model=K100&model_info=BMW+K100+documentation+and+specifications",
+        "photo": {
+          "fileTitle": "File:BMW K100 in the BMW Museum 2025-05.jpg",
+          "pageId": 166077367,
+          "sourceSha1": "e4ef4a0d2a1e3214f4076bc08e8550d44bd1b610",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/BMW_K100_in_the_BMW_Museum_2025-05.jpg/960px-BMW_K100_in_the_BMW_Museum_2025-05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/21/BMW_K100_in_the_BMW_Museum_2025-05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:BMW_K100_in_the_BMW_Museum_2025-05.jpg",
+          "author": "Wikisympathisant",
+          "attribution": "",
+          "creditLine": "Own work",
+          "width": 5184,
+          "height": 3456,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "checkedAt": "2026-12-31T16:50:21.869268+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/2/21/BMW_K100_in_the_BMW_Museum_2025-05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2026-12-31T16:50:21.869268+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1983-bmw-k100-b18d44b06e9c-480.webp",
+            "800": "/images/1983-bmw-k100-b18d44b06e9c-800.webp",
+            "1600": "/images/1983-bmw-k100-b18d44b06e9c-1600.webp"
+          },
+          "image": "/images/1983-bmw-k100-b18d44b06e9c-1600.webp",
+          "match": "approximate",
+          "reviewNote": "BMW K100 nue au BMW Museum en mai 2025, par Wikisympathisant. Quatre cylindres longitudinaux et roues de première famille ; millésime de l’exemplaire non certifié, reflets de vitrine et présentation suspendue conservés. Pas K100RS carénée, K75 trois cylindres, K1100 ou café racer ; pas de dates/équipement 1983 déduits de la seule prise de vue 2025.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2026-12-31"
+        },
+        "image": "/images/1983-bmw-k100-b18d44b06e9c-1600.webp",
+        "gallery": [],
+        "photoStatus": "approximate",
+        "photoStatusNote": "BMW K100 nue au BMW Museum en mai 2025, par Wikisympathisant. Quatre cylindres longitudinaux et roues de première famille ; millésime de l’exemplaire non certifié, reflets de vitrine et présentation suspendue conservés. Pas K100RS carénée, K75 trois cylindres, K1100 ou café racer ; pas de dates/équipement 1983 déduits de la seule prise de vue 2025."
+      },
+      "media": {
+        "photo": {
+          "fileTitle": "File:BMW K100 in the BMW Museum 2025-05.jpg",
+          "pageId": 166077367,
+          "sourceSha1": "e4ef4a0d2a1e3214f4076bc08e8550d44bd1b610",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/BMW_K100_in_the_BMW_Museum_2025-05.jpg/960px-BMW_K100_in_the_BMW_Museum_2025-05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/21/BMW_K100_in_the_BMW_Museum_2025-05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:BMW_K100_in_the_BMW_Museum_2025-05.jpg",
+          "author": "Wikisympathisant",
+          "attribution": "",
+          "creditLine": "Own work",
+          "width": 5184,
+          "height": 3456,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "checkedAt": "2026-12-31T16:50:21.869268+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/2/21/BMW_K100_in_the_BMW_Museum_2025-05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2026-12-31T16:50:21.869268+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1983-bmw-k100-b18d44b06e9c-480.webp",
+            "800": "/images/1983-bmw-k100-b18d44b06e9c-800.webp",
+            "1600": "/images/1983-bmw-k100-b18d44b06e9c-1600.webp"
+          },
+          "image": "/images/1983-bmw-k100-b18d44b06e9c-1600.webp",
+          "match": "approximate",
+          "reviewNote": "BMW K100 nue au BMW Museum en mai 2025, par Wikisympathisant. Quatre cylindres longitudinaux et roues de première famille ; millésime de l’exemplaire non certifié, reflets de vitrine et présentation suspendue conservés. Pas K100RS carénée, K75 trois cylindres, K1100 ou café racer ; pas de dates/équipement 1983 déduits de la seule prise de vue 2025.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2026-12-31"
+        },
+        "gallery": [],
+        "photoStatus": "approximate",
+        "photoStatusNote": "BMW K100 nue au BMW Museum en mai 2025, par Wikisympathisant. Quatre cylindres longitudinaux et roues de première famille ; millésime de l’exemplaire non certifié, reflets de vitrine et présentation suspendue conservés. Pas K100RS carénée, K75 trois cylindres, K1100 ou café racer ; pas de dates/équipement 1983 déduits de la seule prise de vue 2025."
+      },
+      "historical_manufacturer": null,
+      "documented_construction": {
+        "year": 1983,
+        "earliest": null,
+        "latest": null,
+        "precision": "exact",
+        "source_ids": [
+          "source-fef80d83"
+        ],
+        "confidence": "B",
+        "verified": true,
+        "note": "Modèle de série documenté pour 1983, sans déduire un premier prototype."
+      }
     }
   ],
   "manufacturers": [
@@ -186808,6 +188840,238 @@
         "1982-bmw-r80st:media"
       ],
       "notes": "Droits et identification du fichier, pas une preuve des spécifications mécaniques."
+    },
+    {
+      "id": "source-95e3c184",
+      "url": "https://global.honda/jp/news/1983/2830119.html",
+      "title": "Honda — MVX250F MC09, annonce 19 janvier 1983 et vente 1er février",
+      "organization": "Honda Motor",
+      "author": null,
+      "published_at": "1983-01-19",
+      "consulted_at": "2026-12-31",
+      "reliability": "A",
+      "type": "archive",
+      "confirmed_fields": [
+        "1983-honda-mvx250f:documented_construction",
+        "1983-honda-mvx250f:specializations",
+        "1983-honda-mvx250f:dates.commercialization_year",
+        "1983-honda-mvx250f:technical.displacement_cc",
+        "1983-honda-mvx250f:technical.cylinders",
+        "1983-honda-mvx250f:technical.engine_type",
+        "1983-honda-mvx250f:technical.cooling",
+        "1983-honda-mvx250f:technical.power_hp",
+        "1983-honda-mvx250f:technical.weight_kg",
+        "1983-honda-mvx250f:technical.gears",
+        "1983-honda-mvx250f:technical.starting",
+        "1983-honda-mvx250f:name",
+        "1983-honda-mvx250f:manufacturer_id",
+        "1983-honda-mvx250f:origin_country",
+        "1983-honda-mvx250f:existence_verified",
+        "1983-honda-mvx250f:historical_status",
+        "1983-honda-mvx250f:category",
+        "1983-honda-mvx250f:subcategory",
+        "1983-honda-mvx250f:propulsion"
+      ],
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    {
+      "id": "source-5784d212",
+      "title": "File:Honda MVX250F.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Honda_MVX250F.jpg",
+      "author": "Rikita",
+      "organization": "Wikimedia Commons",
+      "published_at": null,
+      "consulted_at": "2026-12-31T16:50:21.869268+00:00",
+      "type": "iconographic",
+      "reliability": "C",
+      "confirmed_fields": [
+        "1983-honda-mvx250f:media"
+      ],
+      "notes": "Droits et identification du fichier, pas une preuve des spécifications mécaniques."
+    },
+    {
+      "id": "source-380d087d",
+      "title": "File:Honda Motorcycles MVX250.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Honda_Motorcycles_MVX250.JPG",
+      "author": "Winton Tuck",
+      "organization": "Wikimedia Commons",
+      "published_at": null,
+      "consulted_at": "2026-12-31T16:50:21.869268+00:00",
+      "type": "iconographic",
+      "reliability": "C",
+      "confirmed_fields": [
+        "1983-honda-mvx250f:media"
+      ],
+      "notes": "Droits et identification du fichier, pas une preuve des spécifications mécaniques."
+    },
+    {
+      "id": "source-8c6185af",
+      "url": "https://www.globalsuzuki.com/motorcycle/smgs/digital-archive/2_bike/ss2_009.php",
+      "title": "Suzuki Digital Archive — seule section RG250 Gamma 1983, pas RG250E ni RGV250",
+      "organization": "Suzuki Motor Corporation",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-31",
+      "reliability": "A",
+      "type": "archive",
+      "confirmed_fields": [
+        "1983-suzuki-rg250gamma:documented_construction",
+        "1983-suzuki-rg250gamma:specializations",
+        "1983-suzuki-rg250gamma:technical.displacement_cc",
+        "1983-suzuki-rg250gamma:technical.cylinders",
+        "1983-suzuki-rg250gamma:technical.engine_type",
+        "1983-suzuki-rg250gamma:technical.cooling",
+        "1983-suzuki-rg250gamma:technical.power_hp",
+        "1983-suzuki-rg250gamma:technical.power_kw",
+        "1983-suzuki-rg250gamma:technical.torque_nm",
+        "1983-suzuki-rg250gamma:technical.gears",
+        "1983-suzuki-rg250gamma:technical.weight_kg",
+        "1983-suzuki-rg250gamma:name",
+        "1983-suzuki-rg250gamma:manufacturer_id",
+        "1983-suzuki-rg250gamma:origin_country",
+        "1983-suzuki-rg250gamma:existence_verified",
+        "1983-suzuki-rg250gamma:historical_status",
+        "1983-suzuki-rg250gamma:category",
+        "1983-suzuki-rg250gamma:subcategory",
+        "1983-suzuki-rg250gamma:propulsion"
+      ],
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    {
+      "id": "source-a8fa4c83",
+      "title": "File:Suzuki RG250 Gamma.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Suzuki_RG250_Gamma.jpg",
+      "author": "Rikita",
+      "organization": "Wikimedia Commons",
+      "published_at": null,
+      "consulted_at": "2026-12-31T16:50:21.869268+00:00",
+      "type": "iconographic",
+      "reliability": "C",
+      "confirmed_fields": [
+        "1983-suzuki-rg250gamma:media"
+      ],
+      "notes": "Droits et identification du fichier, pas une preuve des spécifications mécaniques."
+    },
+    {
+      "id": "source-cb7220b4",
+      "url": "https://global.yamaha-motor.com/showroom/cp/collection/rz250r/",
+      "title": "Yamaha Communication Plaza — RZ250R de série 1983, successeur YPVS de RZ250",
+      "organization": "Yamaha Motor",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-31",
+      "reliability": "A",
+      "type": "archive",
+      "confirmed_fields": [
+        "1983-yamaha-rz250r:documented_construction",
+        "1983-yamaha-rz250r:specializations",
+        "1983-yamaha-rz250r:technical.displacement_cc",
+        "1983-yamaha-rz250r:technical.cylinders",
+        "1983-yamaha-rz250r:technical.engine_type",
+        "1983-yamaha-rz250r:technical.cooling",
+        "1983-yamaha-rz250r:technical.power_hp",
+        "1983-yamaha-rz250r:technical.power_kw",
+        "1983-yamaha-rz250r:technical.torque_nm",
+        "1983-yamaha-rz250r:technical.weight_kg",
+        "1983-yamaha-rz250r:name",
+        "1983-yamaha-rz250r:manufacturer_id",
+        "1983-yamaha-rz250r:origin_country",
+        "1983-yamaha-rz250r:existence_verified",
+        "1983-yamaha-rz250r:historical_status",
+        "1983-yamaha-rz250r:category",
+        "1983-yamaha-rz250r:subcategory",
+        "1983-yamaha-rz250r:propulsion"
+      ],
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    {
+      "id": "source-18f9201e",
+      "title": "File:YAMAHA RZ250R 1987.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:YAMAHA_RZ250R_1987.jpg",
+      "author": "Kuro8124",
+      "organization": "Wikimedia Commons",
+      "published_at": null,
+      "consulted_at": "2026-12-31T16:50:21.869268+00:00",
+      "type": "iconographic",
+      "reliability": "C",
+      "confirmed_fields": [
+        "1983-yamaha-rz250r:media"
+      ],
+      "notes": "Droits et identification du fichier, pas une preuve des spécifications mécaniques."
+    },
+    {
+      "id": "source-fef80d83",
+      "url": "https://vintagebmw.org/model-lookup/?model=K100&model_info=BMW+K100+documentation+and+specifications",
+      "title": "Vintage BMW Motorcycle Owners — K100 nue deux soupapes, production 1983–1990",
+      "organization": "Vintage BMW Motorcycle Owners",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-31",
+      "reliability": "B",
+      "type": "secondary",
+      "confirmed_fields": [
+        "1983-bmw-k100:documented_construction",
+        "1983-bmw-k100:specializations",
+        "1983-bmw-k100:dates.production_start_year",
+        "1983-bmw-k100:dates.production_end_year",
+        "1983-bmw-k100:technical.displacement_cc",
+        "1983-bmw-k100:technical.cylinders",
+        "1983-bmw-k100:technical.engine_type",
+        "1983-bmw-k100:technical.cooling",
+        "1983-bmw-k100:technical.power_hp",
+        "1983-bmw-k100:technical.power_kw",
+        "1983-bmw-k100:technical.gears",
+        "1983-bmw-k100:name",
+        "1983-bmw-k100:manufacturer_id",
+        "1983-bmw-k100:origin_country",
+        "1983-bmw-k100:existence_verified",
+        "1983-bmw-k100:historical_status",
+        "1983-bmw-k100:category",
+        "1983-bmw-k100:subcategory",
+        "1983-bmw-k100:propulsion"
+      ],
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    {
+      "id": "source-55d8930",
+      "url": "https://www.bmwgroup-classic.com/en/models/bmw-motorcycle-classics/product-description-page.md-640-1.bmw-k-100.html",
+      "title": "BMW Classic — K100 1983–1990, contenu signalé créé avec IA, recoupé",
+      "organization": "BMW Group",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-31",
+      "reliability": "A",
+      "type": "archive",
+      "confirmed_fields": [],
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    {
+      "id": "source-774d0dbd",
+      "url": "https://en.wikipedia.org/wiki/BMW_K100",
+      "title": "Wikipédia — BMW K100, architecture à liquide, complément de la version deux soupapes",
+      "organization": "Wikipédia",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-31",
+      "reliability": "C",
+      "type": "secondary",
+      "confirmed_fields": [],
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    {
+      "id": "source-5064d95c",
+      "title": "File:BMW K100 in the BMW Museum 2025-05.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:BMW_K100_in_the_BMW_Museum_2025-05.jpg",
+      "author": "Wikisympathisant",
+      "organization": "Wikimedia Commons",
+      "published_at": null,
+      "consulted_at": "2026-12-31T16:50:21.869268+00:00",
+      "type": "iconographic",
+      "reliability": "C",
+      "confirmed_fields": [
+        "1983-bmw-k100:media"
+      ],
+      "notes": "Droits et identification du fichier, pas une preuve des spécifications mécaniques."
     }
   ],
   "redirects": {},
@@ -189956,6 +192220,42 @@
         "construction-1982-1978-honda-cbx"
       ],
       "note": "Continuités de construction documentées, sans réécrire les fiches antérieures."
+    },
+    {
+      "at": "2026-12-31T16:50:46.918Z",
+      "action": "insert_vehicle",
+      "vehicle_id": "1983-honda-mvx250f"
+    },
+    {
+      "at": "2026-12-31T16:50:46.978Z",
+      "action": "insert_vehicle",
+      "vehicle_id": "1983-suzuki-rg250gamma"
+    },
+    {
+      "at": "2026-12-31T16:50:47.033Z",
+      "action": "insert_vehicle",
+      "vehicle_id": "1983-yamaha-rz250r"
+    },
+    {
+      "at": "2026-12-31T16:50:47.084Z",
+      "action": "insert_vehicle",
+      "vehicle_id": "1983-bmw-k100"
+    },
+    {
+      "at": "2026-12-31",
+      "action": "append_research_batch",
+      "batch_id": "historical-1983-v1",
+      "note": "7 références de travail ; les entrées non documentées sont des candidates séparées, pas des véhicules validés."
+    },
+    {
+      "at": "2026-12-31",
+      "action": "append_annual_construction",
+      "attestation_ids": [
+        "construction-1983-1976-bmw-r100rs",
+        "construction-1983-1977-kawasaki-z650",
+        "construction-1983-1982-bmw-r80st"
+      ],
+      "note": "Continuités de construction documentées, sans réécrire les fiches antérieures."
     }
   ],
   "legacy_archive": [
@@ -191192,7 +193492,7 @@
       "photoStatusNote": "Document ancien du projet Butler, daté vers 1885 par Commons ; variante précoce, à distinguer de la construction documentée en 1888."
     }
   ],
-  "catalogue_release": "historical-1982-v1",
+  "catalogue_release": "historical-1983-v1",
   "research_batches": [
     {
       "id": "historical-1890-1900-v1",
@@ -321008,6 +323308,120 @@
           ]
         }
       ]
+    },
+    {
+      "id": "historical-1983-v1",
+      "title": "Inventaire annuel 1983",
+      "start": 1983,
+      "end": 1983,
+      "consulted_at": "2026-12-31",
+      "references": [
+        {
+          "reference": "001",
+          "name": "Honda MVX250F — première version MC09",
+          "requested_year": "1983",
+          "region": "Japon",
+          "decision": "added",
+          "assessment": "confirmed",
+          "vehicle_id": "1983-honda-mvx250f",
+          "group": "motorcycle",
+          "note": "La Honda MVX250F est lancée au Japon en février 1983. Son moteur deux-temps à trois cylindres en V de 249 cm³ offre une architecture routière peu commune. La suspension Pro-Link et le frein avant inboard accompagnent une machine distincte de la NS500 de Grand Prix dont elle revendique l’inspiration.",
+          "reviewed_at": "2026-12-31",
+          "source_ids": [
+            "source-95e3c184"
+          ]
+        },
+        {
+          "reference": "002",
+          "name": "Suzuki RG250 Gamma — première génération",
+          "requested_year": "1983",
+          "region": "Japon",
+          "decision": "added",
+          "assessment": "confirmed",
+          "vehicle_id": "1983-suzuki-rg250gamma",
+          "group": "motorcycle",
+          "note": "La Suzuki RG250 Gamma de 1983 transpose une silhouette de compétition sur la route. Son bicylindre deux-temps à liquide s’associe à un cadre aluminium ALBOX et à la suspension Full-Floater. Elle reste distincte de la RG250E à air et des RGV250 à moteur en V apparues ensuite.",
+          "reviewed_at": "2026-12-31",
+          "source_ids": [
+            "source-8c6185af"
+          ]
+        },
+        {
+          "reference": "003",
+          "name": "Yamaha RZ250R — première génération YPVS",
+          "requested_year": "1983",
+          "region": "Japon",
+          "decision": "added",
+          "assessment": "confirmed",
+          "vehicle_id": "1983-yamaha-rz250r",
+          "group": "motorcycle",
+          "note": "La Yamaha RZ250R de 1983 succède à la première RZ250 avec une nouvelle génération de moteur et de partie-cycle. Son bicylindre deux-temps à liquide de 247 cm³ adopte le système YPVS de commande à l’échappement. Le nouveau cadre et la suspension Monocross à biellettes accompagnent une puissance annoncée de 43 PS.",
+          "reviewed_at": "2026-12-31",
+          "source_ids": [
+            "source-cb7220b4"
+          ]
+        },
+        {
+          "reference": "004",
+          "name": "BMW K100 — première génération nue à deux soupapes",
+          "requested_year": "1983",
+          "region": "Allemagne",
+          "decision": "added",
+          "assessment": "confirmed",
+          "vehicle_id": "1983-bmw-k100",
+          "group": "motorcycle",
+          "note": "La BMW K100 apparaît en 1983 avec un quatre-cylindres longitudinal couché de 987 cm³. Le moteur à liquide, la boîte et le bras arrière forment un ensemble compact associé à une transmission par arbre. Cette fiche concerne la version nue initiale à deux soupapes par cylindre, distincte des RS, RT et évolutions ultérieures.",
+          "reviewed_at": "2026-12-31",
+          "source_ids": [
+            "source-fef80d83"
+          ]
+        },
+        {
+          "reference": "005",
+          "name": "R 100 RS — première série à deux amortisseurs",
+          "requested_year": "1983",
+          "region": "Allemagne",
+          "decision": "existing",
+          "assessment": "existing",
+          "vehicle_id": "1976-bmw-r100rs",
+          "group": "motorcycle",
+          "note": "Période vérifiée 1976–1984 comprenant 1983, sans nouvelle fiche ni caractéristiques initiales projetées.",
+          "reviewed_at": "2026-12-31",
+          "source_ids": [
+            "source-d25b83f9"
+          ]
+        },
+        {
+          "reference": "006",
+          "name": "Z650 B1 — quatre cylindres historique",
+          "requested_year": "1983",
+          "region": "Japon",
+          "decision": "existing",
+          "assessment": "existing",
+          "vehicle_id": "1977-kawasaki-z650",
+          "group": "motorcycle",
+          "note": "Période vérifiée 1976–1983 comprenant 1983, sans nouvelle fiche ni caractéristiques initiales projetées.",
+          "reviewed_at": "2026-12-31",
+          "source_ids": [
+            "source-349212f2"
+          ]
+        },
+        {
+          "reference": "007",
+          "name": "R80 ST — routière Monolever",
+          "requested_year": "1983",
+          "region": "Allemagne",
+          "decision": "existing",
+          "assessment": "existing",
+          "vehicle_id": "1982-bmw-r80st",
+          "group": "motorcycle",
+          "note": "Période vérifiée 1982–1984 comprenant 1983, sans nouvelle fiche ni caractéristiques initiales projetées.",
+          "reviewed_at": "2026-12-31",
+          "source_ids": [
+            "source-6a9721e1"
+          ]
+        }
+      ]
     }
   ],
   "construction_attestations": [
@@ -331321,6 +333735,87 @@
         "road"
       ],
       "note": "Période vérifiée 1978–1982 comprenant 1982, sans nouvelle fiche ni caractéristiques initiales projetées.",
+      "recorded_at": "2026-12-31"
+    },
+    {
+      "id": "construction-1983-1976-bmw-r100rs",
+      "vehicle_id": "1976-bmw-r100rs",
+      "verified": true,
+      "date": {
+        "year": 1983,
+        "earliest": null,
+        "latest": null,
+        "precision": "exact",
+        "source_ids": [
+          "source-d25b83f9"
+        ],
+        "confidence": "A",
+        "verified": true,
+        "note": "Période vérifiée 1976–1984 comprenant 1983, sans nouvelle fiche ni caractéristiques initiales projetées."
+      },
+      "source_ids": [
+        "source-d25b83f9"
+      ],
+      "confidence": "A",
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "Période vérifiée 1976–1984 comprenant 1983, sans nouvelle fiche ni caractéristiques initiales projetées.",
+      "recorded_at": "2026-12-31"
+    },
+    {
+      "id": "construction-1983-1977-kawasaki-z650",
+      "vehicle_id": "1977-kawasaki-z650",
+      "verified": true,
+      "date": {
+        "year": 1983,
+        "earliest": null,
+        "latest": null,
+        "precision": "exact",
+        "source_ids": [
+          "source-349212f2"
+        ],
+        "confidence": "B",
+        "verified": true,
+        "note": "Période vérifiée 1976–1983 comprenant 1983, sans nouvelle fiche ni caractéristiques initiales projetées."
+      },
+      "source_ids": [
+        "source-349212f2"
+      ],
+      "confidence": "B",
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "Période vérifiée 1976–1983 comprenant 1983, sans nouvelle fiche ni caractéristiques initiales projetées.",
+      "recorded_at": "2026-12-31"
+    },
+    {
+      "id": "construction-1983-1982-bmw-r80st",
+      "vehicle_id": "1982-bmw-r80st",
+      "verified": true,
+      "date": {
+        "year": 1983,
+        "earliest": null,
+        "latest": null,
+        "precision": "exact",
+        "source_ids": [
+          "source-6a9721e1"
+        ],
+        "confidence": "B",
+        "verified": true,
+        "note": "Période vérifiée 1982–1984 comprenant 1983, sans nouvelle fiche ni caractéristiques initiales projetées."
+      },
+      "source_ids": [
+        "source-6a9721e1"
+      ],
+      "confidence": "B",
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "Période vérifiée 1982–1984 comprenant 1983, sans nouvelle fiche ni caractéristiques initiales projetées.",
       "recorded_at": "2026-12-31"
     }
   ]
