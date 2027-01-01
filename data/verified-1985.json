@@ -1,0 +1,268 @@
+{
+  "sources": {
+    "rebel": {
+      "url": "https://global.honda/jp/news/1985/2850418.html",
+      "title": "Honda — Rebel MC13, annonce 18 avril 1985 et vente 30 avril",
+      "organization": "Honda Motor",
+      "author": null,
+      "published_at": "1985-04-18",
+      "consulted_at": "2027-01-01",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "gsxr750": {
+      "url": "https://www.globalsuzuki.com/motorcycle/smgs/digital-archive/2_bike/sports_081.php",
+      "title": "Suzuki Digital Archive — seule section GSX-R750 japonaise 1985",
+      "organization": "Suzuki Motor Corporation",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2027-01-01",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "vmax": {
+      "url": "https://global.yamaha-motor.com/news/2008/0605/vmax.html",
+      "title": "Yamaha, communiqué 5 juin 2008 — paragraphe rétrospectif sur VMAX américain 1985",
+      "organization": "Yamaha Motor",
+      "author": null,
+      "published_at": "2008-06-05",
+      "consulted_at": "2027-01-01",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "vmax-jp1990": {
+      "url": "https://global.yamaha-motor.com/showroom/cp/collection/vmax1200/",
+      "title": "Yamaha — VMAX japonais 1990, valeurs distinctes de la première version américaine",
+      "organization": "Yamaha Motor",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2027-01-01",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "k75c-club": {
+      "url": "https://vintagebmw.org/resources/bmw-model-info/",
+      "title": "Vintage BMW Motorcycle Owners — lignes K75C 1985–1990, trois cylindres 740 cm³",
+      "organization": "Vintage BMW Motorcycle Owners",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2027-01-01",
+      "reliability": "B",
+      "type": "secondary",
+      "review_revision": "historical-1985-k75c"
+    },
+    "k75c-bmw": {
+      "url": "https://www.bmwgroup-classic.com/en/models/bmw-motorcycle-classics/product-description-page.md-645-1.bmw-k-75-c.html",
+      "title": "BMW Classic — K75C 1985–1990, mention IA recoupée",
+      "organization": "BMW Group",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2027-01-01",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "k75c-wiki": {
+      "url": "https://en.wikipedia.org/wiki/BMW_K100",
+      "title": "Wikipédia — section K75, complément familial à distinguer de la C initiale",
+      "organization": "Wikipédia",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2027-01-01",
+      "reliability": "C",
+      "type": "secondary"
+    },
+    "continued-source-fef80d83": {
+      "url": "https://vintagebmw.org/model-lookup/?model=K100&model_info=BMW+K100+documentation+and+specifications",
+      "title": "Vintage BMW Motorcycle Owners — K100 nue deux soupapes, production 1983–1990",
+      "organization": "Vintage BMW Motorcycle Owners",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-31",
+      "reliability": "B",
+      "type": "secondary",
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    }
+  },
+  "models": [
+    {
+      "id": "1985-honda-rebel",
+      "manufacturer": "Honda",
+      "brand": "Honda",
+      "name": "Rebel 250 — première version japonaise MC13",
+      "origin_country": "Japon",
+      "status": "production",
+      "description": "La Honda Rebel est lancée au Japon en avril 1985 avec un petit bicylindre à air. Sa selle basse et sa silhouette custom accompagnent un moteur de 233 cm³ associé à une boîte à cinq rapports. Cette première version est distinguée des Rebel 450 et des générations modernes à refroidissement liquide.",
+      "construction": {
+        "year": 1985,
+        "precision": "exact",
+        "note": "Modèle de série documenté pour 1985 ; lancement et premier prototype restent indépendants."
+      },
+      "sources": [
+        "rebel"
+      ],
+      "technical": {
+        "displacement_cc": 233,
+        "cylinders": 2,
+        "engine_type": "Bicylindre quatre-temps OHC",
+        "cooling": "Air",
+        "power_hp": 21,
+        "weight_kg": 137,
+        "gears": 5,
+        "starting": "Démarreur électrique"
+      },
+      "aliases": [
+        "REBEL MC13",
+        "Rebel 250 historique"
+      ],
+      "specializations": [
+        "road"
+      ],
+      "technical_notes": "Annonce 18 avril, vente 30 avril 1985 au Japon : 233 cm³, bicylindre quatre-temps OHC à air, 21 PS, cinq rapports, démarreur électrique. Masse 137 kg À SEC distincte de 147 kg en ordre de marche ; couple 2,0 kg-m non converti, kW inconnus. 250 est nominal. Ne pas transférer 22 PS de l’évolution 1986, chiffres d’autres marchés, Rebel 450 ou modernes 300/500/1100. Prototype et bornes de fabrication inconnus.",
+      "dates": {
+        "commercialization_year": 1985
+      },
+      "date_sources": {
+        "commercialization_year": "rebel"
+      }
+    },
+    {
+      "id": "1985-suzuki-gsxr750",
+      "manufacturer": "Suzuki",
+      "brand": "Suzuki",
+      "name": "GSX-R750 — première génération japonaise SACS",
+      "origin_country": "Japon",
+      "status": "production",
+      "description": "La Suzuki GSX-R750 commercialisée en 1985 transpose l’image de l’endurance sur la route. Son quatre-cylindres de 749 cm³ refroidi par huile SACS s’associe à un cadre aluminium et à un carénage intégral. La version japonaise initiale est distinguée des versions export et des générations à refroidissement liquide.",
+      "construction": {
+        "year": 1985,
+        "precision": "exact",
+        "note": "Modèle de série documenté pour 1985 ; lancement et premier prototype restent indépendants."
+      },
+      "sources": [
+        "gsxr750"
+      ],
+      "technical": {
+        "displacement_cc": 749,
+        "cylinders": 4,
+        "engine_type": "Quatre cylindres quatre-temps DOHC quatre soupapes, SACS et TSCC",
+        "cooling": "Huile — SACS",
+        "power_hp": 77,
+        "power_kw": 56.6,
+        "torque_nm": 62.8,
+        "weight_kg": 179,
+        "gears": 6
+      },
+      "aliases": [
+        "GSX-R 750 1985",
+        "GSXR750 première génération"
+      ],
+      "specializations": [
+        "road"
+      ],
+      "technical_notes": "Section japonaise 1985 uniquement : 749 cm³, quatre cylindres DOHC quatre soupapes, huile SACS/TSCC, 77 PS/56,6 kW, 62,8 Nm, six rapports, 179 kg À SEC. Présentation IFMA Cologne 1984 séparée de vente 1985. Pas de puissance export, d’embrayage sec/radiaux Limited 1986, 748 cm³ de 1988, refroidissement liquide 1992, injection ou fourche inversée ultérieurs. Prototype et bornes exactes inconnus.",
+      "presentation_year": 1984,
+      "presentation_source_key": "gsxr750",
+      "dates": {
+        "commercialization_year": 1985
+      },
+      "date_sources": {
+        "commercialization_year": "gsxr750"
+      }
+    },
+    {
+      "id": "1985-yamaha-vmax",
+      "manufacturer": "Yamaha",
+      "brand": "Yamaha",
+      "name": "V-Max 1200 — première génération américaine",
+      "origin_country": "Japon",
+      "status": "production",
+      "description": "La Yamaha V-Max apparaît sur le marché américain en 1985 avec une silhouette inspirée du dragster. Son V4 quatre-temps refroidi par liquide et ses prises d’air sculptées lui donnent une identité singulière. Cette fiche décrit la première génération, distincte du modèle japonais de 1990 et du VMAX 1700 apparu ensuite.",
+      "construction": {
+        "year": 1985,
+        "precision": "exact",
+        "note": "Modèle de série documenté pour 1985 ; lancement et premier prototype restent indépendants."
+      },
+      "sources": [
+        "vmax",
+        "vmax-jp1990"
+      ],
+      "technical": {
+        "displacement_cc": 1198,
+        "cylinders": 4,
+        "engine_type": "V4 quatre-temps DOHC à quatre soupapes",
+        "cooling": "Liquide"
+      },
+      "aliases": [
+        "V-MAX première génération",
+        "VMAX 1200"
+      ],
+      "specializations": [
+        "road"
+      ],
+      "technical_notes": "Seul paragraphe rétrospectif du communiqué Yamaha 2008 : lancement américain 1985, moteur indiqué 1198 cm³ V4 quatre-temps DOHC quatre soupapes à liquide. Ne pas copier le tableau du NOUVEAU 1679 cm³, 147,2 kW, injection, cadre aluminium/YCC-T. Notice japonaise 1990 : 1197 cm³/97 PS/264 kg, autre marché/période, non transférés. Puissance, couple, masse et rapports 1985 inconnus avant brochure américaine initiale ; pas de 145 PS supposés. Prototype et bornes exactes inconnus.",
+      "dates": {
+        "commercialization_year": 1985
+      },
+      "date_sources": {
+        "commercialization_year": "vmax"
+      }
+    },
+    {
+      "id": "1985-bmw-k75c",
+      "manufacturer": "BMW",
+      "brand": "BMW",
+      "name": "K75C — première version à carénage de phare",
+      "origin_country": "Allemagne",
+      "status": "production",
+      "description": "La BMW K75C apparaît en 1985 comme une évolution à trois cylindres de la famille K. Son moteur longitudinal de 740 cm³ accompagne un petit carénage de phare fixé au guidon. Elle reste distincte de la K100 à quatre cylindres, de la K75S sportive et de la K75RT de tourisme.",
+      "construction": {
+        "year": 1985,
+        "precision": "exact",
+        "note": "Modèle de série documenté pour 1985 ; lancement et premier prototype restent indépendants."
+      },
+      "sources": [
+        "k75c-club",
+        "k75c-bmw",
+        "k75c-wiki"
+      ],
+      "technical": {
+        "displacement_cc": 740,
+        "cylinders": 3,
+        "engine_type": "Trois cylindres longitudinaux quatre-temps DOHC, injection",
+        "cooling": "Liquide",
+        "gears": 5
+      },
+      "aliases": [
+        "K 75 C",
+        "K75 C"
+      ],
+      "specializations": [
+        "road"
+      ],
+      "technical_notes": "Période K75C 1985–1990, trois cylindres/740 cm³ recoupés liste du club B et BMW Classic A. Page Classic signale contenu créé avec IA : jamais utilisée seule. Wikipédia C complète architecture à liquide, DOHC, cinq rapports de la famille K75. BMW 55 kW (75 hp) à 8500 tr/min contre tableau familial Wikipédia 75 hp/56 kW à 8000 : puissance structurée inconnue avant brochure C de marché précis. Poids/couple familiaux non transférés. Pas de K100 quatre cylindres, K75S/RT, ABS tardif ou café racer. Prototype et première présentation exacte inconnus.",
+      "dates": {
+        "production_start_year": 1985,
+        "production_end_year": 1990
+      },
+      "date_sources": {
+        "production_start_year": "k75c-club",
+        "production_end_year": "k75c-club"
+      }
+    }
+  ],
+  "attestations": [
+    {
+      "id": "construction-1985-1983-bmw-k100",
+      "vehicle_id": "1983-bmw-k100",
+      "year": 1985,
+      "sources": [
+        "continued-source-fef80d83"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "Période vérifiée 1983–1990 comprenant 1985, sans nouvelle fiche ni caractéristiques initiales projetées."
+    }
+  ]
+}

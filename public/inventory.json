@@ -168042,6 +168042,2102 @@
         "verified": true,
         "note": "Modèle de série documenté pour 1984 ; présentation, vente et premier prototype restent indépendants."
       }
+    },
+    {
+      "id": "1985-honda-rebel",
+      "name": "Rebel 250 — première version japonaise MC13",
+      "aliases": [
+        "REBEL MC13",
+        "Rebel 250 historique",
+        "Honda Rebel 250 — première version japonaise MC13"
+      ],
+      "manufacturer_id": "manufacturer-bb251b59",
+      "brand_id": "brand-bb251b59",
+      "origin_country": "Japon",
+      "category": "motorcycle",
+      "subcategory": "gasoline",
+      "propulsion": "gasoline",
+      "specializations": [
+        "road"
+      ],
+      "historical_status": "production",
+      "existence_verified": true,
+      "variant": null,
+      "edition": null,
+      "description": "La Honda Rebel est lancée au Japon en avril 1985 avec un petit bicylindre à air. Sa selle basse et sa silhouette custom accompagnent un moteur de 233 cm³ associé à une boîte à cinq rapports. Cette première version est distinguée des Rebel 450 et des générations modernes à refroidissement liquide.",
+      "dates": {
+        "design_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "patent_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "prototype_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "production_start_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "production_end_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "commercialization_year": {
+          "year": 1985,
+          "earliest": null,
+          "latest": null,
+          "precision": "exact",
+          "source_ids": [
+            "source-a6150960"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "Date de commercialisation indépendante de la construction de cet exemplaire."
+        }
+      },
+      "technical": {
+        "engine_type": "Bicylindre quatre-temps OHC",
+        "cylinders": 2,
+        "displacement_cc": 233,
+        "power_hp": 21,
+        "power_kw": null,
+        "torque_nm": null,
+        "cooling": "Air",
+        "transmission": null,
+        "gears": 5,
+        "starting": "Démarreur électrique",
+        "top_speed_kmh": null,
+        "weight_kg": 137,
+        "chassis": null,
+        "brakes": null,
+        "length_mm": null,
+        "width_mm": null,
+        "height_mm": null,
+        "wheelbase_mm": null
+      },
+      "production": {
+        "units_built": null,
+        "manufacturing_countries": [],
+        "type": null,
+        "period_note": null,
+        "notes": null
+      },
+      "source_ids": [
+        "source-a6150960",
+        "source-a00459e8"
+      ],
+      "evidence": [
+        {
+          "id": "evidence-9b694795",
+          "field_path": "documented_construction",
+          "value": {
+            "year": 1985,
+            "earliest": null,
+            "latest": null,
+            "precision": "exact"
+          },
+          "source_ids": [
+            "source-a6150960"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-34a77a42",
+          "field_path": "specializations",
+          "value": [
+            "road"
+          ],
+          "source_ids": [
+            "source-a6150960"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-3c145300",
+          "field_path": "dates.commercialization_year",
+          "value": {
+            "year": 1985,
+            "precision": "exact"
+          },
+          "source_ids": [
+            "source-a6150960"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-8e8e927d",
+          "field_path": "technical.displacement_cc",
+          "value": 233,
+          "source_ids": [
+            "source-a6150960"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-832ac28e",
+          "field_path": "technical.cylinders",
+          "value": 2,
+          "source_ids": [
+            "source-a6150960"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-2eaa86a5",
+          "field_path": "technical.engine_type",
+          "value": "Bicylindre quatre-temps OHC",
+          "source_ids": [
+            "source-a6150960"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-33511ed4",
+          "field_path": "technical.cooling",
+          "value": "Air",
+          "source_ids": [
+            "source-a6150960"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-f36c0afc",
+          "field_path": "technical.power_hp",
+          "value": 21,
+          "source_ids": [
+            "source-a6150960"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-9ea565c9",
+          "field_path": "technical.weight_kg",
+          "value": 137,
+          "source_ids": [
+            "source-a6150960"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-2802d344",
+          "field_path": "technical.gears",
+          "value": 5,
+          "source_ids": [
+            "source-a6150960"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-808aac55",
+          "field_path": "technical.starting",
+          "value": "Démarreur électrique",
+          "source_ids": [
+            "source-a6150960"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-33b71888",
+          "field_path": "name",
+          "value": "Rebel 250 — première version japonaise MC13",
+          "source_ids": [
+            "source-a6150960"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-75de05c5",
+          "field_path": "manufacturer_id",
+          "value": "manufacturer-bb251b59",
+          "source_ids": [
+            "source-a6150960"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-d6608517",
+          "field_path": "origin_country",
+          "value": "Japon",
+          "source_ids": [
+            "source-a6150960"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-bffb886d",
+          "field_path": "existence_verified",
+          "value": true,
+          "source_ids": [
+            "source-a6150960"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-50718162",
+          "field_path": "historical_status",
+          "value": "production",
+          "source_ids": [
+            "source-a6150960"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-e3b3b189",
+          "field_path": "category",
+          "value": "motorcycle",
+          "source_ids": [
+            "source-a6150960"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-cccf4fe0",
+          "field_path": "subcategory",
+          "value": "gasoline",
+          "source_ids": [
+            "source-a6150960"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-33d86e29",
+          "field_path": "propulsion",
+          "value": "gasoline",
+          "source_ids": [
+            "source-a6150960"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        }
+      ],
+      "contradictions": [],
+      "justifications": [
+        {
+          "code": "scope_of_specifications",
+          "note": "Annonce 18 avril, vente 30 avril 1985 au Japon : 233 cm³, bicylindre quatre-temps OHC à air, 21 PS, cinq rapports, démarreur électrique. Masse 137 kg À SEC distincte de 147 kg en ordre de marche ; couple 2,0 kg-m non converti, kW inconnus. 250 est nominal. Ne pas transférer 22 PS de l’évolution 1986, chiffres d’autres marchés, Rebel 450 ou modernes 300/500/1100. Prototype et bornes de fabrication inconnus.",
+          "source_ids": [
+            "source-a6150960"
+          ]
+        }
+      ],
+      "relationships": [],
+      "confidence": {
+        "global": "A",
+        "dates": "A",
+        "technical": "A",
+        "production": "A"
+      },
+      "review": {
+        "status": "verified",
+        "reviewed_at": "2027-01-01",
+        "note": "Validation limitée aux faits renseignés et à l’identité de la version ; valeurs inconnues nulles, sources et dates indépendantes conservées."
+      },
+      "history": [
+        {
+          "at": "2027-01-01",
+          "action": "integrate_1985_1985",
+          "note": "Existence et version documentées avant insertion. Les fiches antérieures ne sont pas réécrites."
+        }
+      ],
+      "legacy": {
+        "id": "1985-honda-rebel",
+        "brand": "Honda",
+        "model": "Rebel 250 — première version japonaise MC13",
+        "year": null,
+        "endYear": null,
+        "country": "Japon",
+        "category": "Vintage",
+        "description": "La Honda Rebel est lancée au Japon en avril 1985 avec un petit bicylindre à air. Sa selle basse et sa silhouette custom accompagnent un moteur de 233 cm³ associé à une boîte à cinq rapports. Cette première version est distinguée des Rebel 450 et des générations modernes à refroidissement liquide.",
+        "sourcePage": "https://global.honda/jp/news/1985/2850418.html",
+        "photo": {
+          "fileTitle": "File:Hondarebel250.JPG",
+          "pageId": 24537087,
+          "sourceSha1": "3079691620842d2054360954d83bb6776ee8f2a3",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Hondarebel250.JPG/960px-Hondarebel250.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Hondarebel250.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Hondarebel250.JPG",
+          "author": "M536",
+          "attribution": "",
+          "creditLine": "Own work",
+          "width": 1897,
+          "height": 1370,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "checkedAt": "2027-01-01T08:28:06.427746+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Hondarebel250.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2027-01-01T08:28:06.427746+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1985-honda-rebel-be08b6702511-480.webp",
+            "800": "/images/1985-honda-rebel-be08b6702511-800.webp",
+            "1600": "/images/1985-honda-rebel-be08b6702511-1600.webp"
+          },
+          "image": "/images/1985-honda-rebel-be08b6702511-1600.webp",
+          "match": "approximate",
+          "reviewNote": "Rebel 250 MC32 donnée 1997, par M536, vue entière de trois quarts. Illustration de la famille classique bicylindre à air, autre version/millésime que MC13 japonaise 1985 ; sacoches et dossier visibles. Ne prouve ni 233 cm³/21 PS ni équipement 1985 ; pas Rebel 125/150/450 ni moderne à liquide.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2027-01-01"
+        },
+        "image": "/images/1985-honda-rebel-be08b6702511-1600.webp",
+        "gallery": [],
+        "photoStatus": "approximate",
+        "photoStatusNote": "Rebel 250 MC32 donnée 1997, par M536, vue entière de trois quarts. Illustration de la famille classique bicylindre à air, autre version/millésime que MC13 japonaise 1985 ; sacoches et dossier visibles. Ne prouve ni 233 cm³/21 PS ni équipement 1985 ; pas Rebel 125/150/450 ni moderne à liquide."
+      },
+      "media": {
+        "photo": {
+          "fileTitle": "File:Hondarebel250.JPG",
+          "pageId": 24537087,
+          "sourceSha1": "3079691620842d2054360954d83bb6776ee8f2a3",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Hondarebel250.JPG/960px-Hondarebel250.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Hondarebel250.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Hondarebel250.JPG",
+          "author": "M536",
+          "attribution": "",
+          "creditLine": "Own work",
+          "width": 1897,
+          "height": 1370,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "checkedAt": "2027-01-01T08:28:06.427746+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Hondarebel250.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2027-01-01T08:28:06.427746+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1985-honda-rebel-be08b6702511-480.webp",
+            "800": "/images/1985-honda-rebel-be08b6702511-800.webp",
+            "1600": "/images/1985-honda-rebel-be08b6702511-1600.webp"
+          },
+          "image": "/images/1985-honda-rebel-be08b6702511-1600.webp",
+          "match": "approximate",
+          "reviewNote": "Rebel 250 MC32 donnée 1997, par M536, vue entière de trois quarts. Illustration de la famille classique bicylindre à air, autre version/millésime que MC13 japonaise 1985 ; sacoches et dossier visibles. Ne prouve ni 233 cm³/21 PS ni équipement 1985 ; pas Rebel 125/150/450 ni moderne à liquide.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2027-01-01"
+        },
+        "gallery": [],
+        "photoStatus": "approximate",
+        "photoStatusNote": "Rebel 250 MC32 donnée 1997, par M536, vue entière de trois quarts. Illustration de la famille classique bicylindre à air, autre version/millésime que MC13 japonaise 1985 ; sacoches et dossier visibles. Ne prouve ni 233 cm³/21 PS ni équipement 1985 ; pas Rebel 125/150/450 ni moderne à liquide."
+      },
+      "historical_manufacturer": null,
+      "documented_construction": {
+        "year": 1985,
+        "earliest": null,
+        "latest": null,
+        "precision": "exact",
+        "source_ids": [
+          "source-a6150960"
+        ],
+        "confidence": "A",
+        "verified": true,
+        "note": "Modèle de série documenté pour 1985 ; lancement et premier prototype restent indépendants."
+      }
+    },
+    {
+      "id": "1985-suzuki-gsxr750",
+      "name": "GSX-R750 — première génération japonaise SACS",
+      "aliases": [
+        "GSX-R 750 1985",
+        "GSXR750 première génération",
+        "Suzuki GSX-R750 — première génération japonaise SACS"
+      ],
+      "manufacturer_id": "manufacturer-61894fc0",
+      "brand_id": "brand-61894fc0",
+      "origin_country": "Japon",
+      "category": "motorcycle",
+      "subcategory": "gasoline",
+      "propulsion": "gasoline",
+      "specializations": [
+        "road"
+      ],
+      "historical_status": "production",
+      "existence_verified": true,
+      "variant": null,
+      "edition": null,
+      "description": "La Suzuki GSX-R750 commercialisée en 1985 transpose l’image de l’endurance sur la route. Son quatre-cylindres de 749 cm³ refroidi par huile SACS s’associe à un cadre aluminium et à un carénage intégral. La version japonaise initiale est distinguée des versions export et des générations à refroidissement liquide.",
+      "dates": {
+        "design_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "patent_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "prototype_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "production_start_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "production_end_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "commercialization_year": {
+          "year": 1985,
+          "earliest": null,
+          "latest": null,
+          "precision": "exact",
+          "source_ids": [
+            "source-9e0a1f2a"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "Date de commercialisation indépendante de la construction de cet exemplaire."
+        }
+      },
+      "technical": {
+        "engine_type": "Quatre cylindres quatre-temps DOHC quatre soupapes, SACS et TSCC",
+        "cylinders": 4,
+        "displacement_cc": 749,
+        "power_hp": 77,
+        "power_kw": 56.6,
+        "torque_nm": 62.8,
+        "cooling": "Huile — SACS",
+        "transmission": null,
+        "gears": 6,
+        "starting": null,
+        "top_speed_kmh": null,
+        "weight_kg": 179,
+        "chassis": null,
+        "brakes": null,
+        "length_mm": null,
+        "width_mm": null,
+        "height_mm": null,
+        "wheelbase_mm": null
+      },
+      "production": {
+        "units_built": null,
+        "manufacturing_countries": [],
+        "type": null,
+        "period_note": null,
+        "notes": null
+      },
+      "source_ids": [
+        "source-9e0a1f2a",
+        "source-b8097178",
+        "source-1022e173"
+      ],
+      "evidence": [
+        {
+          "id": "evidence-353b39cc",
+          "field_path": "documented_construction",
+          "value": {
+            "year": 1985,
+            "earliest": null,
+            "latest": null,
+            "precision": "exact"
+          },
+          "source_ids": [
+            "source-9e0a1f2a"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-3b51a91",
+          "field_path": "specializations",
+          "value": [
+            "road"
+          ],
+          "source_ids": [
+            "source-9e0a1f2a"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-d764b613",
+          "field_path": "dates.commercialization_year",
+          "value": {
+            "year": 1985,
+            "precision": "exact"
+          },
+          "source_ids": [
+            "source-9e0a1f2a"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-9b6b45c6",
+          "field_path": "presentation_date",
+          "value": {
+            "year": 1984,
+            "precision": "exact"
+          },
+          "source_ids": [
+            "source-9e0a1f2a"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-61c14a32",
+          "field_path": "technical.displacement_cc",
+          "value": 749,
+          "source_ids": [
+            "source-9e0a1f2a"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-8230f1cd",
+          "field_path": "technical.cylinders",
+          "value": 4,
+          "source_ids": [
+            "source-9e0a1f2a"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-1f828454",
+          "field_path": "technical.engine_type",
+          "value": "Quatre cylindres quatre-temps DOHC quatre soupapes, SACS et TSCC",
+          "source_ids": [
+            "source-9e0a1f2a"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-5cdd6edc",
+          "field_path": "technical.cooling",
+          "value": "Huile — SACS",
+          "source_ids": [
+            "source-9e0a1f2a"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-929c9e62",
+          "field_path": "technical.power_hp",
+          "value": 77,
+          "source_ids": [
+            "source-9e0a1f2a"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-2829cbe5",
+          "field_path": "technical.power_kw",
+          "value": 56.6,
+          "source_ids": [
+            "source-9e0a1f2a"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-1dae183e",
+          "field_path": "technical.torque_nm",
+          "value": 62.8,
+          "source_ids": [
+            "source-9e0a1f2a"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-2b705f1e",
+          "field_path": "technical.weight_kg",
+          "value": 179,
+          "source_ids": [
+            "source-9e0a1f2a"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-c7059d4c",
+          "field_path": "technical.gears",
+          "value": 6,
+          "source_ids": [
+            "source-9e0a1f2a"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-745da129",
+          "field_path": "name",
+          "value": "GSX-R750 — première génération japonaise SACS",
+          "source_ids": [
+            "source-9e0a1f2a"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-c1aaa8ad",
+          "field_path": "manufacturer_id",
+          "value": "manufacturer-61894fc0",
+          "source_ids": [
+            "source-9e0a1f2a"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-f8909e4c",
+          "field_path": "origin_country",
+          "value": "Japon",
+          "source_ids": [
+            "source-9e0a1f2a"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-7d2ad1b4",
+          "field_path": "existence_verified",
+          "value": true,
+          "source_ids": [
+            "source-9e0a1f2a"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-a1fa24f1",
+          "field_path": "historical_status",
+          "value": "production",
+          "source_ids": [
+            "source-9e0a1f2a"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-4c198bbc",
+          "field_path": "category",
+          "value": "motorcycle",
+          "source_ids": [
+            "source-9e0a1f2a"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-d5bbf157",
+          "field_path": "subcategory",
+          "value": "gasoline",
+          "source_ids": [
+            "source-9e0a1f2a"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-9e0e9154",
+          "field_path": "propulsion",
+          "value": "gasoline",
+          "source_ids": [
+            "source-9e0a1f2a"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        }
+      ],
+      "contradictions": [],
+      "justifications": [
+        {
+          "code": "scope_of_specifications",
+          "note": "Section japonaise 1985 uniquement : 749 cm³, quatre cylindres DOHC quatre soupapes, huile SACS/TSCC, 77 PS/56,6 kW, 62,8 Nm, six rapports, 179 kg À SEC. Présentation IFMA Cologne 1984 séparée de vente 1985. Pas de puissance export, d’embrayage sec/radiaux Limited 1986, 748 cm³ de 1988, refroidissement liquide 1992, injection ou fourche inversée ultérieurs. Prototype et bornes exactes inconnus.",
+          "source_ids": [
+            "source-9e0a1f2a"
+          ]
+        }
+      ],
+      "relationships": [],
+      "confidence": {
+        "global": "A",
+        "dates": "A",
+        "technical": "A",
+        "production": "A"
+      },
+      "review": {
+        "status": "verified",
+        "reviewed_at": "2027-01-01",
+        "note": "Validation limitée aux faits renseignés et à l’identité de la version ; valeurs inconnues nulles, sources et dates indépendantes conservées."
+      },
+      "history": [
+        {
+          "at": "2027-01-01",
+          "action": "integrate_1985_1985",
+          "note": "Existence et version documentées avant insertion. Les fiches antérieures ne sont pas réécrites."
+        }
+      ],
+      "legacy": {
+        "id": "1985-suzuki-gsxr750",
+        "brand": "Suzuki",
+        "model": "GSX-R750 — première génération japonaise SACS",
+        "year": null,
+        "endYear": null,
+        "country": "Japon",
+        "category": "Vintage",
+        "description": "La Suzuki GSX-R750 commercialisée en 1985 transpose l’image de l’endurance sur la route. Son quatre-cylindres de 749 cm³ refroidi par huile SACS s’associe à un cadre aluminium et à un carénage intégral. La version japonaise initiale est distinguée des versions export et des générations à refroidissement liquide.",
+        "sourcePage": "https://www.globalsuzuki.com/motorcycle/smgs/digital-archive/2_bike/sports_081.php",
+        "photo": {
+          "fileTitle": "File:Suzuki GSX-R750.JPG",
+          "pageId": 32089189,
+          "sourceSha1": "3a624658abbc84303c8a829e1416fe1d5bd2e5c2",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Suzuki_GSX-R750.JPG/960px-Suzuki_GSX-R750.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Suzuki_GSX-R750.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Suzuki_GSX-R750.JPG",
+          "author": "Rainmaker47",
+          "attribution": "",
+          "creditLine": "Own work",
+          "width": 3872,
+          "height": 2592,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "checkedAt": "2027-01-01T08:28:06.427746+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Suzuki_GSX-R750.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2027-01-01T08:28:06.427746+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1985-suzuki-gsxr750-a9ea94c8569b-480.webp",
+            "800": "/images/1985-suzuki-gsxr750-a9ea94c8569b-800.webp",
+            "1600": "/images/1985-suzuki-gsxr750-a9ea94c8569b-1600.webp"
+          },
+          "image": "/images/1985-suzuki-gsxr750-a9ea94c8569b-1600.webp",
+          "match": "exact",
+          "reviewNote": "Suzuki GSX-R750 donnée 1985 au Suzuki History Museum, par Rainmaker47. Vue latérale de la première génération à huile SACS ; panneau de musée masque une petite zone de moteur/cadre. Pas Limited 1986, version 1988/1989 ou génération à liquide/injection. Chaque pièce/restauration non certifiée.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2027-01-01"
+        },
+        "image": "/images/1985-suzuki-gsxr750-a9ea94c8569b-1600.webp",
+        "gallery": [
+          {
+            "fileTitle": "File:GSX-R 750 1985 & GSX-R 750 R 1989.jpg",
+            "pageId": 15573354,
+            "sourceSha1": "800cddf8a684b2eb6eb3edd6bd3e2a713b266163",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/GSX-R_750_1985_%26_GSX-R_750_R_1989.jpg/960px-GSX-R_750_1985_%26_GSX-R_750_R_1989.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/51/GSX-R_750_1985_%26_GSX-R_750_R_1989.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:GSX-R_750_1985_%26_GSX-R_750_R_1989.jpg",
+            "author": "Loren11",
+            "attribution": "",
+            "creditLine": "Own work",
+            "width": 2592,
+            "height": 1944,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY-SA 3.0",
+              "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+              "shareAlike": true,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "checkedAt": "2027-01-01T08:28:06.427746+00:00",
+            "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/5/51/GSX-R_750_1985_%26_GSX-R_750_R_1989.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "originalImportedAt": "2027-01-01T08:28:06.427746+00:00",
+            "mediaKind": "photo",
+            "local": {
+              "480": "/images/1985-suzuki-gsxr750-843e180fc916-480.webp",
+              "800": "/images/1985-suzuki-gsxr750-843e180fc916-800.webp",
+              "1600": "/images/1985-suzuki-gsxr750-843e180fc916-1600.webp"
+            },
+            "image": "/images/1985-suzuki-gsxr750-843e180fc916-1600.webp",
+            "match": "approximate",
+            "reviewNote": "Vue de groupe par Loren11 à Intermot : GSX-R750 donnée 1985 À GAUCHE, GSX-R750R donnée 1989 À DROITE. Vue avant réservée à la galerie ; les équipements et la date de la seconde moto ne sont pas transférés à la fiche initiale. Marché/version de chaque exemplaire non certifiés.",
+            "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+            "reviewedAt": "2027-01-01"
+          }
+        ],
+        "photoStatus": "exact",
+        "photoStatusNote": "Suzuki GSX-R750 donnée 1985 au Suzuki History Museum, par Rainmaker47. Vue latérale de la première génération à huile SACS ; panneau de musée masque une petite zone de moteur/cadre. Pas Limited 1986, version 1988/1989 ou génération à liquide/injection. Chaque pièce/restauration non certifiée."
+      },
+      "media": {
+        "photo": {
+          "fileTitle": "File:Suzuki GSX-R750.JPG",
+          "pageId": 32089189,
+          "sourceSha1": "3a624658abbc84303c8a829e1416fe1d5bd2e5c2",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Suzuki_GSX-R750.JPG/960px-Suzuki_GSX-R750.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Suzuki_GSX-R750.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Suzuki_GSX-R750.JPG",
+          "author": "Rainmaker47",
+          "attribution": "",
+          "creditLine": "Own work",
+          "width": 3872,
+          "height": 2592,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "checkedAt": "2027-01-01T08:28:06.427746+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Suzuki_GSX-R750.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2027-01-01T08:28:06.427746+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1985-suzuki-gsxr750-a9ea94c8569b-480.webp",
+            "800": "/images/1985-suzuki-gsxr750-a9ea94c8569b-800.webp",
+            "1600": "/images/1985-suzuki-gsxr750-a9ea94c8569b-1600.webp"
+          },
+          "image": "/images/1985-suzuki-gsxr750-a9ea94c8569b-1600.webp",
+          "match": "exact",
+          "reviewNote": "Suzuki GSX-R750 donnée 1985 au Suzuki History Museum, par Rainmaker47. Vue latérale de la première génération à huile SACS ; panneau de musée masque une petite zone de moteur/cadre. Pas Limited 1986, version 1988/1989 ou génération à liquide/injection. Chaque pièce/restauration non certifiée.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2027-01-01"
+        },
+        "gallery": [
+          {
+            "fileTitle": "File:GSX-R 750 1985 & GSX-R 750 R 1989.jpg",
+            "pageId": 15573354,
+            "sourceSha1": "800cddf8a684b2eb6eb3edd6bd3e2a713b266163",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/GSX-R_750_1985_%26_GSX-R_750_R_1989.jpg/960px-GSX-R_750_1985_%26_GSX-R_750_R_1989.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/51/GSX-R_750_1985_%26_GSX-R_750_R_1989.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:GSX-R_750_1985_%26_GSX-R_750_R_1989.jpg",
+            "author": "Loren11",
+            "attribution": "",
+            "creditLine": "Own work",
+            "width": 2592,
+            "height": 1944,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY-SA 3.0",
+              "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+              "shareAlike": true,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "checkedAt": "2027-01-01T08:28:06.427746+00:00",
+            "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/5/51/GSX-R_750_1985_%26_GSX-R_750_R_1989.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "originalImportedAt": "2027-01-01T08:28:06.427746+00:00",
+            "mediaKind": "photo",
+            "local": {
+              "480": "/images/1985-suzuki-gsxr750-843e180fc916-480.webp",
+              "800": "/images/1985-suzuki-gsxr750-843e180fc916-800.webp",
+              "1600": "/images/1985-suzuki-gsxr750-843e180fc916-1600.webp"
+            },
+            "image": "/images/1985-suzuki-gsxr750-843e180fc916-1600.webp",
+            "match": "approximate",
+            "reviewNote": "Vue de groupe par Loren11 à Intermot : GSX-R750 donnée 1985 À GAUCHE, GSX-R750R donnée 1989 À DROITE. Vue avant réservée à la galerie ; les équipements et la date de la seconde moto ne sont pas transférés à la fiche initiale. Marché/version de chaque exemplaire non certifiés.",
+            "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+            "reviewedAt": "2027-01-01"
+          }
+        ],
+        "photoStatus": "exact",
+        "photoStatusNote": "Suzuki GSX-R750 donnée 1985 au Suzuki History Museum, par Rainmaker47. Vue latérale de la première génération à huile SACS ; panneau de musée masque une petite zone de moteur/cadre. Pas Limited 1986, version 1988/1989 ou génération à liquide/injection. Chaque pièce/restauration non certifiée."
+      },
+      "historical_manufacturer": null,
+      "documented_construction": {
+        "year": 1985,
+        "earliest": null,
+        "latest": null,
+        "precision": "exact",
+        "source_ids": [
+          "source-9e0a1f2a"
+        ],
+        "confidence": "A",
+        "verified": true,
+        "note": "Modèle de série documenté pour 1985 ; lancement et premier prototype restent indépendants."
+      },
+      "presentation_date": {
+        "year": 1984,
+        "earliest": null,
+        "latest": null,
+        "precision": "exact",
+        "source_ids": [
+          "source-9e0a1f2a"
+        ],
+        "confidence": "A",
+        "verified": true,
+        "note": "Présentation publique distincte de la date de fabrication de l’exemplaire."
+      }
+    },
+    {
+      "id": "1985-yamaha-vmax",
+      "name": "V-Max 1200 — première génération américaine",
+      "aliases": [
+        "V-MAX première génération",
+        "VMAX 1200",
+        "Yamaha V-Max 1200 — première génération américaine"
+      ],
+      "manufacturer_id": "manufacturer-46c37742",
+      "brand_id": "brand-46c37742",
+      "origin_country": "Japon",
+      "category": "motorcycle",
+      "subcategory": "gasoline",
+      "propulsion": "gasoline",
+      "specializations": [
+        "road"
+      ],
+      "historical_status": "production",
+      "existence_verified": true,
+      "variant": null,
+      "edition": null,
+      "description": "La Yamaha V-Max apparaît sur le marché américain en 1985 avec une silhouette inspirée du dragster. Son V4 quatre-temps refroidi par liquide et ses prises d’air sculptées lui donnent une identité singulière. Cette fiche décrit la première génération, distincte du modèle japonais de 1990 et du VMAX 1700 apparu ensuite.",
+      "dates": {
+        "design_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "patent_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "prototype_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "production_start_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "production_end_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "commercialization_year": {
+          "year": 1985,
+          "earliest": null,
+          "latest": null,
+          "precision": "exact",
+          "source_ids": [
+            "source-44df3bfc"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "Date de commercialisation indépendante de la construction de cet exemplaire."
+        }
+      },
+      "technical": {
+        "engine_type": "V4 quatre-temps DOHC à quatre soupapes",
+        "cylinders": 4,
+        "displacement_cc": 1198,
+        "power_hp": null,
+        "power_kw": null,
+        "torque_nm": null,
+        "cooling": "Liquide",
+        "transmission": null,
+        "gears": null,
+        "starting": null,
+        "top_speed_kmh": null,
+        "weight_kg": null,
+        "chassis": null,
+        "brakes": null,
+        "length_mm": null,
+        "width_mm": null,
+        "height_mm": null,
+        "wheelbase_mm": null
+      },
+      "production": {
+        "units_built": null,
+        "manufacturing_countries": [],
+        "type": null,
+        "period_note": null,
+        "notes": null
+      },
+      "source_ids": [
+        "source-44df3bfc",
+        "source-48b22894",
+        "source-174b6752",
+        "source-e84abcb7"
+      ],
+      "evidence": [
+        {
+          "id": "evidence-dd49761c",
+          "field_path": "documented_construction",
+          "value": {
+            "year": 1985,
+            "earliest": null,
+            "latest": null,
+            "precision": "exact"
+          },
+          "source_ids": [
+            "source-44df3bfc"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-558f74a1",
+          "field_path": "specializations",
+          "value": [
+            "road"
+          ],
+          "source_ids": [
+            "source-44df3bfc"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-ac7a3943",
+          "field_path": "dates.commercialization_year",
+          "value": {
+            "year": 1985,
+            "precision": "exact"
+          },
+          "source_ids": [
+            "source-44df3bfc"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-ba4da1bb",
+          "field_path": "technical.displacement_cc",
+          "value": 1198,
+          "source_ids": [
+            "source-44df3bfc"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-893f6f5d",
+          "field_path": "technical.cylinders",
+          "value": 4,
+          "source_ids": [
+            "source-44df3bfc"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-30054b2d",
+          "field_path": "technical.engine_type",
+          "value": "V4 quatre-temps DOHC à quatre soupapes",
+          "source_ids": [
+            "source-44df3bfc"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-ad9252e0",
+          "field_path": "technical.cooling",
+          "value": "Liquide",
+          "source_ids": [
+            "source-44df3bfc"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-6b28959a",
+          "field_path": "name",
+          "value": "V-Max 1200 — première génération américaine",
+          "source_ids": [
+            "source-44df3bfc"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-e337990c",
+          "field_path": "manufacturer_id",
+          "value": "manufacturer-46c37742",
+          "source_ids": [
+            "source-44df3bfc"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-71d893fc",
+          "field_path": "origin_country",
+          "value": "Japon",
+          "source_ids": [
+            "source-44df3bfc"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-dbb2a644",
+          "field_path": "existence_verified",
+          "value": true,
+          "source_ids": [
+            "source-44df3bfc"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-70820be1",
+          "field_path": "historical_status",
+          "value": "production",
+          "source_ids": [
+            "source-44df3bfc"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-cf74d3ec",
+          "field_path": "category",
+          "value": "motorcycle",
+          "source_ids": [
+            "source-44df3bfc"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-317b5b67",
+          "field_path": "subcategory",
+          "value": "gasoline",
+          "source_ids": [
+            "source-44df3bfc"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-a1942644",
+          "field_path": "propulsion",
+          "value": "gasoline",
+          "source_ids": [
+            "source-44df3bfc"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        }
+      ],
+      "contradictions": [],
+      "justifications": [
+        {
+          "code": "scope_of_specifications",
+          "note": "Seul paragraphe rétrospectif du communiqué Yamaha 2008 : lancement américain 1985, moteur indiqué 1198 cm³ V4 quatre-temps DOHC quatre soupapes à liquide. Ne pas copier le tableau du NOUVEAU 1679 cm³, 147,2 kW, injection, cadre aluminium/YCC-T. Notice japonaise 1990 : 1197 cm³/97 PS/264 kg, autre marché/période, non transférés. Puissance, couple, masse et rapports 1985 inconnus avant brochure américaine initiale ; pas de 145 PS supposés. Prototype et bornes exactes inconnus.",
+          "source_ids": [
+            "source-44df3bfc",
+            "source-48b22894"
+          ]
+        }
+      ],
+      "relationships": [],
+      "confidence": {
+        "global": "A",
+        "dates": "A",
+        "technical": "A",
+        "production": "A"
+      },
+      "review": {
+        "status": "verified",
+        "reviewed_at": "2027-01-01",
+        "note": "Validation limitée aux faits renseignés et à l’identité de la version ; valeurs inconnues nulles, sources et dates indépendantes conservées."
+      },
+      "history": [
+        {
+          "at": "2027-01-01",
+          "action": "integrate_1985_1985",
+          "note": "Existence et version documentées avant insertion. Les fiches antérieures ne sont pas réécrites."
+        }
+      ],
+      "legacy": {
+        "id": "1985-yamaha-vmax",
+        "brand": "Yamaha",
+        "model": "V-Max 1200 — première génération américaine",
+        "year": null,
+        "endYear": null,
+        "country": "Japon",
+        "category": "Vintage",
+        "description": "La Yamaha V-Max apparaît sur le marché américain en 1985 avec une silhouette inspirée du dragster. Son V4 quatre-temps refroidi par liquide et ses prises d’air sculptées lui donnent une identité singulière. Cette fiche décrit la première génération, distincte du modèle japonais de 1990 et du VMAX 1700 apparu ensuite.",
+        "sourcePage": "https://global.yamaha-motor.com/news/2008/0605/vmax.html",
+        "photo": {
+          "fileTitle": "File:Yamaha Vmax motorbike.jpg",
+          "pageId": 17013626,
+          "sourceSha1": "a58f5e79ee94a7013c6eaa3f9ee51158d5943994",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Yamaha_Vmax_motorbike.jpg/960px-Yamaha_Vmax_motorbike.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Yamaha_Vmax_motorbike.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Yamaha_Vmax_motorbike.jpg",
+          "author": "Norbert Nagel, Mörfelden-Walldorf, Germany",
+          "attribution": "",
+          "creditLine": "Own work",
+          "width": 4928,
+          "height": 3264,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "checkedAt": "2027-01-01T08:28:06.427746+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Yamaha_Vmax_motorbike.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2027-01-01T08:28:06.427746+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1985-yamaha-vmax-e71d1dcf1063-480.webp",
+            "800": "/images/1985-yamaha-vmax-e71d1dcf1063-800.webp",
+            "1600": "/images/1985-yamaha-vmax-e71d1dcf1063-1600.webp"
+          },
+          "image": "/images/1985-yamaha-vmax-e71d1dcf1063-1600.webp",
+          "match": "approximate",
+          "reviewNote": "V-Max VMX1200 de première famille, par Norbert Nagel, vue entière extérieure. Millésime et marché non certifiés ; roues, freins, peinture et accessoires actuels ne prouvent pas la configuration américaine initiale de 1985. Pas VMAX1700 ni chiffres du tableau japonais 1990 transférés.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2027-01-01"
+        },
+        "image": "/images/1985-yamaha-vmax-e71d1dcf1063-1600.webp",
+        "gallery": [
+          {
+            "fileTitle": "File:Yamaha V-Max .jpg",
+            "pageId": 21677997,
+            "sourceSha1": "7a7be9e60532227c34754e2659923dfe59833294",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Yamaha_V-Max_.jpg/960px-Yamaha_V-Max_.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Yamaha_V-Max_.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:Yamaha_V-Max_.jpg",
+            "author": "First Krad",
+            "attribution": "",
+            "creditLine": "Own work ( Original text: Eigene Aufnahme )",
+            "width": 2241,
+            "height": 1476,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC0",
+              "url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+              "shareAlike": false,
+              "attributionRequired": false,
+              "reason": "Domaine public ou CC0 identifié dans extmetadata"
+            },
+            "checkedAt": "2027-01-01T08:28:06.427746+00:00",
+            "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Yamaha_V-Max_.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "originalImportedAt": "2027-01-01T08:28:06.427746+00:00",
+            "mediaKind": "photo",
+            "local": {
+              "480": "/images/1985-yamaha-vmax-8d0674a836e8-480.webp",
+              "800": "/images/1985-yamaha-vmax-8d0674a836e8-800.webp",
+              "1600": "/images/1985-yamaha-vmax-8d0674a836e8-1600.webp"
+            },
+            "image": "/images/1985-yamaha-vmax-8d0674a836e8-1600.webp",
+            "match": "approximate",
+            "reviewNote": "V-Max donnée USA-Model par First Krad, CC0 explicite. Vue entière de première famille avec accessoires/état actuel ; année non fournie, détails techniques initiaux non certifiés. Pas la photo de conversion de roue basse taille distincte ni une VMAX1700.",
+            "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+            "reviewedAt": "2027-01-01"
+          }
+        ],
+        "photoStatus": "approximate",
+        "photoStatusNote": "V-Max VMX1200 de première famille, par Norbert Nagel, vue entière extérieure. Millésime et marché non certifiés ; roues, freins, peinture et accessoires actuels ne prouvent pas la configuration américaine initiale de 1985. Pas VMAX1700 ni chiffres du tableau japonais 1990 transférés."
+      },
+      "media": {
+        "photo": {
+          "fileTitle": "File:Yamaha Vmax motorbike.jpg",
+          "pageId": 17013626,
+          "sourceSha1": "a58f5e79ee94a7013c6eaa3f9ee51158d5943994",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Yamaha_Vmax_motorbike.jpg/960px-Yamaha_Vmax_motorbike.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Yamaha_Vmax_motorbike.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Yamaha_Vmax_motorbike.jpg",
+          "author": "Norbert Nagel, Mörfelden-Walldorf, Germany",
+          "attribution": "",
+          "creditLine": "Own work",
+          "width": 4928,
+          "height": 3264,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "checkedAt": "2027-01-01T08:28:06.427746+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Yamaha_Vmax_motorbike.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2027-01-01T08:28:06.427746+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1985-yamaha-vmax-e71d1dcf1063-480.webp",
+            "800": "/images/1985-yamaha-vmax-e71d1dcf1063-800.webp",
+            "1600": "/images/1985-yamaha-vmax-e71d1dcf1063-1600.webp"
+          },
+          "image": "/images/1985-yamaha-vmax-e71d1dcf1063-1600.webp",
+          "match": "approximate",
+          "reviewNote": "V-Max VMX1200 de première famille, par Norbert Nagel, vue entière extérieure. Millésime et marché non certifiés ; roues, freins, peinture et accessoires actuels ne prouvent pas la configuration américaine initiale de 1985. Pas VMAX1700 ni chiffres du tableau japonais 1990 transférés.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2027-01-01"
+        },
+        "gallery": [
+          {
+            "fileTitle": "File:Yamaha V-Max .jpg",
+            "pageId": 21677997,
+            "sourceSha1": "7a7be9e60532227c34754e2659923dfe59833294",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Yamaha_V-Max_.jpg/960px-Yamaha_V-Max_.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Yamaha_V-Max_.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:Yamaha_V-Max_.jpg",
+            "author": "First Krad",
+            "attribution": "",
+            "creditLine": "Own work ( Original text: Eigene Aufnahme )",
+            "width": 2241,
+            "height": 1476,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC0",
+              "url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+              "shareAlike": false,
+              "attributionRequired": false,
+              "reason": "Domaine public ou CC0 identifié dans extmetadata"
+            },
+            "checkedAt": "2027-01-01T08:28:06.427746+00:00",
+            "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Yamaha_V-Max_.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "originalImportedAt": "2027-01-01T08:28:06.427746+00:00",
+            "mediaKind": "photo",
+            "local": {
+              "480": "/images/1985-yamaha-vmax-8d0674a836e8-480.webp",
+              "800": "/images/1985-yamaha-vmax-8d0674a836e8-800.webp",
+              "1600": "/images/1985-yamaha-vmax-8d0674a836e8-1600.webp"
+            },
+            "image": "/images/1985-yamaha-vmax-8d0674a836e8-1600.webp",
+            "match": "approximate",
+            "reviewNote": "V-Max donnée USA-Model par First Krad, CC0 explicite. Vue entière de première famille avec accessoires/état actuel ; année non fournie, détails techniques initiaux non certifiés. Pas la photo de conversion de roue basse taille distincte ni une VMAX1700.",
+            "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+            "reviewedAt": "2027-01-01"
+          }
+        ],
+        "photoStatus": "approximate",
+        "photoStatusNote": "V-Max VMX1200 de première famille, par Norbert Nagel, vue entière extérieure. Millésime et marché non certifiés ; roues, freins, peinture et accessoires actuels ne prouvent pas la configuration américaine initiale de 1985. Pas VMAX1700 ni chiffres du tableau japonais 1990 transférés."
+      },
+      "historical_manufacturer": null,
+      "documented_construction": {
+        "year": 1985,
+        "earliest": null,
+        "latest": null,
+        "precision": "exact",
+        "source_ids": [
+          "source-44df3bfc"
+        ],
+        "confidence": "A",
+        "verified": true,
+        "note": "Modèle de série documenté pour 1985 ; lancement et premier prototype restent indépendants."
+      }
+    },
+    {
+      "id": "1985-bmw-k75c",
+      "name": "K75C — première version à carénage de phare",
+      "aliases": [
+        "K 75 C",
+        "K75 C",
+        "BMW K75C — première version à carénage de phare"
+      ],
+      "manufacturer_id": "manufacturer-b877221d",
+      "brand_id": "brand-b877221d",
+      "origin_country": "Allemagne",
+      "category": "motorcycle",
+      "subcategory": "gasoline",
+      "propulsion": "gasoline",
+      "specializations": [
+        "road"
+      ],
+      "historical_status": "production",
+      "existence_verified": true,
+      "variant": null,
+      "edition": null,
+      "description": "La BMW K75C apparaît en 1985 comme une évolution à trois cylindres de la famille K. Son moteur longitudinal de 740 cm³ accompagne un petit carénage de phare fixé au guidon. Elle reste distincte de la K100 à quatre cylindres, de la K75S sportive et de la K75RT de tourisme.",
+      "dates": {
+        "design_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "patent_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "prototype_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "production_start_year": {
+          "year": 1985,
+          "earliest": null,
+          "latest": null,
+          "precision": "exact",
+          "source_ids": [
+            "source-b337fa3c"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "Modèle de série documenté pour 1985 ; lancement et premier prototype restent indépendants."
+        },
+        "production_end_year": {
+          "year": 1990,
+          "earliest": null,
+          "latest": null,
+          "precision": "exact",
+          "source_ids": [
+            "source-b337fa3c"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "Modèle de série documenté pour 1985 ; lancement et premier prototype restent indépendants."
+        },
+        "commercialization_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        }
+      },
+      "technical": {
+        "engine_type": "Trois cylindres longitudinaux quatre-temps DOHC, injection",
+        "cylinders": 3,
+        "displacement_cc": 740,
+        "power_hp": null,
+        "power_kw": null,
+        "torque_nm": null,
+        "cooling": "Liquide",
+        "transmission": null,
+        "gears": 5,
+        "starting": null,
+        "top_speed_kmh": null,
+        "weight_kg": null,
+        "chassis": null,
+        "brakes": null,
+        "length_mm": null,
+        "width_mm": null,
+        "height_mm": null,
+        "wheelbase_mm": null
+      },
+      "production": {
+        "units_built": null,
+        "manufacturing_countries": [],
+        "type": null,
+        "period_note": null,
+        "notes": null
+      },
+      "source_ids": [
+        "source-b337fa3c",
+        "source-912895b2",
+        "source-774d0dbd",
+        "source-594d36be"
+      ],
+      "evidence": [
+        {
+          "id": "evidence-3305f347",
+          "field_path": "documented_construction",
+          "value": {
+            "year": 1985,
+            "earliest": null,
+            "latest": null,
+            "precision": "exact"
+          },
+          "source_ids": [
+            "source-b337fa3c"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-a121d970",
+          "field_path": "specializations",
+          "value": [
+            "road"
+          ],
+          "source_ids": [
+            "source-b337fa3c"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-15aa0882",
+          "field_path": "dates.production_start_year",
+          "value": {
+            "year": 1985,
+            "precision": "exact"
+          },
+          "source_ids": [
+            "source-b337fa3c"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-627ccff3",
+          "field_path": "dates.production_end_year",
+          "value": {
+            "year": 1990,
+            "precision": "exact"
+          },
+          "source_ids": [
+            "source-b337fa3c"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-7179f4ce",
+          "field_path": "technical.displacement_cc",
+          "value": 740,
+          "source_ids": [
+            "source-b337fa3c"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-25046d83",
+          "field_path": "technical.cylinders",
+          "value": 3,
+          "source_ids": [
+            "source-b337fa3c"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-c96b31fe",
+          "field_path": "technical.engine_type",
+          "value": "Trois cylindres longitudinaux quatre-temps DOHC, injection",
+          "source_ids": [
+            "source-b337fa3c"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-246099f",
+          "field_path": "technical.cooling",
+          "value": "Liquide",
+          "source_ids": [
+            "source-b337fa3c"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-28cbbe",
+          "field_path": "technical.gears",
+          "value": 5,
+          "source_ids": [
+            "source-b337fa3c"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-8ecf45a2",
+          "field_path": "name",
+          "value": "K75C — première version à carénage de phare",
+          "source_ids": [
+            "source-b337fa3c"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-e074dc38",
+          "field_path": "manufacturer_id",
+          "value": "manufacturer-b877221d",
+          "source_ids": [
+            "source-b337fa3c"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-7bb76fc7",
+          "field_path": "origin_country",
+          "value": "Allemagne",
+          "source_ids": [
+            "source-b337fa3c"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-efa336b",
+          "field_path": "existence_verified",
+          "value": true,
+          "source_ids": [
+            "source-b337fa3c"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-6b5cac",
+          "field_path": "historical_status",
+          "value": "production",
+          "source_ids": [
+            "source-b337fa3c"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-d8c07eb",
+          "field_path": "category",
+          "value": "motorcycle",
+          "source_ids": [
+            "source-b337fa3c"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-841dc23a",
+          "field_path": "subcategory",
+          "value": "gasoline",
+          "source_ids": [
+            "source-b337fa3c"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-530a27db",
+          "field_path": "propulsion",
+          "value": "gasoline",
+          "source_ids": [
+            "source-b337fa3c"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        }
+      ],
+      "contradictions": [],
+      "justifications": [
+        {
+          "code": "scope_of_specifications",
+          "note": "Période K75C 1985–1990, trois cylindres/740 cm³ recoupés liste du club B et BMW Classic A. Page Classic signale contenu créé avec IA : jamais utilisée seule. Wikipédia C complète architecture à liquide, DOHC, cinq rapports de la famille K75. BMW 55 kW (75 hp) à 8500 tr/min contre tableau familial Wikipédia 75 hp/56 kW à 8000 : puissance structurée inconnue avant brochure C de marché précis. Poids/couple familiaux non transférés. Pas de K100 quatre cylindres, K75S/RT, ABS tardif ou café racer. Prototype et première présentation exacte inconnus.",
+          "source_ids": [
+            "source-b337fa3c",
+            "source-912895b2",
+            "source-774d0dbd"
+          ]
+        }
+      ],
+      "relationships": [],
+      "confidence": {
+        "global": "B",
+        "dates": "B",
+        "technical": "B",
+        "production": "B"
+      },
+      "review": {
+        "status": "verified",
+        "reviewed_at": "2027-01-01",
+        "note": "Validation limitée aux faits renseignés et à l’identité de la version ; valeurs inconnues nulles, sources et dates indépendantes conservées."
+      },
+      "history": [
+        {
+          "at": "2027-01-01",
+          "action": "integrate_1985_1985",
+          "note": "Existence et version documentées avant insertion. Les fiches antérieures ne sont pas réécrites."
+        }
+      ],
+      "legacy": {
+        "id": "1985-bmw-k75c",
+        "brand": "BMW",
+        "model": "K75C — première version à carénage de phare",
+        "year": null,
+        "endYear": null,
+        "country": "Allemagne",
+        "category": "Vintage",
+        "description": "La BMW K75C apparaît en 1985 comme une évolution à trois cylindres de la famille K. Son moteur longitudinal de 740 cm³ accompagne un petit carénage de phare fixé au guidon. Elle reste distincte de la K100 à quatre cylindres, de la K75S sportive et de la K75RT de tourisme.",
+        "sourcePage": "https://vintagebmw.org/resources/bmw-model-info/",
+        "photo": {
+          "fileTitle": "File:BMW K75 C Bj1986.jpg",
+          "pageId": 22868141,
+          "sourceSha1": "ffc584cf6e2f9f371ca69e04cdd70fc099cec5ad",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/BMW_K75_C_Bj1986.jpg/960px-BMW_K75_C_Bj1986.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c3/BMW_K75_C_Bj1986.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:BMW_K75_C_Bj1986.jpg",
+          "author": "JEG14 /",
+          "attribution": "",
+          "creditLine": "Own work ( Original text: Eigenes Werk (own work) )",
+          "width": 1024,
+          "height": 768,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "checkedAt": "2027-01-01T08:28:06.427746+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c3/BMW_K75_C_Bj1986.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2027-01-01T08:28:06.427746+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1985-bmw-k75c-ca665e7b1023-480.webp",
+            "800": "/images/1985-bmw-k75c-ca665e7b1023-800.webp",
+            "1600": "/images/1985-bmw-k75c-ca665e7b1023-1600.webp"
+          },
+          "image": "/images/1985-bmw-k75c-ca665e7b1023-1600.webp",
+          "match": "approximate",
+          "reviewNote": "BMW K75C rouge donnée 1986, par JEG14, vue entière de trois quarts avec petit carénage de phare rond. Autre millésime que 1985 ; équipement exact non certifié. Pas K75S à demi-carénage, K75RT, K75 nue, K100 quatre cylindres ou préparation café racer.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2027-01-01"
+        },
+        "image": "/images/1985-bmw-k75c-ca665e7b1023-1600.webp",
+        "gallery": [],
+        "photoStatus": "approximate",
+        "photoStatusNote": "BMW K75C rouge donnée 1986, par JEG14, vue entière de trois quarts avec petit carénage de phare rond. Autre millésime que 1985 ; équipement exact non certifié. Pas K75S à demi-carénage, K75RT, K75 nue, K100 quatre cylindres ou préparation café racer."
+      },
+      "media": {
+        "photo": {
+          "fileTitle": "File:BMW K75 C Bj1986.jpg",
+          "pageId": 22868141,
+          "sourceSha1": "ffc584cf6e2f9f371ca69e04cdd70fc099cec5ad",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/BMW_K75_C_Bj1986.jpg/960px-BMW_K75_C_Bj1986.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c3/BMW_K75_C_Bj1986.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:BMW_K75_C_Bj1986.jpg",
+          "author": "JEG14 /",
+          "attribution": "",
+          "creditLine": "Own work ( Original text: Eigenes Werk (own work) )",
+          "width": 1024,
+          "height": 768,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "checkedAt": "2027-01-01T08:28:06.427746+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c3/BMW_K75_C_Bj1986.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2027-01-01T08:28:06.427746+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1985-bmw-k75c-ca665e7b1023-480.webp",
+            "800": "/images/1985-bmw-k75c-ca665e7b1023-800.webp",
+            "1600": "/images/1985-bmw-k75c-ca665e7b1023-1600.webp"
+          },
+          "image": "/images/1985-bmw-k75c-ca665e7b1023-1600.webp",
+          "match": "approximate",
+          "reviewNote": "BMW K75C rouge donnée 1986, par JEG14, vue entière de trois quarts avec petit carénage de phare rond. Autre millésime que 1985 ; équipement exact non certifié. Pas K75S à demi-carénage, K75RT, K75 nue, K100 quatre cylindres ou préparation café racer.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2027-01-01"
+        },
+        "gallery": [],
+        "photoStatus": "approximate",
+        "photoStatusNote": "BMW K75C rouge donnée 1986, par JEG14, vue entière de trois quarts avec petit carénage de phare rond. Autre millésime que 1985 ; équipement exact non certifié. Pas K75S à demi-carénage, K75RT, K75 nue, K100 quatre cylindres ou préparation café racer."
+      },
+      "historical_manufacturer": null,
+      "documented_construction": {
+        "year": 1985,
+        "earliest": null,
+        "latest": null,
+        "precision": "exact",
+        "source_ids": [
+          "source-b337fa3c"
+        ],
+        "confidence": "B",
+        "verified": true,
+        "note": "Modèle de série documenté pour 1985 ; lancement et premier prototype restent indépendants."
+      }
     }
   ],
   "manufacturers": [
@@ -191396,6 +193492,251 @@
       "type": "archive",
       "confirmed_fields": [],
       "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    {
+      "id": "source-a6150960",
+      "url": "https://global.honda/jp/news/1985/2850418.html",
+      "title": "Honda — Rebel MC13, annonce 18 avril 1985 et vente 30 avril",
+      "organization": "Honda Motor",
+      "author": null,
+      "published_at": "1985-04-18",
+      "consulted_at": "2027-01-01",
+      "reliability": "A",
+      "type": "archive",
+      "confirmed_fields": [
+        "1985-honda-rebel:documented_construction",
+        "1985-honda-rebel:specializations",
+        "1985-honda-rebel:dates.commercialization_year",
+        "1985-honda-rebel:technical.displacement_cc",
+        "1985-honda-rebel:technical.cylinders",
+        "1985-honda-rebel:technical.engine_type",
+        "1985-honda-rebel:technical.cooling",
+        "1985-honda-rebel:technical.power_hp",
+        "1985-honda-rebel:technical.weight_kg",
+        "1985-honda-rebel:technical.gears",
+        "1985-honda-rebel:technical.starting",
+        "1985-honda-rebel:name",
+        "1985-honda-rebel:manufacturer_id",
+        "1985-honda-rebel:origin_country",
+        "1985-honda-rebel:existence_verified",
+        "1985-honda-rebel:historical_status",
+        "1985-honda-rebel:category",
+        "1985-honda-rebel:subcategory",
+        "1985-honda-rebel:propulsion"
+      ],
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    {
+      "id": "source-a00459e8",
+      "title": "File:Hondarebel250.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Hondarebel250.JPG",
+      "author": "M536",
+      "organization": "Wikimedia Commons",
+      "published_at": null,
+      "consulted_at": "2027-01-01T08:28:06.427746+00:00",
+      "type": "iconographic",
+      "reliability": "C",
+      "confirmed_fields": [
+        "1985-honda-rebel:media"
+      ],
+      "notes": "Droits et identification du fichier, pas une preuve des spécifications mécaniques."
+    },
+    {
+      "id": "source-9e0a1f2a",
+      "url": "https://www.globalsuzuki.com/motorcycle/smgs/digital-archive/2_bike/sports_081.php",
+      "title": "Suzuki Digital Archive — seule section GSX-R750 japonaise 1985",
+      "organization": "Suzuki Motor Corporation",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2027-01-01",
+      "reliability": "A",
+      "type": "archive",
+      "confirmed_fields": [
+        "1985-suzuki-gsxr750:documented_construction",
+        "1985-suzuki-gsxr750:specializations",
+        "1985-suzuki-gsxr750:dates.commercialization_year",
+        "1985-suzuki-gsxr750:presentation_date",
+        "1985-suzuki-gsxr750:technical.displacement_cc",
+        "1985-suzuki-gsxr750:technical.cylinders",
+        "1985-suzuki-gsxr750:technical.engine_type",
+        "1985-suzuki-gsxr750:technical.cooling",
+        "1985-suzuki-gsxr750:technical.power_hp",
+        "1985-suzuki-gsxr750:technical.power_kw",
+        "1985-suzuki-gsxr750:technical.torque_nm",
+        "1985-suzuki-gsxr750:technical.weight_kg",
+        "1985-suzuki-gsxr750:technical.gears",
+        "1985-suzuki-gsxr750:name",
+        "1985-suzuki-gsxr750:manufacturer_id",
+        "1985-suzuki-gsxr750:origin_country",
+        "1985-suzuki-gsxr750:existence_verified",
+        "1985-suzuki-gsxr750:historical_status",
+        "1985-suzuki-gsxr750:category",
+        "1985-suzuki-gsxr750:subcategory",
+        "1985-suzuki-gsxr750:propulsion"
+      ],
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    {
+      "id": "source-b8097178",
+      "title": "File:Suzuki GSX-R750.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Suzuki_GSX-R750.JPG",
+      "author": "Rainmaker47",
+      "organization": "Wikimedia Commons",
+      "published_at": null,
+      "consulted_at": "2027-01-01T08:28:06.427746+00:00",
+      "type": "iconographic",
+      "reliability": "C",
+      "confirmed_fields": [
+        "1985-suzuki-gsxr750:media"
+      ],
+      "notes": "Droits et identification du fichier, pas une preuve des spécifications mécaniques."
+    },
+    {
+      "id": "source-1022e173",
+      "title": "File:GSX-R 750 1985 & GSX-R 750 R 1989.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:GSX-R_750_1985_%26_GSX-R_750_R_1989.jpg",
+      "author": "Loren11",
+      "organization": "Wikimedia Commons",
+      "published_at": null,
+      "consulted_at": "2027-01-01T08:28:06.427746+00:00",
+      "type": "iconographic",
+      "reliability": "C",
+      "confirmed_fields": [
+        "1985-suzuki-gsxr750:media"
+      ],
+      "notes": "Droits et identification du fichier, pas une preuve des spécifications mécaniques."
+    },
+    {
+      "id": "source-44df3bfc",
+      "url": "https://global.yamaha-motor.com/news/2008/0605/vmax.html",
+      "title": "Yamaha, communiqué 5 juin 2008 — paragraphe rétrospectif sur VMAX américain 1985",
+      "organization": "Yamaha Motor",
+      "author": null,
+      "published_at": "2008-06-05",
+      "consulted_at": "2027-01-01",
+      "reliability": "A",
+      "type": "archive",
+      "confirmed_fields": [
+        "1985-yamaha-vmax:documented_construction",
+        "1985-yamaha-vmax:specializations",
+        "1985-yamaha-vmax:dates.commercialization_year",
+        "1985-yamaha-vmax:technical.displacement_cc",
+        "1985-yamaha-vmax:technical.cylinders",
+        "1985-yamaha-vmax:technical.engine_type",
+        "1985-yamaha-vmax:technical.cooling",
+        "1985-yamaha-vmax:name",
+        "1985-yamaha-vmax:manufacturer_id",
+        "1985-yamaha-vmax:origin_country",
+        "1985-yamaha-vmax:existence_verified",
+        "1985-yamaha-vmax:historical_status",
+        "1985-yamaha-vmax:category",
+        "1985-yamaha-vmax:subcategory",
+        "1985-yamaha-vmax:propulsion"
+      ],
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    {
+      "id": "source-48b22894",
+      "url": "https://global.yamaha-motor.com/showroom/cp/collection/vmax1200/",
+      "title": "Yamaha — VMAX japonais 1990, valeurs distinctes de la première version américaine",
+      "organization": "Yamaha Motor",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2027-01-01",
+      "reliability": "A",
+      "type": "archive",
+      "confirmed_fields": [],
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    {
+      "id": "source-174b6752",
+      "title": "File:Yamaha Vmax motorbike.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Yamaha_Vmax_motorbike.jpg",
+      "author": "Norbert Nagel, Mörfelden-Walldorf, Germany",
+      "organization": "Wikimedia Commons",
+      "published_at": null,
+      "consulted_at": "2027-01-01T08:28:06.427746+00:00",
+      "type": "iconographic",
+      "reliability": "C",
+      "confirmed_fields": [
+        "1985-yamaha-vmax:media"
+      ],
+      "notes": "Droits et identification du fichier, pas une preuve des spécifications mécaniques."
+    },
+    {
+      "id": "source-e84abcb7",
+      "title": "File:Yamaha V-Max .jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Yamaha_V-Max_.jpg",
+      "author": "First Krad",
+      "organization": "Wikimedia Commons",
+      "published_at": null,
+      "consulted_at": "2027-01-01T08:28:06.427746+00:00",
+      "type": "iconographic",
+      "reliability": "C",
+      "confirmed_fields": [
+        "1985-yamaha-vmax:media"
+      ],
+      "notes": "Droits et identification du fichier, pas une preuve des spécifications mécaniques."
+    },
+    {
+      "id": "source-b337fa3c",
+      "url": "https://vintagebmw.org/resources/bmw-model-info/",
+      "title": "Vintage BMW Motorcycle Owners — lignes K75C 1985–1990, trois cylindres 740 cm³",
+      "organization": "Vintage BMW Motorcycle Owners",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2027-01-01",
+      "reliability": "B",
+      "type": "secondary",
+      "review_revision": "historical-1985-k75c",
+      "confirmed_fields": [
+        "1985-bmw-k75c:documented_construction",
+        "1985-bmw-k75c:specializations",
+        "1985-bmw-k75c:dates.production_start_year",
+        "1985-bmw-k75c:dates.production_end_year",
+        "1985-bmw-k75c:technical.displacement_cc",
+        "1985-bmw-k75c:technical.cylinders",
+        "1985-bmw-k75c:technical.engine_type",
+        "1985-bmw-k75c:technical.cooling",
+        "1985-bmw-k75c:technical.gears",
+        "1985-bmw-k75c:name",
+        "1985-bmw-k75c:manufacturer_id",
+        "1985-bmw-k75c:origin_country",
+        "1985-bmw-k75c:existence_verified",
+        "1985-bmw-k75c:historical_status",
+        "1985-bmw-k75c:category",
+        "1985-bmw-k75c:subcategory",
+        "1985-bmw-k75c:propulsion"
+      ],
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    {
+      "id": "source-912895b2",
+      "url": "https://www.bmwgroup-classic.com/en/models/bmw-motorcycle-classics/product-description-page.md-645-1.bmw-k-75-c.html",
+      "title": "BMW Classic — K75C 1985–1990, mention IA recoupée",
+      "organization": "BMW Group",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2027-01-01",
+      "reliability": "A",
+      "type": "archive",
+      "confirmed_fields": [],
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    {
+      "id": "source-594d36be",
+      "title": "File:BMW K75 C Bj1986.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:BMW_K75_C_Bj1986.jpg",
+      "author": "JEG14 /",
+      "organization": "Wikimedia Commons",
+      "published_at": null,
+      "consulted_at": "2027-01-01T08:28:06.427746+00:00",
+      "type": "iconographic",
+      "reliability": "C",
+      "confirmed_fields": [
+        "1985-bmw-k75c:media"
+      ],
+      "notes": "Droits et identification du fichier, pas une preuve des spécifications mécaniques."
     }
   ],
   "redirects": {},
@@ -194616,6 +196957,40 @@
         "construction-1984-1983-bmw-k100"
       ],
       "note": "Continuités de construction documentées, sans réécrire les fiches antérieures."
+    },
+    {
+      "at": "2027-01-01T08:29:04.652Z",
+      "action": "insert_vehicle",
+      "vehicle_id": "1985-honda-rebel"
+    },
+    {
+      "at": "2027-01-01T08:29:04.713Z",
+      "action": "insert_vehicle",
+      "vehicle_id": "1985-suzuki-gsxr750"
+    },
+    {
+      "at": "2027-01-01T08:29:04.769Z",
+      "action": "insert_vehicle",
+      "vehicle_id": "1985-yamaha-vmax"
+    },
+    {
+      "at": "2027-01-01T08:29:04.822Z",
+      "action": "insert_vehicle",
+      "vehicle_id": "1985-bmw-k75c"
+    },
+    {
+      "at": "2027-01-01",
+      "action": "append_research_batch",
+      "batch_id": "historical-1985-v1",
+      "note": "5 références de travail ; les entrées non documentées sont des candidates séparées, pas des véhicules validés."
+    },
+    {
+      "at": "2027-01-01",
+      "action": "append_annual_construction",
+      "attestation_ids": [
+        "construction-1985-1983-bmw-k100"
+      ],
+      "note": "Continuités de construction documentées, sans réécrire les fiches antérieures."
     }
   ],
   "legacy_archive": [
@@ -195852,7 +198227,7 @@
       "photoStatusNote": "Document ancien du projet Butler, daté vers 1885 par Commons ; variante précoce, à distinguer de la construction documentée en 1888."
     }
   ],
-  "catalogue_release": "historical-1984-v1",
+  "catalogue_release": "historical-1985-v1",
   "research_batches": [
     {
       "id": "historical-1890-1900-v1",
@@ -325999,6 +328374,90 @@
           ]
         }
       ]
+    },
+    {
+      "id": "historical-1985-v1",
+      "title": "Inventaire annuel 1985",
+      "start": 1985,
+      "end": 1985,
+      "consulted_at": "2027-01-01",
+      "references": [
+        {
+          "reference": "001",
+          "name": "Honda Rebel 250 — première version japonaise MC13",
+          "requested_year": "1985",
+          "region": "Japon",
+          "decision": "added",
+          "assessment": "confirmed",
+          "vehicle_id": "1985-honda-rebel",
+          "group": "motorcycle",
+          "note": "La Honda Rebel est lancée au Japon en avril 1985 avec un petit bicylindre à air. Sa selle basse et sa silhouette custom accompagnent un moteur de 233 cm³ associé à une boîte à cinq rapports. Cette première version est distinguée des Rebel 450 et des générations modernes à refroidissement liquide.",
+          "reviewed_at": "2027-01-01",
+          "source_ids": [
+            "source-a6150960"
+          ]
+        },
+        {
+          "reference": "002",
+          "name": "Suzuki GSX-R750 — première génération japonaise SACS",
+          "requested_year": "1985",
+          "region": "Japon",
+          "decision": "added",
+          "assessment": "confirmed",
+          "vehicle_id": "1985-suzuki-gsxr750",
+          "group": "motorcycle",
+          "note": "La Suzuki GSX-R750 commercialisée en 1985 transpose l’image de l’endurance sur la route. Son quatre-cylindres de 749 cm³ refroidi par huile SACS s’associe à un cadre aluminium et à un carénage intégral. La version japonaise initiale est distinguée des versions export et des générations à refroidissement liquide.",
+          "reviewed_at": "2027-01-01",
+          "source_ids": [
+            "source-9e0a1f2a"
+          ]
+        },
+        {
+          "reference": "003",
+          "name": "Yamaha V-Max 1200 — première génération américaine",
+          "requested_year": "1985",
+          "region": "Japon",
+          "decision": "added",
+          "assessment": "confirmed",
+          "vehicle_id": "1985-yamaha-vmax",
+          "group": "motorcycle",
+          "note": "La Yamaha V-Max apparaît sur le marché américain en 1985 avec une silhouette inspirée du dragster. Son V4 quatre-temps refroidi par liquide et ses prises d’air sculptées lui donnent une identité singulière. Cette fiche décrit la première génération, distincte du modèle japonais de 1990 et du VMAX 1700 apparu ensuite.",
+          "reviewed_at": "2027-01-01",
+          "source_ids": [
+            "source-44df3bfc"
+          ]
+        },
+        {
+          "reference": "004",
+          "name": "BMW K75C — première version à carénage de phare",
+          "requested_year": "1985",
+          "region": "Allemagne",
+          "decision": "added",
+          "assessment": "confirmed",
+          "vehicle_id": "1985-bmw-k75c",
+          "group": "motorcycle",
+          "note": "La BMW K75C apparaît en 1985 comme une évolution à trois cylindres de la famille K. Son moteur longitudinal de 740 cm³ accompagne un petit carénage de phare fixé au guidon. Elle reste distincte de la K100 à quatre cylindres, de la K75S sportive et de la K75RT de tourisme.",
+          "reviewed_at": "2027-01-01",
+          "source_ids": [
+            "source-b337fa3c"
+          ]
+        },
+        {
+          "reference": "005",
+          "name": "K100 — première génération nue à deux soupapes",
+          "requested_year": "1985",
+          "region": "Allemagne",
+          "decision": "existing",
+          "assessment": "existing",
+          "vehicle_id": "1983-bmw-k100",
+          "group": "motorcycle",
+          "note": "Période vérifiée 1983–1990 comprenant 1985, sans nouvelle fiche ni caractéristiques initiales projetées.",
+          "reviewed_at": "2027-01-01",
+          "source_ids": [
+            "source-fef80d83"
+          ]
+        }
+      ]
     }
   ],
   "construction_attestations": [
@@ -336475,6 +338934,33 @@
       ],
       "note": "Période vérifiée 1983–1990 comprenant 1984, sans nouvelle fiche ni caractéristiques initiales projetées.",
       "recorded_at": "2026-12-31"
+    },
+    {
+      "id": "construction-1985-1983-bmw-k100",
+      "vehicle_id": "1983-bmw-k100",
+      "verified": true,
+      "date": {
+        "year": 1985,
+        "earliest": null,
+        "latest": null,
+        "precision": "exact",
+        "source_ids": [
+          "source-fef80d83"
+        ],
+        "confidence": "B",
+        "verified": true,
+        "note": "Période vérifiée 1983–1990 comprenant 1985, sans nouvelle fiche ni caractéristiques initiales projetées."
+      },
+      "source_ids": [
+        "source-fef80d83"
+      ],
+      "confidence": "B",
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "Période vérifiée 1983–1990 comprenant 1985, sans nouvelle fiche ni caractéristiques initiales projetées.",
+      "recorded_at": "2027-01-01"
     }
   ]
 }

@@ -2,6 +2,12 @@
 
 Ce journal décrit les livraisons du dépôt. Les dates sont celles des changements logiciels, pas les années de construction des motos. Les sources, décisions par modèle et validations historiques restent dans [le journal des inventaires](docs/INVENTORY-CHANGES.md), les [rapports annuels](docs/inventories/) et [CONTEXT.md](CONTEXT.md).
 
+## 2027-01-01 — Lot 1985
+
+- **Honda Rebel 250, Suzuki GSX-R750, Yamaha V-Max 1200 et BMW K75C** ; six photos créditées, 18 WebP, une continuité et **417 véhicules**. Rebel japonaise MC13 233 cm³ distincte de la MC32 photographiée ; GSX-R japonaise SACS, présentation 1984/vente 1985 séparées ; V-Max américain initial sans chiffres des tableaux 1990/2009 ; K75C distinguée de S/RT/K100 et données de famille contextualisées.
+- Snapshot 413, test 1984 figé ; anciennes données/médias et pistes préservés. **482 tests JavaScript + cinq Python**, 72 modules sans double comptage du test ciblé. Build et restitution intégrale de **7 824 919 octets**, quatre parties précachées, maximum **2 324 925 octets** sous 6 Mio par ressource. Métadonnées v1.1.0 / 417 motos. Pas de nouvelle recette navigateur/mobile/Lighthouse ni score annoncé.
+- **1984 commité et poussé sur main dans [ce31182](https://github.com/nouhailler/motopedior/commit/ce31182) avant 1985**. Ajouts **1985, initialement locaux, inclus dans la livraison Git avant 1986**. Aucun déploiement annoncé. [Rapport](docs/inventories/1985.md).
+
 ## 2026-12-31 — Lot 1984
 
 - **Honda NS250R, Suzuki GSX750S Katana, Yamaha RZV500R, Kawasaki GPz900R Ninja** ; 6 photos créditées, 18 WebP, 3 continuités et **413 véhicules**. NS250R aluminium distincte de NS250F/NSR ; Katana 750 à phare escamotable distincte de 1982/1100 ; RZV japonaise 64 PS séparée des RD500LC/RZ500 export ; GPz900R 1984 sans chiffres universels tirés de tables 1986/1990. GSX-R400 confirmée mais différée faute de photo initiale attribuable.

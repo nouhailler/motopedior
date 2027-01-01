@@ -1,0 +1,84 @@
+{
+  "id": "historical-1985-v1",
+  "title": "Inventaire annuel 1985",
+  "start": 1985,
+  "end": 1985,
+  "consulted_at": "2027-01-01",
+  "references": [
+    {
+      "reference": "001",
+      "name": "Honda Rebel 250 — première version japonaise MC13",
+      "requested_year": "1985",
+      "region": "Japon",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1985-honda-rebel",
+      "group": "motorcycle",
+      "source_keys": [
+        "rebel"
+      ],
+      "note": "La Honda Rebel est lancée au Japon en avril 1985 avec un petit bicylindre à air. Sa selle basse et sa silhouette custom accompagnent un moteur de 233 cm³ associé à une boîte à cinq rapports. Cette première version est distinguée des Rebel 450 et des générations modernes à refroidissement liquide.",
+      "reviewed_at": "2027-01-01"
+    },
+    {
+      "reference": "002",
+      "name": "Suzuki GSX-R750 — première génération japonaise SACS",
+      "requested_year": "1985",
+      "region": "Japon",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1985-suzuki-gsxr750",
+      "group": "motorcycle",
+      "source_keys": [
+        "gsxr750"
+      ],
+      "note": "La Suzuki GSX-R750 commercialisée en 1985 transpose l’image de l’endurance sur la route. Son quatre-cylindres de 749 cm³ refroidi par huile SACS s’associe à un cadre aluminium et à un carénage intégral. La version japonaise initiale est distinguée des versions export et des générations à refroidissement liquide.",
+      "reviewed_at": "2027-01-01"
+    },
+    {
+      "reference": "003",
+      "name": "Yamaha V-Max 1200 — première génération américaine",
+      "requested_year": "1985",
+      "region": "Japon",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1985-yamaha-vmax",
+      "group": "motorcycle",
+      "source_keys": [
+        "vmax"
+      ],
+      "note": "La Yamaha V-Max apparaît sur le marché américain en 1985 avec une silhouette inspirée du dragster. Son V4 quatre-temps refroidi par liquide et ses prises d’air sculptées lui donnent une identité singulière. Cette fiche décrit la première génération, distincte du modèle japonais de 1990 et du VMAX 1700 apparu ensuite.",
+      "reviewed_at": "2027-01-01"
+    },
+    {
+      "reference": "004",
+      "name": "BMW K75C — première version à carénage de phare",
+      "requested_year": "1985",
+      "region": "Allemagne",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1985-bmw-k75c",
+      "group": "motorcycle",
+      "source_keys": [
+        "k75c-club"
+      ],
+      "note": "La BMW K75C apparaît en 1985 comme une évolution à trois cylindres de la famille K. Son moteur longitudinal de 740 cm³ accompagne un petit carénage de phare fixé au guidon. Elle reste distincte de la K100 à quatre cylindres, de la K75S sportive et de la K75RT de tourisme.",
+      "reviewed_at": "2027-01-01"
+    },
+    {
+      "reference": "005",
+      "name": "K100 — première génération nue à deux soupapes",
+      "requested_year": "1985",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1983-bmw-k100",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-fef80d83"
+      ],
+      "note": "Période vérifiée 1983–1990 comprenant 1985, sans nouvelle fiche ni caractéristiques initiales projetées.",
+      "reviewed_at": "2027-01-01"
+    }
+  ]
+}

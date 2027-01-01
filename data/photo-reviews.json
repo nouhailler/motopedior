@@ -5611,5 +5611,101 @@
         "note": "Exemplaire de cinéma A2 à livrée adaptée, pas configuration initiale 1984."
       }
     ]
+  },
+  "1985-honda-rebel": {
+    "reviewedAt": "2027-01-01",
+    "note": "Rebel 250 MC32 donnée 1997, par M536, vue entière de trois quarts. Illustration de la famille classique bicylindre à air, autre version/millésime que MC13 japonaise 1985 ; sacoches et dossier visibles. Ne prouve ni 233 cm³/21 PS ni équipement 1985 ; pas Rebel 125/150/450 ni moderne à liquide.",
+    "photos": [
+      {
+        "fileTitle": "File:Hondarebel250.JPG",
+        "approved": true,
+        "match": "approximate",
+        "note": "Rebel 250 MC32 donnée 1997, par M536, vue entière de trois quarts. Illustration de la famille classique bicylindre à air, autre version/millésime que MC13 japonaise 1985 ; sacoches et dossier visibles. Ne prouve ni 233 cm³/21 PS ni équipement 1985 ; pas Rebel 125/150/450 ni moderne à liquide."
+      },
+      {
+        "fileTitle": "File:HondaRebelCA125.jpg",
+        "approved": false,
+        "match": "none",
+        "note": "Rebel 125, autre cylindrée, ne pas substituer à la famille 250."
+      },
+      {
+        "fileTitle": "File:Honda Rebel 250 (2BK-MC49) front.jpg",
+        "approved": false,
+        "match": "none",
+        "note": "Rebel 250 moderne MC49 à moteur et partie-cycle différents, pas classique MC13/MC32."
+      }
+    ]
+  },
+  "1985-suzuki-gsxr750": {
+    "reviewedAt": "2027-01-01",
+    "note": "Suzuki GSX-R750 donnée 1985 au Suzuki History Museum, par Rainmaker47. Vue latérale de la première génération à huile SACS ; panneau de musée masque une petite zone de moteur/cadre. Pas Limited 1986, version 1988/1989 ou génération à liquide/injection. Chaque pièce/restauration non certifiée.",
+    "photos": [
+      {
+        "fileTitle": "File:Suzuki GSX-R750.JPG",
+        "approved": true,
+        "match": "exact",
+        "note": "Suzuki GSX-R750 donnée 1985 au Suzuki History Museum, par Rainmaker47. Vue latérale de la première génération à huile SACS ; panneau de musée masque une petite zone de moteur/cadre. Pas Limited 1986, version 1988/1989 ou génération à liquide/injection. Chaque pièce/restauration non certifiée."
+      },
+      {
+        "fileTitle": "File:GSX-R 750 1985 & GSX-R 750 R 1989.jpg",
+        "approved": true,
+        "match": "approximate",
+        "note": "Vue de groupe par Loren11 à Intermot : GSX-R750 donnée 1985 À GAUCHE, GSX-R750R donnée 1989 À DROITE. Vue avant réservée à la galerie ; les équipements et la date de la seconde moto ne sont pas transférés à la fiche initiale. Marché/version de chaque exemplaire non certifiés."
+      },
+      {
+        "fileTitle": "File:2006 gsxr750.jpg",
+        "approved": false,
+        "match": "none",
+        "note": "Génération 2006 à injection/liquide, pas SACS initiale."
+      }
+    ]
+  },
+  "1985-yamaha-vmax": {
+    "reviewedAt": "2027-01-01",
+    "note": "V-Max VMX1200 de première famille, par Norbert Nagel, vue entière extérieure. Millésime et marché non certifiés ; roues, freins, peinture et accessoires actuels ne prouvent pas la configuration américaine initiale de 1985. Pas VMAX1700 ni chiffres du tableau japonais 1990 transférés.",
+    "photos": [
+      {
+        "fileTitle": "File:Yamaha Vmax motorbike.jpg",
+        "approved": true,
+        "match": "approximate",
+        "note": "V-Max VMX1200 de première famille, par Norbert Nagel, vue entière extérieure. Millésime et marché non certifiés ; roues, freins, peinture et accessoires actuels ne prouvent pas la configuration américaine initiale de 1985. Pas VMAX1700 ni chiffres du tableau japonais 1990 transférés."
+      },
+      {
+        "fileTitle": "File:Yamaha V-Max .jpg",
+        "approved": true,
+        "match": "approximate",
+        "note": "V-Max donnée USA-Model par First Krad, CC0 explicite. Vue entière de première famille avec accessoires/état actuel ; année non fournie, détails techniques initiaux non certifiés. Pas la photo de conversion de roue basse taille distincte ni une VMAX1700."
+      },
+      {
+        "fileTitle": "File:Yamaha 1700 VMax.jpg",
+        "approved": false,
+        "match": "none",
+        "note": "Deuxième génération 1700, pas V-Max 1200 de 1985."
+      },
+      {
+        "fileTitle": "File:Yamaha VMAX - supercharged (1).jpg",
+        "approved": false,
+        "match": "none",
+        "note": "Préparation à compresseur, pas configuration de série initiale."
+      }
+    ]
+  },
+  "1985-bmw-k75c": {
+    "reviewedAt": "2027-01-01",
+    "note": "BMW K75C rouge donnée 1986, par JEG14, vue entière de trois quarts avec petit carénage de phare rond. Autre millésime que 1985 ; équipement exact non certifié. Pas K75S à demi-carénage, K75RT, K75 nue, K100 quatre cylindres ou préparation café racer.",
+    "photos": [
+      {
+        "fileTitle": "File:BMW K75 C Bj1986.jpg",
+        "approved": true,
+        "match": "approximate",
+        "note": "BMW K75C rouge donnée 1986, par JEG14, vue entière de trois quarts avec petit carénage de phare rond. Autre millésime que 1985 ; équipement exact non certifié. Pas K75S à demi-carénage, K75RT, K75 nue, K100 quatre cylindres ou préparation café racer."
+      },
+      {
+        "fileTitle": "File:BMW K75S ABS.jpg",
+        "approved": false,
+        "match": "none",
+        "note": "K75S à carénage sport et ABS, pas la C initiale."
+      }
+    ]
   }
 }
