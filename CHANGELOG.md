@@ -2,6 +2,12 @@
 
 Ce journal décrit les livraisons du dépôt. Les dates sont celles des changements logiciels, pas les années de construction des motos. Les sources, décisions par modèle et validations historiques restent dans [le journal des inventaires](docs/INVENTORY-CHANGES.md), les [rapports annuels](docs/inventories/) et [CONTEXT.md](CONTEXT.md).
 
+## 2027-01-01 — Lot 1988
+
+- **Honda Africa Twin XRV650, Honda Gold Wing GL1500, Suzuki RGV250 Gamma et Yamaha TDR250** ; six photos créditées, 18 WebP, deux continuités et **429 véhicules**. XRV650 RD03 distincte de la XRV750 existante ; GL1500 six cylindres fabriquée en Ohio avec chiffres de l’import japonais ; RGV VJ21 à 90° séparée des RG parallèles et VJ23 ; TDR de série distincte du prototype de rallye.
+- Snapshot 425, test 1987 figé ; anciennes données/médias et pistes préservés. **500 tests JavaScript + cinq Python**, 75 modules sans double comptage du test ciblé. Build et restitution intégrale de **8 034 041 octets**, quatre parties précachées, maximum **2 322 284 octets** sous 6 Mio par ressource. Métadonnées v1.1.0 / 429 motos. Pas de nouvelle recette navigateur/mobile/Lighthouse ni score annoncé.
+- **1987 commité et poussé sur main dans [81a71bf](https://github.com/nouhailler/motopedior/commit/81a71bf) avant 1988**. Ajouts **1988, initialement locaux, inclus dans la livraison Git avant 1989**. Aucun déploiement annoncé. [Rapport](docs/inventories/1988.md).
+
 ## 2027-01-01 — Lot 1987
 
 - **Honda VFR750R RC30, Suzuki GSX-R250, Yamaha FZR1000 Genesis et Kawasaki KLR650** ; six photos créditées, 18 WebP, deux continuités et **425 véhicules**. RC30 japonaise à 77 PS distincte des versions export/course ; GSX-R250 quatre cylindres distincte de la 250R 1989 et du bicylindre moderne ; FZR Genesis 989 séparée des EXUP ultérieures ; KLR650A à carburateur distinguée de Tengai, diesel et injection.

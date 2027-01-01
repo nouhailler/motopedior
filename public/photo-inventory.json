@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T19:05:30.499887+00:00",
+  "generatedAt": "2027-01-01T19:51:33.725122+00:00",
   "models": [
     {
       "modelId": "1",
@@ -68749,6 +68749,1551 @@
               }
             },
             "checkedAt": "2027-01-01T19:05:30.499887+00:00"
+          }
+        }
+      ]
+    },
+    {
+      "modelId": "1988-honda-xrv650",
+      "brand": "Honda",
+      "model": "Africa Twin XRV650 — première RD03 japonaise",
+      "status": "approximate",
+      "note": "Africa Twin XRV650 donnée 1988 par Rikita, vue entière en exposition. Grille de phares de type export visible, marché précis non certifié : ne prouve pas l’équipement japonais RD03 de la fiche. Pas XRV750 id12 ni NXR750 de rallye ; les accessoires ne deviennent pas des données de série.",
+      "reviewedAt": "2027-01-01",
+      "files": [
+        {
+          "fileTitle": "File:Honda Africatwin.jpg",
+          "match": "approximate",
+          "approved": true,
+          "reviewNote": "Africa Twin XRV650 donnée 1988 par Rikita, vue entière en exposition. Grille de phares de type export visible, marché précis non certifié : ne prouve pas l’équipement japonais RD03 de la fiche. Pas XRV750 id12 ni NXR750 de rallye ; les accessoires ne deviennent pas des données de série.",
+          "reason": "Licence et auteur identifiés dans extmetadata",
+          "photo": {
+            "fileTitle": "File:Honda Africatwin.jpg",
+            "pageId": 23070591,
+            "query": null,
+            "sourceSha1": "003645f0d79df3c995b1f488551c0e9348579bce",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Honda_Africatwin.jpg/960px-Honda_Africatwin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/68/Honda_Africatwin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:Honda_Africatwin.jpg",
+            "author": "Rikita",
+            "attribution": "",
+            "creditLine": "Own work",
+            "description": "Honda Africa Twin (1988)",
+            "width": 1500,
+            "height": 1337,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY-SA 3.0",
+              "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+              "shareAlike": true,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "metadata": {
+              "DateTime": {
+                "value": "2012-12-07 23:30:42",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Honda Africatwin",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Taken with Nikon D90|Honda XRV650|Self-published work|1980s Honda motorcycles in the Honda Collection Hall",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Honda Africa Twin (1988)",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2011-02-18 15:05:35",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Rikita\" title=\"User:Rikita\">Rikita</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 3.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-3.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "checkedAt": "2027-01-01T19:51:33.725122+00:00"
+          }
+        },
+        {
+          "fileTitle": "File:Honda AfricaTwinMarathon-r.jpg",
+          "match": "none",
+          "approved": false,
+          "reviewNote": "Marathon de compétition donnée 1989, pas RD03 routière japonaise initiale.",
+          "reason": "Correspondance non validée",
+          "photo": {
+            "fileTitle": "File:Honda AfricaTwinMarathon-r.jpg",
+            "pageId": 11108580,
+            "query": null,
+            "sourceSha1": "5b53aae63e346f78ce5e7406c06a8e4877229b1a",
+            "thumbnailUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Honda_AfricaTwinMarathon-r.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Honda_AfricaTwinMarathon-r.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:Honda_AfricaTwinMarathon-r.jpg",
+            "author": "Northern lights at Italian Wikipedia",
+            "attribution": "",
+            "creditLine": "Transferred from it.wikipedia to Commons by Marcok using CommonsHelper .",
+            "description": "Honda Africa Twin 650 Marathon, modello 1989",
+            "width": 676,
+            "height": 507,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "Public domain",
+              "url": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+              "shareAlike": false,
+              "attributionRequired": false,
+              "reason": "Domaine public ou CC0 identifié dans extmetadata"
+            },
+            "metadata": {
+              "DateTime": {
+                "value": "2010-08-06 22:45:09",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Honda AfricaTwinMarathon-r",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Taken with Nikon Coolpix L6|PD-user|Honda XRV650",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Honda Africa Twin 650 Marathon, modello 1989",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "14 November 2009 (original upload date)",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<bdi lang=\"en\" dir=\"ltr\">Transferred from <span class=\"plainlinks\"><a class=\"external text\" data-mw-original-href=\"//it.wikipedia.org\" href=\"https://it.wikipedia.org\">it.wikipedia</a></span> to Commons by <a href=\"//commons.wikimedia.org/wiki/User:Marcok\" title=\"User:Marcok\">Marcok</a> using <a href=\"https://iw.toolforge.org/commonshelper/\" class=\"extiw\" title=\"toollabs:commonshelper/\">CommonsHelper</a>.</bdi>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"https://en.wikipedia.org/wiki/it:User:Northern_lights\" class=\"extiw\" title=\"w:it:User:Northern lights\">Northern lights</a> at <a href=\"https://en.wikipedia.org/wiki/it:\" class=\"extiw\" title=\"w:it:\">Italian Wikipedia</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "checkedAt": "2027-01-01T19:51:33.725122+00:00"
+          }
+        },
+        {
+          "fileTitle": "File:Honda Africa Twin 650.jpg",
+          "match": "none",
+          "approved": false,
+          "reviewNote": "Exemplaire 1989, faible définition 531 px ; autre vue plus lisible retenue, droits non remis en cause.",
+          "reason": "Correspondance non validée",
+          "photo": {
+            "fileTitle": "File:Honda Africa Twin 650.jpg",
+            "pageId": 1345287,
+            "query": null,
+            "sourceSha1": "d709447924ab383a35d7f6af1dcc5d52665a7ce7",
+            "thumbnailUrl": "https://upload.wikimedia.org/wikipedia/commons/1/12/Honda_Africa_Twin_650.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/12/Honda_Africa_Twin_650.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:Honda_Africa_Twin_650.jpg",
+            "author": "Motophil",
+            "attribution": "",
+            "creditLine": "Own work",
+            "description": "Motorbike Honda Africa Twin, 650cc, built 1989",
+            "width": 531,
+            "height": 366,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY-SA 2.5",
+              "url": "https://creativecommons.org/licenses/by-sa/2.5/",
+              "shareAlike": true,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "metadata": {
+              "DateTime": {
+                "value": "2006-11-06 12:39:09",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Honda Africa Twin 650",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Honda XRV650|Self-published work|Motorcycle crash bars",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Motorbike Honda Africa Twin, 650cc, built 1989",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "1994",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "Motophil",
+                "source": "commons-desc-page"
+              },
+              "Permission": {
+                "value": "Creative Commons CC-BY-SA-2.5",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 2.5",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 2.5",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/2.5",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-2.5",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "checkedAt": "2027-01-01T19:51:33.725122+00:00"
+          }
+        }
+      ]
+    },
+    {
+      "modelId": "1988-honda-gl1500",
+      "brand": "Honda",
+      "model": "Gold Wing GL1500 — SC22 américaine importée au Japon",
+      "status": "approximate",
+      "note": "Gold Wing GL1500 donnée 1988 au Honda Collection Hall, par Rikita, vue entière de trois quarts. Millésime déclaré mais marché précis et tous équipements non certifiés ; illustration de la famille SC22, pas preuve de tous les chiffres de l’import japonais. Pas GL1200 quatre cylindres, SE tardive, GL1800 ou tricycle.",
+      "reviewedAt": "2027-01-01",
+      "files": [
+        {
+          "fileTitle": "File:Honda GL1500 Gold Wing.jpg",
+          "match": "approximate",
+          "approved": true,
+          "reviewNote": "Gold Wing GL1500 donnée 1988 au Honda Collection Hall, par Rikita, vue entière de trois quarts. Millésime déclaré mais marché précis et tous équipements non certifiés ; illustration de la famille SC22, pas preuve de tous les chiffres de l’import japonais. Pas GL1200 quatre cylindres, SE tardive, GL1800 ou tricycle.",
+          "reason": "Licence et auteur identifiés dans extmetadata",
+          "photo": {
+            "fileTitle": "File:Honda GL1500 Gold Wing.jpg",
+            "pageId": 176259106,
+            "query": null,
+            "sourceSha1": "18f88d8b3e97656d38f5a76b72626d8bb58bb88e",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Honda_GL1500_Gold_Wing.jpg/960px-Honda_GL1500_Gold_Wing.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Honda_GL1500_Gold_Wing.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:Honda_GL1500_Gold_Wing.jpg",
+            "author": "Rikita",
+            "attribution": "",
+            "creditLine": "Own work",
+            "description": "Honda GL1500 Gold Wing 1988 ,at the Honda Collection Hall",
+            "width": 6016,
+            "height": 4016,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY 4.0",
+              "url": "https://creativecommons.org/licenses/by/4.0/",
+              "shareAlike": false,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "metadata": {
+              "DateTime": {
+                "value": "2025-10-07 10:14:07",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Honda GL1500 Gold Wing",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Self-published work|1980s Honda motorcycles in the Honda Collection Hall|Honda Gold Wing GL 1500",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Honda GL1500 Gold Wing 1988 ,at the Honda Collection Hall",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2025-09-25 10:34:01",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Rikita\" title=\"User:Rikita\">Rikita</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "checkedAt": "2027-01-01T19:51:33.725122+00:00"
+          }
+        },
+        {
+          "fileTitle": "File:Honda Gold Wing GL1500 JM 2023 06 04.jpg",
+          "match": "none",
+          "approved": false,
+          "reviewNote": "Métadonnées GFDL 1.2 seule, licence non prise en charge : exclue.",
+          "reason": "Correspondance non validée",
+          "photo": {
+            "fileTitle": "File:Honda Gold Wing GL1500 JM 2023 06 04.jpg",
+            "pageId": 132660518,
+            "query": null,
+            "sourceSha1": "d9785330e6b283bf7329a3d0a92df28b1a561add",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Honda_Gold_Wing_GL1500_JM_2023_06_04.jpg/960px-Honda_Gold_Wing_GL1500_JM_2023_06_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Honda_Gold_Wing_GL1500_JM_2023_06_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:Honda_Gold_Wing_GL1500_JM_2023_06_04.jpg",
+            "author": "Johannes Maximilian",
+            "attribution": "",
+            "creditLine": "Own work",
+            "description": "Honda Gold Wing GL 1500",
+            "width": 5476,
+            "height": 3651,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "excluded",
+              "reason": "Licence absente ou non prise en charge : GFDL 1.2"
+            },
+            "metadata": {
+              "DateTime": {
+                "value": "2023-06-04 18:10:34",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Honda Gold Wing GL1500 JM 2023 06 04",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "GFDL-1.2|Files with broken file links|Honda Gold Wing GL 1500|Images of Honda taken by Johannes Maximilian",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Honda Gold Wing GL 1500",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2023-06-04 15:48:27",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Johannes_Maximilian\" title=\"User:Johannes Maximilian\">Johannes Maximilian</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "GFDL 1.2",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "GNU Free Documentation License 1.2",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              }
+            },
+            "checkedAt": "2027-01-01T19:51:33.725122+00:00"
+          }
+        },
+        {
+          "fileTitle": "File:Honda GoldWing GL 1200 DSC00076.JPG",
+          "match": "none",
+          "approved": false,
+          "reviewNote": "Titre GL1200 contre description GL1500 : identification contradictoire, non retenue.",
+          "reason": "Correspondance non validée",
+          "photo": {
+            "fileTitle": "File:Honda GoldWing GL 1200 DSC00076.JPG",
+            "pageId": 4329186,
+            "query": null,
+            "sourceSha1": "9f479437dd1644a4a942c12c25368f1c45a51a09",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Honda_GoldWing_GL_1200_DSC00076.JPG/960px-Honda_GoldWing_GL_1200_DSC00076.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/df/Honda_GoldWing_GL_1200_DSC00076.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:Honda_GoldWing_GL_1200_DSC00076.JPG",
+            "author": "Museo8bits",
+            "attribution": "",
+            "creditLine": "Own work",
+            "description": "Honda Goldwing GL1500",
+            "width": 2048,
+            "height": 1536,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY-SA 3.0",
+              "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+              "shareAlike": true,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "metadata": {
+              "DateTime": {
+                "value": "2008-07-05 23:36:24",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Honda GoldWing GL 1200 DSC00076",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Self-published work|Taken with Sony Ericsson K800i|Honda Gold Wing GL 1500",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "<a href=\"https://en.wikipedia.org/wiki/en:Honda_Goldwing#GL1500\" class=\"extiw\" title=\"w:en:Honda Goldwing\">Honda Goldwing GL1500</a>",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Museo8bits\" title=\"User:Museo8bits\">Museo8bits</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 3.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-3.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "checkedAt": "2027-01-01T19:51:33.725122+00:00"
+          }
+        },
+        {
+          "fileTitle": "File:Honda SC22, Goldwing GL 1500 SE-US, 1998.jpg",
+          "match": "none",
+          "approved": false,
+          "reviewNote": "SE américaine donnée 1998, équipements tardifs, non retenue pour la fiche initiale.",
+          "reason": "Correspondance non validée",
+          "photo": {
+            "fileTitle": "File:Honda SC22, Goldwing GL 1500 SE-US, 1998.jpg",
+            "pageId": 23205044,
+            "query": null,
+            "sourceSha1": "4b41b0dca08186ccf667e7a202b78caf30f7bd73",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Honda_SC22%2C_Goldwing_GL_1500_SE-US%2C_1998.jpg/960px-Honda_SC22%2C_Goldwing_GL_1500_SE-US%2C_1998.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Honda_SC22%2C_Goldwing_GL_1500_SE-US%2C_1998.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:Honda_SC22,_Goldwing_GL_1500_SE-US,_1998.jpg",
+            "author": "Hubbaz",
+            "attribution": "",
+            "creditLine": "Own work",
+            "description": "Honda SC22, Goldwing GL 1500 SE-US, 1998, wingo, dingwing",
+            "width": 1327,
+            "height": 1110,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY-SA 3.0",
+              "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+              "shareAlike": true,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "metadata": {
+              "DateTime": {
+                "value": "2012-12-15 14:12:36",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Honda SC22, Goldwing GL 1500 SE-US, 1998",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Self-published work|Honda Gold Wing GL 1500",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Honda SC22, Goldwing GL 1500 SE-US, 1998, wingo, dingwing",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2012-12-15 14:55:49",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Hubbaz&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Hubbaz (page does not exist)\">Hubbaz</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 3.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-3.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "checkedAt": "2027-01-01T19:51:33.725122+00:00"
+          }
+        }
+      ]
+    },
+    {
+      "modelId": "1988-suzuki-rgv250",
+      "brand": "Suzuki",
+      "model": "RGV250 Gamma — première génération VJ21",
+      "status": "approximate",
+      "note": "RGV250 Gamma VJ21A par Shohei ninomiya, vue latérale entière noire. Millésime, marché et état de chaque pièce non certifiés ; bulle et autocollants/équipement actuels ne prouvent pas configuration japonaise de série 1988. Pas VJ22/23, Wolf nue ou RG250 parallèle.",
+      "reviewedAt": "2027-01-01",
+      "files": [
+        {
+          "fileTitle": "File:SUZUKI Γ VJ21A.JPG",
+          "match": "approximate",
+          "approved": true,
+          "reviewNote": "RGV250 Gamma VJ21A par Shohei ninomiya, vue latérale entière noire. Millésime, marché et état de chaque pièce non certifiés ; bulle et autocollants/équipement actuels ne prouvent pas configuration japonaise de série 1988. Pas VJ22/23, Wolf nue ou RG250 parallèle.",
+          "reason": "Licence et auteur identifiés dans extmetadata",
+          "photo": {
+            "fileTitle": "File:SUZUKI Γ VJ21A.JPG",
+            "pageId": 26653575,
+            "query": null,
+            "sourceSha1": "54457692ae6382412ab52455c36c9fe707f67563",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/SUZUKI_%CE%93_VJ21A.JPG/960px-SUZUKI_%CE%93_VJ21A.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7c/SUZUKI_%CE%93_VJ21A.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:SUZUKI_%CE%93_VJ21A.JPG",
+            "author": "Shohei ninomiya",
+            "attribution": "",
+            "creditLine": "Own work",
+            "description": "VJ21A",
+            "width": 2400,
+            "height": 1600,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY-SA 3.0",
+              "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+              "shareAlike": true,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "metadata": {
+              "DateTime": {
+                "value": "2013-06-14 12:17:48",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "SUZUKI Γ VJ21A",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Taken with Pentax *ist DS|Suzuki RGV250|Self-published work",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "VJ21A",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2005-01-01 00:00:52",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Shohei_ninomiya&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Shohei ninomiya (page does not exist)\">Shohei ninomiya</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 3.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-3.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "checkedAt": "2027-01-01T19:51:33.725122+00:00"
+          }
+        },
+        {
+          "fileTitle": "File:Suzuki RGV250Γ 01.jpg",
+          "match": "approximate",
+          "approved": true,
+          "reviewNote": "RGV250 Gamma au Barber Motorcycle Museum, par Mike Schinkel, vue latérale entière de première allure avec fourche conventionnelle et deux échappements à droite. Année/marché précis non fournis ; galerie familiale sans transfert de chiffres ou d’équipement vers la VJ21 initiale japonaise.",
+          "reason": "Licence et auteur identifiés dans extmetadata",
+          "photo": {
+            "fileTitle": "File:Suzuki RGV250Γ 01.jpg",
+            "pageId": 4343757,
+            "query": null,
+            "sourceSha1": "07de9bd2086f6f56d3c76adff472615e24fd33f6",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Suzuki_RGV250%CE%93_01.jpg/960px-Suzuki_RGV250%CE%93_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/57/Suzuki_RGV250%CE%93_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:Suzuki_RGV250%CE%93_01.jpg",
+            "author": "Mike Schinkel",
+            "attribution": "",
+            "creditLine": "originally posted to Flickr as Barber Motorcycle Museum - Oct 22 2006 (92)",
+            "description": "Barber Motorcycle Museum - Oct 22 2006 (92) Suzuki RGV250Γ",
+            "width": 1600,
+            "height": 1200,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY 2.0",
+              "url": "https://creativecommons.org/licenses/by/2.0/",
+              "shareAlike": false,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "metadata": {
+              "DateTime": {
+                "value": "2008-07-08 13:32:47",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Suzuki RGV250Γ 01",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Suzuki RGV250|Flickr images uploaded by Flickr upload bot|Motorcycles in the Barber Vintage Motorsports Museum|Photographs by Mike Schinkel",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "<p>Barber Motorcycle Museum - Oct 22 2006 (92)<br>\n</p>\nSuzuki RGV250Γ",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2006-10-21 20:57:33",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "originally posted to <b><a href=\"//commons.wikimedia.org/wiki/Flickr\" class=\"mw-redirect\" title=\"Flickr\">Flickr</a></b> as <a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/13838874@N00/280106398\">Barber Motorcycle Museum - Oct 22 2006 (92)</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/13838874@N00\">Mike Schinkel</a>",
+                "source": "commons-desc-page"
+              },
+              "Permission": {
+                "value": "<table id=\"FlickrReview\" style=\"width:100%; margin:0.3em auto; text-align:start; background-color:var(--background-color-success-subtle,#d5fdf4); padding: 3px; border:1px solid var(--border-color-base,#a2a9b1); color:inherit;\" dir=\"ltr\" lang=\"en\">\n\n<tbody><tr>\n<td><span typeof=\"mw:File\"><span><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Checked_copyright_icon.svg/60px-Checked_copyright_icon.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"50\" height=\"48\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Checked_copyright_icon.svg/120px-Checked_copyright_icon.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"160\" data-file-height=\"153\"></span></span>\n</td>\n<td>This image, which was originally posted to <b><a href=\"https://en.wikipedia.org/wiki/Flickr\" class=\"extiw\" title=\"en:Flickr\">Flickr</a></b>, was uploaded to Commons using <b><a href=\"//commons.wikimedia.org/wiki/User:Flickr_upload_bot\" title=\"User:Flickr upload bot\">Flickr upload bot</a></b> on 8 July 2008, 12:54 by <span id=\"flickr_upload_bot_reviewer\"><b><a href=\"//commons.wikimedia.org/wiki/User:Quatro_Valvole\" title=\"User:Quatro Valvole\">Quatro Valvole</a></b></span>. On that date, it was confirmed to be licensed under the terms of the license indicated.\n</td>\n<td><span typeof=\"mw:File\"><span><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Flickr_dots.svg/60px-Flickr_dots.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"50\" height=\"50\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Flickr_dots.svg/120px-Flickr_dots.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"512\" data-file-height=\"512\"></span></span>\n</td></tr></tbody></table>\n<div class=\"responsive-license-cc layouttemplate licensetpl\" dir=\"ltr\" lang=\"en\"><div class=\"rlicense-icons\"><span class=\"skin-invert\" typeof=\"mw:File\"><span title=\"w:en:Creative Commons\"><img alt=\"w:en:Creative Commons\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/CC_some_rights_reserved.svg/120px-CC_some_rights_reserved.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"90\" height=\"36\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/CC_some_rights_reserved.svg/250px-CC_some_rights_reserved.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"744\" data-file-height=\"300\"></span></span><br>\n<span class=\"skin-invert\" typeof=\"mw:File\"><span title=\"attribution\"><img alt=\"attribution\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Cc-by_new_white.svg/40px-Cc-by_new_white.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"24\" height=\"24\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Cc-by_new_white.svg/60px-Cc-by_new_white.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"64\" data-file-height=\"64\"></span></span></div><div class=\"rlicense-text\"><div class=\"rlicense-declaration\">This file is licensed under the <a href=\"https://en.wikipedia.org/wiki/en:Creative_Commons\" class=\"extiw\" title=\"w:en:Creative Commons\">Creative Commons</a> <a href=\"//creativecommons.org/licenses/by/2.0/deed.en\" class=\"extiw\" title=\"creativecommons:by/2.0/deed.en\">Attribution 2.0 Generic</a> license.</div><div class=\"rlicense-desc\" style=\"text-align:start;\" dir=\"ltr\" lang=\"en\">\n<dl><dd>You are free:\n<ul><li><b>to share</b> – to copy, distribute and transmit the work</li>\n<li><b>to remix</b> – to adapt the work</li></ul></dd>\n<dd>Under the following conditions:\n<ul><li><b>attribution</b> – You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use.</li></ul></dd></dl>\n</div><span class=\"licensetpl_link\" style=\"display:none;\">https://creativecommons.org/licenses/by/2.0</span><span class=\"licensetpl_short\" style=\"display:none;\">CC BY 2.0 </span><span class=\"licensetpl_long\" style=\"display:none;\">Creative Commons Attribution 2.0 </span><span class=\"licensetpl_link_req\" style=\"display:none;\">true</span><span class=\"licensetpl_attr_req\" style=\"display:none;\">true</span></div></div>",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "CC BY 2.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution 2.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by/2.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-2.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "checkedAt": "2027-01-01T19:51:33.725122+00:00"
+          }
+        },
+        {
+          "fileTitle": "File:Suzuki RGV250Γ VJ22A.jpg",
+          "match": "none",
+          "approved": false,
+          "reviewNote": "VJ22A, génération différente de la VJ21 initiale.",
+          "reason": "Correspondance non validée",
+          "photo": {
+            "fileTitle": "File:Suzuki RGV250Γ VJ22A.jpg",
+            "pageId": 3117840,
+            "query": null,
+            "sourceSha1": "5e46d1136c1983a5461800f7e5c076f89688d55b",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Suzuki_RGV250%CE%93_VJ22A.jpg/960px-Suzuki_RGV250%CE%93_VJ22A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Suzuki_RGV250%CE%93_VJ22A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:Suzuki_RGV250%CE%93_VJ22A.jpg",
+            "author": "PekePON",
+            "attribution": "",
+            "creditLine": "Own work",
+            "description": "The side view of Suzuki RGV250Γ(VJ22A).",
+            "width": 2000,
+            "height": 1595,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY-SA 3.0",
+              "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+              "shareAlike": true,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "metadata": {
+              "DateTime": {
+                "value": "2007-11-19 16:09:40",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Suzuki RGV250Γ VJ22A",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "GFDL|Taken with Panasonic Lumix DMC-TZ3|Suzuki RGV250|License migration completed|Self-published work",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "The side view of Suzuki RGV250Γ(VJ22A).",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2007-11-20",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:PekePON\" title=\"User:PekePON\">PekePON</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 3.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "http://creativecommons.org/licenses/by-sa/3.0/",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-3.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "checkedAt": "2027-01-01T19:51:33.725122+00:00"
+          }
+        },
+        {
+          "fileTitle": "File:RGV 250 1993.jpg",
+          "match": "none",
+          "approved": false,
+          "reviewNote": "VJ22 donnée 1993, autre génération.",
+          "reason": "Correspondance non validée",
+          "photo": {
+            "fileTitle": "File:RGV 250 1993.jpg",
+            "pageId": 105994639,
+            "query": null,
+            "sourceSha1": "6dcbb80d08342986352d7c5f84dd02408725b009",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/RGV_250_1993.jpg/960px-RGV_250_1993.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9c/RGV_250_1993.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:RGV_250_1993.jpg",
+            "author": "AlbertoSossella",
+            "attribution": "",
+            "creditLine": "Own work",
+            "description": "RGV 250 (VJ22) presso salone di EICMA 2019",
+            "width": 3361,
+            "height": 3024,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY-SA 4.0",
+              "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+              "shareAlike": true,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "metadata": {
+              "DateTime": {
+                "value": "2021-05-26 15:09:14",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "RGV 250 1993",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Suzuki RGV250|Self-published work|1993 motorcycles|EICMA 2019",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "RGV 250 (VJ22) presso salone di EICMA 2019",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2019-11-09",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:AlbertoSossella\" title=\"User:AlbertoSossella\">AlbertoSossella</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "checkedAt": "2027-01-01T19:51:33.725122+00:00"
+          }
+        },
+        {
+          "fileTitle": "File:RGV VJ21.jpg",
+          "match": "none",
+          "approved": false,
+          "reviewNote": "Modèle VJ21 déclaré, domaine public explicite mais définition 902 px et qualité moins nette que les vues retenues ; non sélectionnée, droits non remis en cause.",
+          "reason": "Correspondance non validée",
+          "photo": {
+            "fileTitle": "File:RGV VJ21.jpg",
+            "pageId": 5051455,
+            "query": null,
+            "sourceSha1": "a3102d9b4dc138c50c72bc11d853476e03b3eeca",
+            "thumbnailUrl": "https://upload.wikimedia.org/wikipedia/commons/6/69/RGV_VJ21.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/69/RGV_VJ21.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:RGV_VJ21.jpg",
+            "author": "Mehrab Matin",
+            "attribution": "",
+            "creditLine": "The bike is photographed in my garage, in Dhaka, Bangladesh.",
+            "description": "Hello, this is Mehrab Matin, the owner of this bike and also the one who took the picture. This is a 250cc Suzuki RGV VJ21 sports bike still with all stock and original engine parts.",
+            "width": 902,
+            "height": 619,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "Public domain",
+              "url": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+              "shareAlike": false,
+              "attributionRequired": false,
+              "reason": "Domaine public ou CC0 identifié dans extmetadata"
+            },
+            "metadata": {
+              "DateTime": {
+                "value": "2008-10-23 13:11:31",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "RGV VJ21",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Suzuki RGV250|Self-published work|PD-self|Motorcycles in Dhaka",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Hello, this is Mehrab Matin, the owner of this bike and also the one who took the picture. This is a 250cc Suzuki RGV VJ21 sports bike still with all stock and original engine parts.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2008-08-12",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "The bike is photographed in my garage, in Dhaka, Bangladesh.",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "Mehrab Matin",
+                "source": "commons-desc-page"
+              },
+              "Permission": {
+                "value": "All rights released.",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "checkedAt": "2027-01-01T19:51:33.725122+00:00"
+          }
+        }
+      ]
+    },
+    {
+      "modelId": "1988-yamaha-tdr250",
+      "brand": "Yamaha",
+      "model": "TDR250 — première génération Twin Dirt Racer",
+      "status": "approximate",
+      "note": "Yamaha TDR250 bleue en exposition Motodays 2015, par Nicholas Gemini, vue entière de trois quarts et catégorie Commons TDR250. Millésime et marché non certifiés ; ne prouve pas la configuration japonaise initiale, les chiffres de masse ou les rapports. Pas TDR125/50, TZR carénée ou prototype de rallye.",
+      "reviewedAt": "2027-01-01",
+      "files": [
+        {
+          "fileTitle": "File:Motodays 2015 105.JPG",
+          "match": "approximate",
+          "approved": true,
+          "reviewNote": "Yamaha TDR250 bleue en exposition Motodays 2015, par Nicholas Gemini, vue entière de trois quarts et catégorie Commons TDR250. Millésime et marché non certifiés ; ne prouve pas la configuration japonaise initiale, les chiffres de masse ou les rapports. Pas TDR125/50, TZR carénée ou prototype de rallye.",
+          "reason": "Licence et auteur identifiés dans extmetadata",
+          "photo": {
+            "fileTitle": "File:Motodays 2015 105.JPG",
+            "pageId": 38772247,
+            "query": null,
+            "sourceSha1": "1c860b816db38b96099ec59cbed5a4fb3d8c84d9",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Motodays_2015_105.JPG/960px-Motodays_2015_105.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/46/Motodays_2015_105.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:Motodays_2015_105.JPG",
+            "author": "Nicholas Gemini",
+            "attribution": "",
+            "creditLine": "Own work",
+            "description": "Motodays 2015",
+            "width": 4000,
+            "height": 3000,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY-SA 4.0",
+              "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+              "shareAlike": true,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "metadata": {
+              "DateTime": {
+                "value": "2015-03-07 13:10:12",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Motodays 2015 105",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Taken with Sony DSC-W310|Self-published work|Yamaha TDR 250|Photographs by Nicholas Frisardi aka Nicholas Gemini|Motodays 2015",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "GPSLatitude": {
+                "value": "41.808503",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "12.329861",
+                "source": "commons-desc-page"
+              },
+              "GPSMapDatum": {
+                "value": "WGS-84",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Motodays 2015",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2015-03-07 11:06:43",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Nicholas_Gemini\" title=\"User:Nicholas Gemini\">Nicholas Gemini</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "checkedAt": "2027-01-01T19:51:33.725122+00:00"
+          }
+        },
+        {
+          "fileTitle": "File:Yamaha TDR250.jpg",
+          "match": "approximate",
+          "approved": true,
+          "reviewNote": "TDR250 donnée 1990 par Il cacciatore, propriétaire et photographe déclaré. Autre millésime que 1988 ; vue entière de trois quarts, équipement et pneumatiques actuels non certifiés comme originaux. Galerie de famille, image 1103 × 965 px non agrandie.",
+          "reason": "Licence et auteur identifiés dans extmetadata",
+          "photo": {
+            "fileTitle": "File:Yamaha TDR250.jpg",
+            "pageId": 4418739,
+            "query": null,
+            "sourceSha1": "5151c49113be1da2e31f6271b9cdc33724fdd8eb",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Yamaha_TDR250.jpg/960px-Yamaha_TDR250.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Yamaha_TDR250.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:Yamaha_TDR250.jpg",
+            "author": "Il cacciatore at English Wikipedia",
+            "attribution": "",
+            "creditLine": "Own work Transferred from en.wikipedia to Commons by Quatro Valvole using CommonsHelper .",
+            "description": "Photograph taken by myself of my own 1990 Yamaha TDR250.",
+            "width": 1103,
+            "height": 965,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY-SA 2.5",
+              "url": "https://creativecommons.org/licenses/by-sa/2.5/",
+              "shareAlike": true,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "metadata": {
+              "DateTime": {
+                "value": "2008-07-21 15:16:45",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Yamaha TDR250",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Yamaha TDR 250|1990 Yamaha motorcycles",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Photograph taken by myself of my own 1990 Yamaha TDR250.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "4 January 2007 (original upload date)",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<p><span class=\"int-own-work\" lang=\"en\">Own work</span>\n</p>\n<ul><li><bdi lang=\"en\" dir=\"ltr\">Transferred from <span class=\"plainlinks\"><a class=\"external text\" data-mw-original-href=\"//en.wikipedia.org\" href=\"https://en.wikipedia.org\">en.wikipedia</a></span> to Commons by <a href=\"//commons.wikimedia.org/wiki/User:Quatro_Valvole\" title=\"User:Quatro Valvole\">Quatro Valvole</a> using <a href=\"https://iw.toolforge.org/commonshelper/\" class=\"extiw\" title=\"toollabs:commonshelper/\">CommonsHelper</a>.</bdi></li></ul>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"https://en.wikipedia.org/wiki/User:Il_cacciatore\" class=\"extiw\" title=\"wikipedia:User:Il cacciatore\">Il cacciatore</a> at <a href=\"https://en.wikipedia.org/wiki/\" class=\"extiw\" title=\"wikipedia:\">English Wikipedia</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 2.5",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 2.5",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/2.5",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-2.5",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "checkedAt": "2027-01-01T19:51:33.725122+00:00"
           }
         }
       ]

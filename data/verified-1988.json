@@ -1,0 +1,253 @@
+{
+  "sources": {
+    "xrv650": {
+      "url": "https://global.honda/jp/news/1988/2880512a.html",
+      "title": "Honda — Africa Twin RD03 japonaise, annonce 12 mai 1988 et vente 20 mai",
+      "organization": "Honda Motor",
+      "author": null,
+      "published_at": "1988-05-12",
+      "consulted_at": "2027-01-01",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "gl1500": {
+      "url": "https://global.honda/jp/news/1988/4880408.html",
+      "title": "Honda — seul tableau moto Gold Wing SC22 importée au Japon, 8 avril 1988",
+      "organization": "Honda Motor",
+      "author": null,
+      "published_at": "1988-04-08",
+      "consulted_at": "2027-01-01",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "rgv250": {
+      "url": "https://www.globalsuzuki.com/motorcycle/smgs/digital-archive/2_bike/ss2_009.php",
+      "title": "Suzuki Digital Archive — seule section RGV250 Gamma japonaise de 1988",
+      "organization": "Suzuki Motor Corporation",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2027-01-01",
+      "reliability": "A",
+      "type": "archive",
+      "review_revision": "historical-1988-rgv250"
+    },
+    "tdr250": {
+      "url": "https://global.yamaha-motor.com/showroom/cp/collection/tdr250/",
+      "title": "Yamaha Communication Plaza — TDR250 de série 1988, prototype de rallye distingué",
+      "organization": "Yamaha Motor",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2027-01-01",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "continued-source-fef80d83": {
+      "url": "https://vintagebmw.org/model-lookup/?model=K100&model_info=BMW+K100+documentation+and+specifications",
+      "title": "Vintage BMW Motorcycle Owners — K100 nue deux soupapes, production 1983–1990",
+      "organization": "Vintage BMW Motorcycle Owners",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-31",
+      "reliability": "B",
+      "type": "secondary",
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    "continued-source-b337fa3c": {
+      "url": "https://vintagebmw.org/resources/bmw-model-info/",
+      "title": "Vintage BMW Motorcycle Owners — lignes K75C 1985–1990, trois cylindres 740 cm³",
+      "organization": "Vintage BMW Motorcycle Owners",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2027-01-01",
+      "reliability": "B",
+      "type": "secondary",
+      "review_revision": "historical-1985-k75c",
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    }
+  },
+  "models": [
+    {
+      "id": "1988-honda-xrv650",
+      "manufacturer": "Honda",
+      "brand": "Honda",
+      "name": "Africa Twin XRV650 — première RD03 japonaise",
+      "origin_country": "Japon",
+      "status": "production",
+      "description": "L’Africa Twin XRV650 apparaît en 1988 avec une silhouette inspirée des motos du Dakar. Son bicylindre en V de 647 cm³, son réservoir de 24 litres et son carénage la destinent aux longs parcours sur route et chemins. Cette RD03 reste distincte de la XRV750 déjà présente et de la NXR750 de compétition.",
+      "construction": {
+        "year": 1988,
+        "precision": "exact",
+        "note": "Modèle de série documenté pour 1988 ; premier prototype, vente et date de photo distingués."
+      },
+      "sources": [
+        "xrv650"
+      ],
+      "technical": {
+        "displacement_cc": 647,
+        "cylinders": 2,
+        "engine_type": "Bicylindre en V quatre-temps, trois soupapes et deux bougies par cylindre",
+        "cooling": "Liquide",
+        "power_hp": 52,
+        "weight_kg": 195,
+        "gears": 5,
+        "starting": "Démarreur électrique"
+      },
+      "aliases": [
+        "XRV 650 Africa Twin",
+        "RD03"
+      ],
+      "specializations": [
+        "road",
+        "off_road"
+      ],
+      "technical_notes": "Communiqué japonais 12 mai, vente 20 mai 1988 : RD03 647 cm³, V2 quatre-temps à liquide, trois soupapes/deux bougies par cylindre, 52 PS à 7500, cinq rapports, 195 kg À SEC distincts de 221 kg véhicule. Couple 5,7 kg-m à 6000 non converti, kW inconnus. Vente limitée à 500 au Japon, pas production mondiale totale. Origine de marque Japon. Pas NXR750 usine ni XRV750 id12, RD04/RD07 ou CRF1000/1100 moderne ; aucun chiffre de ces familles transféré. Premier prototype et bornes exactes de fabrication inconnus.",
+      "dates": {
+        "commercialization_year": 1988
+      },
+      "date_sources": {
+        "commercialization_year": "xrv650"
+      }
+    },
+    {
+      "id": "1988-honda-gl1500",
+      "manufacturer": "Honda",
+      "brand": "Honda",
+      "name": "Gold Wing GL1500 — SC22 américaine importée au Japon",
+      "origin_country": "Japon",
+      "status": "production",
+      "description": "La Gold Wing GL1500 du millésime 1988 adopte un six-cylindres à plat de 1520 cm³. Fabriquée en Ohio, elle est importée au Japon à partir d’avril 1988 et associe un vaste carénage, des bagages intégrés et une marche arrière électrique. Cette génération se distingue des Gold Wing à quatre cylindres et des futures GL1800.",
+      "construction": {
+        "year": 1988,
+        "precision": "exact",
+        "note": "Modèle de série documenté pour 1988 ; premier prototype, vente et date de photo distingués."
+      },
+      "sources": [
+        "gl1500"
+      ],
+      "technical": {
+        "displacement_cc": 1520,
+        "cylinders": 6,
+        "engine_type": "Six cylindres à plat quatre-temps OHC, carburateurs PGM",
+        "cooling": "Liquide",
+        "power_hp": 97,
+        "weight_kg": 360,
+        "gears": 5,
+        "starting": "Démarreur électrique"
+      },
+      "aliases": [
+        "GL 1500 SC22",
+        "Goldwing 1500 première génération"
+      ],
+      "specializations": [
+        "road"
+      ],
+      "technical_notes": "Communiqué 8 avril : vente japonaise 9 avril 1988, SC22 fabriquée par HAM à Marysville Ohio, conception/équipements HRA nord-américains ; origine de marque Japon distinguée du lieu de fabrication États-Unis. Seul tableau GOLD WING : 1520 cm³, six cylindres à plat quatre-temps OHC à liquide, carburateurs PGM (pas PGM-FI), 97 PS SAE à 5000, 360 kg À SEC contre 391 kg véhicule ; couple 15,2 kg-m SAE à 4000 non converti, kW inconnus. Cinq rapports AVANT et marche arrière électrique, pas boîte six rapports ni DCT. Ne pas copier tableau Accord coupé 1955 cm³/120 PS/1220 kg/boîte automatique quatre rapports, GL1000/1200 quatre cylindres, SE tardives ou GL1800. Millésime 1988 et import au Japon ne prouvent pas le premier exemplaire ; prototype et bornes de fabrication inconnus.",
+      "dates": {
+        "commercialization_year": 1988
+      },
+      "date_sources": {
+        "commercialization_year": "gl1500"
+      }
+    },
+    {
+      "id": "1988-suzuki-rgv250",
+      "manufacturer": "Suzuki",
+      "brand": "Suzuki",
+      "name": "RGV250 Gamma — première génération VJ21",
+      "origin_country": "Japon",
+      "status": "production",
+      "description": "La Suzuki RGV250 Gamma de 1988 remplace l’architecture parallèle de la RG250 par un V-twin à 90 degrés. Ce moteur deux-temps de 249 cm³ s’associe à un cadre aluminium DC-ALBOX et à un carénage de sportive. La première VJ21 reste distincte des évolutions ultérieures et des machines de Grand Prix.",
+      "construction": {
+        "year": 1988,
+        "precision": "exact",
+        "note": "Modèle de série documenté pour 1988 ; premier prototype, vente et date de photo distingués."
+      },
+      "sources": [
+        "rgv250"
+      ],
+      "technical": {
+        "displacement_cc": 249,
+        "cylinders": 2,
+        "engine_type": "V-twin à 90° deux-temps, cylindres SBC",
+        "cooling": "Liquide",
+        "power_hp": 45,
+        "power_kw": 33.1,
+        "torque_nm": 37.3,
+        "weight_kg": 128,
+        "gears": 6
+      },
+      "aliases": [
+        "RGV250Γ VJ21",
+        "RGV 250 Gamma 1988"
+      ],
+      "specializations": [
+        "road"
+      ],
+      "technical_notes": "Section 1988 uniquement : 249 cm³, bicylindre en V à 90° deux-temps/liquide, cylindres SBC, 45 PS/33,1 kW à 9500, 37,3 Nm à 8000, 128 kg À SEC et six rapports à cassette, cadre DC-ALBOX. Marché japonais de l’archive, pas puissance export universelle. Ne pas transférer 247 cm³/131 kg de RG250 Gamma parallèle 1983, 125 kg de Wolf nue, 70°/40 PS/134 kg/embrayage sec de RGV250SP 1996, VJ22/23 ou prototype GP. Premier prototype, présentation et bornes exactes inconnus."
+    },
+    {
+      "id": "1988-yamaha-tdr250",
+      "manufacturer": "Yamaha",
+      "brand": "Yamaha",
+      "name": "TDR250 — première génération Twin Dirt Racer",
+      "origin_country": "Japon",
+      "status": "production",
+      "description": "La Yamaha TDR250 de 1988 combine une silhouette de trail avec un bicylindre deux-temps de 249 cm³ issu de la famille TZR. Son cadre double berceau et sa position de conduite haute sont pensés pour associer route et chemins. La moto de série est distinguée du prototype engagé au rallye des Pharaons.",
+      "construction": {
+        "year": 1988,
+        "precision": "exact",
+        "note": "Modèle de série documenté pour 1988 ; premier prototype, vente et date de photo distingués."
+      },
+      "sources": [
+        "tdr250"
+      ],
+      "technical": {
+        "displacement_cc": 249,
+        "cylinders": 2,
+        "engine_type": "Bicylindre parallèle deux-temps",
+        "cooling": "Liquide",
+        "power_hp": 45,
+        "power_kw": 33.1,
+        "torque_nm": 35.3,
+        "weight_kg": 134
+      },
+      "aliases": [
+        "TDR 250",
+        "Twin Dirt Racer 250"
+      ],
+      "specializations": [
+        "road",
+        "off_road"
+      ],
+      "technical_notes": "Notice Yamaha 1988 / Production Model : 249 cm³, bicylindre parallèle deux-temps à liquide, 45 PS/33,1 kW à 9500, 35,3 Nm à 8500, masse 134 kg NON QUALIFIÉE dans la notice anglaise. Ne pas la certifier à sec ou équipée sur ce seul texte. Prototype engagé et vainqueur de classe aux Pharaons avant lancement : pas année exacte du PREMIER prototype, champ inconnu. Masse à qualifier sur une brochure de version précise ; les seules notices rétrospectives ne fixent pas toutes les dates. Rapports et dates exactes de vente/fabrication inconnus. Pas TDR50/125, TZR carénée, préparation supermotard ou chiffres d’export supposés."
+    }
+  ],
+  "attestations": [
+    {
+      "id": "construction-1988-1983-bmw-k100",
+      "vehicle_id": "1983-bmw-k100",
+      "year": 1988,
+      "sources": [
+        "continued-source-fef80d83"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "Période vérifiée 1983–1990 comprenant 1988, sans nouvelle fiche ni caractéristiques initiales projetées."
+    },
+    {
+      "id": "construction-1988-1985-bmw-k75c",
+      "vehicle_id": "1985-bmw-k75c",
+      "year": 1988,
+      "sources": [
+        "continued-source-b337fa3c"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "Période vérifiée 1985–1990 comprenant 1988, sans nouvelle fiche ni caractéristiques initiales projetées."
+    }
+  ]
+}

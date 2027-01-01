@@ -174194,6 +174194,2106 @@
         "verified": true,
         "note": "Modèle de série documenté pour 1987 ; lancement, prototype et millésime photographié indépendants."
       }
+    },
+    {
+      "id": "1988-honda-xrv650",
+      "name": "Africa Twin XRV650 — première RD03 japonaise",
+      "aliases": [
+        "XRV 650 Africa Twin",
+        "RD03",
+        "Honda Africa Twin XRV650 — première RD03 japonaise"
+      ],
+      "manufacturer_id": "manufacturer-bb251b59",
+      "brand_id": "brand-bb251b59",
+      "origin_country": "Japon",
+      "category": "motorcycle",
+      "subcategory": "gasoline",
+      "propulsion": "gasoline",
+      "specializations": [
+        "road",
+        "off_road"
+      ],
+      "historical_status": "production",
+      "existence_verified": true,
+      "variant": null,
+      "edition": null,
+      "description": "L’Africa Twin XRV650 apparaît en 1988 avec une silhouette inspirée des motos du Dakar. Son bicylindre en V de 647 cm³, son réservoir de 24 litres et son carénage la destinent aux longs parcours sur route et chemins. Cette RD03 reste distincte de la XRV750 déjà présente et de la NXR750 de compétition.",
+      "dates": {
+        "design_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "patent_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "prototype_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "production_start_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "production_end_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "commercialization_year": {
+          "year": 1988,
+          "earliest": null,
+          "latest": null,
+          "precision": "exact",
+          "source_ids": [
+            "source-dfa5856"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "Date de commercialisation indépendante de la construction de cet exemplaire."
+        }
+      },
+      "technical": {
+        "engine_type": "Bicylindre en V quatre-temps, trois soupapes et deux bougies par cylindre",
+        "cylinders": 2,
+        "displacement_cc": 647,
+        "power_hp": 52,
+        "power_kw": null,
+        "torque_nm": null,
+        "cooling": "Liquide",
+        "transmission": null,
+        "gears": 5,
+        "starting": "Démarreur électrique",
+        "top_speed_kmh": null,
+        "weight_kg": 195,
+        "chassis": null,
+        "brakes": null,
+        "length_mm": null,
+        "width_mm": null,
+        "height_mm": null,
+        "wheelbase_mm": null
+      },
+      "production": {
+        "units_built": null,
+        "manufacturing_countries": [],
+        "type": null,
+        "period_note": null,
+        "notes": null
+      },
+      "source_ids": [
+        "source-dfa5856",
+        "source-b8d4ee86"
+      ],
+      "evidence": [
+        {
+          "id": "evidence-4c3c30f2",
+          "field_path": "documented_construction",
+          "value": {
+            "year": 1988,
+            "earliest": null,
+            "latest": null,
+            "precision": "exact"
+          },
+          "source_ids": [
+            "source-dfa5856"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-f27fed46",
+          "field_path": "specializations",
+          "value": [
+            "road",
+            "off_road"
+          ],
+          "source_ids": [
+            "source-dfa5856"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-8d480267",
+          "field_path": "dates.commercialization_year",
+          "value": {
+            "year": 1988,
+            "precision": "exact"
+          },
+          "source_ids": [
+            "source-dfa5856"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-6304e2d8",
+          "field_path": "technical.displacement_cc",
+          "value": 647,
+          "source_ids": [
+            "source-dfa5856"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-e6ea850c",
+          "field_path": "technical.cylinders",
+          "value": 2,
+          "source_ids": [
+            "source-dfa5856"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-61ec6fbf",
+          "field_path": "technical.engine_type",
+          "value": "Bicylindre en V quatre-temps, trois soupapes et deux bougies par cylindre",
+          "source_ids": [
+            "source-dfa5856"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-23768293",
+          "field_path": "technical.cooling",
+          "value": "Liquide",
+          "source_ids": [
+            "source-dfa5856"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-863ef38c",
+          "field_path": "technical.power_hp",
+          "value": 52,
+          "source_ids": [
+            "source-dfa5856"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-681db8b3",
+          "field_path": "technical.weight_kg",
+          "value": 195,
+          "source_ids": [
+            "source-dfa5856"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-1ec92042",
+          "field_path": "technical.gears",
+          "value": 5,
+          "source_ids": [
+            "source-dfa5856"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-c06c76ab",
+          "field_path": "technical.starting",
+          "value": "Démarreur électrique",
+          "source_ids": [
+            "source-dfa5856"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-a4cab455",
+          "field_path": "name",
+          "value": "Africa Twin XRV650 — première RD03 japonaise",
+          "source_ids": [
+            "source-dfa5856"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-7a1386a3",
+          "field_path": "manufacturer_id",
+          "value": "manufacturer-bb251b59",
+          "source_ids": [
+            "source-dfa5856"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-42a3ed0d",
+          "field_path": "origin_country",
+          "value": "Japon",
+          "source_ids": [
+            "source-dfa5856"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-27009def",
+          "field_path": "existence_verified",
+          "value": true,
+          "source_ids": [
+            "source-dfa5856"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-3fe9d600",
+          "field_path": "historical_status",
+          "value": "production",
+          "source_ids": [
+            "source-dfa5856"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-dfcebedf",
+          "field_path": "category",
+          "value": "motorcycle",
+          "source_ids": [
+            "source-dfa5856"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-15380fe6",
+          "field_path": "subcategory",
+          "value": "gasoline",
+          "source_ids": [
+            "source-dfa5856"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-372f7b3f",
+          "field_path": "propulsion",
+          "value": "gasoline",
+          "source_ids": [
+            "source-dfa5856"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        }
+      ],
+      "contradictions": [],
+      "justifications": [
+        {
+          "code": "scope_of_specifications",
+          "note": "Communiqué japonais 12 mai, vente 20 mai 1988 : RD03 647 cm³, V2 quatre-temps à liquide, trois soupapes/deux bougies par cylindre, 52 PS à 7500, cinq rapports, 195 kg À SEC distincts de 221 kg véhicule. Couple 5,7 kg-m à 6000 non converti, kW inconnus. Vente limitée à 500 au Japon, pas production mondiale totale. Origine de marque Japon. Pas NXR750 usine ni XRV750 id12, RD04/RD07 ou CRF1000/1100 moderne ; aucun chiffre de ces familles transféré. Premier prototype et bornes exactes de fabrication inconnus.",
+          "source_ids": [
+            "source-dfa5856"
+          ]
+        }
+      ],
+      "relationships": [],
+      "confidence": {
+        "global": "A",
+        "dates": "A",
+        "technical": "A",
+        "production": "A"
+      },
+      "review": {
+        "status": "verified",
+        "reviewed_at": "2027-01-01",
+        "note": "Validation limitée aux faits renseignés et à l’identité de la version ; valeurs inconnues nulles, sources et dates indépendantes conservées."
+      },
+      "history": [
+        {
+          "at": "2027-01-01",
+          "action": "integrate_1988_1988",
+          "note": "Existence et version documentées avant insertion. Les fiches antérieures ne sont pas réécrites."
+        }
+      ],
+      "legacy": {
+        "id": "1988-honda-xrv650",
+        "brand": "Honda",
+        "model": "Africa Twin XRV650 — première RD03 japonaise",
+        "year": null,
+        "endYear": null,
+        "country": "Japon",
+        "category": "Vintage",
+        "description": "L’Africa Twin XRV650 apparaît en 1988 avec une silhouette inspirée des motos du Dakar. Son bicylindre en V de 647 cm³, son réservoir de 24 litres et son carénage la destinent aux longs parcours sur route et chemins. Cette RD03 reste distincte de la XRV750 déjà présente et de la NXR750 de compétition.",
+        "sourcePage": "https://global.honda/jp/news/1988/2880512a.html",
+        "photo": {
+          "fileTitle": "File:Honda Africatwin.jpg",
+          "pageId": 23070591,
+          "sourceSha1": "003645f0d79df3c995b1f488551c0e9348579bce",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Honda_Africatwin.jpg/960px-Honda_Africatwin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/68/Honda_Africatwin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Honda_Africatwin.jpg",
+          "author": "Rikita",
+          "attribution": "",
+          "creditLine": "Own work",
+          "width": 1500,
+          "height": 1337,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "checkedAt": "2027-01-01T19:51:33.725122+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/6/68/Honda_Africatwin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2027-01-01T19:51:33.725122+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1988-honda-xrv650-58f915a36d4f-480.webp",
+            "800": "/images/1988-honda-xrv650-58f915a36d4f-800.webp",
+            "1600": "/images/1988-honda-xrv650-58f915a36d4f-1600.webp"
+          },
+          "image": "/images/1988-honda-xrv650-58f915a36d4f-1600.webp",
+          "match": "approximate",
+          "reviewNote": "Africa Twin XRV650 donnée 1988 par Rikita, vue entière en exposition. Grille de phares de type export visible, marché précis non certifié : ne prouve pas l’équipement japonais RD03 de la fiche. Pas XRV750 id12 ni NXR750 de rallye ; les accessoires ne deviennent pas des données de série.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2027-01-01"
+        },
+        "image": "/images/1988-honda-xrv650-58f915a36d4f-1600.webp",
+        "gallery": [],
+        "photoStatus": "approximate",
+        "photoStatusNote": "Africa Twin XRV650 donnée 1988 par Rikita, vue entière en exposition. Grille de phares de type export visible, marché précis non certifié : ne prouve pas l’équipement japonais RD03 de la fiche. Pas XRV750 id12 ni NXR750 de rallye ; les accessoires ne deviennent pas des données de série."
+      },
+      "media": {
+        "photo": {
+          "fileTitle": "File:Honda Africatwin.jpg",
+          "pageId": 23070591,
+          "sourceSha1": "003645f0d79df3c995b1f488551c0e9348579bce",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Honda_Africatwin.jpg/960px-Honda_Africatwin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/68/Honda_Africatwin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Honda_Africatwin.jpg",
+          "author": "Rikita",
+          "attribution": "",
+          "creditLine": "Own work",
+          "width": 1500,
+          "height": 1337,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "checkedAt": "2027-01-01T19:51:33.725122+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/6/68/Honda_Africatwin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2027-01-01T19:51:33.725122+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1988-honda-xrv650-58f915a36d4f-480.webp",
+            "800": "/images/1988-honda-xrv650-58f915a36d4f-800.webp",
+            "1600": "/images/1988-honda-xrv650-58f915a36d4f-1600.webp"
+          },
+          "image": "/images/1988-honda-xrv650-58f915a36d4f-1600.webp",
+          "match": "approximate",
+          "reviewNote": "Africa Twin XRV650 donnée 1988 par Rikita, vue entière en exposition. Grille de phares de type export visible, marché précis non certifié : ne prouve pas l’équipement japonais RD03 de la fiche. Pas XRV750 id12 ni NXR750 de rallye ; les accessoires ne deviennent pas des données de série.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2027-01-01"
+        },
+        "gallery": [],
+        "photoStatus": "approximate",
+        "photoStatusNote": "Africa Twin XRV650 donnée 1988 par Rikita, vue entière en exposition. Grille de phares de type export visible, marché précis non certifié : ne prouve pas l’équipement japonais RD03 de la fiche. Pas XRV750 id12 ni NXR750 de rallye ; les accessoires ne deviennent pas des données de série."
+      },
+      "historical_manufacturer": null,
+      "documented_construction": {
+        "year": 1988,
+        "earliest": null,
+        "latest": null,
+        "precision": "exact",
+        "source_ids": [
+          "source-dfa5856"
+        ],
+        "confidence": "A",
+        "verified": true,
+        "note": "Modèle de série documenté pour 1988 ; premier prototype, vente et date de photo distingués."
+      }
+    },
+    {
+      "id": "1988-honda-gl1500",
+      "name": "Gold Wing GL1500 — SC22 américaine importée au Japon",
+      "aliases": [
+        "GL 1500 SC22",
+        "Goldwing 1500 première génération",
+        "Honda Gold Wing GL1500 — SC22 américaine importée au Japon"
+      ],
+      "manufacturer_id": "manufacturer-bb251b59",
+      "brand_id": "brand-bb251b59",
+      "origin_country": "Japon",
+      "category": "motorcycle",
+      "subcategory": "gasoline",
+      "propulsion": "gasoline",
+      "specializations": [
+        "road"
+      ],
+      "historical_status": "production",
+      "existence_verified": true,
+      "variant": null,
+      "edition": null,
+      "description": "La Gold Wing GL1500 du millésime 1988 adopte un six-cylindres à plat de 1520 cm³. Fabriquée en Ohio, elle est importée au Japon à partir d’avril 1988 et associe un vaste carénage, des bagages intégrés et une marche arrière électrique. Cette génération se distingue des Gold Wing à quatre cylindres et des futures GL1800.",
+      "dates": {
+        "design_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "patent_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "prototype_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "production_start_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "production_end_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "commercialization_year": {
+          "year": 1988,
+          "earliest": null,
+          "latest": null,
+          "precision": "exact",
+          "source_ids": [
+            "source-9d6c0479"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "Date de commercialisation indépendante de la construction de cet exemplaire."
+        }
+      },
+      "technical": {
+        "engine_type": "Six cylindres à plat quatre-temps OHC, carburateurs PGM",
+        "cylinders": 6,
+        "displacement_cc": 1520,
+        "power_hp": 97,
+        "power_kw": null,
+        "torque_nm": null,
+        "cooling": "Liquide",
+        "transmission": null,
+        "gears": 5,
+        "starting": "Démarreur électrique",
+        "top_speed_kmh": null,
+        "weight_kg": 360,
+        "chassis": null,
+        "brakes": null,
+        "length_mm": null,
+        "width_mm": null,
+        "height_mm": null,
+        "wheelbase_mm": null
+      },
+      "production": {
+        "units_built": null,
+        "manufacturing_countries": [],
+        "type": null,
+        "period_note": null,
+        "notes": null
+      },
+      "source_ids": [
+        "source-9d6c0479",
+        "source-f88f9490"
+      ],
+      "evidence": [
+        {
+          "id": "evidence-266f8eac",
+          "field_path": "documented_construction",
+          "value": {
+            "year": 1988,
+            "earliest": null,
+            "latest": null,
+            "precision": "exact"
+          },
+          "source_ids": [
+            "source-9d6c0479"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-8176642a",
+          "field_path": "specializations",
+          "value": [
+            "road"
+          ],
+          "source_ids": [
+            "source-9d6c0479"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-33425b45",
+          "field_path": "dates.commercialization_year",
+          "value": {
+            "year": 1988,
+            "precision": "exact"
+          },
+          "source_ids": [
+            "source-9d6c0479"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-7370c9ff",
+          "field_path": "technical.displacement_cc",
+          "value": 1520,
+          "source_ids": [
+            "source-9d6c0479"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-3070fde2",
+          "field_path": "technical.cylinders",
+          "value": 6,
+          "source_ids": [
+            "source-9d6c0479"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-30f58af7",
+          "field_path": "technical.engine_type",
+          "value": "Six cylindres à plat quatre-temps OHC, carburateurs PGM",
+          "source_ids": [
+            "source-9d6c0479"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-517ce02d",
+          "field_path": "technical.cooling",
+          "value": "Liquide",
+          "source_ids": [
+            "source-9d6c0479"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-5ee29071",
+          "field_path": "technical.power_hp",
+          "value": 97,
+          "source_ids": [
+            "source-9d6c0479"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-d9896123",
+          "field_path": "technical.weight_kg",
+          "value": 360,
+          "source_ids": [
+            "source-9d6c0479"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-48a7478c",
+          "field_path": "technical.gears",
+          "value": 5,
+          "source_ids": [
+            "source-9d6c0479"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-e3d0c04d",
+          "field_path": "technical.starting",
+          "value": "Démarreur électrique",
+          "source_ids": [
+            "source-9d6c0479"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-72060b36",
+          "field_path": "name",
+          "value": "Gold Wing GL1500 — SC22 américaine importée au Japon",
+          "source_ids": [
+            "source-9d6c0479"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-9692b5bd",
+          "field_path": "manufacturer_id",
+          "value": "manufacturer-bb251b59",
+          "source_ids": [
+            "source-9d6c0479"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-4bc0aaaf",
+          "field_path": "origin_country",
+          "value": "Japon",
+          "source_ids": [
+            "source-9d6c0479"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-e7bc0a85",
+          "field_path": "existence_verified",
+          "value": true,
+          "source_ids": [
+            "source-9d6c0479"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-26f7052a",
+          "field_path": "historical_status",
+          "value": "production",
+          "source_ids": [
+            "source-9d6c0479"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-609e1771",
+          "field_path": "category",
+          "value": "motorcycle",
+          "source_ids": [
+            "source-9d6c0479"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-947cc828",
+          "field_path": "subcategory",
+          "value": "gasoline",
+          "source_ids": [
+            "source-9d6c0479"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-2aad7631",
+          "field_path": "propulsion",
+          "value": "gasoline",
+          "source_ids": [
+            "source-9d6c0479"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        }
+      ],
+      "contradictions": [],
+      "justifications": [
+        {
+          "code": "scope_of_specifications",
+          "note": "Communiqué 8 avril : vente japonaise 9 avril 1988, SC22 fabriquée par HAM à Marysville Ohio, conception/équipements HRA nord-américains ; origine de marque Japon distinguée du lieu de fabrication États-Unis. Seul tableau GOLD WING : 1520 cm³, six cylindres à plat quatre-temps OHC à liquide, carburateurs PGM (pas PGM-FI), 97 PS SAE à 5000, 360 kg À SEC contre 391 kg véhicule ; couple 15,2 kg-m SAE à 4000 non converti, kW inconnus. Cinq rapports AVANT et marche arrière électrique, pas boîte six rapports ni DCT. Ne pas copier tableau Accord coupé 1955 cm³/120 PS/1220 kg/boîte automatique quatre rapports, GL1000/1200 quatre cylindres, SE tardives ou GL1800. Millésime 1988 et import au Japon ne prouvent pas le premier exemplaire ; prototype et bornes de fabrication inconnus.",
+          "source_ids": [
+            "source-9d6c0479"
+          ]
+        }
+      ],
+      "relationships": [],
+      "confidence": {
+        "global": "A",
+        "dates": "A",
+        "technical": "A",
+        "production": "A"
+      },
+      "review": {
+        "status": "verified",
+        "reviewed_at": "2027-01-01",
+        "note": "Validation limitée aux faits renseignés et à l’identité de la version ; valeurs inconnues nulles, sources et dates indépendantes conservées."
+      },
+      "history": [
+        {
+          "at": "2027-01-01",
+          "action": "integrate_1988_1988",
+          "note": "Existence et version documentées avant insertion. Les fiches antérieures ne sont pas réécrites."
+        }
+      ],
+      "legacy": {
+        "id": "1988-honda-gl1500",
+        "brand": "Honda",
+        "model": "Gold Wing GL1500 — SC22 américaine importée au Japon",
+        "year": null,
+        "endYear": null,
+        "country": "Japon",
+        "category": "Vintage",
+        "description": "La Gold Wing GL1500 du millésime 1988 adopte un six-cylindres à plat de 1520 cm³. Fabriquée en Ohio, elle est importée au Japon à partir d’avril 1988 et associe un vaste carénage, des bagages intégrés et une marche arrière électrique. Cette génération se distingue des Gold Wing à quatre cylindres et des futures GL1800.",
+        "sourcePage": "https://global.honda/jp/news/1988/4880408.html",
+        "photo": {
+          "fileTitle": "File:Honda GL1500 Gold Wing.jpg",
+          "pageId": 176259106,
+          "sourceSha1": "18f88d8b3e97656d38f5a76b72626d8bb58bb88e",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Honda_GL1500_Gold_Wing.jpg/960px-Honda_GL1500_Gold_Wing.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Honda_GL1500_Gold_Wing.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Honda_GL1500_Gold_Wing.jpg",
+          "author": "Rikita",
+          "attribution": "",
+          "creditLine": "Own work",
+          "width": 6016,
+          "height": 4016,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY 4.0",
+            "url": "https://creativecommons.org/licenses/by/4.0/",
+            "shareAlike": false,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "checkedAt": "2027-01-01T19:51:33.725122+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Honda_GL1500_Gold_Wing.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2027-01-01T19:51:33.725122+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1988-honda-gl1500-7fdc708525fe-480.webp",
+            "800": "/images/1988-honda-gl1500-7fdc708525fe-800.webp",
+            "1600": "/images/1988-honda-gl1500-7fdc708525fe-1600.webp"
+          },
+          "image": "/images/1988-honda-gl1500-7fdc708525fe-1600.webp",
+          "match": "approximate",
+          "reviewNote": "Gold Wing GL1500 donnée 1988 au Honda Collection Hall, par Rikita, vue entière de trois quarts. Millésime déclaré mais marché précis et tous équipements non certifiés ; illustration de la famille SC22, pas preuve de tous les chiffres de l’import japonais. Pas GL1200 quatre cylindres, SE tardive, GL1800 ou tricycle.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2027-01-01"
+        },
+        "image": "/images/1988-honda-gl1500-7fdc708525fe-1600.webp",
+        "gallery": [],
+        "photoStatus": "approximate",
+        "photoStatusNote": "Gold Wing GL1500 donnée 1988 au Honda Collection Hall, par Rikita, vue entière de trois quarts. Millésime déclaré mais marché précis et tous équipements non certifiés ; illustration de la famille SC22, pas preuve de tous les chiffres de l’import japonais. Pas GL1200 quatre cylindres, SE tardive, GL1800 ou tricycle."
+      },
+      "media": {
+        "photo": {
+          "fileTitle": "File:Honda GL1500 Gold Wing.jpg",
+          "pageId": 176259106,
+          "sourceSha1": "18f88d8b3e97656d38f5a76b72626d8bb58bb88e",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Honda_GL1500_Gold_Wing.jpg/960px-Honda_GL1500_Gold_Wing.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Honda_GL1500_Gold_Wing.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Honda_GL1500_Gold_Wing.jpg",
+          "author": "Rikita",
+          "attribution": "",
+          "creditLine": "Own work",
+          "width": 6016,
+          "height": 4016,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY 4.0",
+            "url": "https://creativecommons.org/licenses/by/4.0/",
+            "shareAlike": false,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "checkedAt": "2027-01-01T19:51:33.725122+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Honda_GL1500_Gold_Wing.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2027-01-01T19:51:33.725122+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1988-honda-gl1500-7fdc708525fe-480.webp",
+            "800": "/images/1988-honda-gl1500-7fdc708525fe-800.webp",
+            "1600": "/images/1988-honda-gl1500-7fdc708525fe-1600.webp"
+          },
+          "image": "/images/1988-honda-gl1500-7fdc708525fe-1600.webp",
+          "match": "approximate",
+          "reviewNote": "Gold Wing GL1500 donnée 1988 au Honda Collection Hall, par Rikita, vue entière de trois quarts. Millésime déclaré mais marché précis et tous équipements non certifiés ; illustration de la famille SC22, pas preuve de tous les chiffres de l’import japonais. Pas GL1200 quatre cylindres, SE tardive, GL1800 ou tricycle.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2027-01-01"
+        },
+        "gallery": [],
+        "photoStatus": "approximate",
+        "photoStatusNote": "Gold Wing GL1500 donnée 1988 au Honda Collection Hall, par Rikita, vue entière de trois quarts. Millésime déclaré mais marché précis et tous équipements non certifiés ; illustration de la famille SC22, pas preuve de tous les chiffres de l’import japonais. Pas GL1200 quatre cylindres, SE tardive, GL1800 ou tricycle."
+      },
+      "historical_manufacturer": null,
+      "documented_construction": {
+        "year": 1988,
+        "earliest": null,
+        "latest": null,
+        "precision": "exact",
+        "source_ids": [
+          "source-9d6c0479"
+        ],
+        "confidence": "A",
+        "verified": true,
+        "note": "Modèle de série documenté pour 1988 ; premier prototype, vente et date de photo distingués."
+      }
+    },
+    {
+      "id": "1988-suzuki-rgv250",
+      "name": "RGV250 Gamma — première génération VJ21",
+      "aliases": [
+        "RGV250Γ VJ21",
+        "RGV 250 Gamma 1988",
+        "Suzuki RGV250 Gamma — première génération VJ21"
+      ],
+      "manufacturer_id": "manufacturer-61894fc0",
+      "brand_id": "brand-61894fc0",
+      "origin_country": "Japon",
+      "category": "motorcycle",
+      "subcategory": "gasoline",
+      "propulsion": "gasoline",
+      "specializations": [
+        "road"
+      ],
+      "historical_status": "production",
+      "existence_verified": true,
+      "variant": null,
+      "edition": null,
+      "description": "La Suzuki RGV250 Gamma de 1988 remplace l’architecture parallèle de la RG250 par un V-twin à 90 degrés. Ce moteur deux-temps de 249 cm³ s’associe à un cadre aluminium DC-ALBOX et à un carénage de sportive. La première VJ21 reste distincte des évolutions ultérieures et des machines de Grand Prix.",
+      "dates": {
+        "design_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "patent_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "prototype_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "production_start_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "production_end_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "commercialization_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        }
+      },
+      "technical": {
+        "engine_type": "V-twin à 90° deux-temps, cylindres SBC",
+        "cylinders": 2,
+        "displacement_cc": 249,
+        "power_hp": 45,
+        "power_kw": 33.1,
+        "torque_nm": 37.3,
+        "cooling": "Liquide",
+        "transmission": null,
+        "gears": 6,
+        "starting": null,
+        "top_speed_kmh": null,
+        "weight_kg": 128,
+        "chassis": null,
+        "brakes": null,
+        "length_mm": null,
+        "width_mm": null,
+        "height_mm": null,
+        "wheelbase_mm": null
+      },
+      "production": {
+        "units_built": null,
+        "manufacturing_countries": [],
+        "type": null,
+        "period_note": null,
+        "notes": null
+      },
+      "source_ids": [
+        "source-27ca7333",
+        "source-a955299e",
+        "source-f280b1b9"
+      ],
+      "evidence": [
+        {
+          "id": "evidence-e9e3e582",
+          "field_path": "documented_construction",
+          "value": {
+            "year": 1988,
+            "earliest": null,
+            "latest": null,
+            "precision": "exact"
+          },
+          "source_ids": [
+            "source-27ca7333"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-a061deec",
+          "field_path": "specializations",
+          "value": [
+            "road"
+          ],
+          "source_ids": [
+            "source-27ca7333"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-b6e75466",
+          "field_path": "technical.displacement_cc",
+          "value": 249,
+          "source_ids": [
+            "source-27ca7333"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-90bb8b1c",
+          "field_path": "technical.cylinders",
+          "value": 2,
+          "source_ids": [
+            "source-27ca7333"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-64916617",
+          "field_path": "technical.engine_type",
+          "value": "V-twin à 90° deux-temps, cylindres SBC",
+          "source_ids": [
+            "source-27ca7333"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-646df963",
+          "field_path": "technical.cooling",
+          "value": "Liquide",
+          "source_ids": [
+            "source-27ca7333"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-e0941e24",
+          "field_path": "technical.power_hp",
+          "value": 45,
+          "source_ids": [
+            "source-27ca7333"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-f4e1dbce",
+          "field_path": "technical.power_kw",
+          "value": 33.1,
+          "source_ids": [
+            "source-27ca7333"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-815f28e8",
+          "field_path": "technical.torque_nm",
+          "value": 37.3,
+          "source_ids": [
+            "source-27ca7333"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-9036e87",
+          "field_path": "technical.weight_kg",
+          "value": 128,
+          "source_ids": [
+            "source-27ca7333"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-f647221f",
+          "field_path": "technical.gears",
+          "value": 6,
+          "source_ids": [
+            "source-27ca7333"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-d76f63b5",
+          "field_path": "name",
+          "value": "RGV250 Gamma — première génération VJ21",
+          "source_ids": [
+            "source-27ca7333"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-1f231f36",
+          "field_path": "manufacturer_id",
+          "value": "manufacturer-61894fc0",
+          "source_ids": [
+            "source-27ca7333"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-fdf5a3bd",
+          "field_path": "origin_country",
+          "value": "Japon",
+          "source_ids": [
+            "source-27ca7333"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-b802d5bf",
+          "field_path": "existence_verified",
+          "value": true,
+          "source_ids": [
+            "source-27ca7333"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-6e74fab0",
+          "field_path": "historical_status",
+          "value": "production",
+          "source_ids": [
+            "source-27ca7333"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-bf9bad0f",
+          "field_path": "category",
+          "value": "motorcycle",
+          "source_ids": [
+            "source-27ca7333"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-ad31c636",
+          "field_path": "subcategory",
+          "value": "gasoline",
+          "source_ids": [
+            "source-27ca7333"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-dcc75d2f",
+          "field_path": "propulsion",
+          "value": "gasoline",
+          "source_ids": [
+            "source-27ca7333"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        }
+      ],
+      "contradictions": [],
+      "justifications": [
+        {
+          "code": "scope_of_specifications",
+          "note": "Section 1988 uniquement : 249 cm³, bicylindre en V à 90° deux-temps/liquide, cylindres SBC, 45 PS/33,1 kW à 9500, 37,3 Nm à 8000, 128 kg À SEC et six rapports à cassette, cadre DC-ALBOX. Marché japonais de l’archive, pas puissance export universelle. Ne pas transférer 247 cm³/131 kg de RG250 Gamma parallèle 1983, 125 kg de Wolf nue, 70°/40 PS/134 kg/embrayage sec de RGV250SP 1996, VJ22/23 ou prototype GP. Premier prototype, présentation et bornes exactes inconnus.",
+          "source_ids": [
+            "source-27ca7333"
+          ]
+        }
+      ],
+      "relationships": [],
+      "confidence": {
+        "global": "A",
+        "dates": "A",
+        "technical": "A",
+        "production": "A"
+      },
+      "review": {
+        "status": "verified",
+        "reviewed_at": "2027-01-01",
+        "note": "Validation limitée aux faits renseignés et à l’identité de la version ; valeurs inconnues nulles, sources et dates indépendantes conservées."
+      },
+      "history": [
+        {
+          "at": "2027-01-01",
+          "action": "integrate_1988_1988",
+          "note": "Existence et version documentées avant insertion. Les fiches antérieures ne sont pas réécrites."
+        }
+      ],
+      "legacy": {
+        "id": "1988-suzuki-rgv250",
+        "brand": "Suzuki",
+        "model": "RGV250 Gamma — première génération VJ21",
+        "year": null,
+        "endYear": null,
+        "country": "Japon",
+        "category": "Vintage",
+        "description": "La Suzuki RGV250 Gamma de 1988 remplace l’architecture parallèle de la RG250 par un V-twin à 90 degrés. Ce moteur deux-temps de 249 cm³ s’associe à un cadre aluminium DC-ALBOX et à un carénage de sportive. La première VJ21 reste distincte des évolutions ultérieures et des machines de Grand Prix.",
+        "sourcePage": "https://www.globalsuzuki.com/motorcycle/smgs/digital-archive/2_bike/ss2_009.php",
+        "photo": {
+          "fileTitle": "File:SUZUKI Γ VJ21A.JPG",
+          "pageId": 26653575,
+          "sourceSha1": "54457692ae6382412ab52455c36c9fe707f67563",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/SUZUKI_%CE%93_VJ21A.JPG/960px-SUZUKI_%CE%93_VJ21A.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7c/SUZUKI_%CE%93_VJ21A.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:SUZUKI_%CE%93_VJ21A.JPG",
+          "author": "Shohei ninomiya",
+          "attribution": "",
+          "creditLine": "Own work",
+          "width": 2400,
+          "height": 1600,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "checkedAt": "2027-01-01T19:51:33.725122+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7c/SUZUKI_%CE%93_VJ21A.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2027-01-01T19:51:33.725122+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1988-suzuki-rgv250-958f965a5cad-480.webp",
+            "800": "/images/1988-suzuki-rgv250-958f965a5cad-800.webp",
+            "1600": "/images/1988-suzuki-rgv250-958f965a5cad-1600.webp"
+          },
+          "image": "/images/1988-suzuki-rgv250-958f965a5cad-1600.webp",
+          "match": "approximate",
+          "reviewNote": "RGV250 Gamma VJ21A par Shohei ninomiya, vue latérale entière noire. Millésime, marché et état de chaque pièce non certifiés ; bulle et autocollants/équipement actuels ne prouvent pas configuration japonaise de série 1988. Pas VJ22/23, Wolf nue ou RG250 parallèle.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2027-01-01"
+        },
+        "image": "/images/1988-suzuki-rgv250-958f965a5cad-1600.webp",
+        "gallery": [
+          {
+            "fileTitle": "File:Suzuki RGV250Γ 01.jpg",
+            "pageId": 4343757,
+            "sourceSha1": "07de9bd2086f6f56d3c76adff472615e24fd33f6",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Suzuki_RGV250%CE%93_01.jpg/960px-Suzuki_RGV250%CE%93_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/57/Suzuki_RGV250%CE%93_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:Suzuki_RGV250%CE%93_01.jpg",
+            "author": "Mike Schinkel",
+            "attribution": "",
+            "creditLine": "originally posted to Flickr as Barber Motorcycle Museum - Oct 22 2006 (92)",
+            "width": 1600,
+            "height": 1200,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY 2.0",
+              "url": "https://creativecommons.org/licenses/by/2.0/",
+              "shareAlike": false,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "checkedAt": "2027-01-01T19:51:33.725122+00:00",
+            "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/5/57/Suzuki_RGV250%CE%93_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "originalImportedAt": "2027-01-01T19:51:33.725122+00:00",
+            "mediaKind": "photo",
+            "local": {
+              "480": "/images/1988-suzuki-rgv250-485d7ca713b1-480.webp",
+              "800": "/images/1988-suzuki-rgv250-485d7ca713b1-800.webp",
+              "1600": "/images/1988-suzuki-rgv250-485d7ca713b1-1600.webp"
+            },
+            "image": "/images/1988-suzuki-rgv250-485d7ca713b1-1600.webp",
+            "match": "approximate",
+            "reviewNote": "RGV250 Gamma au Barber Motorcycle Museum, par Mike Schinkel, vue latérale entière de première allure avec fourche conventionnelle et deux échappements à droite. Année/marché précis non fournis ; galerie familiale sans transfert de chiffres ou d’équipement vers la VJ21 initiale japonaise.",
+            "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+            "reviewedAt": "2027-01-01"
+          }
+        ],
+        "photoStatus": "approximate",
+        "photoStatusNote": "RGV250 Gamma VJ21A par Shohei ninomiya, vue latérale entière noire. Millésime, marché et état de chaque pièce non certifiés ; bulle et autocollants/équipement actuels ne prouvent pas configuration japonaise de série 1988. Pas VJ22/23, Wolf nue ou RG250 parallèle."
+      },
+      "media": {
+        "photo": {
+          "fileTitle": "File:SUZUKI Γ VJ21A.JPG",
+          "pageId": 26653575,
+          "sourceSha1": "54457692ae6382412ab52455c36c9fe707f67563",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/SUZUKI_%CE%93_VJ21A.JPG/960px-SUZUKI_%CE%93_VJ21A.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7c/SUZUKI_%CE%93_VJ21A.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:SUZUKI_%CE%93_VJ21A.JPG",
+          "author": "Shohei ninomiya",
+          "attribution": "",
+          "creditLine": "Own work",
+          "width": 2400,
+          "height": 1600,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "checkedAt": "2027-01-01T19:51:33.725122+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7c/SUZUKI_%CE%93_VJ21A.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2027-01-01T19:51:33.725122+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1988-suzuki-rgv250-958f965a5cad-480.webp",
+            "800": "/images/1988-suzuki-rgv250-958f965a5cad-800.webp",
+            "1600": "/images/1988-suzuki-rgv250-958f965a5cad-1600.webp"
+          },
+          "image": "/images/1988-suzuki-rgv250-958f965a5cad-1600.webp",
+          "match": "approximate",
+          "reviewNote": "RGV250 Gamma VJ21A par Shohei ninomiya, vue latérale entière noire. Millésime, marché et état de chaque pièce non certifiés ; bulle et autocollants/équipement actuels ne prouvent pas configuration japonaise de série 1988. Pas VJ22/23, Wolf nue ou RG250 parallèle.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2027-01-01"
+        },
+        "gallery": [
+          {
+            "fileTitle": "File:Suzuki RGV250Γ 01.jpg",
+            "pageId": 4343757,
+            "sourceSha1": "07de9bd2086f6f56d3c76adff472615e24fd33f6",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Suzuki_RGV250%CE%93_01.jpg/960px-Suzuki_RGV250%CE%93_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/57/Suzuki_RGV250%CE%93_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:Suzuki_RGV250%CE%93_01.jpg",
+            "author": "Mike Schinkel",
+            "attribution": "",
+            "creditLine": "originally posted to Flickr as Barber Motorcycle Museum - Oct 22 2006 (92)",
+            "width": 1600,
+            "height": 1200,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY 2.0",
+              "url": "https://creativecommons.org/licenses/by/2.0/",
+              "shareAlike": false,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "checkedAt": "2027-01-01T19:51:33.725122+00:00",
+            "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/5/57/Suzuki_RGV250%CE%93_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "originalImportedAt": "2027-01-01T19:51:33.725122+00:00",
+            "mediaKind": "photo",
+            "local": {
+              "480": "/images/1988-suzuki-rgv250-485d7ca713b1-480.webp",
+              "800": "/images/1988-suzuki-rgv250-485d7ca713b1-800.webp",
+              "1600": "/images/1988-suzuki-rgv250-485d7ca713b1-1600.webp"
+            },
+            "image": "/images/1988-suzuki-rgv250-485d7ca713b1-1600.webp",
+            "match": "approximate",
+            "reviewNote": "RGV250 Gamma au Barber Motorcycle Museum, par Mike Schinkel, vue latérale entière de première allure avec fourche conventionnelle et deux échappements à droite. Année/marché précis non fournis ; galerie familiale sans transfert de chiffres ou d’équipement vers la VJ21 initiale japonaise.",
+            "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+            "reviewedAt": "2027-01-01"
+          }
+        ],
+        "photoStatus": "approximate",
+        "photoStatusNote": "RGV250 Gamma VJ21A par Shohei ninomiya, vue latérale entière noire. Millésime, marché et état de chaque pièce non certifiés ; bulle et autocollants/équipement actuels ne prouvent pas configuration japonaise de série 1988. Pas VJ22/23, Wolf nue ou RG250 parallèle."
+      },
+      "historical_manufacturer": null,
+      "documented_construction": {
+        "year": 1988,
+        "earliest": null,
+        "latest": null,
+        "precision": "exact",
+        "source_ids": [
+          "source-27ca7333"
+        ],
+        "confidence": "A",
+        "verified": true,
+        "note": "Modèle de série documenté pour 1988 ; premier prototype, vente et date de photo distingués."
+      }
+    },
+    {
+      "id": "1988-yamaha-tdr250",
+      "name": "TDR250 — première génération Twin Dirt Racer",
+      "aliases": [
+        "TDR 250",
+        "Twin Dirt Racer 250",
+        "Yamaha TDR250 — première génération Twin Dirt Racer"
+      ],
+      "manufacturer_id": "manufacturer-46c37742",
+      "brand_id": "brand-46c37742",
+      "origin_country": "Japon",
+      "category": "motorcycle",
+      "subcategory": "gasoline",
+      "propulsion": "gasoline",
+      "specializations": [
+        "road",
+        "off_road"
+      ],
+      "historical_status": "production",
+      "existence_verified": true,
+      "variant": null,
+      "edition": null,
+      "description": "La Yamaha TDR250 de 1988 combine une silhouette de trail avec un bicylindre deux-temps de 249 cm³ issu de la famille TZR. Son cadre double berceau et sa position de conduite haute sont pensés pour associer route et chemins. La moto de série est distinguée du prototype engagé au rallye des Pharaons.",
+      "dates": {
+        "design_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "patent_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "prototype_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "production_start_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "production_end_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "commercialization_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        }
+      },
+      "technical": {
+        "engine_type": "Bicylindre parallèle deux-temps",
+        "cylinders": 2,
+        "displacement_cc": 249,
+        "power_hp": 45,
+        "power_kw": 33.1,
+        "torque_nm": 35.3,
+        "cooling": "Liquide",
+        "transmission": null,
+        "gears": null,
+        "starting": null,
+        "top_speed_kmh": null,
+        "weight_kg": 134,
+        "chassis": null,
+        "brakes": null,
+        "length_mm": null,
+        "width_mm": null,
+        "height_mm": null,
+        "wheelbase_mm": null
+      },
+      "production": {
+        "units_built": null,
+        "manufacturing_countries": [],
+        "type": null,
+        "period_note": null,
+        "notes": null
+      },
+      "source_ids": [
+        "source-14ab635e",
+        "source-489b6971",
+        "source-660b209c"
+      ],
+      "evidence": [
+        {
+          "id": "evidence-a3fbc9af",
+          "field_path": "documented_construction",
+          "value": {
+            "year": 1988,
+            "earliest": null,
+            "latest": null,
+            "precision": "exact"
+          },
+          "source_ids": [
+            "source-14ab635e"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-5707f823",
+          "field_path": "specializations",
+          "value": [
+            "road",
+            "off_road"
+          ],
+          "source_ids": [
+            "source-14ab635e"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-9a9e077b",
+          "field_path": "technical.displacement_cc",
+          "value": 249,
+          "source_ids": [
+            "source-14ab635e"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-926e1e6d",
+          "field_path": "technical.cylinders",
+          "value": 2,
+          "source_ids": [
+            "source-14ab635e"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-8ccc5547",
+          "field_path": "technical.engine_type",
+          "value": "Bicylindre parallèle deux-temps",
+          "source_ids": [
+            "source-14ab635e"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-93e4718a",
+          "field_path": "technical.cooling",
+          "value": "Liquide",
+          "source_ids": [
+            "source-14ab635e"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-d35512d",
+          "field_path": "technical.power_hp",
+          "value": 45,
+          "source_ids": [
+            "source-14ab635e"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-38b2198f",
+          "field_path": "technical.power_kw",
+          "value": 33.1,
+          "source_ids": [
+            "source-14ab635e"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-ff6a62e5",
+          "field_path": "technical.torque_nm",
+          "value": 35.3,
+          "source_ids": [
+            "source-14ab635e"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-9b0299f",
+          "field_path": "technical.weight_kg",
+          "value": 134,
+          "source_ids": [
+            "source-14ab635e"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-cec7038b",
+          "field_path": "name",
+          "value": "TDR250 — première génération Twin Dirt Racer",
+          "source_ids": [
+            "source-14ab635e"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-a58ea7ee",
+          "field_path": "manufacturer_id",
+          "value": "manufacturer-46c37742",
+          "source_ids": [
+            "source-14ab635e"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-99048b26",
+          "field_path": "origin_country",
+          "value": "Japon",
+          "source_ids": [
+            "source-14ab635e"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-3df8099a",
+          "field_path": "existence_verified",
+          "value": true,
+          "source_ids": [
+            "source-14ab635e"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-e0b91ff3",
+          "field_path": "historical_status",
+          "value": "production",
+          "source_ids": [
+            "source-14ab635e"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-e4b7c4e",
+          "field_path": "category",
+          "value": "motorcycle",
+          "source_ids": [
+            "source-14ab635e"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-62f73711",
+          "field_path": "subcategory",
+          "value": "gasoline",
+          "source_ids": [
+            "source-14ab635e"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-517715de",
+          "field_path": "propulsion",
+          "value": "gasoline",
+          "source_ids": [
+            "source-14ab635e"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        }
+      ],
+      "contradictions": [],
+      "justifications": [
+        {
+          "code": "scope_of_specifications",
+          "note": "Notice Yamaha 1988 / Production Model : 249 cm³, bicylindre parallèle deux-temps à liquide, 45 PS/33,1 kW à 9500, 35,3 Nm à 8500, masse 134 kg NON QUALIFIÉE dans la notice anglaise. Ne pas la certifier à sec ou équipée sur ce seul texte. Prototype engagé et vainqueur de classe aux Pharaons avant lancement : pas année exacte du PREMIER prototype, champ inconnu. Masse à qualifier sur une brochure de version précise ; les seules notices rétrospectives ne fixent pas toutes les dates. Rapports et dates exactes de vente/fabrication inconnus. Pas TDR50/125, TZR carénée, préparation supermotard ou chiffres d’export supposés.",
+          "source_ids": [
+            "source-14ab635e"
+          ]
+        }
+      ],
+      "relationships": [],
+      "confidence": {
+        "global": "A",
+        "dates": "A",
+        "technical": "A",
+        "production": "A"
+      },
+      "review": {
+        "status": "verified",
+        "reviewed_at": "2027-01-01",
+        "note": "Validation limitée aux faits renseignés et à l’identité de la version ; valeurs inconnues nulles, sources et dates indépendantes conservées."
+      },
+      "history": [
+        {
+          "at": "2027-01-01",
+          "action": "integrate_1988_1988",
+          "note": "Existence et version documentées avant insertion. Les fiches antérieures ne sont pas réécrites."
+        }
+      ],
+      "legacy": {
+        "id": "1988-yamaha-tdr250",
+        "brand": "Yamaha",
+        "model": "TDR250 — première génération Twin Dirt Racer",
+        "year": null,
+        "endYear": null,
+        "country": "Japon",
+        "category": "Vintage",
+        "description": "La Yamaha TDR250 de 1988 combine une silhouette de trail avec un bicylindre deux-temps de 249 cm³ issu de la famille TZR. Son cadre double berceau et sa position de conduite haute sont pensés pour associer route et chemins. La moto de série est distinguée du prototype engagé au rallye des Pharaons.",
+        "sourcePage": "https://global.yamaha-motor.com/showroom/cp/collection/tdr250/",
+        "photo": {
+          "fileTitle": "File:Motodays 2015 105.JPG",
+          "pageId": 38772247,
+          "sourceSha1": "1c860b816db38b96099ec59cbed5a4fb3d8c84d9",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Motodays_2015_105.JPG/960px-Motodays_2015_105.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/46/Motodays_2015_105.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Motodays_2015_105.JPG",
+          "author": "Nicholas Gemini",
+          "attribution": "",
+          "creditLine": "Own work",
+          "width": 4000,
+          "height": 3000,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "checkedAt": "2027-01-01T19:51:33.725122+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/4/46/Motodays_2015_105.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2027-01-01T19:51:33.725122+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1988-yamaha-tdr250-afc9f7bcd0cd-480.webp",
+            "800": "/images/1988-yamaha-tdr250-afc9f7bcd0cd-800.webp",
+            "1600": "/images/1988-yamaha-tdr250-afc9f7bcd0cd-1600.webp"
+          },
+          "image": "/images/1988-yamaha-tdr250-afc9f7bcd0cd-1600.webp",
+          "match": "approximate",
+          "reviewNote": "Yamaha TDR250 bleue en exposition Motodays 2015, par Nicholas Gemini, vue entière de trois quarts et catégorie Commons TDR250. Millésime et marché non certifiés ; ne prouve pas la configuration japonaise initiale, les chiffres de masse ou les rapports. Pas TDR125/50, TZR carénée ou prototype de rallye.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2027-01-01"
+        },
+        "image": "/images/1988-yamaha-tdr250-afc9f7bcd0cd-1600.webp",
+        "gallery": [
+          {
+            "fileTitle": "File:Yamaha TDR250.jpg",
+            "pageId": 4418739,
+            "sourceSha1": "5151c49113be1da2e31f6271b9cdc33724fdd8eb",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Yamaha_TDR250.jpg/960px-Yamaha_TDR250.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Yamaha_TDR250.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:Yamaha_TDR250.jpg",
+            "author": "Il cacciatore at English Wikipedia",
+            "attribution": "",
+            "creditLine": "Own work Transferred from en.wikipedia to Commons by Quatro Valvole using CommonsHelper .",
+            "width": 1103,
+            "height": 965,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY-SA 2.5",
+              "url": "https://creativecommons.org/licenses/by-sa/2.5/",
+              "shareAlike": true,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "checkedAt": "2027-01-01T19:51:33.725122+00:00",
+            "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Yamaha_TDR250.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "originalImportedAt": "2027-01-01T19:51:33.725122+00:00",
+            "mediaKind": "photo",
+            "local": {
+              "480": "/images/1988-yamaha-tdr250-915bcf444f4e-480.webp",
+              "800": "/images/1988-yamaha-tdr250-915bcf444f4e-800.webp",
+              "1600": "/images/1988-yamaha-tdr250-915bcf444f4e-1600.webp"
+            },
+            "image": "/images/1988-yamaha-tdr250-915bcf444f4e-1600.webp",
+            "match": "approximate",
+            "reviewNote": "TDR250 donnée 1990 par Il cacciatore, propriétaire et photographe déclaré. Autre millésime que 1988 ; vue entière de trois quarts, équipement et pneumatiques actuels non certifiés comme originaux. Galerie de famille, image 1103 × 965 px non agrandie.",
+            "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+            "reviewedAt": "2027-01-01"
+          }
+        ],
+        "photoStatus": "approximate",
+        "photoStatusNote": "Yamaha TDR250 bleue en exposition Motodays 2015, par Nicholas Gemini, vue entière de trois quarts et catégorie Commons TDR250. Millésime et marché non certifiés ; ne prouve pas la configuration japonaise initiale, les chiffres de masse ou les rapports. Pas TDR125/50, TZR carénée ou prototype de rallye."
+      },
+      "media": {
+        "photo": {
+          "fileTitle": "File:Motodays 2015 105.JPG",
+          "pageId": 38772247,
+          "sourceSha1": "1c860b816db38b96099ec59cbed5a4fb3d8c84d9",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Motodays_2015_105.JPG/960px-Motodays_2015_105.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/46/Motodays_2015_105.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Motodays_2015_105.JPG",
+          "author": "Nicholas Gemini",
+          "attribution": "",
+          "creditLine": "Own work",
+          "width": 4000,
+          "height": 3000,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "checkedAt": "2027-01-01T19:51:33.725122+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/4/46/Motodays_2015_105.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2027-01-01T19:51:33.725122+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1988-yamaha-tdr250-afc9f7bcd0cd-480.webp",
+            "800": "/images/1988-yamaha-tdr250-afc9f7bcd0cd-800.webp",
+            "1600": "/images/1988-yamaha-tdr250-afc9f7bcd0cd-1600.webp"
+          },
+          "image": "/images/1988-yamaha-tdr250-afc9f7bcd0cd-1600.webp",
+          "match": "approximate",
+          "reviewNote": "Yamaha TDR250 bleue en exposition Motodays 2015, par Nicholas Gemini, vue entière de trois quarts et catégorie Commons TDR250. Millésime et marché non certifiés ; ne prouve pas la configuration japonaise initiale, les chiffres de masse ou les rapports. Pas TDR125/50, TZR carénée ou prototype de rallye.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2027-01-01"
+        },
+        "gallery": [
+          {
+            "fileTitle": "File:Yamaha TDR250.jpg",
+            "pageId": 4418739,
+            "sourceSha1": "5151c49113be1da2e31f6271b9cdc33724fdd8eb",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Yamaha_TDR250.jpg/960px-Yamaha_TDR250.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Yamaha_TDR250.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:Yamaha_TDR250.jpg",
+            "author": "Il cacciatore at English Wikipedia",
+            "attribution": "",
+            "creditLine": "Own work Transferred from en.wikipedia to Commons by Quatro Valvole using CommonsHelper .",
+            "width": 1103,
+            "height": 965,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY-SA 2.5",
+              "url": "https://creativecommons.org/licenses/by-sa/2.5/",
+              "shareAlike": true,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "checkedAt": "2027-01-01T19:51:33.725122+00:00",
+            "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Yamaha_TDR250.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "originalImportedAt": "2027-01-01T19:51:33.725122+00:00",
+            "mediaKind": "photo",
+            "local": {
+              "480": "/images/1988-yamaha-tdr250-915bcf444f4e-480.webp",
+              "800": "/images/1988-yamaha-tdr250-915bcf444f4e-800.webp",
+              "1600": "/images/1988-yamaha-tdr250-915bcf444f4e-1600.webp"
+            },
+            "image": "/images/1988-yamaha-tdr250-915bcf444f4e-1600.webp",
+            "match": "approximate",
+            "reviewNote": "TDR250 donnée 1990 par Il cacciatore, propriétaire et photographe déclaré. Autre millésime que 1988 ; vue entière de trois quarts, équipement et pneumatiques actuels non certifiés comme originaux. Galerie de famille, image 1103 × 965 px non agrandie.",
+            "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+            "reviewedAt": "2027-01-01"
+          }
+        ],
+        "photoStatus": "approximate",
+        "photoStatusNote": "Yamaha TDR250 bleue en exposition Motodays 2015, par Nicholas Gemini, vue entière de trois quarts et catégorie Commons TDR250. Millésime et marché non certifiés ; ne prouve pas la configuration japonaise initiale, les chiffres de masse ou les rapports. Pas TDR125/50, TZR carénée ou prototype de rallye."
+      },
+      "historical_manufacturer": null,
+      "documented_construction": {
+        "year": 1988,
+        "earliest": null,
+        "latest": null,
+        "precision": "exact",
+        "source_ids": [
+          "source-14ab635e"
+        ],
+        "confidence": "A",
+        "verified": true,
+        "note": "Modèle de série documenté pour 1988 ; premier prototype, vente et date de photo distingués."
+      }
     }
   ],
   "manufacturers": [
@@ -198252,6 +200352,228 @@
         "1987-kawasaki-klr650:media"
       ],
       "notes": "Droits et identification du fichier, pas une preuve des spécifications mécaniques."
+    },
+    {
+      "id": "source-dfa5856",
+      "url": "https://global.honda/jp/news/1988/2880512a.html",
+      "title": "Honda — Africa Twin RD03 japonaise, annonce 12 mai 1988 et vente 20 mai",
+      "organization": "Honda Motor",
+      "author": null,
+      "published_at": "1988-05-12",
+      "consulted_at": "2027-01-01",
+      "reliability": "A",
+      "type": "archive",
+      "confirmed_fields": [
+        "1988-honda-xrv650:documented_construction",
+        "1988-honda-xrv650:specializations",
+        "1988-honda-xrv650:dates.commercialization_year",
+        "1988-honda-xrv650:technical.displacement_cc",
+        "1988-honda-xrv650:technical.cylinders",
+        "1988-honda-xrv650:technical.engine_type",
+        "1988-honda-xrv650:technical.cooling",
+        "1988-honda-xrv650:technical.power_hp",
+        "1988-honda-xrv650:technical.weight_kg",
+        "1988-honda-xrv650:technical.gears",
+        "1988-honda-xrv650:technical.starting",
+        "1988-honda-xrv650:name",
+        "1988-honda-xrv650:manufacturer_id",
+        "1988-honda-xrv650:origin_country",
+        "1988-honda-xrv650:existence_verified",
+        "1988-honda-xrv650:historical_status",
+        "1988-honda-xrv650:category",
+        "1988-honda-xrv650:subcategory",
+        "1988-honda-xrv650:propulsion"
+      ],
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    {
+      "id": "source-b8d4ee86",
+      "title": "File:Honda Africatwin.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Honda_Africatwin.jpg",
+      "author": "Rikita",
+      "organization": "Wikimedia Commons",
+      "published_at": null,
+      "consulted_at": "2027-01-01T19:51:33.725122+00:00",
+      "type": "iconographic",
+      "reliability": "C",
+      "confirmed_fields": [
+        "1988-honda-xrv650:media"
+      ],
+      "notes": "Droits et identification du fichier, pas une preuve des spécifications mécaniques."
+    },
+    {
+      "id": "source-9d6c0479",
+      "url": "https://global.honda/jp/news/1988/4880408.html",
+      "title": "Honda — seul tableau moto Gold Wing SC22 importée au Japon, 8 avril 1988",
+      "organization": "Honda Motor",
+      "author": null,
+      "published_at": "1988-04-08",
+      "consulted_at": "2027-01-01",
+      "reliability": "A",
+      "type": "archive",
+      "confirmed_fields": [
+        "1988-honda-gl1500:documented_construction",
+        "1988-honda-gl1500:specializations",
+        "1988-honda-gl1500:dates.commercialization_year",
+        "1988-honda-gl1500:technical.displacement_cc",
+        "1988-honda-gl1500:technical.cylinders",
+        "1988-honda-gl1500:technical.engine_type",
+        "1988-honda-gl1500:technical.cooling",
+        "1988-honda-gl1500:technical.power_hp",
+        "1988-honda-gl1500:technical.weight_kg",
+        "1988-honda-gl1500:technical.gears",
+        "1988-honda-gl1500:technical.starting",
+        "1988-honda-gl1500:name",
+        "1988-honda-gl1500:manufacturer_id",
+        "1988-honda-gl1500:origin_country",
+        "1988-honda-gl1500:existence_verified",
+        "1988-honda-gl1500:historical_status",
+        "1988-honda-gl1500:category",
+        "1988-honda-gl1500:subcategory",
+        "1988-honda-gl1500:propulsion"
+      ],
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    {
+      "id": "source-f88f9490",
+      "title": "File:Honda GL1500 Gold Wing.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Honda_GL1500_Gold_Wing.jpg",
+      "author": "Rikita",
+      "organization": "Wikimedia Commons",
+      "published_at": null,
+      "consulted_at": "2027-01-01T19:51:33.725122+00:00",
+      "type": "iconographic",
+      "reliability": "C",
+      "confirmed_fields": [
+        "1988-honda-gl1500:media"
+      ],
+      "notes": "Droits et identification du fichier, pas une preuve des spécifications mécaniques."
+    },
+    {
+      "id": "source-27ca7333",
+      "url": "https://www.globalsuzuki.com/motorcycle/smgs/digital-archive/2_bike/ss2_009.php",
+      "title": "Suzuki Digital Archive — seule section RGV250 Gamma japonaise de 1988",
+      "organization": "Suzuki Motor Corporation",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2027-01-01",
+      "reliability": "A",
+      "type": "archive",
+      "review_revision": "historical-1988-rgv250",
+      "confirmed_fields": [
+        "1988-suzuki-rgv250:documented_construction",
+        "1988-suzuki-rgv250:specializations",
+        "1988-suzuki-rgv250:technical.displacement_cc",
+        "1988-suzuki-rgv250:technical.cylinders",
+        "1988-suzuki-rgv250:technical.engine_type",
+        "1988-suzuki-rgv250:technical.cooling",
+        "1988-suzuki-rgv250:technical.power_hp",
+        "1988-suzuki-rgv250:technical.power_kw",
+        "1988-suzuki-rgv250:technical.torque_nm",
+        "1988-suzuki-rgv250:technical.weight_kg",
+        "1988-suzuki-rgv250:technical.gears",
+        "1988-suzuki-rgv250:name",
+        "1988-suzuki-rgv250:manufacturer_id",
+        "1988-suzuki-rgv250:origin_country",
+        "1988-suzuki-rgv250:existence_verified",
+        "1988-suzuki-rgv250:historical_status",
+        "1988-suzuki-rgv250:category",
+        "1988-suzuki-rgv250:subcategory",
+        "1988-suzuki-rgv250:propulsion"
+      ],
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    {
+      "id": "source-a955299e",
+      "title": "File:SUZUKI Γ VJ21A.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:SUZUKI_%CE%93_VJ21A.JPG",
+      "author": "Shohei ninomiya",
+      "organization": "Wikimedia Commons",
+      "published_at": null,
+      "consulted_at": "2027-01-01T19:51:33.725122+00:00",
+      "type": "iconographic",
+      "reliability": "C",
+      "confirmed_fields": [
+        "1988-suzuki-rgv250:media"
+      ],
+      "notes": "Droits et identification du fichier, pas une preuve des spécifications mécaniques."
+    },
+    {
+      "id": "source-f280b1b9",
+      "title": "File:Suzuki RGV250Γ 01.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Suzuki_RGV250%CE%93_01.jpg",
+      "author": "Mike Schinkel",
+      "organization": "Wikimedia Commons",
+      "published_at": null,
+      "consulted_at": "2027-01-01T19:51:33.725122+00:00",
+      "type": "iconographic",
+      "reliability": "C",
+      "confirmed_fields": [
+        "1988-suzuki-rgv250:media"
+      ],
+      "notes": "Droits et identification du fichier, pas une preuve des spécifications mécaniques."
+    },
+    {
+      "id": "source-14ab635e",
+      "url": "https://global.yamaha-motor.com/showroom/cp/collection/tdr250/",
+      "title": "Yamaha Communication Plaza — TDR250 de série 1988, prototype de rallye distingué",
+      "organization": "Yamaha Motor",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2027-01-01",
+      "reliability": "A",
+      "type": "archive",
+      "confirmed_fields": [
+        "1988-yamaha-tdr250:documented_construction",
+        "1988-yamaha-tdr250:specializations",
+        "1988-yamaha-tdr250:technical.displacement_cc",
+        "1988-yamaha-tdr250:technical.cylinders",
+        "1988-yamaha-tdr250:technical.engine_type",
+        "1988-yamaha-tdr250:technical.cooling",
+        "1988-yamaha-tdr250:technical.power_hp",
+        "1988-yamaha-tdr250:technical.power_kw",
+        "1988-yamaha-tdr250:technical.torque_nm",
+        "1988-yamaha-tdr250:technical.weight_kg",
+        "1988-yamaha-tdr250:name",
+        "1988-yamaha-tdr250:manufacturer_id",
+        "1988-yamaha-tdr250:origin_country",
+        "1988-yamaha-tdr250:existence_verified",
+        "1988-yamaha-tdr250:historical_status",
+        "1988-yamaha-tdr250:category",
+        "1988-yamaha-tdr250:subcategory",
+        "1988-yamaha-tdr250:propulsion"
+      ],
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    {
+      "id": "source-489b6971",
+      "title": "File:Motodays 2015 105.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Motodays_2015_105.JPG",
+      "author": "Nicholas Gemini",
+      "organization": "Wikimedia Commons",
+      "published_at": null,
+      "consulted_at": "2027-01-01T19:51:33.725122+00:00",
+      "type": "iconographic",
+      "reliability": "C",
+      "confirmed_fields": [
+        "1988-yamaha-tdr250:media"
+      ],
+      "notes": "Droits et identification du fichier, pas une preuve des spécifications mécaniques."
+    },
+    {
+      "id": "source-660b209c",
+      "title": "File:Yamaha TDR250.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Yamaha_TDR250.jpg",
+      "author": "Il cacciatore at English Wikipedia",
+      "organization": "Wikimedia Commons",
+      "published_at": null,
+      "consulted_at": "2027-01-01T19:51:33.725122+00:00",
+      "type": "iconographic",
+      "reliability": "C",
+      "confirmed_fields": [
+        "1988-yamaha-tdr250:media"
+      ],
+      "notes": "Droits et identification du fichier, pas une preuve des spécifications mécaniques."
     }
   ],
   "redirects": {},
@@ -201576,6 +203898,41 @@
         "construction-1987-1985-bmw-k75c"
       ],
       "note": "Continuités de construction documentées, sans réécrire les fiches antérieures."
+    },
+    {
+      "at": "2027-01-01T19:51:55.809Z",
+      "action": "insert_vehicle",
+      "vehicle_id": "1988-honda-xrv650"
+    },
+    {
+      "at": "2027-01-01T19:51:55.866Z",
+      "action": "insert_vehicle",
+      "vehicle_id": "1988-honda-gl1500"
+    },
+    {
+      "at": "2027-01-01T19:51:55.923Z",
+      "action": "insert_vehicle",
+      "vehicle_id": "1988-suzuki-rgv250"
+    },
+    {
+      "at": "2027-01-01T19:51:55.988Z",
+      "action": "insert_vehicle",
+      "vehicle_id": "1988-yamaha-tdr250"
+    },
+    {
+      "at": "2027-01-01",
+      "action": "append_research_batch",
+      "batch_id": "historical-1988-v1",
+      "note": "6 références de travail ; les entrées non documentées sont des candidates séparées, pas des véhicules validés."
+    },
+    {
+      "at": "2027-01-01",
+      "action": "append_annual_construction",
+      "attestation_ids": [
+        "construction-1988-1983-bmw-k100",
+        "construction-1988-1985-bmw-k75c"
+      ],
+      "note": "Continuités de construction documentées, sans réécrire les fiches antérieures."
     }
   ],
   "legacy_archive": [
@@ -202812,7 +205169,7 @@
       "photoStatusNote": "Document ancien du projet Butler, daté vers 1885 par Commons ; variante précoce, à distinguer de la construction documentée en 1888."
     }
   ],
-  "catalogue_release": "historical-1987-v1",
+  "catalogue_release": "historical-1988-v1",
   "research_batches": [
     {
       "id": "historical-1890-1900-v1",
@@ -333241,6 +335598,105 @@
           ]
         }
       ]
+    },
+    {
+      "id": "historical-1988-v1",
+      "title": "Inventaire annuel 1988",
+      "start": 1988,
+      "end": 1988,
+      "consulted_at": "2027-01-01",
+      "references": [
+        {
+          "reference": "001",
+          "name": "Honda Africa Twin XRV650 — première RD03 japonaise",
+          "requested_year": "1988",
+          "region": "Japon",
+          "decision": "added",
+          "assessment": "confirmed",
+          "vehicle_id": "1988-honda-xrv650",
+          "group": "motorcycle",
+          "note": "L’Africa Twin XRV650 apparaît en 1988 avec une silhouette inspirée des motos du Dakar. Son bicylindre en V de 647 cm³, son réservoir de 24 litres et son carénage la destinent aux longs parcours sur route et chemins. Cette RD03 reste distincte de la XRV750 déjà présente et de la NXR750 de compétition.",
+          "reviewed_at": "2027-01-01",
+          "source_ids": [
+            "source-dfa5856"
+          ]
+        },
+        {
+          "reference": "002",
+          "name": "Honda Gold Wing GL1500 — SC22 américaine importée au Japon",
+          "requested_year": "1988",
+          "region": "Japon",
+          "decision": "added",
+          "assessment": "confirmed",
+          "vehicle_id": "1988-honda-gl1500",
+          "group": "motorcycle",
+          "note": "La Gold Wing GL1500 du millésime 1988 adopte un six-cylindres à plat de 1520 cm³. Fabriquée en Ohio, elle est importée au Japon à partir d’avril 1988 et associe un vaste carénage, des bagages intégrés et une marche arrière électrique. Cette génération se distingue des Gold Wing à quatre cylindres et des futures GL1800.",
+          "reviewed_at": "2027-01-01",
+          "source_ids": [
+            "source-9d6c0479"
+          ]
+        },
+        {
+          "reference": "003",
+          "name": "Suzuki RGV250 Gamma — première génération VJ21",
+          "requested_year": "1988",
+          "region": "Japon",
+          "decision": "added",
+          "assessment": "confirmed",
+          "vehicle_id": "1988-suzuki-rgv250",
+          "group": "motorcycle",
+          "note": "La Suzuki RGV250 Gamma de 1988 remplace l’architecture parallèle de la RG250 par un V-twin à 90 degrés. Ce moteur deux-temps de 249 cm³ s’associe à un cadre aluminium DC-ALBOX et à un carénage de sportive. La première VJ21 reste distincte des évolutions ultérieures et des machines de Grand Prix.",
+          "reviewed_at": "2027-01-01",
+          "source_ids": [
+            "source-27ca7333"
+          ]
+        },
+        {
+          "reference": "004",
+          "name": "Yamaha TDR250 — première génération Twin Dirt Racer",
+          "requested_year": "1988",
+          "region": "Japon",
+          "decision": "added",
+          "assessment": "confirmed",
+          "vehicle_id": "1988-yamaha-tdr250",
+          "group": "motorcycle",
+          "note": "La Yamaha TDR250 de 1988 combine une silhouette de trail avec un bicylindre deux-temps de 249 cm³ issu de la famille TZR. Son cadre double berceau et sa position de conduite haute sont pensés pour associer route et chemins. La moto de série est distinguée du prototype engagé au rallye des Pharaons.",
+          "reviewed_at": "2027-01-01",
+          "source_ids": [
+            "source-14ab635e"
+          ]
+        },
+        {
+          "reference": "005",
+          "name": "K100 — première génération nue à deux soupapes",
+          "requested_year": "1988",
+          "region": "Allemagne",
+          "decision": "existing",
+          "assessment": "existing",
+          "vehicle_id": "1983-bmw-k100",
+          "group": "motorcycle",
+          "note": "Période vérifiée 1983–1990 comprenant 1988, sans nouvelle fiche ni caractéristiques initiales projetées.",
+          "reviewed_at": "2027-01-01",
+          "source_ids": [
+            "source-fef80d83"
+          ]
+        },
+        {
+          "reference": "006",
+          "name": "K75C — première version à carénage de phare",
+          "requested_year": "1988",
+          "region": "Allemagne",
+          "decision": "existing",
+          "assessment": "existing",
+          "vehicle_id": "1985-bmw-k75c",
+          "group": "motorcycle",
+          "note": "Période vérifiée 1985–1990 comprenant 1988, sans nouvelle fiche ni caractéristiques initiales projetées.",
+          "reviewed_at": "2027-01-01",
+          "source_ids": [
+            "source-b337fa3c"
+          ]
+        }
+      ]
     }
   ],
   "construction_attestations": [
@@ -343851,6 +346307,60 @@
         "road"
       ],
       "note": "Période vérifiée 1985–1990 comprenant 1987, sans nouvelle fiche ni caractéristiques initiales projetées.",
+      "recorded_at": "2027-01-01"
+    },
+    {
+      "id": "construction-1988-1983-bmw-k100",
+      "vehicle_id": "1983-bmw-k100",
+      "verified": true,
+      "date": {
+        "year": 1988,
+        "earliest": null,
+        "latest": null,
+        "precision": "exact",
+        "source_ids": [
+          "source-fef80d83"
+        ],
+        "confidence": "B",
+        "verified": true,
+        "note": "Période vérifiée 1983–1990 comprenant 1988, sans nouvelle fiche ni caractéristiques initiales projetées."
+      },
+      "source_ids": [
+        "source-fef80d83"
+      ],
+      "confidence": "B",
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "Période vérifiée 1983–1990 comprenant 1988, sans nouvelle fiche ni caractéristiques initiales projetées.",
+      "recorded_at": "2027-01-01"
+    },
+    {
+      "id": "construction-1988-1985-bmw-k75c",
+      "vehicle_id": "1985-bmw-k75c",
+      "verified": true,
+      "date": {
+        "year": 1988,
+        "earliest": null,
+        "latest": null,
+        "precision": "exact",
+        "source_ids": [
+          "source-b337fa3c"
+        ],
+        "confidence": "B",
+        "verified": true,
+        "note": "Période vérifiée 1985–1990 comprenant 1988, sans nouvelle fiche ni caractéristiques initiales projetées."
+      },
+      "source_ids": [
+        "source-b337fa3c"
+      ],
+      "confidence": "B",
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "Période vérifiée 1985–1990 comprenant 1988, sans nouvelle fiche ni caractéristiques initiales projetées.",
       "recorded_at": "2027-01-01"
     }
   ]

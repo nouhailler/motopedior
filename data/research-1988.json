@@ -1,0 +1,99 @@
+{
+  "id": "historical-1988-v1",
+  "title": "Inventaire annuel 1988",
+  "start": 1988,
+  "end": 1988,
+  "consulted_at": "2027-01-01",
+  "references": [
+    {
+      "reference": "001",
+      "name": "Honda Africa Twin XRV650 — première RD03 japonaise",
+      "requested_year": "1988",
+      "region": "Japon",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1988-honda-xrv650",
+      "group": "motorcycle",
+      "source_keys": [
+        "xrv650"
+      ],
+      "note": "L’Africa Twin XRV650 apparaît en 1988 avec une silhouette inspirée des motos du Dakar. Son bicylindre en V de 647 cm³, son réservoir de 24 litres et son carénage la destinent aux longs parcours sur route et chemins. Cette RD03 reste distincte de la XRV750 déjà présente et de la NXR750 de compétition.",
+      "reviewed_at": "2027-01-01"
+    },
+    {
+      "reference": "002",
+      "name": "Honda Gold Wing GL1500 — SC22 américaine importée au Japon",
+      "requested_year": "1988",
+      "region": "Japon",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1988-honda-gl1500",
+      "group": "motorcycle",
+      "source_keys": [
+        "gl1500"
+      ],
+      "note": "La Gold Wing GL1500 du millésime 1988 adopte un six-cylindres à plat de 1520 cm³. Fabriquée en Ohio, elle est importée au Japon à partir d’avril 1988 et associe un vaste carénage, des bagages intégrés et une marche arrière électrique. Cette génération se distingue des Gold Wing à quatre cylindres et des futures GL1800.",
+      "reviewed_at": "2027-01-01"
+    },
+    {
+      "reference": "003",
+      "name": "Suzuki RGV250 Gamma — première génération VJ21",
+      "requested_year": "1988",
+      "region": "Japon",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1988-suzuki-rgv250",
+      "group": "motorcycle",
+      "source_keys": [
+        "rgv250"
+      ],
+      "note": "La Suzuki RGV250 Gamma de 1988 remplace l’architecture parallèle de la RG250 par un V-twin à 90 degrés. Ce moteur deux-temps de 249 cm³ s’associe à un cadre aluminium DC-ALBOX et à un carénage de sportive. La première VJ21 reste distincte des évolutions ultérieures et des machines de Grand Prix.",
+      "reviewed_at": "2027-01-01"
+    },
+    {
+      "reference": "004",
+      "name": "Yamaha TDR250 — première génération Twin Dirt Racer",
+      "requested_year": "1988",
+      "region": "Japon",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1988-yamaha-tdr250",
+      "group": "motorcycle",
+      "source_keys": [
+        "tdr250"
+      ],
+      "note": "La Yamaha TDR250 de 1988 combine une silhouette de trail avec un bicylindre deux-temps de 249 cm³ issu de la famille TZR. Son cadre double berceau et sa position de conduite haute sont pensés pour associer route et chemins. La moto de série est distinguée du prototype engagé au rallye des Pharaons.",
+      "reviewed_at": "2027-01-01"
+    },
+    {
+      "reference": "005",
+      "name": "K100 — première génération nue à deux soupapes",
+      "requested_year": "1988",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1983-bmw-k100",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-fef80d83"
+      ],
+      "note": "Période vérifiée 1983–1990 comprenant 1988, sans nouvelle fiche ni caractéristiques initiales projetées.",
+      "reviewed_at": "2027-01-01"
+    },
+    {
+      "reference": "006",
+      "name": "K75C — première version à carénage de phare",
+      "requested_year": "1988",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1985-bmw-k75c",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-b337fa3c"
+      ],
+      "note": "Période vérifiée 1985–1990 comprenant 1988, sans nouvelle fiche ni caractéristiques initiales projetées.",
+      "reviewed_at": "2027-01-01"
+    }
+  ]
+}
