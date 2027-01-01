@@ -165976,6 +165976,2072 @@
         "verified": true,
         "note": "Modèle de série documenté pour 1983, sans déduire un premier prototype."
       }
+    },
+    {
+      "id": "1984-honda-ns250r",
+      "name": "NS250R — première génération MC11",
+      "aliases": [
+        "NS 250 R",
+        "NS250R MC11",
+        "Honda NS250R — première génération MC11"
+      ],
+      "manufacturer_id": "manufacturer-bb251b59",
+      "brand_id": "brand-bb251b59",
+      "origin_country": "Japon",
+      "category": "motorcycle",
+      "subcategory": "gasoline",
+      "propulsion": "gasoline",
+      "specializations": [
+        "road"
+      ],
+      "historical_status": "production",
+      "existence_verified": true,
+      "variant": null,
+      "edition": null,
+      "description": "La Honda NS250R est commercialisée au Japon en mai 1984. Son bicylindre deux-temps à liquide de 249 cm³ s’associe à un cadre aluminium et à un carénage intégral. L’échappement ATAC et la suspension Pro-Link accompagnent une machine distincte de la NS250F à cadre acier et des NSR250 ultérieures.",
+      "dates": {
+        "design_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "patent_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "prototype_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "production_start_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "production_end_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "commercialization_year": {
+          "year": 1984,
+          "earliest": null,
+          "latest": null,
+          "precision": "exact",
+          "source_ids": [
+            "source-77d934f8"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "Date de commercialisation indépendante de la construction de cet exemplaire."
+        }
+      },
+      "technical": {
+        "engine_type": "Bicylindre en V à 90 degrés deux-temps, ATAC",
+        "cylinders": 2,
+        "displacement_cc": 249,
+        "power_hp": 45,
+        "power_kw": null,
+        "torque_nm": null,
+        "cooling": "Liquide",
+        "transmission": null,
+        "gears": 6,
+        "starting": "Kick",
+        "top_speed_kmh": null,
+        "weight_kg": 144,
+        "chassis": null,
+        "brakes": null,
+        "length_mm": null,
+        "width_mm": null,
+        "height_mm": null,
+        "wheelbase_mm": null
+      },
+      "production": {
+        "units_built": null,
+        "manufacturing_countries": [],
+        "type": null,
+        "period_note": null,
+        "notes": null
+      },
+      "source_ids": [
+        "source-77d934f8",
+        "source-eb83f01e"
+      ],
+      "evidence": [
+        {
+          "id": "evidence-e31b6185",
+          "field_path": "documented_construction",
+          "value": {
+            "year": 1984,
+            "earliest": null,
+            "latest": null,
+            "precision": "exact"
+          },
+          "source_ids": [
+            "source-77d934f8"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-d4cf9a55",
+          "field_path": "specializations",
+          "value": [
+            "road"
+          ],
+          "source_ids": [
+            "source-77d934f8"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-18ee75d6",
+          "field_path": "dates.commercialization_year",
+          "value": {
+            "year": 1984,
+            "precision": "exact"
+          },
+          "source_ids": [
+            "source-77d934f8"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-87a2e0d5",
+          "field_path": "technical.displacement_cc",
+          "value": 249,
+          "source_ids": [
+            "source-77d934f8"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-c234da5f",
+          "field_path": "technical.cylinders",
+          "value": 2,
+          "source_ids": [
+            "source-77d934f8"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-1959d20f",
+          "field_path": "technical.engine_type",
+          "value": "Bicylindre en V à 90 degrés deux-temps, ATAC",
+          "source_ids": [
+            "source-77d934f8"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-196de4ec",
+          "field_path": "technical.cooling",
+          "value": "Liquide",
+          "source_ids": [
+            "source-77d934f8"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-9fcd5feb",
+          "field_path": "technical.power_hp",
+          "value": 45,
+          "source_ids": [
+            "source-77d934f8"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-4a28c7da",
+          "field_path": "technical.weight_kg",
+          "value": 144,
+          "source_ids": [
+            "source-77d934f8"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-ddcb65e8",
+          "field_path": "technical.gears",
+          "value": 6,
+          "source_ids": [
+            "source-77d934f8"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-b859a874",
+          "field_path": "technical.starting",
+          "value": "Kick",
+          "source_ids": [
+            "source-77d934f8"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-266359a",
+          "field_path": "name",
+          "value": "NS250R — première génération MC11",
+          "source_ids": [
+            "source-77d934f8"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-dd03d004",
+          "field_path": "manufacturer_id",
+          "value": "manufacturer-bb251b59",
+          "source_ids": [
+            "source-77d934f8"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-182deb60",
+          "field_path": "origin_country",
+          "value": "Japon",
+          "source_ids": [
+            "source-77d934f8"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-28b829a0",
+          "field_path": "existence_verified",
+          "value": true,
+          "source_ids": [
+            "source-77d934f8"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-313f42cd",
+          "field_path": "historical_status",
+          "value": "production",
+          "source_ids": [
+            "source-77d934f8"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-dca8b468",
+          "field_path": "category",
+          "value": "motorcycle",
+          "source_ids": [
+            "source-77d934f8"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-29459eb",
+          "field_path": "subcategory",
+          "value": "gasoline",
+          "source_ids": [
+            "source-77d934f8"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-43a1550",
+          "field_path": "propulsion",
+          "value": "gasoline",
+          "source_ids": [
+            "source-77d934f8"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        }
+      ],
+      "contradictions": [],
+      "justifications": [
+        {
+          "code": "scope_of_specifications",
+          "note": "Communiqué japonais : annonce 25 avril, vente 25 mai 1984. Tableau F/R : 249 cm³, V2 à 90 degrés deux-temps à liquide, 45 PS, six rapports, kick ; masse commune 144 kg À SEC, distincte de 161 kg en ordre de marche. Couple source 3,6 kg-m non converti, kW inconnus. NS250R : cadre ALUMINIUM, carénage intégral, carburateur TA06 ; ne pas copier cadre acier/carburateur TA07 de la F. ATAC distinct de YPVS ; pas de V3 MVX/NS500 usine ni de NSR250 MC16 et suivantes transférés. Prototype et bornes de production inconnus.",
+          "source_ids": [
+            "source-77d934f8"
+          ]
+        }
+      ],
+      "relationships": [],
+      "confidence": {
+        "global": "A",
+        "dates": "A",
+        "technical": "A",
+        "production": "A"
+      },
+      "review": {
+        "status": "verified",
+        "reviewed_at": "2026-12-31",
+        "note": "Validation limitée aux faits renseignés et à l’identité de la version ; valeurs inconnues nulles, sources et dates indépendantes conservées."
+      },
+      "history": [
+        {
+          "at": "2026-12-31",
+          "action": "integrate_1984_1984",
+          "note": "Existence et version documentées avant insertion. Les fiches antérieures ne sont pas réécrites."
+        }
+      ],
+      "legacy": {
+        "id": "1984-honda-ns250r",
+        "brand": "Honda",
+        "model": "NS250R — première génération MC11",
+        "year": null,
+        "endYear": null,
+        "country": "Japon",
+        "category": "Vintage",
+        "description": "La Honda NS250R est commercialisée au Japon en mai 1984. Son bicylindre deux-temps à liquide de 249 cm³ s’associe à un cadre aluminium et à un carénage intégral. L’échappement ATAC et la suspension Pro-Link accompagnent une machine distincte de la NS250F à cadre acier et des NSR250 ultérieures.",
+        "sourcePage": "https://global.honda/jp/news/1984/2840425.html",
+        "photo": {
+          "fileTitle": "File:Honda NS250R.jpg",
+          "pageId": 13379993,
+          "sourceSha1": "08323389ec32d3ba0a22694f2339bdda92484276",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Honda_NS250R.jpg/960px-Honda_NS250R.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Honda_NS250R.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Honda_NS250R.jpg",
+          "author": "Rikita",
+          "attribution": "",
+          "creditLine": "Own work",
+          "width": 1500,
+          "height": 1129,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "checkedAt": "2026-12-31T17:02:55.347989+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Honda_NS250R.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2026-12-31T17:02:55.347989+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1984-honda-ns250r-676c823fd06d-480.webp",
+            "800": "/images/1984-honda-ns250r-676c823fd06d-800.webp",
+            "1600": "/images/1984-honda-ns250r-676c823fd06d-1600.webp"
+          },
+          "image": "/images/1984-honda-ns250r-676c823fd06d-1600.webp",
+          "match": "exact",
+          "reviewNote": "Honda NS250R donnée 1984, par Rikita, vue entière de trois quarts au musée. Version R carénée à cadre aluminium ; autres motos en arrière-plan conservées. Pas NS250F à cadre acier, NSR250 ou V3 MVX/NS500 ; chaque pièce/restauration non certifiée.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2026-12-31"
+        },
+        "image": "/images/1984-honda-ns250r-676c823fd06d-1600.webp",
+        "gallery": [],
+        "photoStatus": "exact",
+        "photoStatusNote": "Honda NS250R donnée 1984, par Rikita, vue entière de trois quarts au musée. Version R carénée à cadre aluminium ; autres motos en arrière-plan conservées. Pas NS250F à cadre acier, NSR250 ou V3 MVX/NS500 ; chaque pièce/restauration non certifiée."
+      },
+      "media": {
+        "photo": {
+          "fileTitle": "File:Honda NS250R.jpg",
+          "pageId": 13379993,
+          "sourceSha1": "08323389ec32d3ba0a22694f2339bdda92484276",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Honda_NS250R.jpg/960px-Honda_NS250R.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Honda_NS250R.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Honda_NS250R.jpg",
+          "author": "Rikita",
+          "attribution": "",
+          "creditLine": "Own work",
+          "width": 1500,
+          "height": 1129,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "checkedAt": "2026-12-31T17:02:55.347989+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Honda_NS250R.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2026-12-31T17:02:55.347989+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1984-honda-ns250r-676c823fd06d-480.webp",
+            "800": "/images/1984-honda-ns250r-676c823fd06d-800.webp",
+            "1600": "/images/1984-honda-ns250r-676c823fd06d-1600.webp"
+          },
+          "image": "/images/1984-honda-ns250r-676c823fd06d-1600.webp",
+          "match": "exact",
+          "reviewNote": "Honda NS250R donnée 1984, par Rikita, vue entière de trois quarts au musée. Version R carénée à cadre aluminium ; autres motos en arrière-plan conservées. Pas NS250F à cadre acier, NSR250 ou V3 MVX/NS500 ; chaque pièce/restauration non certifiée.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2026-12-31"
+        },
+        "gallery": [],
+        "photoStatus": "exact",
+        "photoStatusNote": "Honda NS250R donnée 1984, par Rikita, vue entière de trois quarts au musée. Version R carénée à cadre aluminium ; autres motos en arrière-plan conservées. Pas NS250F à cadre acier, NSR250 ou V3 MVX/NS500 ; chaque pièce/restauration non certifiée."
+      },
+      "historical_manufacturer": null,
+      "documented_construction": {
+        "year": 1984,
+        "earliest": null,
+        "latest": null,
+        "precision": "exact",
+        "source_ids": [
+          "source-77d934f8"
+        ],
+        "confidence": "A",
+        "verified": true,
+        "note": "Modèle de série documenté pour 1984 ; présentation, vente et premier prototype restent indépendants."
+      }
+    },
+    {
+      "id": "1984-suzuki-gsx750s",
+      "name": "GSX750S Katana — génération à phare escamotable",
+      "aliases": [
+        "GSX750S3",
+        "GSX 750 S Katana",
+        "750 Katana à phare escamotable",
+        "Suzuki GSX750S Katana — génération à phare escamotable"
+      ],
+      "manufacturer_id": "manufacturer-61894fc0",
+      "brand_id": "brand-61894fc0",
+      "origin_country": "Japon",
+      "category": "motorcycle",
+      "subcategory": "gasoline",
+      "propulsion": "gasoline",
+      "specializations": [
+        "road"
+      ],
+      "historical_status": "production",
+      "existence_verified": true,
+      "variant": null,
+      "edition": null,
+      "description": "La Suzuki GSX750S Katana change profondément de silhouette en 1984 avec un phare escamotable. Son quatre-cylindres à air de 747 cm³ et son cadre L-BOX privilégient la légèreté et l’aérodynamique. Cette génération reste distincte de la 750 de 1982 et de la Katana 1100 déjà présente dans le catalogue.",
+      "dates": {
+        "design_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "patent_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "prototype_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "production_start_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "production_end_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "commercialization_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        }
+      },
+      "technical": {
+        "engine_type": "Quatre cylindres en ligne quatre-temps DOHC quatre soupapes, TSCC",
+        "cylinders": 4,
+        "displacement_cc": 747,
+        "power_hp": 77,
+        "power_kw": 56.6,
+        "torque_nm": 62.8,
+        "cooling": "Air",
+        "transmission": null,
+        "gears": 5,
+        "starting": null,
+        "top_speed_kmh": null,
+        "weight_kg": 212,
+        "chassis": null,
+        "brakes": null,
+        "length_mm": null,
+        "width_mm": null,
+        "height_mm": null,
+        "wheelbase_mm": null
+      },
+      "production": {
+        "units_built": null,
+        "manufacturing_countries": [],
+        "type": null,
+        "period_note": null,
+        "notes": null
+      },
+      "source_ids": [
+        "source-7ab20ca9",
+        "source-fb954a96",
+        "source-c743d8b1"
+      ],
+      "evidence": [
+        {
+          "id": "evidence-6208bd67",
+          "field_path": "documented_construction",
+          "value": {
+            "year": 1984,
+            "earliest": null,
+            "latest": null,
+            "precision": "exact"
+          },
+          "source_ids": [
+            "source-7ab20ca9"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-bb3cb903",
+          "field_path": "specializations",
+          "value": [
+            "road"
+          ],
+          "source_ids": [
+            "source-7ab20ca9"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-923897a",
+          "field_path": "technical.displacement_cc",
+          "value": 747,
+          "source_ids": [
+            "source-7ab20ca9"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-bc2fa317",
+          "field_path": "technical.cylinders",
+          "value": 4,
+          "source_ids": [
+            "source-7ab20ca9"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-cdad821b",
+          "field_path": "technical.engine_type",
+          "value": "Quatre cylindres en ligne quatre-temps DOHC quatre soupapes, TSCC",
+          "source_ids": [
+            "source-7ab20ca9"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-fe60fbf7",
+          "field_path": "technical.cooling",
+          "value": "Air",
+          "source_ids": [
+            "source-7ab20ca9"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-1f591fe4",
+          "field_path": "technical.power_hp",
+          "value": 77,
+          "source_ids": [
+            "source-7ab20ca9"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-5faf6e9b",
+          "field_path": "technical.power_kw",
+          "value": 56.6,
+          "source_ids": [
+            "source-7ab20ca9"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-a96bc080",
+          "field_path": "technical.torque_nm",
+          "value": 62.8,
+          "source_ids": [
+            "source-7ab20ca9"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-db2041ea",
+          "field_path": "technical.weight_kg",
+          "value": 212,
+          "source_ids": [
+            "source-7ab20ca9"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-6e1470b3",
+          "field_path": "technical.gears",
+          "value": 5,
+          "source_ids": [
+            "source-7ab20ca9"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-4ab04fab",
+          "field_path": "name",
+          "value": "GSX750S Katana — génération à phare escamotable",
+          "source_ids": [
+            "source-7ab20ca9"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-8ebca847",
+          "field_path": "manufacturer_id",
+          "value": "manufacturer-61894fc0",
+          "source_ids": [
+            "source-7ab20ca9"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-9bf1c22a",
+          "field_path": "origin_country",
+          "value": "Japon",
+          "source_ids": [
+            "source-7ab20ca9"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-21460476",
+          "field_path": "existence_verified",
+          "value": true,
+          "source_ids": [
+            "source-7ab20ca9"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-9f0e18bf",
+          "field_path": "historical_status",
+          "value": "production",
+          "source_ids": [
+            "source-7ab20ca9"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-e14901ea",
+          "field_path": "category",
+          "value": "motorcycle",
+          "source_ids": [
+            "source-7ab20ca9"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-59019de5",
+          "field_path": "subcategory",
+          "value": "gasoline",
+          "source_ids": [
+            "source-7ab20ca9"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-b61f5ada",
+          "field_path": "propulsion",
+          "value": "gasoline",
+          "source_ids": [
+            "source-7ab20ca9"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        }
+      ],
+      "contradictions": [],
+      "justifications": [
+        {
+          "code": "scope_of_specifications",
+          "note": "Section 1984 seulement : 747 cm³ réels, quatre cylindres quatre-temps DOHC quatre soupapes à air, TSCC, 77 PS/56,6 kW, 62,8 Nm, cinq rapports, 212 kg À SEC. Phare escamotable, cadre L-BOX, fourche Positive Damping Forks (PDF). Ne pas copier 69 PS/222,5 kg de la section 1982 ni 1074 cm³/111 PS de GSX1100S 1981, GSX-R400 à liquide ou Katana moderne. Variante de génération explicitement distinguée, pas une nouvelle fiche de la Katana 1100 existante. Prototype, présentation et bornes exactes inconnus.",
+          "source_ids": [
+            "source-7ab20ca9"
+          ]
+        }
+      ],
+      "relationships": [],
+      "confidence": {
+        "global": "A",
+        "dates": "A",
+        "technical": "A",
+        "production": "A"
+      },
+      "review": {
+        "status": "verified",
+        "reviewed_at": "2026-12-31",
+        "note": "Validation limitée aux faits renseignés et à l’identité de la version ; valeurs inconnues nulles, sources et dates indépendantes conservées."
+      },
+      "history": [
+        {
+          "at": "2026-12-31",
+          "action": "integrate_1984_1984",
+          "note": "Existence et version documentées avant insertion. Les fiches antérieures ne sont pas réécrites."
+        }
+      ],
+      "legacy": {
+        "id": "1984-suzuki-gsx750s",
+        "brand": "Suzuki",
+        "model": "GSX750S Katana — génération à phare escamotable",
+        "year": null,
+        "endYear": null,
+        "country": "Japon",
+        "category": "Vintage",
+        "description": "La Suzuki GSX750S Katana change profondément de silhouette en 1984 avec un phare escamotable. Son quatre-cylindres à air de 747 cm³ et son cadre L-BOX privilégient la légèreté et l’aérodynamique. Cette génération reste distincte de la 750 de 1982 et de la Katana 1100 déjà présente dans le catalogue.",
+        "sourcePage": "https://www.globalsuzuki.com/motorcycle/smgs/digital-archive/2_bike/ss4_034.php",
+        "photo": {
+          "fileTitle": "File:Suzuki Katana 750.jpg",
+          "pageId": 6968817,
+          "sourceSha1": "de634186e1d76d49932f26c2d85eff4be7375991",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Suzuki_Katana_750.jpg/960px-Suzuki_Katana_750.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/67/Suzuki_Katana_750.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Suzuki_Katana_750.jpg",
+          "author": "Lee Carson from Edinburgh, Scotland",
+          "attribution": "",
+          "creditLine": "Suzuki Katana 750",
+          "width": 3732,
+          "height": 2756,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 2.0",
+            "url": "https://creativecommons.org/licenses/by-sa/2.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "checkedAt": "2026-12-31T17:02:55.347989+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/6/67/Suzuki_Katana_750.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2026-12-31T17:02:55.347989+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1984-suzuki-gsx750s-797a6a4bdfad-480.webp",
+            "800": "/images/1984-suzuki-gsx750s-797a6a4bdfad-800.webp",
+            "1600": "/images/1984-suzuki-gsx750s-797a6a4bdfad-1600.webp"
+          },
+          "image": "/images/1984-suzuki-gsx750s-797a6a4bdfad-1600.webp",
+          "match": "approximate",
+          "reviewNote": "Suzuki 750 Katana à phare escamotable selon sa légende, par Lee Carson. Vue entière de la génération GSX750S3 ; millésime précis non donné, peinture bleue, accessoires et habillage actuels non certifiés comme configuration 1984. Pas Katana 750 ancienne à deux amortisseurs ni GSX1100S.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2026-12-31"
+        },
+        "image": "/images/1984-suzuki-gsx750s-797a6a4bdfad-1600.webp",
+        "gallery": [
+          {
+            "fileTitle": "File:GSX750S3.jpg",
+            "pageId": 54216740,
+            "sourceSha1": "18a6232acf495897549da21d454e0219d402d5dc",
+            "thumbnailUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2a/GSX750S3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2a/GSX750S3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:GSX750S3.jpg",
+            "author": "磯部伸介",
+            "attribution": "",
+            "creditLine": "Own work",
+            "width": 720,
+            "height": 480,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY-SA 4.0",
+              "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+              "shareAlike": true,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "checkedAt": "2026-12-31T17:02:55.347989+00:00",
+            "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2a/GSX750S3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "originalImportedAt": "2026-12-31T17:02:55.347989+00:00",
+            "mediaKind": "photo",
+            "local": {
+              "480": "/images/1984-suzuki-gsx750s-f7ada5ca831c-480.webp",
+              "800": "/images/1984-suzuki-gsx750s-f7ada5ca831c-800.webp",
+              "1600": "/images/1984-suzuki-gsx750s-f7ada5ca831c-1600.webp"
+            },
+            "image": "/images/1984-suzuki-gsx750s-f7ada5ca831c-1600.webp",
+            "match": "approximate",
+            "reviewNote": "GSX750S3 par 磯部伸介, vue latérale entière sur fond neutre. Génération à phare escamotable fermé, exemplaire blanc sans millésime précis certifié. Original limité à 720 × 480 px, sans agrandissement ; pas preuve de première configuration 1984.",
+            "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+            "reviewedAt": "2026-12-31"
+          }
+        ],
+        "photoStatus": "approximate",
+        "photoStatusNote": "Suzuki 750 Katana à phare escamotable selon sa légende, par Lee Carson. Vue entière de la génération GSX750S3 ; millésime précis non donné, peinture bleue, accessoires et habillage actuels non certifiés comme configuration 1984. Pas Katana 750 ancienne à deux amortisseurs ni GSX1100S."
+      },
+      "media": {
+        "photo": {
+          "fileTitle": "File:Suzuki Katana 750.jpg",
+          "pageId": 6968817,
+          "sourceSha1": "de634186e1d76d49932f26c2d85eff4be7375991",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Suzuki_Katana_750.jpg/960px-Suzuki_Katana_750.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/67/Suzuki_Katana_750.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Suzuki_Katana_750.jpg",
+          "author": "Lee Carson from Edinburgh, Scotland",
+          "attribution": "",
+          "creditLine": "Suzuki Katana 750",
+          "width": 3732,
+          "height": 2756,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 2.0",
+            "url": "https://creativecommons.org/licenses/by-sa/2.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "checkedAt": "2026-12-31T17:02:55.347989+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/6/67/Suzuki_Katana_750.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2026-12-31T17:02:55.347989+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1984-suzuki-gsx750s-797a6a4bdfad-480.webp",
+            "800": "/images/1984-suzuki-gsx750s-797a6a4bdfad-800.webp",
+            "1600": "/images/1984-suzuki-gsx750s-797a6a4bdfad-1600.webp"
+          },
+          "image": "/images/1984-suzuki-gsx750s-797a6a4bdfad-1600.webp",
+          "match": "approximate",
+          "reviewNote": "Suzuki 750 Katana à phare escamotable selon sa légende, par Lee Carson. Vue entière de la génération GSX750S3 ; millésime précis non donné, peinture bleue, accessoires et habillage actuels non certifiés comme configuration 1984. Pas Katana 750 ancienne à deux amortisseurs ni GSX1100S.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2026-12-31"
+        },
+        "gallery": [
+          {
+            "fileTitle": "File:GSX750S3.jpg",
+            "pageId": 54216740,
+            "sourceSha1": "18a6232acf495897549da21d454e0219d402d5dc",
+            "thumbnailUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2a/GSX750S3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2a/GSX750S3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:GSX750S3.jpg",
+            "author": "磯部伸介",
+            "attribution": "",
+            "creditLine": "Own work",
+            "width": 720,
+            "height": 480,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY-SA 4.0",
+              "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+              "shareAlike": true,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "checkedAt": "2026-12-31T17:02:55.347989+00:00",
+            "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2a/GSX750S3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "originalImportedAt": "2026-12-31T17:02:55.347989+00:00",
+            "mediaKind": "photo",
+            "local": {
+              "480": "/images/1984-suzuki-gsx750s-f7ada5ca831c-480.webp",
+              "800": "/images/1984-suzuki-gsx750s-f7ada5ca831c-800.webp",
+              "1600": "/images/1984-suzuki-gsx750s-f7ada5ca831c-1600.webp"
+            },
+            "image": "/images/1984-suzuki-gsx750s-f7ada5ca831c-1600.webp",
+            "match": "approximate",
+            "reviewNote": "GSX750S3 par 磯部伸介, vue latérale entière sur fond neutre. Génération à phare escamotable fermé, exemplaire blanc sans millésime précis certifié. Original limité à 720 × 480 px, sans agrandissement ; pas preuve de première configuration 1984.",
+            "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+            "reviewedAt": "2026-12-31"
+          }
+        ],
+        "photoStatus": "approximate",
+        "photoStatusNote": "Suzuki 750 Katana à phare escamotable selon sa légende, par Lee Carson. Vue entière de la génération GSX750S3 ; millésime précis non donné, peinture bleue, accessoires et habillage actuels non certifiés comme configuration 1984. Pas Katana 750 ancienne à deux amortisseurs ni GSX1100S."
+      },
+      "historical_manufacturer": null,
+      "documented_construction": {
+        "year": 1984,
+        "earliest": null,
+        "latest": null,
+        "precision": "exact",
+        "source_ids": [
+          "source-7ab20ca9"
+        ],
+        "confidence": "A",
+        "verified": true,
+        "note": "Modèle de série documenté pour 1984 ; présentation, vente et premier prototype restent indépendants."
+      }
+    },
+    {
+      "id": "1984-yamaha-rzv500r",
+      "name": "RZV500R — version japonaise",
+      "aliases": [
+        "RZV 500 R",
+        "RZV500R 1984 Japon",
+        "Yamaha RZV500R — version japonaise"
+      ],
+      "manufacturer_id": "manufacturer-46c37742",
+      "brand_id": "brand-46c37742",
+      "origin_country": "Japon",
+      "category": "motorcycle",
+      "subcategory": "gasoline",
+      "propulsion": "gasoline",
+      "specializations": [
+        "road"
+      ],
+      "historical_status": "production",
+      "existence_verified": true,
+      "variant": null,
+      "edition": null,
+      "description": "La Yamaha RZV500R de 1984 reprend l’image des YZR500 de Grand Prix dans une moto routière. Son V4 deux-temps à liquide de 499 cm³ emploie deux systèmes d’admission distincts entre les bancs de cylindres. La suspension arrière horizontale sous le moteur complète une configuration japonaise à distinguer des RD500LC et RZ500 d’export.",
+      "dates": {
+        "design_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "patent_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "prototype_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "production_start_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "production_end_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "commercialization_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        }
+      },
+      "technical": {
+        "engine_type": "V4 deux-temps, admissions à clapets différenciées",
+        "cylinders": 4,
+        "displacement_cc": 499,
+        "power_hp": 64,
+        "power_kw": 47.1,
+        "torque_nm": 55.9,
+        "cooling": "Liquide",
+        "transmission": null,
+        "gears": null,
+        "starting": null,
+        "top_speed_kmh": null,
+        "weight_kg": 173,
+        "chassis": null,
+        "brakes": null,
+        "length_mm": null,
+        "width_mm": null,
+        "height_mm": null,
+        "wheelbase_mm": null
+      },
+      "production": {
+        "units_built": null,
+        "manufacturing_countries": [],
+        "type": null,
+        "period_note": null,
+        "notes": null
+      },
+      "source_ids": [
+        "source-86da21e",
+        "source-35884187",
+        "source-f728523c"
+      ],
+      "evidence": [
+        {
+          "id": "evidence-56718027",
+          "field_path": "documented_construction",
+          "value": {
+            "year": 1984,
+            "earliest": null,
+            "latest": null,
+            "precision": "exact"
+          },
+          "source_ids": [
+            "source-86da21e"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-2a41d043",
+          "field_path": "specializations",
+          "value": [
+            "road"
+          ],
+          "source_ids": [
+            "source-86da21e"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-35a1ab40",
+          "field_path": "technical.displacement_cc",
+          "value": 499,
+          "source_ids": [
+            "source-86da21e"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-ed55d857",
+          "field_path": "technical.cylinders",
+          "value": 4,
+          "source_ids": [
+            "source-86da21e"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-dba76c79",
+          "field_path": "technical.engine_type",
+          "value": "V4 deux-temps, admissions à clapets différenciées",
+          "source_ids": [
+            "source-86da21e"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-94601166",
+          "field_path": "technical.cooling",
+          "value": "Liquide",
+          "source_ids": [
+            "source-86da21e"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-aaffc454",
+          "field_path": "technical.power_hp",
+          "value": 64,
+          "source_ids": [
+            "source-86da21e"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-8a9f02b4",
+          "field_path": "technical.power_kw",
+          "value": 47.1,
+          "source_ids": [
+            "source-86da21e"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-61697975",
+          "field_path": "technical.torque_nm",
+          "value": 55.9,
+          "source_ids": [
+            "source-86da21e"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-1419ae56",
+          "field_path": "technical.weight_kg",
+          "value": 173,
+          "source_ids": [
+            "source-86da21e"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-ac0e39a3",
+          "field_path": "name",
+          "value": "RZV500R — version japonaise",
+          "source_ids": [
+            "source-86da21e"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-49946fea",
+          "field_path": "manufacturer_id",
+          "value": "manufacturer-46c37742",
+          "source_ids": [
+            "source-86da21e"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-459baa6a",
+          "field_path": "origin_country",
+          "value": "Japon",
+          "source_ids": [
+            "source-86da21e"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-e4adc6b6",
+          "field_path": "existence_verified",
+          "value": true,
+          "source_ids": [
+            "source-86da21e"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-31c744ff",
+          "field_path": "historical_status",
+          "value": "production",
+          "source_ids": [
+            "source-86da21e"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-5568862a",
+          "field_path": "category",
+          "value": "motorcycle",
+          "source_ids": [
+            "source-86da21e"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-14809725",
+          "field_path": "subcategory",
+          "value": "gasoline",
+          "source_ids": [
+            "source-86da21e"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-deaa6b1a",
+          "field_path": "propulsion",
+          "value": "gasoline",
+          "source_ids": [
+            "source-86da21e"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        }
+      ],
+      "contradictions": [],
+      "justifications": [
+        {
+          "code": "scope_of_specifications",
+          "note": "Notice Yamaha Production Model 1984 : 499 cm³ V4 deux-temps à liquide, 64 PS/47,1 kW, 55,9 Nm, poids indiqué 173 kg sans qualification sèche/équipée inventée. Admission carter-clapets à l’avant, piston-clapets à l’arrière, suspension horizontale sous moteur. Ne pas transférer chiffres 88 PS/masse/cadre des RD500LC ou RZ500 export, ni puissance/équipement YZR500 usine 1983. Boîte, premier prototype et bornes exactes inconnus. Un nom de fichier RZV sans preuve du marché japonais reste une illustration approximative.",
+          "source_ids": [
+            "source-86da21e",
+            "source-35884187"
+          ]
+        }
+      ],
+      "relationships": [],
+      "confidence": {
+        "global": "A",
+        "dates": "A",
+        "technical": "A",
+        "production": "A"
+      },
+      "review": {
+        "status": "verified",
+        "reviewed_at": "2026-12-31",
+        "note": "Validation limitée aux faits renseignés et à l’identité de la version ; valeurs inconnues nulles, sources et dates indépendantes conservées."
+      },
+      "history": [
+        {
+          "at": "2026-12-31",
+          "action": "integrate_1984_1984",
+          "note": "Existence et version documentées avant insertion. Les fiches antérieures ne sont pas réécrites."
+        }
+      ],
+      "legacy": {
+        "id": "1984-yamaha-rzv500r",
+        "brand": "Yamaha",
+        "model": "RZV500R — version japonaise",
+        "year": null,
+        "endYear": null,
+        "country": "Japon",
+        "category": "Vintage",
+        "description": "La Yamaha RZV500R de 1984 reprend l’image des YZR500 de Grand Prix dans une moto routière. Son V4 deux-temps à liquide de 499 cm³ emploie deux systèmes d’admission distincts entre les bancs de cylindres. La suspension arrière horizontale sous le moteur complète une configuration japonaise à distinguer des RD500LC et RZ500 d’export.",
+        "sourcePage": "https://global.yamaha-motor.com/showroom/cp/collection/rzv500r/",
+        "photo": {
+          "fileTitle": "File:YAMAHA RZV500R.jpg",
+          "pageId": 6720787,
+          "sourceSha1": "9d9127cb195f9e330f7b8f3b8272cce234a16ba4",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/YAMAHA_RZV500R.jpg/960px-YAMAHA_RZV500R.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/43/YAMAHA_RZV500R.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:YAMAHA_RZV500R.jpg",
+          "author": "Rikita",
+          "attribution": "",
+          "creditLine": "Own work",
+          "width": 1600,
+          "height": 1200,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "checkedAt": "2026-12-31T17:02:55.347989+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/4/43/YAMAHA_RZV500R.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2026-12-31T17:02:55.347989+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1984-yamaha-rzv500r-5bfce639784f-480.webp",
+            "800": "/images/1984-yamaha-rzv500r-5bfce639784f-800.webp",
+            "1600": "/images/1984-yamaha-rzv500r-5bfce639784f-1600.webp"
+          },
+          "image": "/images/1984-yamaha-rzv500r-5bfce639784f-1600.webp",
+          "match": "approximate",
+          "reviewNote": "RZV500R identifiée dans le titre, par Rikita, au musée avec marquage RZV500R visible. Vue de trois quarts ; millésime précis et chaque équipement non certifiés. Illustration de la version RZV japonaise, pas une RD500LC/RZ500 export dont la puissance et la masse seraient transférées ; pas YZR500 usine.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2026-12-31"
+        },
+        "image": "/images/1984-yamaha-rzv500r-5bfce639784f-1600.webp",
+        "gallery": [],
+        "photoStatus": "approximate",
+        "photoStatusNote": "RZV500R identifiée dans le titre, par Rikita, au musée avec marquage RZV500R visible. Vue de trois quarts ; millésime précis et chaque équipement non certifiés. Illustration de la version RZV japonaise, pas une RD500LC/RZ500 export dont la puissance et la masse seraient transférées ; pas YZR500 usine."
+      },
+      "media": {
+        "photo": {
+          "fileTitle": "File:YAMAHA RZV500R.jpg",
+          "pageId": 6720787,
+          "sourceSha1": "9d9127cb195f9e330f7b8f3b8272cce234a16ba4",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/YAMAHA_RZV500R.jpg/960px-YAMAHA_RZV500R.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/43/YAMAHA_RZV500R.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:YAMAHA_RZV500R.jpg",
+          "author": "Rikita",
+          "attribution": "",
+          "creditLine": "Own work",
+          "width": 1600,
+          "height": 1200,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "checkedAt": "2026-12-31T17:02:55.347989+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/4/43/YAMAHA_RZV500R.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2026-12-31T17:02:55.347989+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1984-yamaha-rzv500r-5bfce639784f-480.webp",
+            "800": "/images/1984-yamaha-rzv500r-5bfce639784f-800.webp",
+            "1600": "/images/1984-yamaha-rzv500r-5bfce639784f-1600.webp"
+          },
+          "image": "/images/1984-yamaha-rzv500r-5bfce639784f-1600.webp",
+          "match": "approximate",
+          "reviewNote": "RZV500R identifiée dans le titre, par Rikita, au musée avec marquage RZV500R visible. Vue de trois quarts ; millésime précis et chaque équipement non certifiés. Illustration de la version RZV japonaise, pas une RD500LC/RZ500 export dont la puissance et la masse seraient transférées ; pas YZR500 usine.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2026-12-31"
+        },
+        "gallery": [],
+        "photoStatus": "approximate",
+        "photoStatusNote": "RZV500R identifiée dans le titre, par Rikita, au musée avec marquage RZV500R visible. Vue de trois quarts ; millésime précis et chaque équipement non certifiés. Illustration de la version RZV japonaise, pas une RD500LC/RZ500 export dont la puissance et la masse seraient transférées ; pas YZR500 usine."
+      },
+      "historical_manufacturer": null,
+      "documented_construction": {
+        "year": 1984,
+        "earliest": null,
+        "latest": null,
+        "precision": "exact",
+        "source_ids": [
+          "source-86da21e"
+        ],
+        "confidence": "A",
+        "verified": true,
+        "note": "Modèle de série documenté pour 1984 ; présentation, vente et premier prototype restent indépendants."
+      }
+    },
+    {
+      "id": "1984-kawasaki-gpz900r",
+      "name": "GPz900R Ninja — première génération",
+      "aliases": [
+        "GPZ 900 R",
+        "Ninja 900",
+        "ZX900A",
+        "Kawasaki GPz900R Ninja — première génération"
+      ],
+      "manufacturer_id": "manufacturer-bae46131",
+      "brand_id": "brand-bae46131",
+      "origin_country": "Japon",
+      "category": "motorcycle",
+      "subcategory": "gasoline",
+      "propulsion": "gasoline",
+      "specializations": [
+        "road"
+      ],
+      "historical_status": "production",
+      "existence_verified": true,
+      "variant": null,
+      "edition": null,
+      "description": "La Kawasaki GPz900R arrive en 1984 et inaugure la lignée Ninja. Son quatre-cylindres à liquide de 908 cm³ et son carénage intégral rompent avec les grosses Kawasaki à air précédentes. Cette première génération reste distincte des GPz750 Turbo, des ZX-9R plus récentes et des répliques de cinéma.",
+      "dates": {
+        "design_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "patent_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "prototype_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "production_start_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "production_end_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "commercialization_year": {
+          "year": 1984,
+          "earliest": null,
+          "latest": null,
+          "precision": "exact",
+          "source_ids": [
+            "source-18dfb1b8"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "Date de commercialisation indépendante de la construction de cet exemplaire."
+        }
+      },
+      "technical": {
+        "engine_type": "Quatre cylindres transversaux quatre-temps DOHC à quatre soupapes",
+        "cylinders": 4,
+        "displacement_cc": 908,
+        "power_hp": null,
+        "power_kw": null,
+        "torque_nm": null,
+        "cooling": "Liquide",
+        "transmission": null,
+        "gears": 6,
+        "starting": null,
+        "top_speed_kmh": null,
+        "weight_kg": null,
+        "chassis": null,
+        "brakes": null,
+        "length_mm": null,
+        "width_mm": null,
+        "height_mm": null,
+        "wheelbase_mm": null
+      },
+      "production": {
+        "units_built": null,
+        "manufacturing_countries": [],
+        "type": null,
+        "period_note": null,
+        "notes": null
+      },
+      "source_ids": [
+        "source-18dfb1b8",
+        "source-62cdbf8d",
+        "source-848c4cd1",
+        "source-bef15aad"
+      ],
+      "evidence": [
+        {
+          "id": "evidence-26c2fcf1",
+          "field_path": "documented_construction",
+          "value": {
+            "year": 1984,
+            "earliest": null,
+            "latest": null,
+            "precision": "exact"
+          },
+          "source_ids": [
+            "source-18dfb1b8"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-5f6baea9",
+          "field_path": "specializations",
+          "value": [
+            "road"
+          ],
+          "source_ids": [
+            "source-18dfb1b8"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-bb8961f2",
+          "field_path": "dates.commercialization_year",
+          "value": {
+            "year": 1984,
+            "precision": "exact"
+          },
+          "source_ids": [
+            "source-18dfb1b8"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-e6696fa7",
+          "field_path": "technical.displacement_cc",
+          "value": 908,
+          "source_ids": [
+            "source-18dfb1b8"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-d762f3a5",
+          "field_path": "technical.cylinders",
+          "value": 4,
+          "source_ids": [
+            "source-18dfb1b8"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-14010dbc",
+          "field_path": "technical.engine_type",
+          "value": "Quatre cylindres transversaux quatre-temps DOHC à quatre soupapes",
+          "source_ids": [
+            "source-18dfb1b8"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-1ae7a1e8",
+          "field_path": "technical.cooling",
+          "value": "Liquide",
+          "source_ids": [
+            "source-18dfb1b8"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-3dc3f604",
+          "field_path": "technical.gears",
+          "value": 6,
+          "source_ids": [
+            "source-18dfb1b8"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-9862a44c",
+          "field_path": "name",
+          "value": "GPz900R Ninja — première génération",
+          "source_ids": [
+            "source-18dfb1b8"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-903b4ab",
+          "field_path": "manufacturer_id",
+          "value": "manufacturer-bae46131",
+          "source_ids": [
+            "source-18dfb1b8"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-b6774174",
+          "field_path": "origin_country",
+          "value": "Japon",
+          "source_ids": [
+            "source-18dfb1b8"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-6e6037dc",
+          "field_path": "existence_verified",
+          "value": true,
+          "source_ids": [
+            "source-18dfb1b8"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-78739449",
+          "field_path": "historical_status",
+          "value": "production",
+          "source_ids": [
+            "source-18dfb1b8"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-8e56e9d4",
+          "field_path": "category",
+          "value": "motorcycle",
+          "source_ids": [
+            "source-18dfb1b8"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-9b3234ef",
+          "field_path": "subcategory",
+          "value": "gasoline",
+          "source_ids": [
+            "source-18dfb1b8"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        },
+        {
+          "id": "evidence-a13696c",
+          "field_path": "propulsion",
+          "value": "gasoline",
+          "source_ids": [
+            "source-18dfb1b8"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2026-12-31"
+        }
+      ],
+      "contradictions": [],
+      "justifications": [
+        {
+          "code": "scope_of_specifications",
+          "note": "Construction/lancement 1984 attestés par Kawasaki corporate. Wikipédia C complète 908 cm³, quatre cylindres transversaux quatre-temps DOHC seize soupapes à liquide, six rapports ; pas preuve principale de construction. Puissances de sa table 115 bhp en 1986, 108/100 Europe 1990 et 89 Japon 1986 non transférées à une fiche 1984 universelle. Couple/masses divergents par marché, champs structurés inconnus avant brochure de version ; 900 est nominal. Plage 1984–2003 C non transformée en bornes A/B, présentation 1983 non confondue avec prototype. Pas d’équipement A7/A16, de turbo, de ZX-9R/modernes Ninja ni de livrée de cinéma transférés. Premier prototype et date précise de présentation inconnus.",
+          "source_ids": [
+            "source-18dfb1b8",
+            "source-62cdbf8d"
+          ]
+        }
+      ],
+      "relationships": [],
+      "confidence": {
+        "global": "A",
+        "dates": "A",
+        "technical": "A",
+        "production": "A"
+      },
+      "review": {
+        "status": "verified",
+        "reviewed_at": "2026-12-31",
+        "note": "Validation limitée aux faits renseignés et à l’identité de la version ; valeurs inconnues nulles, sources et dates indépendantes conservées."
+      },
+      "history": [
+        {
+          "at": "2026-12-31",
+          "action": "integrate_1984_1984",
+          "note": "Existence et version documentées avant insertion. Les fiches antérieures ne sont pas réécrites."
+        }
+      ],
+      "legacy": {
+        "id": "1984-kawasaki-gpz900r",
+        "brand": "Kawasaki",
+        "model": "GPz900R Ninja — première génération",
+        "year": null,
+        "endYear": null,
+        "country": "Japon",
+        "category": "Vintage",
+        "description": "La Kawasaki GPz900R arrive en 1984 et inaugure la lignée Ninja. Son quatre-cylindres à liquide de 908 cm³ et son carénage intégral rompent avec les grosses Kawasaki à air précédentes. Cette première génération reste distincte des GPz750 Turbo, des ZX-9R plus récentes et des répliques de cinéma.",
+        "sourcePage": "https://global.kawasaki.com/en/corp/profile/division/motorcycle_engine/history.html",
+        "photo": {
+          "fileTitle": "File:Japan-Mobility-Show-2023-RuinDig 789.jpg",
+          "pageId": 147736085,
+          "sourceSha1": "ea07bc36b75a8c21c937463b9479b27b1513cc75",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Japan-Mobility-Show-2023-RuinDig_789.jpg/960px-Japan-Mobility-Show-2023-RuinDig_789.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Japan-Mobility-Show-2023-RuinDig_789.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Japan-Mobility-Show-2023-RuinDig_789.jpg",
+          "author": "RuinDig/Yuki Uchida",
+          "attribution": "",
+          "creditLine": "Own work",
+          "width": 3648,
+          "height": 2736,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY 4.0",
+            "url": "https://creativecommons.org/licenses/by/4.0/",
+            "shareAlike": false,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "checkedAt": "2026-12-31T17:02:55.347989+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Japan-Mobility-Show-2023-RuinDig_789.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2026-12-31T17:02:55.347989+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1984-kawasaki-gpz900r-e9d22df07f29-480.webp",
+            "800": "/images/1984-kawasaki-gpz900r-e9d22df07f29-800.webp",
+            "1600": "/images/1984-kawasaki-gpz900r-e9d22df07f29-1600.webp"
+          },
+          "image": "/images/1984-kawasaki-gpz900r-e9d22df07f29-1600.webp",
+          "match": "exact",
+          "reviewNote": "GPZ900R donnée modèle 1984, nom nord-américain Ninja, exposée au Japan Mobility Show 2023, par RuinDig/Yuki Uchida. Vue entière de trois quarts arrière ; panneau près de la roue avant et exposition conservés. Date de prise de vue 2023 distincte du millésime 1984, accessoires/restauration non certifiés.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2026-12-31"
+        },
+        "image": "/images/1984-kawasaki-gpz900r-e9d22df07f29-1600.webp",
+        "gallery": [
+          {
+            "fileTitle": "File:The frontview of Kawasaki GPz900R\"Ninja\" mid-year 1984.jpg",
+            "pageId": 127455013,
+            "sourceSha1": "8127795ffa1d60e58e0916d2bf42d4c31792b0fa",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/The_frontview_of_Kawasaki_GPz900R%22Ninja%22_mid-year_1984.jpg/960px-The_frontview_of_Kawasaki_GPz900R%22Ninja%22_mid-year_1984.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/ff/The_frontview_of_Kawasaki_GPz900R%22Ninja%22_mid-year_1984.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:The_frontview_of_Kawasaki_GPz900R%22Ninja%22_mid-year_1984.jpg",
+            "author": "Tokumeigakarinoaoshima",
+            "attribution": "",
+            "creditLine": "Own work",
+            "width": 2560,
+            "height": 1920,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY-SA 4.0",
+              "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+              "shareAlike": true,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "checkedAt": "2026-12-31T17:02:55.347989+00:00",
+            "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/f/ff/The_frontview_of_Kawasaki_GPz900R%22Ninja%22_mid-year_1984.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "originalImportedAt": "2026-12-31T17:02:55.347989+00:00",
+            "mediaKind": "photo",
+            "local": {
+              "480": "/images/1984-kawasaki-gpz900r-3b24d5071e82-480.webp",
+              "800": "/images/1984-kawasaki-gpz900r-3b24d5071e82-800.webp",
+              "1600": "/images/1984-kawasaki-gpz900r-3b24d5071e82-1600.webp"
+            },
+            "image": "/images/1984-kawasaki-gpz900r-3b24d5071e82-1600.webp",
+            "match": "exact",
+            "reviewNote": "GPz900R Ninja donnée 1984, par Tokumeigakarinoaoshima. Vue avant nette et entière d’un exemplaire rouge au musée ; angle frontal réservé à la galerie. Pas livrée de cinéma A2, A16 Final Edition ou Ninja moderne ; photo contemporaine, pas prise en 1984.",
+            "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+            "reviewedAt": "2026-12-31"
+          }
+        ],
+        "photoStatus": "exact",
+        "photoStatusNote": "GPZ900R donnée modèle 1984, nom nord-américain Ninja, exposée au Japan Mobility Show 2023, par RuinDig/Yuki Uchida. Vue entière de trois quarts arrière ; panneau près de la roue avant et exposition conservés. Date de prise de vue 2023 distincte du millésime 1984, accessoires/restauration non certifiés."
+      },
+      "media": {
+        "photo": {
+          "fileTitle": "File:Japan-Mobility-Show-2023-RuinDig 789.jpg",
+          "pageId": 147736085,
+          "sourceSha1": "ea07bc36b75a8c21c937463b9479b27b1513cc75",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Japan-Mobility-Show-2023-RuinDig_789.jpg/960px-Japan-Mobility-Show-2023-RuinDig_789.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Japan-Mobility-Show-2023-RuinDig_789.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Japan-Mobility-Show-2023-RuinDig_789.jpg",
+          "author": "RuinDig/Yuki Uchida",
+          "attribution": "",
+          "creditLine": "Own work",
+          "width": 3648,
+          "height": 2736,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY 4.0",
+            "url": "https://creativecommons.org/licenses/by/4.0/",
+            "shareAlike": false,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "checkedAt": "2026-12-31T17:02:55.347989+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Japan-Mobility-Show-2023-RuinDig_789.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2026-12-31T17:02:55.347989+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1984-kawasaki-gpz900r-e9d22df07f29-480.webp",
+            "800": "/images/1984-kawasaki-gpz900r-e9d22df07f29-800.webp",
+            "1600": "/images/1984-kawasaki-gpz900r-e9d22df07f29-1600.webp"
+          },
+          "image": "/images/1984-kawasaki-gpz900r-e9d22df07f29-1600.webp",
+          "match": "exact",
+          "reviewNote": "GPZ900R donnée modèle 1984, nom nord-américain Ninja, exposée au Japan Mobility Show 2023, par RuinDig/Yuki Uchida. Vue entière de trois quarts arrière ; panneau près de la roue avant et exposition conservés. Date de prise de vue 2023 distincte du millésime 1984, accessoires/restauration non certifiés.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2026-12-31"
+        },
+        "gallery": [
+          {
+            "fileTitle": "File:The frontview of Kawasaki GPz900R\"Ninja\" mid-year 1984.jpg",
+            "pageId": 127455013,
+            "sourceSha1": "8127795ffa1d60e58e0916d2bf42d4c31792b0fa",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/The_frontview_of_Kawasaki_GPz900R%22Ninja%22_mid-year_1984.jpg/960px-The_frontview_of_Kawasaki_GPz900R%22Ninja%22_mid-year_1984.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/ff/The_frontview_of_Kawasaki_GPz900R%22Ninja%22_mid-year_1984.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:The_frontview_of_Kawasaki_GPz900R%22Ninja%22_mid-year_1984.jpg",
+            "author": "Tokumeigakarinoaoshima",
+            "attribution": "",
+            "creditLine": "Own work",
+            "width": 2560,
+            "height": 1920,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY-SA 4.0",
+              "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+              "shareAlike": true,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "checkedAt": "2026-12-31T17:02:55.347989+00:00",
+            "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/f/ff/The_frontview_of_Kawasaki_GPz900R%22Ninja%22_mid-year_1984.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "originalImportedAt": "2026-12-31T17:02:55.347989+00:00",
+            "mediaKind": "photo",
+            "local": {
+              "480": "/images/1984-kawasaki-gpz900r-3b24d5071e82-480.webp",
+              "800": "/images/1984-kawasaki-gpz900r-3b24d5071e82-800.webp",
+              "1600": "/images/1984-kawasaki-gpz900r-3b24d5071e82-1600.webp"
+            },
+            "image": "/images/1984-kawasaki-gpz900r-3b24d5071e82-1600.webp",
+            "match": "exact",
+            "reviewNote": "GPz900R Ninja donnée 1984, par Tokumeigakarinoaoshima. Vue avant nette et entière d’un exemplaire rouge au musée ; angle frontal réservé à la galerie. Pas livrée de cinéma A2, A16 Final Edition ou Ninja moderne ; photo contemporaine, pas prise en 1984.",
+            "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+            "reviewedAt": "2026-12-31"
+          }
+        ],
+        "photoStatus": "exact",
+        "photoStatusNote": "GPZ900R donnée modèle 1984, nom nord-américain Ninja, exposée au Japan Mobility Show 2023, par RuinDig/Yuki Uchida. Vue entière de trois quarts arrière ; panneau près de la roue avant et exposition conservés. Date de prise de vue 2023 distincte du millésime 1984, accessoires/restauration non certifiés."
+      },
+      "historical_manufacturer": null,
+      "documented_construction": {
+        "year": 1984,
+        "earliest": null,
+        "latest": null,
+        "precision": "exact",
+        "source_ids": [
+          "source-18dfb1b8"
+        ],
+        "confidence": "A",
+        "verified": true,
+        "note": "Modèle de série documenté pour 1984 ; présentation, vente et premier prototype restent indépendants."
+      }
     }
   ],
   "manufacturers": [
@@ -189072,6 +191138,264 @@
         "1983-bmw-k100:media"
       ],
       "notes": "Droits et identification du fichier, pas une preuve des spécifications mécaniques."
+    },
+    {
+      "id": "source-77d934f8",
+      "url": "https://global.honda/jp/news/1984/2840425.html",
+      "title": "Honda — NS250F/R MC11, annonce 25 avril 1984, vente 25 mai",
+      "organization": "Honda Motor",
+      "author": null,
+      "published_at": "1984-04-25",
+      "consulted_at": "2026-12-31",
+      "reliability": "A",
+      "type": "archive",
+      "confirmed_fields": [
+        "1984-honda-ns250r:documented_construction",
+        "1984-honda-ns250r:specializations",
+        "1984-honda-ns250r:dates.commercialization_year",
+        "1984-honda-ns250r:technical.displacement_cc",
+        "1984-honda-ns250r:technical.cylinders",
+        "1984-honda-ns250r:technical.engine_type",
+        "1984-honda-ns250r:technical.cooling",
+        "1984-honda-ns250r:technical.power_hp",
+        "1984-honda-ns250r:technical.weight_kg",
+        "1984-honda-ns250r:technical.gears",
+        "1984-honda-ns250r:technical.starting",
+        "1984-honda-ns250r:name",
+        "1984-honda-ns250r:manufacturer_id",
+        "1984-honda-ns250r:origin_country",
+        "1984-honda-ns250r:existence_verified",
+        "1984-honda-ns250r:historical_status",
+        "1984-honda-ns250r:category",
+        "1984-honda-ns250r:subcategory",
+        "1984-honda-ns250r:propulsion"
+      ],
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    {
+      "id": "source-eb83f01e",
+      "title": "File:Honda NS250R.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Honda_NS250R.jpg",
+      "author": "Rikita",
+      "organization": "Wikimedia Commons",
+      "published_at": null,
+      "consulted_at": "2026-12-31T17:02:55.347989+00:00",
+      "type": "iconographic",
+      "reliability": "C",
+      "confirmed_fields": [
+        "1984-honda-ns250r:media"
+      ],
+      "notes": "Droits et identification du fichier, pas une preuve des spécifications mécaniques."
+    },
+    {
+      "id": "source-7ab20ca9",
+      "url": "https://www.globalsuzuki.com/motorcycle/smgs/digital-archive/2_bike/ss4_034.php",
+      "title": "Suzuki Digital Archive — seule section GSX750S Katana 1984, phare escamotable",
+      "organization": "Suzuki Motor Corporation",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-31",
+      "reliability": "A",
+      "type": "archive",
+      "confirmed_fields": [
+        "1984-suzuki-gsx750s:documented_construction",
+        "1984-suzuki-gsx750s:specializations",
+        "1984-suzuki-gsx750s:technical.displacement_cc",
+        "1984-suzuki-gsx750s:technical.cylinders",
+        "1984-suzuki-gsx750s:technical.engine_type",
+        "1984-suzuki-gsx750s:technical.cooling",
+        "1984-suzuki-gsx750s:technical.power_hp",
+        "1984-suzuki-gsx750s:technical.power_kw",
+        "1984-suzuki-gsx750s:technical.torque_nm",
+        "1984-suzuki-gsx750s:technical.weight_kg",
+        "1984-suzuki-gsx750s:technical.gears",
+        "1984-suzuki-gsx750s:name",
+        "1984-suzuki-gsx750s:manufacturer_id",
+        "1984-suzuki-gsx750s:origin_country",
+        "1984-suzuki-gsx750s:existence_verified",
+        "1984-suzuki-gsx750s:historical_status",
+        "1984-suzuki-gsx750s:category",
+        "1984-suzuki-gsx750s:subcategory",
+        "1984-suzuki-gsx750s:propulsion"
+      ],
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    {
+      "id": "source-fb954a96",
+      "title": "File:Suzuki Katana 750.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Suzuki_Katana_750.jpg",
+      "author": "Lee Carson from Edinburgh, Scotland",
+      "organization": "Wikimedia Commons",
+      "published_at": null,
+      "consulted_at": "2026-12-31T17:02:55.347989+00:00",
+      "type": "iconographic",
+      "reliability": "C",
+      "confirmed_fields": [
+        "1984-suzuki-gsx750s:media"
+      ],
+      "notes": "Droits et identification du fichier, pas une preuve des spécifications mécaniques."
+    },
+    {
+      "id": "source-c743d8b1",
+      "title": "File:GSX750S3.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:GSX750S3.jpg",
+      "author": "磯部伸介",
+      "organization": "Wikimedia Commons",
+      "published_at": null,
+      "consulted_at": "2026-12-31T17:02:55.347989+00:00",
+      "type": "iconographic",
+      "reliability": "C",
+      "confirmed_fields": [
+        "1984-suzuki-gsx750s:media"
+      ],
+      "notes": "Droits et identification du fichier, pas une preuve des spécifications mécaniques."
+    },
+    {
+      "id": "source-86da21e",
+      "url": "https://global.yamaha-motor.com/showroom/cp/collection/rzv500r/",
+      "title": "Yamaha Communication Plaza — RZV500R japonaise de série 1984",
+      "organization": "Yamaha Motor",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-31",
+      "reliability": "A",
+      "type": "archive",
+      "confirmed_fields": [
+        "1984-yamaha-rzv500r:documented_construction",
+        "1984-yamaha-rzv500r:specializations",
+        "1984-yamaha-rzv500r:technical.displacement_cc",
+        "1984-yamaha-rzv500r:technical.cylinders",
+        "1984-yamaha-rzv500r:technical.engine_type",
+        "1984-yamaha-rzv500r:technical.cooling",
+        "1984-yamaha-rzv500r:technical.power_hp",
+        "1984-yamaha-rzv500r:technical.power_kw",
+        "1984-yamaha-rzv500r:technical.torque_nm",
+        "1984-yamaha-rzv500r:technical.weight_kg",
+        "1984-yamaha-rzv500r:name",
+        "1984-yamaha-rzv500r:manufacturer_id",
+        "1984-yamaha-rzv500r:origin_country",
+        "1984-yamaha-rzv500r:existence_verified",
+        "1984-yamaha-rzv500r:historical_status",
+        "1984-yamaha-rzv500r:category",
+        "1984-yamaha-rzv500r:subcategory",
+        "1984-yamaha-rzv500r:propulsion"
+      ],
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    {
+      "id": "source-35884187",
+      "url": "https://global.yamaha-motor.com/jp/showroom/cp/collection/rzv500r/",
+      "title": "Yamaha japonais — RZV500R 1984, 64 PS et 173 kg indiqués",
+      "organization": "Yamaha Motor",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-31",
+      "reliability": "A",
+      "type": "archive",
+      "confirmed_fields": [],
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    {
+      "id": "source-f728523c",
+      "title": "File:YAMAHA RZV500R.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:YAMAHA_RZV500R.jpg",
+      "author": "Rikita",
+      "organization": "Wikimedia Commons",
+      "published_at": null,
+      "consulted_at": "2026-12-31T17:02:55.347989+00:00",
+      "type": "iconographic",
+      "reliability": "C",
+      "confirmed_fields": [
+        "1984-yamaha-rzv500r:media"
+      ],
+      "notes": "Droits et identification du fichier, pas une preuve des spécifications mécaniques."
+    },
+    {
+      "id": "source-18dfb1b8",
+      "url": "https://global.kawasaki.com/en/corp/profile/division/motorcycle_engine/history.html",
+      "title": "Kawasaki Heavy Industries — lancement GPz900R, section 1984",
+      "organization": "Kawasaki Heavy Industries",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-31",
+      "reliability": "A",
+      "type": "archive",
+      "review_revision": "historical-1984-gpz900r",
+      "confirmed_fields": [
+        "1984-kawasaki-gpz900r:documented_construction",
+        "1984-kawasaki-gpz900r:specializations",
+        "1984-kawasaki-gpz900r:dates.commercialization_year",
+        "1984-kawasaki-gpz900r:technical.displacement_cc",
+        "1984-kawasaki-gpz900r:technical.cylinders",
+        "1984-kawasaki-gpz900r:technical.engine_type",
+        "1984-kawasaki-gpz900r:technical.cooling",
+        "1984-kawasaki-gpz900r:technical.gears",
+        "1984-kawasaki-gpz900r:name",
+        "1984-kawasaki-gpz900r:manufacturer_id",
+        "1984-kawasaki-gpz900r:origin_country",
+        "1984-kawasaki-gpz900r:existence_verified",
+        "1984-kawasaki-gpz900r:historical_status",
+        "1984-kawasaki-gpz900r:category",
+        "1984-kawasaki-gpz900r:subcategory",
+        "1984-kawasaki-gpz900r:propulsion"
+      ],
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    {
+      "id": "source-62cdbf8d",
+      "url": "https://en.wikipedia.org/wiki/Kawasaki_GPZ900R",
+      "title": "Wikipédia — GPZ900R, architecture et variantes par millésime/marché",
+      "organization": "Wikipédia",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-31",
+      "reliability": "C",
+      "type": "secondary",
+      "confirmed_fields": [],
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    {
+      "id": "source-848c4cd1",
+      "title": "File:Japan-Mobility-Show-2023-RuinDig 789.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Japan-Mobility-Show-2023-RuinDig_789.jpg",
+      "author": "RuinDig/Yuki Uchida",
+      "organization": "Wikimedia Commons",
+      "published_at": null,
+      "consulted_at": "2026-12-31T17:02:55.347989+00:00",
+      "type": "iconographic",
+      "reliability": "C",
+      "confirmed_fields": [
+        "1984-kawasaki-gpz900r:media"
+      ],
+      "notes": "Droits et identification du fichier, pas une preuve des spécifications mécaniques."
+    },
+    {
+      "id": "source-bef15aad",
+      "title": "File:The frontview of Kawasaki GPz900R\"Ninja\" mid-year 1984.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:The_frontview_of_Kawasaki_GPz900R%22Ninja%22_mid-year_1984.jpg",
+      "author": "Tokumeigakarinoaoshima",
+      "organization": "Wikimedia Commons",
+      "published_at": null,
+      "consulted_at": "2026-12-31T17:02:55.347989+00:00",
+      "type": "iconographic",
+      "reliability": "C",
+      "confirmed_fields": [
+        "1984-kawasaki-gpz900r:media"
+      ],
+      "notes": "Droits et identification du fichier, pas une preuve des spécifications mécaniques."
+    },
+    {
+      "id": "source-46209674",
+      "url": "https://www.globalsuzuki.com/motorcycle/smgs/digital-archive/2_bike/sports_083.php",
+      "title": "Suzuki Digital Archive — GSX-R400 1984 confirmée, photo initiale attribuable à trouver",
+      "organization": "Suzuki Motor Corporation",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-31",
+      "reliability": "A",
+      "type": "archive",
+      "confirmed_fields": [],
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
     }
   ],
   "redirects": {},
@@ -192256,6 +194580,42 @@
         "construction-1983-1982-bmw-r80st"
       ],
       "note": "Continuités de construction documentées, sans réécrire les fiches antérieures."
+    },
+    {
+      "at": "2026-12-31T17:03:46.922Z",
+      "action": "insert_vehicle",
+      "vehicle_id": "1984-honda-ns250r"
+    },
+    {
+      "at": "2026-12-31T17:03:46.983Z",
+      "action": "insert_vehicle",
+      "vehicle_id": "1984-suzuki-gsx750s"
+    },
+    {
+      "at": "2026-12-31T17:03:47.046Z",
+      "action": "insert_vehicle",
+      "vehicle_id": "1984-yamaha-rzv500r"
+    },
+    {
+      "at": "2026-12-31T17:03:47.099Z",
+      "action": "insert_vehicle",
+      "vehicle_id": "1984-kawasaki-gpz900r"
+    },
+    {
+      "at": "2026-12-31",
+      "action": "append_research_batch",
+      "batch_id": "historical-1984-v1",
+      "note": "8 références de travail ; les entrées non documentées sont des candidates séparées, pas des véhicules validés."
+    },
+    {
+      "at": "2026-12-31",
+      "action": "append_annual_construction",
+      "attestation_ids": [
+        "construction-1984-1976-bmw-r100rs",
+        "construction-1984-1982-bmw-r80st",
+        "construction-1984-1983-bmw-k100"
+      ],
+      "note": "Continuités de construction documentées, sans réécrire les fiches antérieures."
     }
   ],
   "legacy_archive": [
@@ -193492,7 +195852,7 @@
       "photoStatusNote": "Document ancien du projet Butler, daté vers 1885 par Commons ; variante précoce, à distinguer de la construction documentée en 1888."
     }
   ],
-  "catalogue_release": "historical-1983-v1",
+  "catalogue_release": "historical-1984-v1",
   "research_batches": [
     {
       "id": "historical-1890-1900-v1",
@@ -323422,6 +325782,223 @@
           ]
         }
       ]
+    },
+    {
+      "id": "historical-1984-v1",
+      "title": "Inventaire annuel 1984",
+      "start": 1984,
+      "end": 1984,
+      "consulted_at": "2026-12-31",
+      "references": [
+        {
+          "reference": "001",
+          "name": "Honda NS250R — première génération MC11",
+          "requested_year": "1984",
+          "region": "Japon",
+          "decision": "added",
+          "assessment": "confirmed",
+          "vehicle_id": "1984-honda-ns250r",
+          "group": "motorcycle",
+          "note": "La Honda NS250R est commercialisée au Japon en mai 1984. Son bicylindre deux-temps à liquide de 249 cm³ s’associe à un cadre aluminium et à un carénage intégral. L’échappement ATAC et la suspension Pro-Link accompagnent une machine distincte de la NS250F à cadre acier et des NSR250 ultérieures.",
+          "reviewed_at": "2026-12-31",
+          "source_ids": [
+            "source-77d934f8"
+          ]
+        },
+        {
+          "reference": "002",
+          "name": "Suzuki GSX750S Katana — génération à phare escamotable",
+          "requested_year": "1984",
+          "region": "Japon",
+          "decision": "added",
+          "assessment": "confirmed",
+          "vehicle_id": "1984-suzuki-gsx750s",
+          "group": "motorcycle",
+          "note": "La Suzuki GSX750S Katana change profondément de silhouette en 1984 avec un phare escamotable. Son quatre-cylindres à air de 747 cm³ et son cadre L-BOX privilégient la légèreté et l’aérodynamique. Cette génération reste distincte de la 750 de 1982 et de la Katana 1100 déjà présente dans le catalogue.",
+          "reviewed_at": "2026-12-31",
+          "source_ids": [
+            "source-7ab20ca9"
+          ]
+        },
+        {
+          "reference": "003",
+          "name": "Yamaha RZV500R — version japonaise",
+          "requested_year": "1984",
+          "region": "Japon",
+          "decision": "added",
+          "assessment": "confirmed",
+          "vehicle_id": "1984-yamaha-rzv500r",
+          "group": "motorcycle",
+          "note": "La Yamaha RZV500R de 1984 reprend l’image des YZR500 de Grand Prix dans une moto routière. Son V4 deux-temps à liquide de 499 cm³ emploie deux systèmes d’admission distincts entre les bancs de cylindres. La suspension arrière horizontale sous le moteur complète une configuration japonaise à distinguer des RD500LC et RZ500 d’export.",
+          "reviewed_at": "2026-12-31",
+          "source_ids": [
+            "source-86da21e"
+          ]
+        },
+        {
+          "reference": "004",
+          "name": "Kawasaki GPz900R Ninja — première génération",
+          "requested_year": "1984",
+          "region": "Japon",
+          "decision": "added",
+          "assessment": "confirmed",
+          "vehicle_id": "1984-kawasaki-gpz900r",
+          "group": "motorcycle",
+          "note": "La Kawasaki GPz900R arrive en 1984 et inaugure la lignée Ninja. Son quatre-cylindres à liquide de 908 cm³ et son carénage intégral rompent avec les grosses Kawasaki à air précédentes. Cette première génération reste distincte des GPz750 Turbo, des ZX-9R plus récentes et des répliques de cinéma.",
+          "reviewed_at": "2026-12-31",
+          "source_ids": [
+            "source-18dfb1b8"
+          ]
+        },
+        {
+          "reference": "005",
+          "name": "Suzuki GSX-R400 — première génération",
+          "requested_year": "1984",
+          "region": "Japon",
+          "decision": "pending",
+          "assessment": "confirmed",
+          "vehicle_id": null,
+          "group": "motorcycle",
+          "note": "Modèle 1984 confirmé : 398 cm³, 59 PS/43,4 kW, 39,2 Nm, six rapports, 152 kg à sec, TSCC, ALBOX et refroidissement liquide ; ne pas copier SATCS 1986. Fiche différée pour privilégier une photo initiale autorisée : trois PNG Commons CC BY 3.0 sont des captures YouTube sans auteur identifié dans extmetadata ni sur la fiche, autres vues trouvées de course 1986/1987. Ne pas inventer auteur ni substituer une préparation. Rechercher une photo routière initiale avec attribution vérifiable.",
+          "reviewed_at": "2026-12-31",
+          "source_ids": [
+            "source-46209674"
+          ],
+          "candidate": {
+            "existence_verified": false,
+            "historical_status": "unconfirmed",
+            "manufacturer_id": null,
+            "origin_country": null,
+            "dates": {
+              "design_year": {
+                "year": null,
+                "earliest": null,
+                "latest": null,
+                "precision": "unknown",
+                "source_ids": [],
+                "confidence": "D",
+                "verified": false,
+                "note": ""
+              },
+              "patent_year": {
+                "year": null,
+                "earliest": null,
+                "latest": null,
+                "precision": "unknown",
+                "source_ids": [],
+                "confidence": "D",
+                "verified": false,
+                "note": ""
+              },
+              "prototype_year": {
+                "year": null,
+                "earliest": null,
+                "latest": null,
+                "precision": "unknown",
+                "source_ids": [],
+                "confidence": "D",
+                "verified": false,
+                "note": ""
+              },
+              "production_start_year": {
+                "year": null,
+                "earliest": null,
+                "latest": null,
+                "precision": "unknown",
+                "source_ids": [],
+                "confidence": "D",
+                "verified": false,
+                "note": ""
+              },
+              "production_end_year": {
+                "year": null,
+                "earliest": null,
+                "latest": null,
+                "precision": "unknown",
+                "source_ids": [],
+                "confidence": "D",
+                "verified": false,
+                "note": ""
+              },
+              "commercialization_year": {
+                "year": null,
+                "earliest": null,
+                "latest": null,
+                "precision": "unknown",
+                "source_ids": [],
+                "confidence": "D",
+                "verified": false,
+                "note": ""
+              }
+            },
+            "technical": {
+              "engine_type": null,
+              "cylinders": null,
+              "displacement_cc": null,
+              "power_hp": null,
+              "power_kw": null,
+              "torque_nm": null,
+              "cooling": null,
+              "transmission": null,
+              "gears": null,
+              "starting": null,
+              "top_speed_kmh": null,
+              "weight_kg": null,
+              "chassis": null,
+              "brakes": null,
+              "length_mm": null,
+              "width_mm": null,
+              "height_mm": null,
+              "wheelbase_mm": null
+            }
+          }
+        },
+        {
+          "reference": "006",
+          "name": "R 100 RS — première série à deux amortisseurs",
+          "requested_year": "1984",
+          "region": "Allemagne",
+          "decision": "existing",
+          "assessment": "existing",
+          "vehicle_id": "1976-bmw-r100rs",
+          "group": "motorcycle",
+          "note": "Période vérifiée 1976–1984 comprenant 1984, sans nouvelle fiche ni caractéristiques initiales projetées.",
+          "reviewed_at": "2026-12-31",
+          "source_ids": [
+            "source-d25b83f9"
+          ]
+        },
+        {
+          "reference": "007",
+          "name": "R80 ST — routière Monolever",
+          "requested_year": "1984",
+          "region": "Allemagne",
+          "decision": "existing",
+          "assessment": "existing",
+          "vehicle_id": "1982-bmw-r80st",
+          "group": "motorcycle",
+          "note": "Période vérifiée 1982–1984 comprenant 1984, sans nouvelle fiche ni caractéristiques initiales projetées.",
+          "reviewed_at": "2026-12-31",
+          "source_ids": [
+            "source-6a9721e1"
+          ]
+        },
+        {
+          "reference": "008",
+          "name": "K100 — première génération nue à deux soupapes",
+          "requested_year": "1984",
+          "region": "Allemagne",
+          "decision": "existing",
+          "assessment": "existing",
+          "vehicle_id": "1983-bmw-k100",
+          "group": "motorcycle",
+          "note": "Période vérifiée 1983–1990 comprenant 1984, sans nouvelle fiche ni caractéristiques initiales projetées.",
+          "reviewed_at": "2026-12-31",
+          "source_ids": [
+            "source-fef80d83"
+          ]
+        }
+      ]
     }
   ],
   "construction_attestations": [
@@ -333816,6 +336393,87 @@
         "road"
       ],
       "note": "Période vérifiée 1982–1984 comprenant 1983, sans nouvelle fiche ni caractéristiques initiales projetées.",
+      "recorded_at": "2026-12-31"
+    },
+    {
+      "id": "construction-1984-1976-bmw-r100rs",
+      "vehicle_id": "1976-bmw-r100rs",
+      "verified": true,
+      "date": {
+        "year": 1984,
+        "earliest": null,
+        "latest": null,
+        "precision": "exact",
+        "source_ids": [
+          "source-d25b83f9"
+        ],
+        "confidence": "A",
+        "verified": true,
+        "note": "Période vérifiée 1976–1984 comprenant 1984, sans nouvelle fiche ni caractéristiques initiales projetées."
+      },
+      "source_ids": [
+        "source-d25b83f9"
+      ],
+      "confidence": "A",
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "Période vérifiée 1976–1984 comprenant 1984, sans nouvelle fiche ni caractéristiques initiales projetées.",
+      "recorded_at": "2026-12-31"
+    },
+    {
+      "id": "construction-1984-1982-bmw-r80st",
+      "vehicle_id": "1982-bmw-r80st",
+      "verified": true,
+      "date": {
+        "year": 1984,
+        "earliest": null,
+        "latest": null,
+        "precision": "exact",
+        "source_ids": [
+          "source-6a9721e1"
+        ],
+        "confidence": "B",
+        "verified": true,
+        "note": "Période vérifiée 1982–1984 comprenant 1984, sans nouvelle fiche ni caractéristiques initiales projetées."
+      },
+      "source_ids": [
+        "source-6a9721e1"
+      ],
+      "confidence": "B",
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "Période vérifiée 1982–1984 comprenant 1984, sans nouvelle fiche ni caractéristiques initiales projetées.",
+      "recorded_at": "2026-12-31"
+    },
+    {
+      "id": "construction-1984-1983-bmw-k100",
+      "vehicle_id": "1983-bmw-k100",
+      "verified": true,
+      "date": {
+        "year": 1984,
+        "earliest": null,
+        "latest": null,
+        "precision": "exact",
+        "source_ids": [
+          "source-fef80d83"
+        ],
+        "confidence": "B",
+        "verified": true,
+        "note": "Période vérifiée 1983–1990 comprenant 1984, sans nouvelle fiche ni caractéristiques initiales projetées."
+      },
+      "source_ids": [
+        "source-fef80d83"
+      ],
+      "confidence": "B",
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "Période vérifiée 1983–1990 comprenant 1984, sans nouvelle fiche ni caractéristiques initiales projetées.",
       "recorded_at": "2026-12-31"
     }
   ]

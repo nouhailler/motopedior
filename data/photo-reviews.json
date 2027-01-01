@@ -5521,5 +5521,95 @@
         "note": "K1100 transformée en attelage selon légende, pas K100 de série."
       }
     ]
+  },
+  "1984-honda-ns250r": {
+    "reviewedAt": "2026-12-31",
+    "note": "Honda NS250R donnée 1984, par Rikita, vue entière de trois quarts au musée. Version R carénée à cadre aluminium ; autres motos en arrière-plan conservées. Pas NS250F à cadre acier, NSR250 ou V3 MVX/NS500 ; chaque pièce/restauration non certifiée.",
+    "photos": [
+      {
+        "fileTitle": "File:Honda NS250R.jpg",
+        "approved": true,
+        "match": "exact",
+        "note": "Honda NS250R donnée 1984, par Rikita, vue entière de trois quarts au musée. Version R carénée à cadre aluminium ; autres motos en arrière-plan conservées. Pas NS250F à cadre acier, NSR250 ou V3 MVX/NS500 ; chaque pièce/restauration non certifiée."
+      }
+    ]
+  },
+  "1984-suzuki-gsx750s": {
+    "reviewedAt": "2026-12-31",
+    "note": "Suzuki 750 Katana à phare escamotable selon sa légende, par Lee Carson. Vue entière de la génération GSX750S3 ; millésime précis non donné, peinture bleue, accessoires et habillage actuels non certifiés comme configuration 1984. Pas Katana 750 ancienne à deux amortisseurs ni GSX1100S.",
+    "photos": [
+      {
+        "fileTitle": "File:Suzuki Katana 750.jpg",
+        "approved": true,
+        "match": "approximate",
+        "note": "Suzuki 750 Katana à phare escamotable selon sa légende, par Lee Carson. Vue entière de la génération GSX750S3 ; millésime précis non donné, peinture bleue, accessoires et habillage actuels non certifiés comme configuration 1984. Pas Katana 750 ancienne à deux amortisseurs ni GSX1100S."
+      },
+      {
+        "fileTitle": "File:GSX750S3.jpg",
+        "approved": true,
+        "match": "approximate",
+        "note": "GSX750S3 par 磯部伸介, vue latérale entière sur fond neutre. Génération à phare escamotable fermé, exemplaire blanc sans millésime précis certifié. Original limité à 720 × 480 px, sans agrandissement ; pas preuve de première configuration 1984."
+      },
+      {
+        "fileTitle": "File:Suzuki 750 Katana.jpg",
+        "approved": false,
+        "match": "none",
+        "note": "Ancienne Katana à deux amortisseurs et dessin de première génération, pas le modèle à phare escamotable malgré le titre proche."
+      }
+    ]
+  },
+  "1984-yamaha-rzv500r": {
+    "reviewedAt": "2026-12-31",
+    "note": "RZV500R identifiée dans le titre, par Rikita, au musée avec marquage RZV500R visible. Vue de trois quarts ; millésime précis et chaque équipement non certifiés. Illustration de la version RZV japonaise, pas une RD500LC/RZ500 export dont la puissance et la masse seraient transférées ; pas YZR500 usine.",
+    "photos": [
+      {
+        "fileTitle": "File:YAMAHA RZV500R.jpg",
+        "approved": true,
+        "match": "approximate",
+        "note": "RZV500R identifiée dans le titre, par Rikita, au musée avec marquage RZV500R visible. Vue de trois quarts ; millésime précis et chaque équipement non certifiés. Illustration de la version RZV japonaise, pas une RD500LC/RZ500 export dont la puissance et la masse seraient transférées ; pas YZR500 usine."
+      },
+      {
+        "fileTitle": "File:Yamaha RZV 500R (16863821834).jpg",
+        "approved": false,
+        "match": "none",
+        "note": "Exemplaire jaune à livrée personnalisée marqué RZ500R ; marché japonais RZV non établi. Vue de musée avec marquage RZV explicite privilégiée."
+      }
+    ]
+  },
+  "1984-kawasaki-gpz900r": {
+    "reviewedAt": "2026-12-31",
+    "note": "GPZ900R donnée modèle 1984, nom nord-américain Ninja, exposée au Japan Mobility Show 2023, par RuinDig/Yuki Uchida. Vue entière de trois quarts arrière ; panneau près de la roue avant et exposition conservés. Date de prise de vue 2023 distincte du millésime 1984, accessoires/restauration non certifiés.",
+    "photos": [
+      {
+        "fileTitle": "File:Japan-Mobility-Show-2023-RuinDig 789.jpg",
+        "approved": true,
+        "match": "exact",
+        "note": "GPZ900R donnée modèle 1984, nom nord-américain Ninja, exposée au Japan Mobility Show 2023, par RuinDig/Yuki Uchida. Vue entière de trois quarts arrière ; panneau près de la roue avant et exposition conservés. Date de prise de vue 2023 distincte du millésime 1984, accessoires/restauration non certifiés."
+      },
+      {
+        "fileTitle": "File:The frontview of Kawasaki GPz900R\"Ninja\" mid-year 1984.jpg",
+        "approved": true,
+        "match": "exact",
+        "note": "GPz900R Ninja donnée 1984, par Tokumeigakarinoaoshima. Vue avant nette et entière d’un exemplaire rouge au musée ; angle frontal réservé à la galerie. Pas livrée de cinéma A2, A16 Final Edition ou Ninja moderne ; photo contemporaine, pas prise en 1984."
+      },
+      {
+        "fileTitle": "File:1984 Kawasaki GPz900R.jpg",
+        "approved": false,
+        "match": "none",
+        "note": "Bonne identification annoncée mais photo floue ; vues 1984 plus nettes privilégiées. Ses 115 hp ne sont pas une preuve de puissance universelle de la fiche."
+      },
+      {
+        "fileTitle": "File:GPZ900R A16Ninja.jpg",
+        "approved": false,
+        "match": "none",
+        "note": "A16 Final Edition de fin de carrière, pas première version 1984."
+      },
+      {
+        "fileTitle": "File:Kawasaki GPz900R Ninja A2 used in Top Gun：Maverick.jpg",
+        "approved": false,
+        "match": "none",
+        "note": "Exemplaire de cinéma A2 à livrée adaptée, pas configuration initiale 1984."
+      }
+    ]
   }
 }

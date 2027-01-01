@@ -2,6 +2,12 @@
 
 Ce journal décrit les livraisons du dépôt. Les dates sont celles des changements logiciels, pas les années de construction des motos. Les sources, décisions par modèle et validations historiques restent dans [le journal des inventaires](docs/INVENTORY-CHANGES.md), les [rapports annuels](docs/inventories/) et [CONTEXT.md](CONTEXT.md).
 
+## 2026-12-31 — Lot 1984
+
+- **Honda NS250R, Suzuki GSX750S Katana, Yamaha RZV500R, Kawasaki GPz900R Ninja** ; 6 photos créditées, 18 WebP, 3 continuités et **413 véhicules**. NS250R aluminium distincte de NS250F/NSR ; Katana 750 à phare escamotable distincte de 1982/1100 ; RZV japonaise 64 PS séparée des RD500LC/RZ500 export ; GPz900R 1984 sans chiffres universels tirés de tables 1986/1990. GSX-R400 confirmée mais différée faute de photo initiale attribuable.
+- Snapshot des 409 véhicules, test 1983 figé, anciennes fiches/médias et pistes conservées. **476 tests JavaScript + cinq Python**, 71 modules sans double comptage du test ciblé. Build et restitution intégrale de **7 755 335 octets**, quatre parties précachées, maximum **2 328 316 octets** sous 6 Mio par ressource. Métadonnées v1.1.0 / 413 motos. Pas de nouvelle recette navigateur/mobile/Lighthouse ni score annoncé.
+- **1983 poussé dans 6fa9c3c avant 1984**. Ajouts **1984, initialement locaux, inclus dans la livraison Git avant 1985**. [Rapport](docs/inventories/1984.md).
+
 ## 2026-12-31 — Lot 1983
 
 - **Honda MVX250F, Suzuki RG250 Gamma, Yamaha RZ250R, BMW K100** ; 5 photos créditées, 15 WebP, 3 continuités et **409 véhicules**. MVX V3 routière distincte de NS500 usine ; RG250 Gamma initiale et RZ250R YPVS distinguées des générations voisines ; K100 nue à quatre cylindres longitudinaux distincte des RS, K75 et versions seize soupapes. Dates, marchés et réserves photographiques conservés.

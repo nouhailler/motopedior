@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T16:50:21.869268+00:00",
+  "generatedAt": "2026-12-31T17:02:55.347989+00:00",
   "models": [
     {
       "modelId": "1",
@@ -62895,6 +62895,1250 @@
               }
             },
             "checkedAt": "2026-12-31T16:50:21.869268+00:00"
+          }
+        }
+      ]
+    },
+    {
+      "modelId": "1984-honda-ns250r",
+      "brand": "Honda",
+      "model": "NS250R — première génération MC11",
+      "status": "exact",
+      "note": "Honda NS250R donnée 1984, par Rikita, vue entière de trois quarts au musée. Version R carénée à cadre aluminium ; autres motos en arrière-plan conservées. Pas NS250F à cadre acier, NSR250 ou V3 MVX/NS500 ; chaque pièce/restauration non certifiée.",
+      "reviewedAt": "2026-12-31",
+      "files": [
+        {
+          "fileTitle": "File:Honda NS250R.jpg",
+          "match": "exact",
+          "approved": true,
+          "reviewNote": "Honda NS250R donnée 1984, par Rikita, vue entière de trois quarts au musée. Version R carénée à cadre aluminium ; autres motos en arrière-plan conservées. Pas NS250F à cadre acier, NSR250 ou V3 MVX/NS500 ; chaque pièce/restauration non certifiée.",
+          "reason": "Licence et auteur identifiés dans extmetadata",
+          "photo": {
+            "fileTitle": "File:Honda NS250R.jpg",
+            "pageId": 13379993,
+            "query": null,
+            "sourceSha1": "08323389ec32d3ba0a22694f2339bdda92484276",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Honda_NS250R.jpg/960px-Honda_NS250R.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Honda_NS250R.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:Honda_NS250R.jpg",
+            "author": "Rikita",
+            "attribution": "",
+            "creditLine": "Own work",
+            "description": "Honda NS250R (1984)",
+            "width": 1500,
+            "height": 1129,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY-SA 3.0",
+              "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+              "shareAlike": true,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "metadata": {
+              "DateTime": {
+                "value": "2011-02-19 01:20:12",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Honda NS250R",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "GFDL|Taken with Nikon D90|License migration redundant|Self-published work|1980s Honda motorcycles in the Honda Collection Hall|Honda NS250R",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Honda NS250R (1984)",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2011-02-18",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Rikita\" title=\"User:Rikita\">Rikita</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 3.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-3.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "checkedAt": "2026-12-31T17:02:55.347989+00:00"
+          }
+        }
+      ]
+    },
+    {
+      "modelId": "1984-suzuki-gsx750s",
+      "brand": "Suzuki",
+      "model": "GSX750S Katana — génération à phare escamotable",
+      "status": "approximate",
+      "note": "Suzuki 750 Katana à phare escamotable selon sa légende, par Lee Carson. Vue entière de la génération GSX750S3 ; millésime précis non donné, peinture bleue, accessoires et habillage actuels non certifiés comme configuration 1984. Pas Katana 750 ancienne à deux amortisseurs ni GSX1100S.",
+      "reviewedAt": "2026-12-31",
+      "files": [
+        {
+          "fileTitle": "File:Suzuki Katana 750.jpg",
+          "match": "approximate",
+          "approved": true,
+          "reviewNote": "Suzuki 750 Katana à phare escamotable selon sa légende, par Lee Carson. Vue entière de la génération GSX750S3 ; millésime précis non donné, peinture bleue, accessoires et habillage actuels non certifiés comme configuration 1984. Pas Katana 750 ancienne à deux amortisseurs ni GSX1100S.",
+          "reason": "Licence et auteur identifiés dans extmetadata",
+          "photo": {
+            "fileTitle": "File:Suzuki Katana 750.jpg",
+            "pageId": 6968817,
+            "query": null,
+            "sourceSha1": "de634186e1d76d49932f26c2d85eff4be7375991",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Suzuki_Katana_750.jpg/960px-Suzuki_Katana_750.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/67/Suzuki_Katana_750.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:Suzuki_Katana_750.jpg",
+            "author": "Lee Carson from Edinburgh, Scotland",
+            "attribution": "",
+            "creditLine": "Suzuki Katana 750",
+            "description": "Suzuki 750 Katana with pop up headlight",
+            "width": 3732,
+            "height": 2756,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY-SA 2.0",
+              "url": "https://creativecommons.org/licenses/by-sa/2.0/",
+              "shareAlike": true,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "metadata": {
+              "DateTime": {
+                "value": "2013-01-29 20:09:50",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Suzuki Katana 750",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Taken with Nikon D90|Hidden headlamps|Suzuki GSX750S Katana|Flickr images reviewed by FlickreviewR|Motorcycle headlamps|Antidive|Flickr images missing SDC Flickr photo ID|Flickr images missing SDC published in",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Suzuki 750 Katana with pop up headlight",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2009-06-07 10:14",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/59271446@N00/3604440759/\">Suzuki Katana 750</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/59271446@N00\">Lee Carson</a> from Edinburgh, Scotland",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 2.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 2.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/2.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-2.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "checkedAt": "2026-12-31T17:02:55.347989+00:00"
+          }
+        },
+        {
+          "fileTitle": "File:GSX750S3.jpg",
+          "match": "approximate",
+          "approved": true,
+          "reviewNote": "GSX750S3 par 磯部伸介, vue latérale entière sur fond neutre. Génération à phare escamotable fermé, exemplaire blanc sans millésime précis certifié. Original limité à 720 × 480 px, sans agrandissement ; pas preuve de première configuration 1984.",
+          "reason": "Licence et auteur identifiés dans extmetadata",
+          "photo": {
+            "fileTitle": "File:GSX750S3.jpg",
+            "pageId": 54216740,
+            "query": null,
+            "sourceSha1": "18a6232acf495897549da21d454e0219d402d5dc",
+            "thumbnailUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2a/GSX750S3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2a/GSX750S3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:GSX750S3.jpg",
+            "author": "磯部伸介",
+            "attribution": "",
+            "creditLine": "Own work",
+            "description": "GSX750S3",
+            "width": 720,
+            "height": 480,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY-SA 4.0",
+              "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+              "shareAlike": true,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "metadata": {
+              "DateTime": {
+                "value": "2016-12-18 04:17:41",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "GSX750S3",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Suzuki GSX750S Katana|Self-published work",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "GSX750S3",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2016-12-18",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:%E7%A3%AF%E9%83%A8%E4%BC%B8%E4%BB%8B&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:磯部伸介 (page does not exist)\">磯部伸介</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "checkedAt": "2026-12-31T17:02:55.347989+00:00"
+          }
+        },
+        {
+          "fileTitle": "File:Suzuki 750 Katana.jpg",
+          "match": "none",
+          "approved": false,
+          "reviewNote": "Ancienne Katana à deux amortisseurs et dessin de première génération, pas le modèle à phare escamotable malgré le titre proche.",
+          "reason": "Correspondance non validée",
+          "photo": {
+            "fileTitle": "File:Suzuki 750 Katana.jpg",
+            "pageId": 15829588,
+            "query": null,
+            "sourceSha1": "1d1df6d378c5b6571e017228da263ebdf8c72db4",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Suzuki_750_Katana.jpg/960px-Suzuki_750_Katana.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Suzuki_750_Katana.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:Suzuki_750_Katana.jpg",
+            "author": "https://www.flickr.com/photos/ronsaunders47/",
+            "attribution": "",
+            "creditLine": "https://www.flickr.com/photos/ronsaunders47/5165902763/sizes/o/in/set-72157617837779980/",
+            "description": "Suzuki 750 Katana",
+            "width": 2877,
+            "height": 1711,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY-SA 2.0",
+              "url": "https://creativecommons.org/licenses/by-sa/2.0/",
+              "shareAlike": true,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "metadata": {
+              "DateTime": {
+                "value": "2011-07-18 11:35:00",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Suzuki 750 Katana",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Taken with Nikon D40|Suzuki GSX750S Katana|Flickr images reviewed by FlickreviewR|Flickr images missing SDC creator|Flickr images missing SDC source of file|Photographs by Ronald Saunders|Antidive|Flickr images missing SDC Flickr photo ID|Flickr images missing SDC published in",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Suzuki 750 Katana",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2010-10-17",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.flickr.com/photos/ronsaunders47/5165902763/sizes/o/in/set-72157617837779980/\">https://www.flickr.com/photos/ronsaunders47/5165902763/sizes/o/in/set-72157617837779980/</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.flickr.com/photos/ronsaunders47/\">https://www.flickr.com/photos/ronsaunders47/</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 2.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 2.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/2.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-2.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "checkedAt": "2026-12-31T17:02:55.347989+00:00"
+          }
+        }
+      ]
+    },
+    {
+      "modelId": "1984-yamaha-rzv500r",
+      "brand": "Yamaha",
+      "model": "RZV500R — version japonaise",
+      "status": "approximate",
+      "note": "RZV500R identifiée dans le titre, par Rikita, au musée avec marquage RZV500R visible. Vue de trois quarts ; millésime précis et chaque équipement non certifiés. Illustration de la version RZV japonaise, pas une RD500LC/RZ500 export dont la puissance et la masse seraient transférées ; pas YZR500 usine.",
+      "reviewedAt": "2026-12-31",
+      "files": [
+        {
+          "fileTitle": "File:YAMAHA RZV500R.jpg",
+          "match": "approximate",
+          "approved": true,
+          "reviewNote": "RZV500R identifiée dans le titre, par Rikita, au musée avec marquage RZV500R visible. Vue de trois quarts ; millésime précis et chaque équipement non certifiés. Illustration de la version RZV japonaise, pas une RD500LC/RZ500 export dont la puissance et la masse seraient transférées ; pas YZR500 usine.",
+          "reason": "Licence et auteur identifiés dans extmetadata",
+          "photo": {
+            "fileTitle": "File:YAMAHA RZV500R.jpg",
+            "pageId": 6720787,
+            "query": null,
+            "sourceSha1": "9d9127cb195f9e330f7b8f3b8272cce234a16ba4",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/YAMAHA_RZV500R.jpg/960px-YAMAHA_RZV500R.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/43/YAMAHA_RZV500R.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:YAMAHA_RZV500R.jpg",
+            "author": "Rikita",
+            "attribution": "",
+            "creditLine": "Own work",
+            "description": "YAMAHA RZV500R",
+            "width": 1600,
+            "height": 1200,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY-SA 3.0",
+              "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+              "shareAlike": true,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "metadata": {
+              "DateTime": {
+                "value": "2009-05-07 06:23:33",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "YAMAHA RZV500R",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "GFDL|CC-BY-SA-3.0,2.5,2.0,1.0|License migration redundant|Self-published work|Yamaha RZV",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "YAMAHA RZV500R",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2007-05-12",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Rikita\" title=\"User:Rikita\">Rikita</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 3.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-3.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "checkedAt": "2026-12-31T17:02:55.347989+00:00"
+          }
+        },
+        {
+          "fileTitle": "File:Yamaha RZV 500R (16863821834).jpg",
+          "match": "none",
+          "approved": false,
+          "reviewNote": "Exemplaire jaune à livrée personnalisée marqué RZ500R ; marché japonais RZV non établi. Vue de musée avec marquage RZV explicite privilégiée.",
+          "reason": "Correspondance non validée",
+          "photo": {
+            "fileTitle": "File:Yamaha RZV 500R (16863821834).jpg",
+            "pageId": 57485558,
+            "query": null,
+            "sourceSha1": "716114df990147801e39972ff63d5fedcdf13347",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Yamaha_RZV_500R_%2816863821834%29.jpg/960px-Yamaha_RZV_500R_%2816863821834%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/95/Yamaha_RZV_500R_%2816863821834%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:Yamaha_RZV_500R_(16863821834).jpg",
+            "author": "Bob Adams from Amanzimtoti, South Africa",
+            "attribution": "",
+            "creditLine": "Yamaha RZV 500R",
+            "description": "Yamaha RZV 500R",
+            "width": 3116,
+            "height": 2264,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY-SA 2.0",
+              "url": "https://creativecommons.org/licenses/by-sa/2.0/",
+              "shareAlike": true,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "metadata": {
+              "DateTime": {
+                "value": "2017-03-28 14:13:11",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Yamaha RZV 500R (16863821834)",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Flickr images reviewed by FlickreviewR|Number 1 on motorcycles|Photographs by Bob Adams|Yamaha RZV|Files with coordinates missing SDC location of creation|Black and yellow motorcycles",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "GPSLatitude": {
+                "value": "-34.038400",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "23.042600",
+                "source": "commons-desc-page"
+              },
+              "GPSMapDatum": {
+                "value": "WGS-84",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Yamaha RZV 500R",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2015-05-09 10:39",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/satransport/16863821834/\">Yamaha RZV 500R</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/46185203@N05\">Bob Adams</a> from Amanzimtoti, South Africa",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 2.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 2.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/2.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-2.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "checkedAt": "2026-12-31T17:02:55.347989+00:00"
+          }
+        }
+      ]
+    },
+    {
+      "modelId": "1984-kawasaki-gpz900r",
+      "brand": "Kawasaki",
+      "model": "GPz900R Ninja — première génération",
+      "status": "exact",
+      "note": "GPZ900R donnée modèle 1984, nom nord-américain Ninja, exposée au Japan Mobility Show 2023, par RuinDig/Yuki Uchida. Vue entière de trois quarts arrière ; panneau près de la roue avant et exposition conservés. Date de prise de vue 2023 distincte du millésime 1984, accessoires/restauration non certifiés.",
+      "reviewedAt": "2026-12-31",
+      "files": [
+        {
+          "fileTitle": "File:Japan-Mobility-Show-2023-RuinDig 789.jpg",
+          "match": "exact",
+          "approved": true,
+          "reviewNote": "GPZ900R donnée modèle 1984, nom nord-américain Ninja, exposée au Japan Mobility Show 2023, par RuinDig/Yuki Uchida. Vue entière de trois quarts arrière ; panneau près de la roue avant et exposition conservés. Date de prise de vue 2023 distincte du millésime 1984, accessoires/restauration non certifiés.",
+          "reason": "Licence et auteur identifiés dans extmetadata",
+          "photo": {
+            "fileTitle": "File:Japan-Mobility-Show-2023-RuinDig 789.jpg",
+            "pageId": 147736085,
+            "query": null,
+            "sourceSha1": "ea07bc36b75a8c21c937463b9479b27b1513cc75",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Japan-Mobility-Show-2023-RuinDig_789.jpg/960px-Japan-Mobility-Show-2023-RuinDig_789.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Japan-Mobility-Show-2023-RuinDig_789.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:Japan-Mobility-Show-2023-RuinDig_789.jpg",
+            "author": "RuinDig/Yuki Uchida",
+            "attribution": "",
+            "creditLine": "Own work",
+            "description": "2023年10月28日～11月5日に東京都江東区有明の東京ビッグサイトで開催されたジャパンモビリティショー2023でのカワサキモータースのブース。GPZ900R(北米名：Ninja/1984年モデル)の展示。",
+            "width": 3648,
+            "height": 2736,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY 4.0",
+              "url": "https://creativecommons.org/licenses/by/4.0/",
+              "shareAlike": false,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "metadata": {
+              "DateTime": {
+                "value": "2024-04-26 01:48:59",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Japan-Mobility-Show-2023-RuinDig 789",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Kawasaki GPZ 900|Self-published work|Black and red motorcycles|Kawasaki at the Japan Mobility Show 2023",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "2023年10月28日～11月5日に東京都江東区有明の東京ビッグサイトで開催されたジャパンモビリティショー2023でのカワサキモータースのブース。GPZ900R(北米名：Ninja/1984年モデル)の展示。",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2023-10-29 16:36:35",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:RuinDig\" title=\"User:RuinDig\">RuinDig/Yuki Uchida</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "checkedAt": "2026-12-31T17:02:55.347989+00:00"
+          }
+        },
+        {
+          "fileTitle": "File:The frontview of Kawasaki GPz900R\"Ninja\" mid-year 1984.jpg",
+          "match": "exact",
+          "approved": true,
+          "reviewNote": "GPz900R Ninja donnée 1984, par Tokumeigakarinoaoshima. Vue avant nette et entière d’un exemplaire rouge au musée ; angle frontal réservé à la galerie. Pas livrée de cinéma A2, A16 Final Edition ou Ninja moderne ; photo contemporaine, pas prise en 1984.",
+          "reason": "Licence et auteur identifiés dans extmetadata",
+          "photo": {
+            "fileTitle": "File:The frontview of Kawasaki GPz900R\"Ninja\" mid-year 1984.jpg",
+            "pageId": 127455013,
+            "query": null,
+            "sourceSha1": "8127795ffa1d60e58e0916d2bf42d4c31792b0fa",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/The_frontview_of_Kawasaki_GPz900R%22Ninja%22_mid-year_1984.jpg/960px-The_frontview_of_Kawasaki_GPz900R%22Ninja%22_mid-year_1984.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/ff/The_frontview_of_Kawasaki_GPz900R%22Ninja%22_mid-year_1984.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:The_frontview_of_Kawasaki_GPz900R%22Ninja%22_mid-year_1984.jpg",
+            "author": "Tokumeigakarinoaoshima",
+            "attribution": "",
+            "creditLine": "Own work",
+            "description": "1984年型カワサキ・GPz900R\"ニンジャ\"をフロントから撮影。",
+            "width": 2560,
+            "height": 1920,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY-SA 4.0",
+              "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+              "shareAlike": true,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "metadata": {
+              "DateTime": {
+                "value": "2023-01-06 14:22:05",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "The frontview of Kawasaki GPz900R\"Ninja\" mid-year 1984",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Kawasaki GPZ 900|Self-published work|Red motorcycles|1984 motorcycles",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "1984年型カワサキ・GPz900R\"ニンジャ\"をフロントから撮影。",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2023-01-04 12:49:31",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Tokumeigakarinoaoshima\" title=\"User:Tokumeigakarinoaoshima\">Tokumeigakarinoaoshima</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "checkedAt": "2026-12-31T17:02:55.347989+00:00"
+          }
+        },
+        {
+          "fileTitle": "File:1984 Kawasaki GPz900R.jpg",
+          "match": "none",
+          "approved": false,
+          "reviewNote": "Bonne identification annoncée mais photo floue ; vues 1984 plus nettes privilégiées. Ses 115 hp ne sont pas une preuve de puissance universelle de la fiche.",
+          "reason": "Correspondance non validée",
+          "photo": {
+            "fileTitle": "File:1984 Kawasaki GPz900R.jpg",
+            "pageId": 7257787,
+            "query": null,
+            "sourceSha1": "e6d7c7665c3e37e64402937681ff791dd516a83f",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/1984_Kawasaki_GPz900R.jpg/960px-1984_Kawasaki_GPz900R.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a0/1984_Kawasaki_GPz900R.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:1984_Kawasaki_GPz900R.jpg",
+            "author": "Robert Kimberly from Houston",
+            "attribution": "",
+            "creditLine": "Blue Room Bikes 3",
+            "description": "1984 Kawasaki GPz900R. 908 cc, bore x stroke 72.5 x 55 mm, power 115 hp @ 9500 rpm, top speed 151 mph (243 km/h), collection of John Hoover, courtesy of Kawasaki Motors Corp, USA, Irvine, California. The Art of the Motorcycle, Guggenheim Las Vegas.",
+            "width": 1024,
+            "height": 768,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY-SA 2.0",
+              "url": "https://creativecommons.org/licenses/by-sa/2.0/",
+              "shareAlike": true,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "metadata": {
+              "DateTime": {
+                "value": "2009-07-09 03:42:01",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "1984 Kawasaki GPz900R",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Taken with Canon PowerShot A20|The Art of the Motorcycle|Kawasaki GPZ 900|Flickr images reviewed by FlickreviewR|Files with coordinates missing SDC location of creation",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "GPSLatitude": {
+                "value": "36.121063",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "-115.169913",
+                "source": "commons-desc-page"
+              },
+              "GPSMapDatum": {
+                "value": "WGS-84",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "<p>1984 Kawasaki GPz900R. 908 cc, bore x stroke 72.5 x 55 mm, power 115 hp @ 9500 rpm, top speed 151 mph (243 km/h), collection of John Hoover, courtesy of Kawasaki Motors Corp, USA, Irvine, California.\n</p>\nThe Art of the Motorcycle, Guggenheim Las Vegas.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2003-01-04 09:00",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/49413207@N00/271549024/\">Blue Room Bikes 3</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/49413207@N00\">Robert Kimberly</a> from Houston",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 2.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 2.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/2.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-2.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "checkedAt": "2026-12-31T17:02:55.347989+00:00"
+          }
+        },
+        {
+          "fileTitle": "File:GPZ900R A16Ninja.jpg",
+          "match": "none",
+          "approved": false,
+          "reviewNote": "A16 Final Edition de fin de carrière, pas première version 1984.",
+          "reason": "Correspondance non validée",
+          "photo": {
+            "fileTitle": "File:GPZ900R A16Ninja.jpg",
+            "pageId": 5041332,
+            "query": null,
+            "sourceSha1": "fa8623db7008a6f494e46ac1ed126b2fde0c2ea9",
+            "thumbnailUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ae/GPZ900R_A16Ninja.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ae/GPZ900R_A16Ninja.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:GPZ900R_A16Ninja.jpg",
+            "author": "Tadashi Ikeda",
+            "attribution": "",
+            "creditLine": "This Bike PhotoGraph and Bike is Mine",
+            "description": "This is Kawasaki MotorCycle \"GPZ900R_A16 FinalEdition\". This MotorCycle is Malaysia_Ver. This photograph is FullNormal A16's Photo.",
+            "width": 750,
+            "height": 563,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY-SA 3.0",
+              "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+              "shareAlike": true,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "metadata": {
+              "DateTime": {
+                "value": "2008-10-22 01:44:38",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "GPZ900R A16Ninja",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "GFDL|License migration completed|Kawasaki GPZ 900|Black and red motorcycles",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "This is Kawasaki MotorCycle \"GPZ900R_A16 FinalEdition\".\n<p>This MotorCycle is Malaysia_Ver.\n</p>\nThis photograph is FullNormal A16's Photo.",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "This Bike PhotoGraph and Bike is Mine",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "Tadashi Ikeda",
+                "source": "commons-desc-page"
+              },
+              "Permission": {
+                "value": "GNU Free Documentation License",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 3.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "http://creativecommons.org/licenses/by-sa/3.0/",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-3.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "checkedAt": "2026-12-31T17:02:55.347989+00:00"
+          }
+        },
+        {
+          "fileTitle": "File:Kawasaki GPz900R Ninja A2 used in Top Gun：Maverick.jpg",
+          "match": "none",
+          "approved": false,
+          "reviewNote": "Exemplaire de cinéma A2 à livrée adaptée, pas configuration initiale 1984.",
+          "reason": "Correspondance non validée",
+          "photo": {
+            "fileTitle": "File:Kawasaki GPz900R Ninja A2 used in Top Gun：Maverick.jpg",
+            "pageId": 127456715,
+            "query": null,
+            "sourceSha1": "fe5c9c4e95be144b2b8bf91d0615999a9f66bacc",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Kawasaki_GPz900R_Ninja_A2_used_in_Top_Gun%EF%BC%9AMaverick.jpg/960px-Kawasaki_GPz900R_Ninja_A2_used_in_Top_Gun%EF%BC%9AMaverick.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Kawasaki_GPz900R_Ninja_A2_used_in_Top_Gun%EF%BC%9AMaverick.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:Kawasaki_GPz900R_Ninja_A2_used_in_Top_Gun%EF%BC%9AMaverick.jpg",
+            "author": "Tokumeigakarinoaoshima",
+            "attribution": "",
+            "creditLine": "Own work",
+            "description": "カワサキ・GPz900RニンジャA2の『トップガン マーヴェリック』で用いられた車両を撮影。ピート・\"マーヴェリック\"・ミッチェル海軍大佐の功績を示すかのようにステッカーが多く貼られている。なお、前作にも言えることながらカラーリングは本来のGPz900RのものではなくGPz750Rのものとなっている。",
+            "width": 2560,
+            "height": 1920,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY-SA 4.0",
+              "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+              "shareAlike": true,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "metadata": {
+              "DateTime": {
+                "value": "2023-01-06 15:13:48",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Kawasaki GPz900R Ninja A2 used in Top Gun：Maverick",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Top Gun: Maverick|Kawasaki GPZ 900|Self-published work|1985 motorcycles|Black and red motorcycles",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "カワサキ・GPz900RニンジャA2の『トップガン マーヴェリック』で用いられた車両を撮影。ピート・\"マーヴェリック\"・ミッチェル海軍大佐の功績を示すかのようにステッカーが多く貼られている。なお、前作にも言えることながらカラーリングは本来のGPz900RのものではなくGPz750Rのものとなっている。",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2023-01-04 12:50:43",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Tokumeigakarinoaoshima\" title=\"User:Tokumeigakarinoaoshima\">Tokumeigakarinoaoshima</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "checkedAt": "2026-12-31T17:02:55.347989+00:00"
           }
         }
       ]

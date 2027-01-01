@@ -1,0 +1,305 @@
+{
+  "sources": {
+    "ns250r": {
+      "url": "https://global.honda/jp/news/1984/2840425.html",
+      "title": "Honda — NS250F/R MC11, annonce 25 avril 1984, vente 25 mai",
+      "organization": "Honda Motor",
+      "author": null,
+      "published_at": "1984-04-25",
+      "consulted_at": "2026-12-31",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "gsx750s": {
+      "url": "https://www.globalsuzuki.com/motorcycle/smgs/digital-archive/2_bike/ss4_034.php",
+      "title": "Suzuki Digital Archive — seule section GSX750S Katana 1984, phare escamotable",
+      "organization": "Suzuki Motor Corporation",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-31",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "rzv500r": {
+      "url": "https://global.yamaha-motor.com/showroom/cp/collection/rzv500r/",
+      "title": "Yamaha Communication Plaza — RZV500R japonaise de série 1984",
+      "organization": "Yamaha Motor",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-31",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "rzv-jp": {
+      "url": "https://global.yamaha-motor.com/jp/showroom/cp/collection/rzv500r/",
+      "title": "Yamaha japonais — RZV500R 1984, 64 PS et 173 kg indiqués",
+      "organization": "Yamaha Motor",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-31",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "gpz900r": {
+      "url": "https://global.kawasaki.com/en/corp/profile/division/motorcycle_engine/history.html",
+      "title": "Kawasaki Heavy Industries — lancement GPz900R, section 1984",
+      "organization": "Kawasaki Heavy Industries",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-31",
+      "reliability": "A",
+      "type": "archive",
+      "review_revision": "historical-1984-gpz900r"
+    },
+    "gpz-wiki": {
+      "url": "https://en.wikipedia.org/wiki/Kawasaki_GPZ900R",
+      "title": "Wikipédia — GPZ900R, architecture et variantes par millésime/marché",
+      "organization": "Wikipédia",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-31",
+      "reliability": "C",
+      "type": "secondary"
+    },
+    "gsxr400-pending": {
+      "url": "https://www.globalsuzuki.com/motorcycle/smgs/digital-archive/2_bike/sports_083.php",
+      "title": "Suzuki Digital Archive — GSX-R400 1984 confirmée, photo initiale attribuable à trouver",
+      "organization": "Suzuki Motor Corporation",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-31",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "continued-source-d25b83f9": {
+      "url": "https://www.press.bmwgroup.com/deutschland/article/detail/T0457013DE/bmw-motorrad-feiert-50-jahre-bmw-rs-serien-und-wettbewerbsmotorraeder",
+      "title": "BMW PressClub allemand — R100RS, présentation 1976 et production 1976–1984",
+      "organization": "BMW Group",
+      "author": null,
+      "published_at": "2026-04-21",
+      "consulted_at": "2026-12-24",
+      "reliability": "A",
+      "type": "archive",
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    "continued-source-6a9721e1": {
+      "url": "https://vintagebmw.org/model-lookup/?model=R80ST&model_info=BMW+R80ST+documentation+and+specifications",
+      "title": "Vintage BMW Motorcycle Owners — R80ST, millésimes de production 1982–1984",
+      "organization": "Vintage BMW Motorcycle Owners",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-31",
+      "reliability": "B",
+      "type": "secondary",
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    "continued-source-fef80d83": {
+      "url": "https://vintagebmw.org/model-lookup/?model=K100&model_info=BMW+K100+documentation+and+specifications",
+      "title": "Vintage BMW Motorcycle Owners — K100 nue deux soupapes, production 1983–1990",
+      "organization": "Vintage BMW Motorcycle Owners",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-31",
+      "reliability": "B",
+      "type": "secondary",
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    }
+  },
+  "models": [
+    {
+      "id": "1984-honda-ns250r",
+      "manufacturer": "Honda",
+      "brand": "Honda",
+      "name": "NS250R — première génération MC11",
+      "origin_country": "Japon",
+      "status": "production",
+      "description": "La Honda NS250R est commercialisée au Japon en mai 1984. Son bicylindre deux-temps à liquide de 249 cm³ s’associe à un cadre aluminium et à un carénage intégral. L’échappement ATAC et la suspension Pro-Link accompagnent une machine distincte de la NS250F à cadre acier et des NSR250 ultérieures.",
+      "construction": {
+        "year": 1984,
+        "precision": "exact",
+        "note": "Modèle de série documenté pour 1984 ; présentation, vente et premier prototype restent indépendants."
+      },
+      "sources": [
+        "ns250r"
+      ],
+      "technical": {
+        "displacement_cc": 249,
+        "cylinders": 2,
+        "engine_type": "Bicylindre en V à 90 degrés deux-temps, ATAC",
+        "cooling": "Liquide",
+        "power_hp": 45,
+        "weight_kg": 144,
+        "gears": 6,
+        "starting": "Kick"
+      },
+      "aliases": [
+        "NS 250 R",
+        "NS250R MC11"
+      ],
+      "specializations": [
+        "road"
+      ],
+      "technical_notes": "Communiqué japonais : annonce 25 avril, vente 25 mai 1984. Tableau F/R : 249 cm³, V2 à 90 degrés deux-temps à liquide, 45 PS, six rapports, kick ; masse commune 144 kg À SEC, distincte de 161 kg en ordre de marche. Couple source 3,6 kg-m non converti, kW inconnus. NS250R : cadre ALUMINIUM, carénage intégral, carburateur TA06 ; ne pas copier cadre acier/carburateur TA07 de la F. ATAC distinct de YPVS ; pas de V3 MVX/NS500 usine ni de NSR250 MC16 et suivantes transférés. Prototype et bornes de production inconnus.",
+      "dates": {
+        "commercialization_year": 1984
+      },
+      "date_sources": {
+        "commercialization_year": "ns250r"
+      }
+    },
+    {
+      "id": "1984-suzuki-gsx750s",
+      "manufacturer": "Suzuki",
+      "brand": "Suzuki",
+      "name": "GSX750S Katana — génération à phare escamotable",
+      "origin_country": "Japon",
+      "status": "production",
+      "description": "La Suzuki GSX750S Katana change profondément de silhouette en 1984 avec un phare escamotable. Son quatre-cylindres à air de 747 cm³ et son cadre L-BOX privilégient la légèreté et l’aérodynamique. Cette génération reste distincte de la 750 de 1982 et de la Katana 1100 déjà présente dans le catalogue.",
+      "construction": {
+        "year": 1984,
+        "precision": "exact",
+        "note": "Modèle de série documenté pour 1984 ; présentation, vente et premier prototype restent indépendants."
+      },
+      "sources": [
+        "gsx750s"
+      ],
+      "technical": {
+        "displacement_cc": 747,
+        "cylinders": 4,
+        "engine_type": "Quatre cylindres en ligne quatre-temps DOHC quatre soupapes, TSCC",
+        "cooling": "Air",
+        "power_hp": 77,
+        "power_kw": 56.6,
+        "torque_nm": 62.8,
+        "weight_kg": 212,
+        "gears": 5
+      },
+      "aliases": [
+        "GSX750S3",
+        "GSX 750 S Katana",
+        "750 Katana à phare escamotable"
+      ],
+      "specializations": [
+        "road"
+      ],
+      "technical_notes": "Section 1984 seulement : 747 cm³ réels, quatre cylindres quatre-temps DOHC quatre soupapes à air, TSCC, 77 PS/56,6 kW, 62,8 Nm, cinq rapports, 212 kg À SEC. Phare escamotable, cadre L-BOX, fourche Positive Damping Forks (PDF). Ne pas copier 69 PS/222,5 kg de la section 1982 ni 1074 cm³/111 PS de GSX1100S 1981, GSX-R400 à liquide ou Katana moderne. Variante de génération explicitement distinguée, pas une nouvelle fiche de la Katana 1100 existante. Prototype, présentation et bornes exactes inconnus."
+    },
+    {
+      "id": "1984-yamaha-rzv500r",
+      "manufacturer": "Yamaha",
+      "brand": "Yamaha",
+      "name": "RZV500R — version japonaise",
+      "origin_country": "Japon",
+      "status": "production",
+      "description": "La Yamaha RZV500R de 1984 reprend l’image des YZR500 de Grand Prix dans une moto routière. Son V4 deux-temps à liquide de 499 cm³ emploie deux systèmes d’admission distincts entre les bancs de cylindres. La suspension arrière horizontale sous le moteur complète une configuration japonaise à distinguer des RD500LC et RZ500 d’export.",
+      "construction": {
+        "year": 1984,
+        "precision": "exact",
+        "note": "Modèle de série documenté pour 1984 ; présentation, vente et premier prototype restent indépendants."
+      },
+      "sources": [
+        "rzv500r",
+        "rzv-jp"
+      ],
+      "technical": {
+        "displacement_cc": 499,
+        "cylinders": 4,
+        "engine_type": "V4 deux-temps, admissions à clapets différenciées",
+        "cooling": "Liquide",
+        "power_hp": 64,
+        "power_kw": 47.1,
+        "torque_nm": 55.9,
+        "weight_kg": 173
+      },
+      "aliases": [
+        "RZV 500 R",
+        "RZV500R 1984 Japon"
+      ],
+      "specializations": [
+        "road"
+      ],
+      "technical_notes": "Notice Yamaha Production Model 1984 : 499 cm³ V4 deux-temps à liquide, 64 PS/47,1 kW, 55,9 Nm, poids indiqué 173 kg sans qualification sèche/équipée inventée. Admission carter-clapets à l’avant, piston-clapets à l’arrière, suspension horizontale sous moteur. Ne pas transférer chiffres 88 PS/masse/cadre des RD500LC ou RZ500 export, ni puissance/équipement YZR500 usine 1983. Boîte, premier prototype et bornes exactes inconnus. Un nom de fichier RZV sans preuve du marché japonais reste une illustration approximative."
+    },
+    {
+      "id": "1984-kawasaki-gpz900r",
+      "manufacturer": "Kawasaki",
+      "brand": "Kawasaki",
+      "name": "GPz900R Ninja — première génération",
+      "origin_country": "Japon",
+      "status": "production",
+      "description": "La Kawasaki GPz900R arrive en 1984 et inaugure la lignée Ninja. Son quatre-cylindres à liquide de 908 cm³ et son carénage intégral rompent avec les grosses Kawasaki à air précédentes. Cette première génération reste distincte des GPz750 Turbo, des ZX-9R plus récentes et des répliques de cinéma.",
+      "construction": {
+        "year": 1984,
+        "precision": "exact",
+        "note": "Modèle de série documenté pour 1984 ; présentation, vente et premier prototype restent indépendants."
+      },
+      "sources": [
+        "gpz900r",
+        "gpz-wiki"
+      ],
+      "technical": {
+        "displacement_cc": 908,
+        "cylinders": 4,
+        "engine_type": "Quatre cylindres transversaux quatre-temps DOHC à quatre soupapes",
+        "cooling": "Liquide",
+        "gears": 6
+      },
+      "aliases": [
+        "GPZ 900 R",
+        "Ninja 900",
+        "ZX900A"
+      ],
+      "specializations": [
+        "road"
+      ],
+      "technical_notes": "Construction/lancement 1984 attestés par Kawasaki corporate. Wikipédia C complète 908 cm³, quatre cylindres transversaux quatre-temps DOHC seize soupapes à liquide, six rapports ; pas preuve principale de construction. Puissances de sa table 115 bhp en 1986, 108/100 Europe 1990 et 89 Japon 1986 non transférées à une fiche 1984 universelle. Couple/masses divergents par marché, champs structurés inconnus avant brochure de version ; 900 est nominal. Plage 1984–2003 C non transformée en bornes A/B, présentation 1983 non confondue avec prototype. Pas d’équipement A7/A16, de turbo, de ZX-9R/modernes Ninja ni de livrée de cinéma transférés. Premier prototype et date précise de présentation inconnus.",
+      "dates": {
+        "commercialization_year": 1984
+      },
+      "date_sources": {
+        "commercialization_year": "gpz900r"
+      }
+    }
+  ],
+  "attestations": [
+    {
+      "id": "construction-1984-1976-bmw-r100rs",
+      "vehicle_id": "1976-bmw-r100rs",
+      "year": 1984,
+      "sources": [
+        "continued-source-d25b83f9"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "Période vérifiée 1976–1984 comprenant 1984, sans nouvelle fiche ni caractéristiques initiales projetées."
+    },
+    {
+      "id": "construction-1984-1982-bmw-r80st",
+      "vehicle_id": "1982-bmw-r80st",
+      "year": 1984,
+      "sources": [
+        "continued-source-6a9721e1"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "Période vérifiée 1982–1984 comprenant 1984, sans nouvelle fiche ni caractéristiques initiales projetées."
+    },
+    {
+      "id": "construction-1984-1983-bmw-k100",
+      "vehicle_id": "1983-bmw-k100",
+      "year": 1984,
+      "sources": [
+        "continued-source-fef80d83"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "Période vérifiée 1983–1990 comprenant 1984, sans nouvelle fiche ni caractéristiques initiales projetées."
+    }
+  ]
+}

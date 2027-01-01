@@ -10,8 +10,8 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Version-1.1.0-c5965b?style=flat-square" alt="Version 1.1.0" />
-  <img src="https://img.shields.io/badge/Fiches-409%20(375%20v%C3%A9rifi%C3%A9es)-75a385?style=flat-square" alt="409 fiches" />
-  <img src="https://img.shields.io/badge/P%C3%A9riode-1867%E2%80%931983-181b1c?style=flat-square" alt="1867-1983" />
+  <img src="https://img.shields.io/badge/Fiches-413%20(379%20v%C3%A9rifi%C3%A9es)-75a385?style=flat-square" alt="413 fiches" />
+  <img src="https://img.shields.io/badge/P%C3%A9riode-1867%E2%80%931984-181b1c?style=flat-square" alt="1867-1984" />
   <img src="https://img.shields.io/badge/PWA-Installable%20%26%20Hors%20ligne-27543e?style=flat-square" alt="PWA hors ligne" />
   <img src="https://img.shields.io/badge/React-19-61dafb?style=flat-square" alt="React 19" />
   <img src="https://img.shields.io/badge/Vite-6-646cff?style=flat-square" alt="Vite 6" />
@@ -48,17 +48,17 @@
 | Indicateur | État |
 | --- | --- |
 | 🏷️ Version applicative | **v1.1.0** (menu hamburger, paramètres système, auto-mises à jour, onboarding légal, infobulles) |
-| Catalogue | **409 fiches**, dont **375 vérifiées** ; 27 non revues et 7 en cours de revue |
-| Références | **106 constructeurs**  107 marques et **1 072 sources** |
-| Historique | **64 lots de recherche**, **398 attestations annuelles** ; dernier lot intégré : **1983** |
-| Catalogue photo | **321 fiches illustrées**, **88 sans photo validée**, selon `public/motos.json` |
-| Médias publiés | 382 utilisations de photos, 379 fichiers sources distincts ; versions WebP locales avec crédits |
-| Recherche restante | **1 163 références en attente** dans les lots ; ce sont des pistes, pas autant de modèles distincts |
-| Validation | 470 tests JavaScript + 5 tests Python réussis ; build PWA et contrôle du précache réussis |
+| Catalogue | **413 fiches**, dont **379 vérifiées** ; 27 non revues et 7 en cours de revue |
+| Références | **106 constructeurs**  107 marques et **1 085 sources** |
+| Historique | **65 lots de recherche**, **401 attestations annuelles** ; dernier lot intégré : **1984** |
+| Catalogue photo | **325 fiches illustrées**, **88 sans photo validée**, selon `public/motos.json` |
+| Médias publiés | 388 utilisations de photos, 385 fichiers sources distincts ; versions WebP locales avec crédits |
+| Recherche restante | **1 164 références en attente** dans les lots ; pistes non uniques |
+| Validation | 476 tests JavaScript + 5 tests Python réussis ; build PWA et contrôle du précache réussis |
 
-Le catalogue est une sélection documentée, pas encore un inventaire mondial exhaustif. Les fiches modernes de départ sont conservées : « dernier lot 1983 » décrit la progression des recherches historiques et non la date maximale de tous les modèles présents. Les compteurs photo décrivent le catalogue média ; l’inventaire historique conserve aussi ses propres médias, complétés à l’affichage lorsque nécessaire.
+Le catalogue est une sélection documentée, pas encore un inventaire mondial exhaustif. Les fiches modernes de départ sont conservées : « dernier lot 1984 » décrit la progression des recherches historiques et non la date maximale de tous les modèles présents. Les compteurs photo décrivent le catalogue média ; l’inventaire historique conserve aussi ses propres médias, complétés à l’affichage lorsque nécessaire.
 
-### 🆕 Livraisons 1956–1983
+### 🆕 Livraisons 1956–1984
 
 - **1956** : BMW R26, BMW R60, Norton Dominator 99, NSU Supermax et Yamaha YC-1 ; huit continuités, quatre photos principales et deux vues de galerie. La YC-1 reste sans photo validée.
 - **1957** : Harley-Davidson XL Sportster initiale, Honda Dream C70, Yamaha YD-1, Ducati 175 Sport et Triumph Twenty One ; neuf continuités, quatre photos principales et trois vues de galerie. La Dream C70 reste sans photo validée.
@@ -114,7 +114,9 @@ Le catalogue est une sélection documentée, pas encore un inventaire mondial ex
 
 - **1983** : Honda MVX250F, Suzuki RG250 Gamma, Yamaha RZ250R, BMW K100 ; 5 photos locales et 3 continuités, sans doublon. MVX V3 routière distincte de NS500 usine ; RG250 Gamma initiale et RZ250R YPVS distinguées des générations voisines ; K100 nue à quatre cylindres longitudinaux distincte des RS, K75 et versions seize soupapes. Dates, marchés et réserves photographiques conservés.
 
-Rapports détaillés : [1956](docs/inventories/1956.md), [1957](docs/inventories/1957.md), [1958](docs/inventories/1958.md), [1959](docs/inventories/1959.md), [1960](docs/inventories/1960.md), [1961](docs/inventories/1961.md), [1962](docs/inventories/1962.md), [1963](docs/inventories/1963.md), [1964](docs/inventories/1964.md), [1965](docs/inventories/1965.md), [1966](docs/inventories/1966.md), [1967](docs/inventories/1967.md), [1968](docs/inventories/1968.md), [1969](docs/inventories/1969.md), [1970](docs/inventories/1970.md), [1971](docs/inventories/1971.md), [1972](docs/inventories/1972.md), [1973](docs/inventories/1973.md), [1974](docs/inventories/1974.md), [1975](docs/inventories/1975.md), [1976](docs/inventories/1976.md), [1977](docs/inventories/1977.md), [1978](docs/inventories/1978.md), [1979](docs/inventories/1979.md), [1980](docs/inventories/1980.md), [1981](docs/inventories/1981.md), [1982](docs/inventories/1982.md), [1983](docs/inventories/1983.md). Le [CONTEXT](CONTEXT.md) conserve les règles, les limites, les commandes de reprise et le travail restant.
+- **1984** : Honda NS250R, Suzuki GSX750S Katana, Yamaha RZV500R, Kawasaki GPz900R Ninja ; 6 photos locales et 3 continuités, sans doublon. NS250R aluminium distincte de NS250F/NSR ; Katana 750 à phare escamotable distincte de 1982/1100 ; RZV japonaise 64 PS séparée des RD500LC/RZ500 export ; GPz900R 1984 sans chiffres universels tirés de tables 1986/1990. GSX-R400 confirmée mais différée faute de photo initiale attribuable.
+
+Rapports détaillés : [1956](docs/inventories/1956.md), [1957](docs/inventories/1957.md), [1958](docs/inventories/1958.md), [1959](docs/inventories/1959.md), [1960](docs/inventories/1960.md), [1961](docs/inventories/1961.md), [1962](docs/inventories/1962.md), [1963](docs/inventories/1963.md), [1964](docs/inventories/1964.md), [1965](docs/inventories/1965.md), [1966](docs/inventories/1966.md), [1967](docs/inventories/1967.md), [1968](docs/inventories/1968.md), [1969](docs/inventories/1969.md), [1970](docs/inventories/1970.md), [1971](docs/inventories/1971.md), [1972](docs/inventories/1972.md), [1973](docs/inventories/1973.md), [1974](docs/inventories/1974.md), [1975](docs/inventories/1975.md), [1976](docs/inventories/1976.md), [1977](docs/inventories/1977.md), [1978](docs/inventories/1978.md), [1979](docs/inventories/1979.md), [1980](docs/inventories/1980.md), [1981](docs/inventories/1981.md), [1982](docs/inventories/1982.md), [1983](docs/inventories/1983.md), [1984](docs/inventories/1984.md). Le [CONTEXT](CONTEXT.md) conserve les règles, les limites, les commandes de reprise et le travail restant.
 
 PWA mobile-first en français, avec React 19, Vite, Tailwind CSS 4, IndexedDB (`idb`), Fuse.js et Workbox via `vite-plugin-pwa`.
 

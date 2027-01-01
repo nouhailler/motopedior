@@ -1,0 +1,129 @@
+{
+  "id": "historical-1984-v1",
+  "title": "Inventaire annuel 1984",
+  "start": 1984,
+  "end": 1984,
+  "consulted_at": "2026-12-31",
+  "references": [
+    {
+      "reference": "001",
+      "name": "Honda NS250R — première génération MC11",
+      "requested_year": "1984",
+      "region": "Japon",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1984-honda-ns250r",
+      "group": "motorcycle",
+      "source_keys": [
+        "ns250r"
+      ],
+      "note": "La Honda NS250R est commercialisée au Japon en mai 1984. Son bicylindre deux-temps à liquide de 249 cm³ s’associe à un cadre aluminium et à un carénage intégral. L’échappement ATAC et la suspension Pro-Link accompagnent une machine distincte de la NS250F à cadre acier et des NSR250 ultérieures.",
+      "reviewed_at": "2026-12-31"
+    },
+    {
+      "reference": "002",
+      "name": "Suzuki GSX750S Katana — génération à phare escamotable",
+      "requested_year": "1984",
+      "region": "Japon",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1984-suzuki-gsx750s",
+      "group": "motorcycle",
+      "source_keys": [
+        "gsx750s"
+      ],
+      "note": "La Suzuki GSX750S Katana change profondément de silhouette en 1984 avec un phare escamotable. Son quatre-cylindres à air de 747 cm³ et son cadre L-BOX privilégient la légèreté et l’aérodynamique. Cette génération reste distincte de la 750 de 1982 et de la Katana 1100 déjà présente dans le catalogue.",
+      "reviewed_at": "2026-12-31"
+    },
+    {
+      "reference": "003",
+      "name": "Yamaha RZV500R — version japonaise",
+      "requested_year": "1984",
+      "region": "Japon",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1984-yamaha-rzv500r",
+      "group": "motorcycle",
+      "source_keys": [
+        "rzv500r"
+      ],
+      "note": "La Yamaha RZV500R de 1984 reprend l’image des YZR500 de Grand Prix dans une moto routière. Son V4 deux-temps à liquide de 499 cm³ emploie deux systèmes d’admission distincts entre les bancs de cylindres. La suspension arrière horizontale sous le moteur complète une configuration japonaise à distinguer des RD500LC et RZ500 d’export.",
+      "reviewed_at": "2026-12-31"
+    },
+    {
+      "reference": "004",
+      "name": "Kawasaki GPz900R Ninja — première génération",
+      "requested_year": "1984",
+      "region": "Japon",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1984-kawasaki-gpz900r",
+      "group": "motorcycle",
+      "source_keys": [
+        "gpz900r"
+      ],
+      "note": "La Kawasaki GPz900R arrive en 1984 et inaugure la lignée Ninja. Son quatre-cylindres à liquide de 908 cm³ et son carénage intégral rompent avec les grosses Kawasaki à air précédentes. Cette première génération reste distincte des GPz750 Turbo, des ZX-9R plus récentes et des répliques de cinéma.",
+      "reviewed_at": "2026-12-31"
+    },
+    {
+      "reference": "005",
+      "name": "Suzuki GSX-R400 — première génération",
+      "requested_year": "1984",
+      "region": "Japon",
+      "decision": "pending",
+      "assessment": "confirmed",
+      "vehicle_id": null,
+      "group": "motorcycle",
+      "source_keys": [
+        "gsxr400-pending"
+      ],
+      "note": "Modèle 1984 confirmé : 398 cm³, 59 PS/43,4 kW, 39,2 Nm, six rapports, 152 kg à sec, TSCC, ALBOX et refroidissement liquide ; ne pas copier SATCS 1986. Fiche différée pour privilégier une photo initiale autorisée : trois PNG Commons CC BY 3.0 sont des captures YouTube sans auteur identifié dans extmetadata ni sur la fiche, autres vues trouvées de course 1986/1987. Ne pas inventer auteur ni substituer une préparation. Rechercher une photo routière initiale avec attribution vérifiable.",
+      "reviewed_at": "2026-12-31"
+    },
+    {
+      "reference": "006",
+      "name": "R 100 RS — première série à deux amortisseurs",
+      "requested_year": "1984",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1976-bmw-r100rs",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-d25b83f9"
+      ],
+      "note": "Période vérifiée 1976–1984 comprenant 1984, sans nouvelle fiche ni caractéristiques initiales projetées.",
+      "reviewed_at": "2026-12-31"
+    },
+    {
+      "reference": "007",
+      "name": "R80 ST — routière Monolever",
+      "requested_year": "1984",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1982-bmw-r80st",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-6a9721e1"
+      ],
+      "note": "Période vérifiée 1982–1984 comprenant 1984, sans nouvelle fiche ni caractéristiques initiales projetées.",
+      "reviewed_at": "2026-12-31"
+    },
+    {
+      "reference": "008",
+      "name": "K100 — première génération nue à deux soupapes",
+      "requested_year": "1984",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1983-bmw-k100",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-fef80d83"
+      ],
+      "note": "Période vérifiée 1983–1990 comprenant 1984, sans nouvelle fiche ni caractéristiques initiales projetées.",
+      "reviewed_at": "2026-12-31"
+    }
+  ]
+}
