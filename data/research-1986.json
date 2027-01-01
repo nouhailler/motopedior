@@ -1,0 +1,99 @@
+{
+  "id": "historical-1986-v1",
+  "title": "Inventaire annuel 1986",
+  "start": 1986,
+  "end": 1986,
+  "consulted_at": "2027-01-01",
+  "references": [
+    {
+      "reference": "001",
+      "name": "Honda VFR750F — première version japonaise RC24",
+      "requested_year": "1986",
+      "region": "Japon",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1986-honda-vfr750f",
+      "group": "motorcycle",
+      "source_keys": [
+        "vfr750f"
+      ],
+      "note": "La Honda VFR750F arrive au Japon au printemps 1986 avec un V4 de 748 cm³ et un cadre aluminium. Sa distribution par cascade de pignons accompagne un moteur à quatre soupapes par cylindre. Cette RC24 routière est distinguée des VFR400, de la VFR750R RC30 et des générations ultérieures.",
+      "reviewed_at": "2027-01-01"
+    },
+    {
+      "reference": "002",
+      "name": "Suzuki GSX-R1100 — première génération 1052 SACS",
+      "requested_year": "1986",
+      "region": "Japon",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1986-suzuki-gsxr1100",
+      "group": "motorcycle",
+      "source_keys": [
+        "gsxr1100"
+      ],
+      "note": "La GSX-R1100 de 1986 prolonge le concept de la GSX-R750 avec un quatre-cylindres de 1052 cm³. Son refroidissement par huile SACS, son cadre aluminium et ses deux phares horizontaux marquent cette première génération. Les versions 1127 cm³ de 1989 et celles à refroidissement liquide sont traitées séparément.",
+      "reviewed_at": "2027-01-01"
+    },
+    {
+      "reference": "003",
+      "name": "Yamaha FZX750 — première génération à six rapports",
+      "requested_year": "1986",
+      "region": "Japon",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1986-yamaha-fzx750",
+      "group": "motorcycle",
+      "source_keys": [
+        "fzx750"
+      ],
+      "note": "La Yamaha FZX750 est documentée comme modèle de série de 1986. Ce performance cruiser reprend une architecture de quatre cylindres à cinq soupapes par cylindre, dans une silhouette basse. Sa première boîte à six rapports est distinguée de la version de 1990 à cinq rapports exposée par Yamaha.",
+      "reviewed_at": "2027-01-01"
+    },
+    {
+      "reference": "004",
+      "name": "Kawasaki GTR1000 — première famille ZG1000 / Concours",
+      "requested_year": "1986",
+      "region": "Japon",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1986-kawasaki-gtr1000",
+      "group": "motorcycle",
+      "source_keys": [
+        "gtr1000"
+      ],
+      "note": "La Kawasaki GTR1000 apparaît en 1986 pour le grand tourisme. Son quatre-cylindres refroidi par liquide, sa transmission par arbre et ses valises détachables accompagnent un carénage enveloppant. Cette famille de 997 cm³ reste distincte de la sportive GPz1000RX et de la future 1400GTR.",
+      "reviewed_at": "2027-01-01"
+    },
+    {
+      "reference": "005",
+      "name": "K100 — première génération nue à deux soupapes",
+      "requested_year": "1986",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1983-bmw-k100",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-fef80d83"
+      ],
+      "note": "Période vérifiée 1983–1990 comprenant 1986, sans nouvelle fiche ni caractéristiques initiales projetées.",
+      "reviewed_at": "2027-01-01"
+    },
+    {
+      "reference": "006",
+      "name": "K75C — première version à carénage de phare",
+      "requested_year": "1986",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1985-bmw-k75c",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-b337fa3c"
+      ],
+      "note": "Période vérifiée 1985–1990 comprenant 1986, sans nouvelle fiche ni caractéristiques initiales projetées.",
+      "reviewed_at": "2027-01-01"
+    }
+  ]
+}

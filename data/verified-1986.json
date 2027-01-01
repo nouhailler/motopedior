@@ -1,0 +1,250 @@
+{
+  "sources": {
+    "vfr750f": {
+      "url": "https://global.honda/jp/news/1986/2860320.html",
+      "title": "Honda — VFR750F RC24 japonaise, annonce 20 mars 1986 et vente 1er avril",
+      "organization": "Honda Motor",
+      "author": null,
+      "published_at": "1986-03-20",
+      "consulted_at": "2027-01-01",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "gsxr1100": {
+      "url": "https://www.globalsuzuki.com/motorcycle/smgs/digital-archive/2_bike/sports_080.php",
+      "title": "Suzuki Digital Archive — seule section GSX-R1100 de 1986, 1052 cm³ SACS",
+      "organization": "Suzuki Motor Corporation",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2027-01-01",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "fzx750": {
+      "url": "https://global.yamaha-motor.com/showroom/cp/collection/fzx750/",
+      "title": "Yamaha Communication Plaza — FZX750, année 1986 et exemplaire exposé 1990 distingués",
+      "organization": "Yamaha Motor",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2027-01-01",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "gtr1000": {
+      "url": "https://www.kawasaki.eu/en/about-kawasaki/heritage2.html",
+      "title": "Kawasaki Heritage — section GTR1000 de 1986, tourisme à cardan",
+      "organization": "Kawasaki Motors",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2027-01-01",
+      "reliability": "A",
+      "type": "archive",
+      "review_revision": "historical-1986-gtr1000"
+    },
+    "gtr1000-wiki": {
+      "url": "https://en.wikipedia.org/wiki/Kawasaki_Concours",
+      "title": "Wikipédia — Concours ZG1000, architecture familiale et révisions distinctes",
+      "organization": "Wikipédia",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2027-01-01",
+      "reliability": "C",
+      "type": "secondary"
+    },
+    "continued-source-fef80d83": {
+      "url": "https://vintagebmw.org/model-lookup/?model=K100&model_info=BMW+K100+documentation+and+specifications",
+      "title": "Vintage BMW Motorcycle Owners — K100 nue deux soupapes, production 1983–1990",
+      "organization": "Vintage BMW Motorcycle Owners",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-31",
+      "reliability": "B",
+      "type": "secondary",
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    "continued-source-b337fa3c": {
+      "url": "https://vintagebmw.org/resources/bmw-model-info/",
+      "title": "Vintage BMW Motorcycle Owners — lignes K75C 1985–1990, trois cylindres 740 cm³",
+      "organization": "Vintage BMW Motorcycle Owners",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2027-01-01",
+      "reliability": "B",
+      "type": "secondary",
+      "review_revision": "historical-1985-k75c",
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    }
+  },
+  "models": [
+    {
+      "id": "1986-honda-vfr750f",
+      "manufacturer": "Honda",
+      "brand": "Honda",
+      "name": "VFR750F — première version japonaise RC24",
+      "origin_country": "Japon",
+      "status": "production",
+      "description": "La Honda VFR750F arrive au Japon au printemps 1986 avec un V4 de 748 cm³ et un cadre aluminium. Sa distribution par cascade de pignons accompagne un moteur à quatre soupapes par cylindre. Cette RC24 routière est distinguée des VFR400, de la VFR750R RC30 et des générations ultérieures.",
+      "construction": {
+        "year": 1986,
+        "precision": "exact",
+        "note": "Modèle de série documenté pour 1986 ; annonce, exposition et prototype distingués."
+      },
+      "sources": [
+        "vfr750f"
+      ],
+      "technical": {
+        "displacement_cc": 748,
+        "cylinders": 4,
+        "engine_type": "V4 à 90° quatre-temps DOHC quatre soupapes, cascade de pignons",
+        "cooling": "Liquide",
+        "power_hp": 77,
+        "weight_kg": 199,
+        "gears": 6,
+        "starting": "Démarreur électrique"
+      },
+      "aliases": [
+        "VFR 750 F RC24",
+        "VFR750F japonaise 1986"
+      ],
+      "specializations": [
+        "road"
+      ],
+      "technical_notes": "Seule colonne VFR750F RC24 : annonce 20 mars, vente 1er avril 1986 au Japon. 748 cm³, V4 à 90°, quatre-temps DOHC quatre soupapes, liquide, cascade de pignons, 77 PS à 9500 tr/min, six rapports. Masse 199 kg À SEC distincte de 221 kg véhicule ; couple 6,5 kg-m à 7500 non converti, kW inconnus. Pas colonne NC21 399 cm³/59 PS ni RVF750 usine 1985, RC30, VFR800 VTEC/injection ou monobras ultérieurs. Prototype et bornes exactes de fabrication inconnus.",
+      "dates": {
+        "commercialization_year": 1986
+      },
+      "date_sources": {
+        "commercialization_year": "vfr750f"
+      }
+    },
+    {
+      "id": "1986-suzuki-gsxr1100",
+      "manufacturer": "Suzuki",
+      "brand": "Suzuki",
+      "name": "GSX-R1100 — première génération 1052 SACS",
+      "origin_country": "Japon",
+      "status": "production",
+      "description": "La GSX-R1100 de 1986 prolonge le concept de la GSX-R750 avec un quatre-cylindres de 1052 cm³. Son refroidissement par huile SACS, son cadre aluminium et ses deux phares horizontaux marquent cette première génération. Les versions 1127 cm³ de 1989 et celles à refroidissement liquide sont traitées séparément.",
+      "construction": {
+        "year": 1986,
+        "precision": "exact",
+        "note": "Modèle de série documenté pour 1986 ; annonce, exposition et prototype distingués."
+      },
+      "sources": [
+        "gsxr1100"
+      ],
+      "technical": {
+        "displacement_cc": 1052,
+        "cylinders": 4,
+        "engine_type": "Quatre cylindres quatre-temps DOHC quatre soupapes, SACS",
+        "cooling": "Huile — SACS",
+        "power_hp": 130,
+        "power_kw": 95.6,
+        "torque_nm": 101,
+        "weight_kg": 197,
+        "gears": 5
+      },
+      "aliases": [
+        "GSX-R 1100 1986",
+        "GSXR1100 première génération"
+      ],
+      "specializations": [
+        "road"
+      ],
+      "technical_notes": "Section 1986 uniquement : cylindrée réelle 1052 cm³ (1100 nominal), quatre cylindres DOHC quatre soupapes, huile SACS, 130 PS/95,6 kW à 9500, 101 Nm à 8500, 197 kg À SEC et cinq rapports. Marché du tableau non précisé : pas de généralisation à toutes les homologations. Ne pas copier GSX-R750 à six rapports, 1127 cm³ de 1989 (texte 143 PS/tableau 138 PS), 1074 cm³/liquide de 1993, injection ou GSX-R1000 de 2001. Présentation exacte, prototype et bornes de fabrication inconnus."
+    },
+    {
+      "id": "1986-yamaha-fzx750",
+      "manufacturer": "Yamaha",
+      "brand": "Yamaha",
+      "name": "FZX750 — première génération à six rapports",
+      "origin_country": "Japon",
+      "status": "production",
+      "description": "La Yamaha FZX750 est documentée comme modèle de série de 1986. Ce performance cruiser reprend une architecture de quatre cylindres à cinq soupapes par cylindre, dans une silhouette basse. Sa première boîte à six rapports est distinguée de la version de 1990 à cinq rapports exposée par Yamaha.",
+      "construction": {
+        "year": 1986,
+        "precision": "exact",
+        "note": "Modèle de série documenté pour 1986 ; annonce, exposition et prototype distingués."
+      },
+      "sources": [
+        "fzx750"
+      ],
+      "technical": {
+        "displacement_cc": 749,
+        "cylinders": 4,
+        "engine_type": "Quatre cylindres en ligne quatre-temps DOHC cinq soupapes",
+        "cooling": "Liquide",
+        "gears": 6
+      },
+      "aliases": [
+        "FZX 750 Fazer",
+        "FZX750 six rapports"
+      ],
+      "specializations": [
+        "road"
+      ],
+      "technical_notes": "En-tête constructeur 1986 / Production Model ; architecture familiale 749 cm³, quatre cylindres quatre-temps DOHC cinq soupapes, liquide. Texte : boîte antérieure à six rapports, remplacée par cinq sur exemplaire EXPOSÉ 1990. Notice export et pied de page chiffres au lancement mais portée du tableau ambiguë face au modèle exposé : 226 kg non qualifiés, 87 PS/64 kW et 75,5 Nm conservés ici seulement, champs structurés inconnus avant brochure initiale de marché précis. Pas FZX700 américaine, FZ750 sportive ou V-Max V4. Prototype, premier jour de vente et bornes exactes inconnus."
+    },
+    {
+      "id": "1986-kawasaki-gtr1000",
+      "manufacturer": "Kawasaki",
+      "brand": "Kawasaki",
+      "name": "GTR1000 — première famille ZG1000 / Concours",
+      "origin_country": "Japon",
+      "status": "production",
+      "description": "La Kawasaki GTR1000 apparaît en 1986 pour le grand tourisme. Son quatre-cylindres refroidi par liquide, sa transmission par arbre et ses valises détachables accompagnent un carénage enveloppant. Cette famille de 997 cm³ reste distincte de la sportive GPz1000RX et de la future 1400GTR.",
+      "construction": {
+        "year": 1986,
+        "precision": "exact",
+        "note": "Modèle de série documenté pour 1986 ; annonce, exposition et prototype distingués."
+      },
+      "sources": [
+        "gtr1000",
+        "gtr1000-wiki"
+      ],
+      "technical": {
+        "displacement_cc": 997,
+        "cylinders": 4,
+        "engine_type": "Quatre cylindres en ligne quatre-temps DOHC seize soupapes",
+        "cooling": "Liquide",
+        "gears": 6
+      },
+      "aliases": [
+        "1000 GTR",
+        "ZG1000 Concours"
+      ],
+      "specializations": [
+        "road"
+      ],
+      "technical_notes": "Kawasaki Heritage, section 1986 : lancement, moteur dérivé de GPz1000RX, cardan, valises et réservoir 28,5 L ; carrière indiquée 1986–2006 sans convertir automatiquement en bornes exactes de fabrication. Wikipédia C complète architecture familiale 997 cm³, quatre cylindres quatre-temps DOHC seize soupapes, liquide et six rapports. Puissance, couple et masse initiaux laissés inconnus : marchés/bridages et évolutions non uniformes. Ne pas transférer la masse familiale 304,6 kg humide, équipements 1994, puissance/châssis GPz1000RX, ni 1400GTR/Concours14, ABS ou injection ultérieurs. Prototype et première présentation précise inconnus."
+    }
+  ],
+  "attestations": [
+    {
+      "id": "construction-1986-1983-bmw-k100",
+      "vehicle_id": "1983-bmw-k100",
+      "year": 1986,
+      "sources": [
+        "continued-source-fef80d83"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "Période vérifiée 1983–1990 comprenant 1986, sans nouvelle fiche ni caractéristiques initiales projetées."
+    },
+    {
+      "id": "construction-1986-1985-bmw-k75c",
+      "vehicle_id": "1985-bmw-k75c",
+      "year": 1986,
+      "sources": [
+        "continued-source-b337fa3c"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "Période vérifiée 1985–1990 comprenant 1986, sans nouvelle fiche ni caractéristiques initiales projetées."
+    }
+  ]
+}

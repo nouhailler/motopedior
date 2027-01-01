@@ -170138,6 +170138,2015 @@
         "verified": true,
         "note": "Modèle de série documenté pour 1985 ; lancement et premier prototype restent indépendants."
       }
+    },
+    {
+      "id": "1986-honda-vfr750f",
+      "name": "VFR750F — première version japonaise RC24",
+      "aliases": [
+        "VFR 750 F RC24",
+        "VFR750F japonaise 1986",
+        "Honda VFR750F — première version japonaise RC24"
+      ],
+      "manufacturer_id": "manufacturer-bb251b59",
+      "brand_id": "brand-bb251b59",
+      "origin_country": "Japon",
+      "category": "motorcycle",
+      "subcategory": "gasoline",
+      "propulsion": "gasoline",
+      "specializations": [
+        "road"
+      ],
+      "historical_status": "production",
+      "existence_verified": true,
+      "variant": null,
+      "edition": null,
+      "description": "La Honda VFR750F arrive au Japon au printemps 1986 avec un V4 de 748 cm³ et un cadre aluminium. Sa distribution par cascade de pignons accompagne un moteur à quatre soupapes par cylindre. Cette RC24 routière est distinguée des VFR400, de la VFR750R RC30 et des générations ultérieures.",
+      "dates": {
+        "design_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "patent_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "prototype_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "production_start_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "production_end_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "commercialization_year": {
+          "year": 1986,
+          "earliest": null,
+          "latest": null,
+          "precision": "exact",
+          "source_ids": [
+            "source-ac451012"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "Date de commercialisation indépendante de la construction de cet exemplaire."
+        }
+      },
+      "technical": {
+        "engine_type": "V4 à 90° quatre-temps DOHC quatre soupapes, cascade de pignons",
+        "cylinders": 4,
+        "displacement_cc": 748,
+        "power_hp": 77,
+        "power_kw": null,
+        "torque_nm": null,
+        "cooling": "Liquide",
+        "transmission": null,
+        "gears": 6,
+        "starting": "Démarreur électrique",
+        "top_speed_kmh": null,
+        "weight_kg": 199,
+        "chassis": null,
+        "brakes": null,
+        "length_mm": null,
+        "width_mm": null,
+        "height_mm": null,
+        "wheelbase_mm": null
+      },
+      "production": {
+        "units_built": null,
+        "manufacturing_countries": [],
+        "type": null,
+        "period_note": null,
+        "notes": null
+      },
+      "source_ids": [
+        "source-ac451012",
+        "source-651806c4",
+        "source-ae2b123c"
+      ],
+      "evidence": [
+        {
+          "id": "evidence-a3fe50df",
+          "field_path": "documented_construction",
+          "value": {
+            "year": 1986,
+            "earliest": null,
+            "latest": null,
+            "precision": "exact"
+          },
+          "source_ids": [
+            "source-ac451012"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-e3d622bd",
+          "field_path": "specializations",
+          "value": [
+            "road"
+          ],
+          "source_ids": [
+            "source-ac451012"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-1680ce44",
+          "field_path": "dates.commercialization_year",
+          "value": {
+            "year": 1986,
+            "precision": "exact"
+          },
+          "source_ids": [
+            "source-ac451012"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-caffbba1",
+          "field_path": "technical.displacement_cc",
+          "value": 748,
+          "source_ids": [
+            "source-ac451012"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-d4c8e601",
+          "field_path": "technical.cylinders",
+          "value": 4,
+          "source_ids": [
+            "source-ac451012"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-772aa897",
+          "field_path": "technical.engine_type",
+          "value": "V4 à 90° quatre-temps DOHC quatre soupapes, cascade de pignons",
+          "source_ids": [
+            "source-ac451012"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-2f73914",
+          "field_path": "technical.cooling",
+          "value": "Liquide",
+          "source_ids": [
+            "source-ac451012"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-23d514fe",
+          "field_path": "technical.power_hp",
+          "value": 77,
+          "source_ids": [
+            "source-ac451012"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-200f70c8",
+          "field_path": "technical.weight_kg",
+          "value": 199,
+          "source_ids": [
+            "source-ac451012"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-8a062170",
+          "field_path": "technical.gears",
+          "value": 6,
+          "source_ids": [
+            "source-ac451012"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-2bc37af0",
+          "field_path": "technical.starting",
+          "value": "Démarreur électrique",
+          "source_ids": [
+            "source-ac451012"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-4f2afa3d",
+          "field_path": "name",
+          "value": "VFR750F — première version japonaise RC24",
+          "source_ids": [
+            "source-ac451012"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-94d22e5c",
+          "field_path": "manufacturer_id",
+          "value": "manufacturer-bb251b59",
+          "source_ids": [
+            "source-ac451012"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-d7e69518",
+          "field_path": "origin_country",
+          "value": "Japon",
+          "source_ids": [
+            "source-ac451012"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-c2291738",
+          "field_path": "existence_verified",
+          "value": true,
+          "source_ids": [
+            "source-ac451012"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-56f9b495",
+          "field_path": "historical_status",
+          "value": "production",
+          "source_ids": [
+            "source-ac451012"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-7da00790",
+          "field_path": "category",
+          "value": "motorcycle",
+          "source_ids": [
+            "source-ac451012"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-3124a853",
+          "field_path": "subcategory",
+          "value": "gasoline",
+          "source_ids": [
+            "source-ac451012"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-95f468f8",
+          "field_path": "propulsion",
+          "value": "gasoline",
+          "source_ids": [
+            "source-ac451012"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        }
+      ],
+      "contradictions": [],
+      "justifications": [
+        {
+          "code": "scope_of_specifications",
+          "note": "Seule colonne VFR750F RC24 : annonce 20 mars, vente 1er avril 1986 au Japon. 748 cm³, V4 à 90°, quatre-temps DOHC quatre soupapes, liquide, cascade de pignons, 77 PS à 9500 tr/min, six rapports. Masse 199 kg À SEC distincte de 221 kg véhicule ; couple 6,5 kg-m à 7500 non converti, kW inconnus. Pas colonne NC21 399 cm³/59 PS ni RVF750 usine 1985, RC30, VFR800 VTEC/injection ou monobras ultérieurs. Prototype et bornes exactes de fabrication inconnus.",
+          "source_ids": [
+            "source-ac451012"
+          ]
+        }
+      ],
+      "relationships": [],
+      "confidence": {
+        "global": "A",
+        "dates": "A",
+        "technical": "A",
+        "production": "A"
+      },
+      "review": {
+        "status": "verified",
+        "reviewed_at": "2027-01-01",
+        "note": "Validation limitée aux faits renseignés et à l’identité de la version ; valeurs inconnues nulles, sources et dates indépendantes conservées."
+      },
+      "history": [
+        {
+          "at": "2027-01-01",
+          "action": "integrate_1986_1986",
+          "note": "Existence et version documentées avant insertion. Les fiches antérieures ne sont pas réécrites."
+        }
+      ],
+      "legacy": {
+        "id": "1986-honda-vfr750f",
+        "brand": "Honda",
+        "model": "VFR750F — première version japonaise RC24",
+        "year": null,
+        "endYear": null,
+        "country": "Japon",
+        "category": "Vintage",
+        "description": "La Honda VFR750F arrive au Japon au printemps 1986 avec un V4 de 748 cm³ et un cadre aluminium. Sa distribution par cascade de pignons accompagne un moteur à quatre soupapes par cylindre. Cette RC24 routière est distinguée des VFR400, de la VFR750R RC30 et des générations ultérieures.",
+        "sourcePage": "https://global.honda/jp/news/1986/2860320.html",
+        "photo": {
+          "fileTitle": "File:Honda VFR750F in the Honda Collection Hall..JPG",
+          "pageId": 31965113,
+          "sourceSha1": "a09a299c2d8dc698ac5b7c018b0567d4c1a3c34d",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Honda_VFR750F_in_the_Honda_Collection_Hall..JPG/960px-Honda_VFR750F_in_the_Honda_Collection_Hall..JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Honda_VFR750F_in_the_Honda_Collection_Hall..JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Honda_VFR750F_in_the_Honda_Collection_Hall..JPG",
+          "author": "Rainmaker47",
+          "attribution": "",
+          "creditLine": "Own work",
+          "width": 3872,
+          "height": 2592,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "checkedAt": "2027-01-01T10:23:58.369500+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Honda_VFR750F_in_the_Honda_Collection_Hall..JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2027-01-01T10:23:58.369500+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1986-honda-vfr750f-186768f3b9c0-480.webp",
+            "800": "/images/1986-honda-vfr750f-186768f3b9c0-800.webp",
+            "1600": "/images/1986-honda-vfr750f-186768f3b9c0-1600.webp"
+          },
+          "image": "/images/1986-honda-vfr750f-186768f3b9c0-1600.webp",
+          "match": "approximate",
+          "reviewNote": "Honda VFR750F de première famille RC24 au Honda Collection Hall, par Rainmaker47. Vue entière de trois quarts, autres machines en bordure ; millésime et marché précis non certifiés par la description Commons. Ne prouve pas la configuration japonaise 1986 ni ses 77 PS. Pas VFR400, RC30 ou RC36 à monobras.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2027-01-01"
+        },
+        "image": "/images/1986-honda-vfr750f-186768f3b9c0-1600.webp",
+        "gallery": [
+          {
+            "fileTitle": "File:Honda VFR 750 F 1987.JPG",
+            "pageId": 6527001,
+            "sourceSha1": "bb7cb6a1dfcfc1bebd561dd020e2f997110d1ce8",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Honda_VFR_750_F_1987.JPG/960px-Honda_VFR_750_F_1987.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Honda_VFR_750_F_1987.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:Honda_VFR_750_F_1987.JPG",
+            "author": "Heineken",
+            "attribution": "",
+            "creditLine": "Own work",
+            "width": 2560,
+            "height": 1920,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY-SA 3.0",
+              "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+              "shareAlike": true,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "checkedAt": "2027-01-01T10:23:58.369500+00:00",
+            "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Honda_VFR_750_F_1987.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "originalImportedAt": "2027-01-01T10:23:58.369500+00:00",
+            "mediaKind": "photo",
+            "local": {
+              "480": "/images/1986-honda-vfr750f-80260bc030df-480.webp",
+              "800": "/images/1986-honda-vfr750f-80260bc030df-800.webp",
+              "1600": "/images/1986-honda-vfr750f-80260bc030df-1600.webp"
+            },
+            "image": "/images/1986-honda-vfr750f-80260bc030df-1600.webp",
+            "match": "approximate",
+            "reviewNote": "VFR750F RC24 donnée 1987, par Heineken, vue latérale entière. Clignotants et échappements adaptables déclarés ; autre millésime que 1986, marché non certifié. Galerie familiale, sans transférer cet équipement à la version initiale japonaise.",
+            "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+            "reviewedAt": "2027-01-01"
+          }
+        ],
+        "photoStatus": "approximate",
+        "photoStatusNote": "Honda VFR750F de première famille RC24 au Honda Collection Hall, par Rainmaker47. Vue entière de trois quarts, autres machines en bordure ; millésime et marché précis non certifiés par la description Commons. Ne prouve pas la configuration japonaise 1986 ni ses 77 PS. Pas VFR400, RC30 ou RC36 à monobras."
+      },
+      "media": {
+        "photo": {
+          "fileTitle": "File:Honda VFR750F in the Honda Collection Hall..JPG",
+          "pageId": 31965113,
+          "sourceSha1": "a09a299c2d8dc698ac5b7c018b0567d4c1a3c34d",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Honda_VFR750F_in_the_Honda_Collection_Hall..JPG/960px-Honda_VFR750F_in_the_Honda_Collection_Hall..JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Honda_VFR750F_in_the_Honda_Collection_Hall..JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Honda_VFR750F_in_the_Honda_Collection_Hall..JPG",
+          "author": "Rainmaker47",
+          "attribution": "",
+          "creditLine": "Own work",
+          "width": 3872,
+          "height": 2592,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "checkedAt": "2027-01-01T10:23:58.369500+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Honda_VFR750F_in_the_Honda_Collection_Hall..JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2027-01-01T10:23:58.369500+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1986-honda-vfr750f-186768f3b9c0-480.webp",
+            "800": "/images/1986-honda-vfr750f-186768f3b9c0-800.webp",
+            "1600": "/images/1986-honda-vfr750f-186768f3b9c0-1600.webp"
+          },
+          "image": "/images/1986-honda-vfr750f-186768f3b9c0-1600.webp",
+          "match": "approximate",
+          "reviewNote": "Honda VFR750F de première famille RC24 au Honda Collection Hall, par Rainmaker47. Vue entière de trois quarts, autres machines en bordure ; millésime et marché précis non certifiés par la description Commons. Ne prouve pas la configuration japonaise 1986 ni ses 77 PS. Pas VFR400, RC30 ou RC36 à monobras.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2027-01-01"
+        },
+        "gallery": [
+          {
+            "fileTitle": "File:Honda VFR 750 F 1987.JPG",
+            "pageId": 6527001,
+            "sourceSha1": "bb7cb6a1dfcfc1bebd561dd020e2f997110d1ce8",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Honda_VFR_750_F_1987.JPG/960px-Honda_VFR_750_F_1987.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Honda_VFR_750_F_1987.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:Honda_VFR_750_F_1987.JPG",
+            "author": "Heineken",
+            "attribution": "",
+            "creditLine": "Own work",
+            "width": 2560,
+            "height": 1920,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY-SA 3.0",
+              "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+              "shareAlike": true,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "checkedAt": "2027-01-01T10:23:58.369500+00:00",
+            "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Honda_VFR_750_F_1987.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "originalImportedAt": "2027-01-01T10:23:58.369500+00:00",
+            "mediaKind": "photo",
+            "local": {
+              "480": "/images/1986-honda-vfr750f-80260bc030df-480.webp",
+              "800": "/images/1986-honda-vfr750f-80260bc030df-800.webp",
+              "1600": "/images/1986-honda-vfr750f-80260bc030df-1600.webp"
+            },
+            "image": "/images/1986-honda-vfr750f-80260bc030df-1600.webp",
+            "match": "approximate",
+            "reviewNote": "VFR750F RC24 donnée 1987, par Heineken, vue latérale entière. Clignotants et échappements adaptables déclarés ; autre millésime que 1986, marché non certifié. Galerie familiale, sans transférer cet équipement à la version initiale japonaise.",
+            "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+            "reviewedAt": "2027-01-01"
+          }
+        ],
+        "photoStatus": "approximate",
+        "photoStatusNote": "Honda VFR750F de première famille RC24 au Honda Collection Hall, par Rainmaker47. Vue entière de trois quarts, autres machines en bordure ; millésime et marché précis non certifiés par la description Commons. Ne prouve pas la configuration japonaise 1986 ni ses 77 PS. Pas VFR400, RC30 ou RC36 à monobras."
+      },
+      "historical_manufacturer": null,
+      "documented_construction": {
+        "year": 1986,
+        "earliest": null,
+        "latest": null,
+        "precision": "exact",
+        "source_ids": [
+          "source-ac451012"
+        ],
+        "confidence": "A",
+        "verified": true,
+        "note": "Modèle de série documenté pour 1986 ; annonce, exposition et prototype distingués."
+      }
+    },
+    {
+      "id": "1986-suzuki-gsxr1100",
+      "name": "GSX-R1100 — première génération 1052 SACS",
+      "aliases": [
+        "GSX-R 1100 1986",
+        "GSXR1100 première génération",
+        "Suzuki GSX-R1100 — première génération 1052 SACS"
+      ],
+      "manufacturer_id": "manufacturer-61894fc0",
+      "brand_id": "brand-61894fc0",
+      "origin_country": "Japon",
+      "category": "motorcycle",
+      "subcategory": "gasoline",
+      "propulsion": "gasoline",
+      "specializations": [
+        "road"
+      ],
+      "historical_status": "production",
+      "existence_verified": true,
+      "variant": null,
+      "edition": null,
+      "description": "La GSX-R1100 de 1986 prolonge le concept de la GSX-R750 avec un quatre-cylindres de 1052 cm³. Son refroidissement par huile SACS, son cadre aluminium et ses deux phares horizontaux marquent cette première génération. Les versions 1127 cm³ de 1989 et celles à refroidissement liquide sont traitées séparément.",
+      "dates": {
+        "design_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "patent_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "prototype_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "production_start_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "production_end_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "commercialization_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        }
+      },
+      "technical": {
+        "engine_type": "Quatre cylindres quatre-temps DOHC quatre soupapes, SACS",
+        "cylinders": 4,
+        "displacement_cc": 1052,
+        "power_hp": 130,
+        "power_kw": 95.6,
+        "torque_nm": 101,
+        "cooling": "Huile — SACS",
+        "transmission": null,
+        "gears": 5,
+        "starting": null,
+        "top_speed_kmh": null,
+        "weight_kg": 197,
+        "chassis": null,
+        "brakes": null,
+        "length_mm": null,
+        "width_mm": null,
+        "height_mm": null,
+        "wheelbase_mm": null
+      },
+      "production": {
+        "units_built": null,
+        "manufacturing_countries": [],
+        "type": null,
+        "period_note": null,
+        "notes": null
+      },
+      "source_ids": [
+        "source-8ac9c219",
+        "source-a3c5e984"
+      ],
+      "evidence": [
+        {
+          "id": "evidence-2e066e92",
+          "field_path": "documented_construction",
+          "value": {
+            "year": 1986,
+            "earliest": null,
+            "latest": null,
+            "precision": "exact"
+          },
+          "source_ids": [
+            "source-8ac9c219"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-1777af3a",
+          "field_path": "specializations",
+          "value": [
+            "road"
+          ],
+          "source_ids": [
+            "source-8ac9c219"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-fb085231",
+          "field_path": "technical.displacement_cc",
+          "value": 1052,
+          "source_ids": [
+            "source-8ac9c219"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-b440f1cc",
+          "field_path": "technical.cylinders",
+          "value": 4,
+          "source_ids": [
+            "source-8ac9c219"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-84051aab",
+          "field_path": "technical.engine_type",
+          "value": "Quatre cylindres quatre-temps DOHC quatre soupapes, SACS",
+          "source_ids": [
+            "source-8ac9c219"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-ba66ea17",
+          "field_path": "technical.cooling",
+          "value": "Huile — SACS",
+          "source_ids": [
+            "source-8ac9c219"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-5406d71f",
+          "field_path": "technical.power_hp",
+          "value": 130,
+          "source_ids": [
+            "source-8ac9c219"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-6eac8b3d",
+          "field_path": "technical.power_kw",
+          "value": 95.6,
+          "source_ids": [
+            "source-8ac9c219"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-607f56c5",
+          "field_path": "technical.torque_nm",
+          "value": 101,
+          "source_ids": [
+            "source-8ac9c219"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-bdc649a7",
+          "field_path": "technical.weight_kg",
+          "value": 197,
+          "source_ids": [
+            "source-8ac9c219"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-15da083c",
+          "field_path": "technical.gears",
+          "value": 5,
+          "source_ids": [
+            "source-8ac9c219"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-50005d5e",
+          "field_path": "name",
+          "value": "GSX-R1100 — première génération 1052 SACS",
+          "source_ids": [
+            "source-8ac9c219"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-7813c97c",
+          "field_path": "manufacturer_id",
+          "value": "manufacturer-61894fc0",
+          "source_ids": [
+            "source-8ac9c219"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-2f4db2df",
+          "field_path": "origin_country",
+          "value": "Japon",
+          "source_ids": [
+            "source-8ac9c219"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-404f67d5",
+          "field_path": "existence_verified",
+          "value": true,
+          "source_ids": [
+            "source-8ac9c219"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-d1ed7a1a",
+          "field_path": "historical_status",
+          "value": "production",
+          "source_ids": [
+            "source-8ac9c219"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-bbadd261",
+          "field_path": "category",
+          "value": "motorcycle",
+          "source_ids": [
+            "source-8ac9c219"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-2c038478",
+          "field_path": "subcategory",
+          "value": "gasoline",
+          "source_ids": [
+            "source-8ac9c219"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-807b3c61",
+          "field_path": "propulsion",
+          "value": "gasoline",
+          "source_ids": [
+            "source-8ac9c219"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        }
+      ],
+      "contradictions": [],
+      "justifications": [
+        {
+          "code": "scope_of_specifications",
+          "note": "Section 1986 uniquement : cylindrée réelle 1052 cm³ (1100 nominal), quatre cylindres DOHC quatre soupapes, huile SACS, 130 PS/95,6 kW à 9500, 101 Nm à 8500, 197 kg À SEC et cinq rapports. Marché du tableau non précisé : pas de généralisation à toutes les homologations. Ne pas copier GSX-R750 à six rapports, 1127 cm³ de 1989 (texte 143 PS/tableau 138 PS), 1074 cm³/liquide de 1993, injection ou GSX-R1000 de 2001. Présentation exacte, prototype et bornes de fabrication inconnus.",
+          "source_ids": [
+            "source-8ac9c219"
+          ]
+        }
+      ],
+      "relationships": [],
+      "confidence": {
+        "global": "A",
+        "dates": "A",
+        "technical": "A",
+        "production": "A"
+      },
+      "review": {
+        "status": "verified",
+        "reviewed_at": "2027-01-01",
+        "note": "Validation limitée aux faits renseignés et à l’identité de la version ; valeurs inconnues nulles, sources et dates indépendantes conservées."
+      },
+      "history": [
+        {
+          "at": "2027-01-01",
+          "action": "integrate_1986_1986",
+          "note": "Existence et version documentées avant insertion. Les fiches antérieures ne sont pas réécrites."
+        }
+      ],
+      "legacy": {
+        "id": "1986-suzuki-gsxr1100",
+        "brand": "Suzuki",
+        "model": "GSX-R1100 — première génération 1052 SACS",
+        "year": null,
+        "endYear": null,
+        "country": "Japon",
+        "category": "Vintage",
+        "description": "La GSX-R1100 de 1986 prolonge le concept de la GSX-R750 avec un quatre-cylindres de 1052 cm³. Son refroidissement par huile SACS, son cadre aluminium et ses deux phares horizontaux marquent cette première génération. Les versions 1127 cm³ de 1989 et celles à refroidissement liquide sont traitées séparément.",
+        "sourcePage": "https://www.globalsuzuki.com/motorcycle/smgs/digital-archive/2_bike/sports_080.php",
+        "photo": {
+          "fileTitle": "File:Suzuki GSX-R1100.JPG",
+          "pageId": 32089200,
+          "sourceSha1": "bebcd0c1e91b4c133866de8b52501dd4375af5a4",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Suzuki_GSX-R1100.JPG/960px-Suzuki_GSX-R1100.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Suzuki_GSX-R1100.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Suzuki_GSX-R1100.JPG",
+          "author": "Rainmaker47",
+          "attribution": "",
+          "creditLine": "Own work",
+          "width": 3872,
+          "height": 2592,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "checkedAt": "2027-01-01T10:23:58.369500+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Suzuki_GSX-R1100.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2027-01-01T10:23:58.369500+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1986-suzuki-gsxr1100-1697e2fec4d3-480.webp",
+            "800": "/images/1986-suzuki-gsxr1100-1697e2fec4d3-800.webp",
+            "1600": "/images/1986-suzuki-gsxr1100-1697e2fec4d3-1600.webp"
+          },
+          "image": "/images/1986-suzuki-gsxr1100-1697e2fec4d3-1600.webp",
+          "match": "approximate",
+          "reviewNote": "GSX-R1100 donnée 1987 au Suzuki History Museum, par Rainmaker47 ; vue de trois quarts avec panneau devant la bulle et petite barrière basse. Première famille SACS, autre millésime que 1986 ; chaque détail de restauration et marché non certifiés. Pas génération 1127 de 1989, GSX-R1100W à liquide ou GSX-R1000.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2027-01-01"
+        },
+        "image": "/images/1986-suzuki-gsxr1100-1697e2fec4d3-1600.webp",
+        "gallery": [],
+        "photoStatus": "approximate",
+        "photoStatusNote": "GSX-R1100 donnée 1987 au Suzuki History Museum, par Rainmaker47 ; vue de trois quarts avec panneau devant la bulle et petite barrière basse. Première famille SACS, autre millésime que 1986 ; chaque détail de restauration et marché non certifiés. Pas génération 1127 de 1989, GSX-R1100W à liquide ou GSX-R1000."
+      },
+      "media": {
+        "photo": {
+          "fileTitle": "File:Suzuki GSX-R1100.JPG",
+          "pageId": 32089200,
+          "sourceSha1": "bebcd0c1e91b4c133866de8b52501dd4375af5a4",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Suzuki_GSX-R1100.JPG/960px-Suzuki_GSX-R1100.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Suzuki_GSX-R1100.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Suzuki_GSX-R1100.JPG",
+          "author": "Rainmaker47",
+          "attribution": "",
+          "creditLine": "Own work",
+          "width": 3872,
+          "height": 2592,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "checkedAt": "2027-01-01T10:23:58.369500+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Suzuki_GSX-R1100.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2027-01-01T10:23:58.369500+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1986-suzuki-gsxr1100-1697e2fec4d3-480.webp",
+            "800": "/images/1986-suzuki-gsxr1100-1697e2fec4d3-800.webp",
+            "1600": "/images/1986-suzuki-gsxr1100-1697e2fec4d3-1600.webp"
+          },
+          "image": "/images/1986-suzuki-gsxr1100-1697e2fec4d3-1600.webp",
+          "match": "approximate",
+          "reviewNote": "GSX-R1100 donnée 1987 au Suzuki History Museum, par Rainmaker47 ; vue de trois quarts avec panneau devant la bulle et petite barrière basse. Première famille SACS, autre millésime que 1986 ; chaque détail de restauration et marché non certifiés. Pas génération 1127 de 1989, GSX-R1100W à liquide ou GSX-R1000.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2027-01-01"
+        },
+        "gallery": [],
+        "photoStatus": "approximate",
+        "photoStatusNote": "GSX-R1100 donnée 1987 au Suzuki History Museum, par Rainmaker47 ; vue de trois quarts avec panneau devant la bulle et petite barrière basse. Première famille SACS, autre millésime que 1986 ; chaque détail de restauration et marché non certifiés. Pas génération 1127 de 1989, GSX-R1100W à liquide ou GSX-R1000."
+      },
+      "historical_manufacturer": null,
+      "documented_construction": {
+        "year": 1986,
+        "earliest": null,
+        "latest": null,
+        "precision": "exact",
+        "source_ids": [
+          "source-8ac9c219"
+        ],
+        "confidence": "A",
+        "verified": true,
+        "note": "Modèle de série documenté pour 1986 ; annonce, exposition et prototype distingués."
+      }
+    },
+    {
+      "id": "1986-yamaha-fzx750",
+      "name": "FZX750 — première génération à six rapports",
+      "aliases": [
+        "FZX 750 Fazer",
+        "FZX750 six rapports",
+        "Yamaha FZX750 — première génération à six rapports"
+      ],
+      "manufacturer_id": "manufacturer-46c37742",
+      "brand_id": "brand-46c37742",
+      "origin_country": "Japon",
+      "category": "motorcycle",
+      "subcategory": "gasoline",
+      "propulsion": "gasoline",
+      "specializations": [
+        "road"
+      ],
+      "historical_status": "production",
+      "existence_verified": true,
+      "variant": null,
+      "edition": null,
+      "description": "La Yamaha FZX750 est documentée comme modèle de série de 1986. Ce performance cruiser reprend une architecture de quatre cylindres à cinq soupapes par cylindre, dans une silhouette basse. Sa première boîte à six rapports est distinguée de la version de 1990 à cinq rapports exposée par Yamaha.",
+      "dates": {
+        "design_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "patent_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "prototype_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "production_start_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "production_end_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "commercialization_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        }
+      },
+      "technical": {
+        "engine_type": "Quatre cylindres en ligne quatre-temps DOHC cinq soupapes",
+        "cylinders": 4,
+        "displacement_cc": 749,
+        "power_hp": null,
+        "power_kw": null,
+        "torque_nm": null,
+        "cooling": "Liquide",
+        "transmission": null,
+        "gears": 6,
+        "starting": null,
+        "top_speed_kmh": null,
+        "weight_kg": null,
+        "chassis": null,
+        "brakes": null,
+        "length_mm": null,
+        "width_mm": null,
+        "height_mm": null,
+        "wheelbase_mm": null
+      },
+      "production": {
+        "units_built": null,
+        "manufacturing_countries": [],
+        "type": null,
+        "period_note": null,
+        "notes": null
+      },
+      "source_ids": [
+        "source-346bb9c9",
+        "source-6a28346b",
+        "source-f171735c"
+      ],
+      "evidence": [
+        {
+          "id": "evidence-c26022ca",
+          "field_path": "documented_construction",
+          "value": {
+            "year": 1986,
+            "earliest": null,
+            "latest": null,
+            "precision": "exact"
+          },
+          "source_ids": [
+            "source-346bb9c9"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-3713b2d2",
+          "field_path": "specializations",
+          "value": [
+            "road"
+          ],
+          "source_ids": [
+            "source-346bb9c9"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-2a7ad687",
+          "field_path": "technical.displacement_cc",
+          "value": 749,
+          "source_ids": [
+            "source-346bb9c9"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-a33ec344",
+          "field_path": "technical.cylinders",
+          "value": 4,
+          "source_ids": [
+            "source-346bb9c9"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-b039e752",
+          "field_path": "technical.engine_type",
+          "value": "Quatre cylindres en ligne quatre-temps DOHC cinq soupapes",
+          "source_ids": [
+            "source-346bb9c9"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-538c2f95",
+          "field_path": "technical.cooling",
+          "value": "Liquide",
+          "source_ids": [
+            "source-346bb9c9"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-1ae85d6d",
+          "field_path": "technical.gears",
+          "value": 6,
+          "source_ids": [
+            "source-346bb9c9"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-f5418f8",
+          "field_path": "name",
+          "value": "FZX750 — première génération à six rapports",
+          "source_ids": [
+            "source-346bb9c9"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-493ade69",
+          "field_path": "manufacturer_id",
+          "value": "manufacturer-46c37742",
+          "source_ids": [
+            "source-346bb9c9"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-d7dafe87",
+          "field_path": "origin_country",
+          "value": "Japon",
+          "source_ids": [
+            "source-346bb9c9"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-496bcd7d",
+          "field_path": "existence_verified",
+          "value": true,
+          "source_ids": [
+            "source-346bb9c9"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-6bb0192",
+          "field_path": "historical_status",
+          "value": "production",
+          "source_ids": [
+            "source-346bb9c9"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-416885b9",
+          "field_path": "category",
+          "value": "motorcycle",
+          "source_ids": [
+            "source-346bb9c9"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-b91a70b0",
+          "field_path": "subcategory",
+          "value": "gasoline",
+          "source_ids": [
+            "source-346bb9c9"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-e8e89f59",
+          "field_path": "propulsion",
+          "value": "gasoline",
+          "source_ids": [
+            "source-346bb9c9"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        }
+      ],
+      "contradictions": [],
+      "justifications": [
+        {
+          "code": "scope_of_specifications",
+          "note": "En-tête constructeur 1986 / Production Model ; architecture familiale 749 cm³, quatre cylindres quatre-temps DOHC cinq soupapes, liquide. Texte : boîte antérieure à six rapports, remplacée par cinq sur exemplaire EXPOSÉ 1990. Notice export et pied de page chiffres au lancement mais portée du tableau ambiguë face au modèle exposé : 226 kg non qualifiés, 87 PS/64 kW et 75,5 Nm conservés ici seulement, champs structurés inconnus avant brochure initiale de marché précis. Pas FZX700 américaine, FZ750 sportive ou V-Max V4. Prototype, premier jour de vente et bornes exactes inconnus.",
+          "source_ids": [
+            "source-346bb9c9"
+          ]
+        }
+      ],
+      "relationships": [],
+      "confidence": {
+        "global": "A",
+        "dates": "A",
+        "technical": "A",
+        "production": "A"
+      },
+      "review": {
+        "status": "verified",
+        "reviewed_at": "2027-01-01",
+        "note": "Validation limitée aux faits renseignés et à l’identité de la version ; valeurs inconnues nulles, sources et dates indépendantes conservées."
+      },
+      "history": [
+        {
+          "at": "2027-01-01",
+          "action": "integrate_1986_1986",
+          "note": "Existence et version documentées avant insertion. Les fiches antérieures ne sont pas réécrites."
+        }
+      ],
+      "legacy": {
+        "id": "1986-yamaha-fzx750",
+        "brand": "Yamaha",
+        "model": "FZX750 — première génération à six rapports",
+        "year": null,
+        "endYear": null,
+        "country": "Japon",
+        "category": "Vintage",
+        "description": "La Yamaha FZX750 est documentée comme modèle de série de 1986. Ce performance cruiser reprend une architecture de quatre cylindres à cinq soupapes par cylindre, dans une silhouette basse. Sa première boîte à six rapports est distinguée de la version de 1990 à cinq rapports exposée par Yamaha.",
+        "sourcePage": "https://global.yamaha-motor.com/showroom/cp/collection/fzx750/",
+        "photo": {
+          "fileTitle": "File:YAMAHA FZX750 1987.JPG",
+          "pageId": 22320195,
+          "sourceSha1": "4e363e88d0bb1f0f6fdf5fdcbd535d6a49fb9d7f",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/YAMAHA_FZX750_1987.JPG/960px-YAMAHA_FZX750_1987.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a7/YAMAHA_FZX750_1987.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:YAMAHA_FZX750_1987.JPG",
+          "author": "Kuro8124",
+          "attribution": "",
+          "creditLine": "Own work",
+          "width": 3072,
+          "height": 2304,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "checkedAt": "2027-01-01T10:23:58.369500+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a7/YAMAHA_FZX750_1987.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2027-01-01T10:23:58.369500+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1986-yamaha-fzx750-d49e5b8c6dbd-480.webp",
+            "800": "/images/1986-yamaha-fzx750-d49e5b8c6dbd-800.webp",
+            "1600": "/images/1986-yamaha-fzx750-d49e5b8c6dbd-1600.webp"
+          },
+          "image": "/images/1986-yamaha-fzx750-d49e5b8c6dbd-1600.webp",
+          "match": "approximate",
+          "reviewNote": "Yamaha FZX750 2AK donnée 1987, par Kuro8124, vue latérale entière. Autre millésime que 1986 ; ne certifie ni chiffres de la notice export, ni rapports internes de l’exemplaire. Pas FZX700, FZ750 sportive, V-Max ou tableau du modèle exposé 1990.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2027-01-01"
+        },
+        "image": "/images/1986-yamaha-fzx750-d49e5b8c6dbd-1600.webp",
+        "gallery": [
+          {
+            "fileTitle": "File:Yamaha FZX Fazer.JPG",
+            "pageId": 2050958,
+            "sourceSha1": "8e88f21ca2370f9b73e7f4143bcc3ae594659ca5",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Yamaha_FZX_Fazer.JPG/960px-Yamaha_FZX_Fazer.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/09/Yamaha_FZX_Fazer.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:Yamaha_FZX_Fazer.JPG",
+            "author": "User:Dédélembrouille",
+            "attribution": "",
+            "creditLine": "Own work",
+            "width": 2816,
+            "height": 2112,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY 2.5",
+              "url": "https://creativecommons.org/licenses/by/2.5/",
+              "shareAlike": false,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "checkedAt": "2027-01-01T10:23:58.369500+00:00",
+            "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/0/09/Yamaha_FZX_Fazer.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "originalImportedAt": "2027-01-01T10:23:58.369500+00:00",
+            "mediaKind": "photo",
+            "local": {
+              "480": "/images/1986-yamaha-fzx750-b636811ba807-480.webp",
+              "800": "/images/1986-yamaha-fzx750-b636811ba807-800.webp",
+              "1600": "/images/1986-yamaha-fzx750-b636811ba807-1600.webp"
+            },
+            "image": "/images/1986-yamaha-fzx750-b636811ba807-1600.webp",
+            "match": "approximate",
+            "reviewNote": "FZX750 Fazer par User:Dédélembrouille, vue entière de trois quarts. Millésime, marché, peinture et équipement précis non certifiés ; galerie de la famille, sans prétendre prouver la première version 1986 ni boîte six rapports.",
+            "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+            "reviewedAt": "2027-01-01"
+          }
+        ],
+        "photoStatus": "approximate",
+        "photoStatusNote": "Yamaha FZX750 2AK donnée 1987, par Kuro8124, vue latérale entière. Autre millésime que 1986 ; ne certifie ni chiffres de la notice export, ni rapports internes de l’exemplaire. Pas FZX700, FZ750 sportive, V-Max ou tableau du modèle exposé 1990."
+      },
+      "media": {
+        "photo": {
+          "fileTitle": "File:YAMAHA FZX750 1987.JPG",
+          "pageId": 22320195,
+          "sourceSha1": "4e363e88d0bb1f0f6fdf5fdcbd535d6a49fb9d7f",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/YAMAHA_FZX750_1987.JPG/960px-YAMAHA_FZX750_1987.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a7/YAMAHA_FZX750_1987.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:YAMAHA_FZX750_1987.JPG",
+          "author": "Kuro8124",
+          "attribution": "",
+          "creditLine": "Own work",
+          "width": 3072,
+          "height": 2304,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "checkedAt": "2027-01-01T10:23:58.369500+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a7/YAMAHA_FZX750_1987.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2027-01-01T10:23:58.369500+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1986-yamaha-fzx750-d49e5b8c6dbd-480.webp",
+            "800": "/images/1986-yamaha-fzx750-d49e5b8c6dbd-800.webp",
+            "1600": "/images/1986-yamaha-fzx750-d49e5b8c6dbd-1600.webp"
+          },
+          "image": "/images/1986-yamaha-fzx750-d49e5b8c6dbd-1600.webp",
+          "match": "approximate",
+          "reviewNote": "Yamaha FZX750 2AK donnée 1987, par Kuro8124, vue latérale entière. Autre millésime que 1986 ; ne certifie ni chiffres de la notice export, ni rapports internes de l’exemplaire. Pas FZX700, FZ750 sportive, V-Max ou tableau du modèle exposé 1990.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2027-01-01"
+        },
+        "gallery": [
+          {
+            "fileTitle": "File:Yamaha FZX Fazer.JPG",
+            "pageId": 2050958,
+            "sourceSha1": "8e88f21ca2370f9b73e7f4143bcc3ae594659ca5",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Yamaha_FZX_Fazer.JPG/960px-Yamaha_FZX_Fazer.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/09/Yamaha_FZX_Fazer.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:Yamaha_FZX_Fazer.JPG",
+            "author": "User:Dédélembrouille",
+            "attribution": "",
+            "creditLine": "Own work",
+            "width": 2816,
+            "height": 2112,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY 2.5",
+              "url": "https://creativecommons.org/licenses/by/2.5/",
+              "shareAlike": false,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "checkedAt": "2027-01-01T10:23:58.369500+00:00",
+            "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/0/09/Yamaha_FZX_Fazer.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "originalImportedAt": "2027-01-01T10:23:58.369500+00:00",
+            "mediaKind": "photo",
+            "local": {
+              "480": "/images/1986-yamaha-fzx750-b636811ba807-480.webp",
+              "800": "/images/1986-yamaha-fzx750-b636811ba807-800.webp",
+              "1600": "/images/1986-yamaha-fzx750-b636811ba807-1600.webp"
+            },
+            "image": "/images/1986-yamaha-fzx750-b636811ba807-1600.webp",
+            "match": "approximate",
+            "reviewNote": "FZX750 Fazer par User:Dédélembrouille, vue entière de trois quarts. Millésime, marché, peinture et équipement précis non certifiés ; galerie de la famille, sans prétendre prouver la première version 1986 ni boîte six rapports.",
+            "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+            "reviewedAt": "2027-01-01"
+          }
+        ],
+        "photoStatus": "approximate",
+        "photoStatusNote": "Yamaha FZX750 2AK donnée 1987, par Kuro8124, vue latérale entière. Autre millésime que 1986 ; ne certifie ni chiffres de la notice export, ni rapports internes de l’exemplaire. Pas FZX700, FZ750 sportive, V-Max ou tableau du modèle exposé 1990."
+      },
+      "historical_manufacturer": null,
+      "documented_construction": {
+        "year": 1986,
+        "earliest": null,
+        "latest": null,
+        "precision": "exact",
+        "source_ids": [
+          "source-346bb9c9"
+        ],
+        "confidence": "A",
+        "verified": true,
+        "note": "Modèle de série documenté pour 1986 ; annonce, exposition et prototype distingués."
+      }
+    },
+    {
+      "id": "1986-kawasaki-gtr1000",
+      "name": "GTR1000 — première famille ZG1000 / Concours",
+      "aliases": [
+        "1000 GTR",
+        "ZG1000 Concours",
+        "Kawasaki GTR1000 — première famille ZG1000 / Concours"
+      ],
+      "manufacturer_id": "manufacturer-bae46131",
+      "brand_id": "brand-bae46131",
+      "origin_country": "Japon",
+      "category": "motorcycle",
+      "subcategory": "gasoline",
+      "propulsion": "gasoline",
+      "specializations": [
+        "road"
+      ],
+      "historical_status": "production",
+      "existence_verified": true,
+      "variant": null,
+      "edition": null,
+      "description": "La Kawasaki GTR1000 apparaît en 1986 pour le grand tourisme. Son quatre-cylindres refroidi par liquide, sa transmission par arbre et ses valises détachables accompagnent un carénage enveloppant. Cette famille de 997 cm³ reste distincte de la sportive GPz1000RX et de la future 1400GTR.",
+      "dates": {
+        "design_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "patent_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "prototype_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "production_start_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "production_end_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "commercialization_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        }
+      },
+      "technical": {
+        "engine_type": "Quatre cylindres en ligne quatre-temps DOHC seize soupapes",
+        "cylinders": 4,
+        "displacement_cc": 997,
+        "power_hp": null,
+        "power_kw": null,
+        "torque_nm": null,
+        "cooling": "Liquide",
+        "transmission": null,
+        "gears": 6,
+        "starting": null,
+        "top_speed_kmh": null,
+        "weight_kg": null,
+        "chassis": null,
+        "brakes": null,
+        "length_mm": null,
+        "width_mm": null,
+        "height_mm": null,
+        "wheelbase_mm": null
+      },
+      "production": {
+        "units_built": null,
+        "manufacturing_countries": [],
+        "type": null,
+        "period_note": null,
+        "notes": null
+      },
+      "source_ids": [
+        "source-dae19d99",
+        "source-8d0c139d",
+        "source-3905b3e9"
+      ],
+      "evidence": [
+        {
+          "id": "evidence-2168d35f",
+          "field_path": "documented_construction",
+          "value": {
+            "year": 1986,
+            "earliest": null,
+            "latest": null,
+            "precision": "exact"
+          },
+          "source_ids": [
+            "source-dae19d99"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-f746123d",
+          "field_path": "specializations",
+          "value": [
+            "road"
+          ],
+          "source_ids": [
+            "source-dae19d99"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-b48e9b53",
+          "field_path": "technical.displacement_cc",
+          "value": 997,
+          "source_ids": [
+            "source-dae19d99"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-3a538481",
+          "field_path": "technical.cylinders",
+          "value": 4,
+          "source_ids": [
+            "source-dae19d99"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-484dec4",
+          "field_path": "technical.engine_type",
+          "value": "Quatre cylindres en ligne quatre-temps DOHC seize soupapes",
+          "source_ids": [
+            "source-dae19d99"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-2638e394",
+          "field_path": "technical.cooling",
+          "value": "Liquide",
+          "source_ids": [
+            "source-dae19d99"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-b54bd7f0",
+          "field_path": "technical.gears",
+          "value": 6,
+          "source_ids": [
+            "source-dae19d99"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-5ea81513",
+          "field_path": "name",
+          "value": "GTR1000 — première famille ZG1000 / Concours",
+          "source_ids": [
+            "source-dae19d99"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-82cec927",
+          "field_path": "manufacturer_id",
+          "value": "manufacturer-bae46131",
+          "source_ids": [
+            "source-dae19d99"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-311e1898",
+          "field_path": "origin_country",
+          "value": "Japon",
+          "source_ids": [
+            "source-dae19d99"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-b48d19b8",
+          "field_path": "existence_verified",
+          "value": true,
+          "source_ids": [
+            "source-dae19d99"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-c46e2815",
+          "field_path": "historical_status",
+          "value": "production",
+          "source_ids": [
+            "source-dae19d99"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-e32aa610",
+          "field_path": "category",
+          "value": "motorcycle",
+          "source_ids": [
+            "source-dae19d99"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-8a5c2bd3",
+          "field_path": "subcategory",
+          "value": "gasoline",
+          "source_ids": [
+            "source-dae19d99"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-fb7f0778",
+          "field_path": "propulsion",
+          "value": "gasoline",
+          "source_ids": [
+            "source-dae19d99"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        }
+      ],
+      "contradictions": [],
+      "justifications": [
+        {
+          "code": "scope_of_specifications",
+          "note": "Kawasaki Heritage, section 1986 : lancement, moteur dérivé de GPz1000RX, cardan, valises et réservoir 28,5 L ; carrière indiquée 1986–2006 sans convertir automatiquement en bornes exactes de fabrication. Wikipédia C complète architecture familiale 997 cm³, quatre cylindres quatre-temps DOHC seize soupapes, liquide et six rapports. Puissance, couple et masse initiaux laissés inconnus : marchés/bridages et évolutions non uniformes. Ne pas transférer la masse familiale 304,6 kg humide, équipements 1994, puissance/châssis GPz1000RX, ni 1400GTR/Concours14, ABS ou injection ultérieurs. Prototype et première présentation précise inconnus.",
+          "source_ids": [
+            "source-dae19d99",
+            "source-8d0c139d"
+          ]
+        }
+      ],
+      "relationships": [],
+      "confidence": {
+        "global": "A",
+        "dates": "A",
+        "technical": "A",
+        "production": "A"
+      },
+      "review": {
+        "status": "verified",
+        "reviewed_at": "2027-01-01",
+        "note": "Validation limitée aux faits renseignés et à l’identité de la version ; valeurs inconnues nulles, sources et dates indépendantes conservées."
+      },
+      "history": [
+        {
+          "at": "2027-01-01",
+          "action": "integrate_1986_1986",
+          "note": "Existence et version documentées avant insertion. Les fiches antérieures ne sont pas réécrites."
+        }
+      ],
+      "legacy": {
+        "id": "1986-kawasaki-gtr1000",
+        "brand": "Kawasaki",
+        "model": "GTR1000 — première famille ZG1000 / Concours",
+        "year": null,
+        "endYear": null,
+        "country": "Japon",
+        "category": "Vintage",
+        "description": "La Kawasaki GTR1000 apparaît en 1986 pour le grand tourisme. Son quatre-cylindres refroidi par liquide, sa transmission par arbre et ses valises détachables accompagnent un carénage enveloppant. Cette famille de 997 cm³ reste distincte de la sportive GPz1000RX et de la future 1400GTR.",
+        "sourcePage": "https://www.kawasaki.eu/en/about-kawasaki/heritage2.html",
+        "photo": {
+          "fileTitle": "File:Kawasaki GTR 1000.jpg",
+          "pageId": 4401945,
+          "sourceSha1": "1cbc00f78a0f86cefe30820637d8ff30315cfab6",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Kawasaki_GTR_1000.jpg/960px-Kawasaki_GTR_1000.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Kawasaki_GTR_1000.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Kawasaki_GTR_1000.jpg",
+          "author": "Wolfram Tege",
+          "attribution": "",
+          "creditLine": "http://gtr-1000-online.de",
+          "width": 2048,
+          "height": 1536,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "checkedAt": "2027-01-01T10:23:58.369500+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Kawasaki_GTR_1000.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2027-01-01T10:23:58.369500+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1986-kawasaki-gtr1000-67362ea6be32-480.webp",
+            "800": "/images/1986-kawasaki-gtr1000-67362ea6be32-800.webp",
+            "1600": "/images/1986-kawasaki-gtr1000-67362ea6be32-1600.webp"
+          },
+          "image": "/images/1986-kawasaki-gtr1000-67362ea6be32-1600.webp",
+          "match": "approximate",
+          "reviewNote": "Kawasaki GTR1000 par Wolfram Tege, vue latérale entière, valises absentes de leurs supports. Millésime et marché non fournis : illustration de famille, pas preuve des équipements ou performances initiaux 1986. Pas GPz1000RX ni 1400GTR/Concours14 ; évolutions de roues/freins et accessoires non projetés sur la fiche.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2027-01-01"
+        },
+        "image": "/images/1986-kawasaki-gtr1000-67362ea6be32-1600.webp",
+        "gallery": [],
+        "photoStatus": "approximate",
+        "photoStatusNote": "Kawasaki GTR1000 par Wolfram Tege, vue latérale entière, valises absentes de leurs supports. Millésime et marché non fournis : illustration de famille, pas preuve des équipements ou performances initiaux 1986. Pas GPz1000RX ni 1400GTR/Concours14 ; évolutions de roues/freins et accessoires non projetés sur la fiche."
+      },
+      "media": {
+        "photo": {
+          "fileTitle": "File:Kawasaki GTR 1000.jpg",
+          "pageId": 4401945,
+          "sourceSha1": "1cbc00f78a0f86cefe30820637d8ff30315cfab6",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Kawasaki_GTR_1000.jpg/960px-Kawasaki_GTR_1000.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Kawasaki_GTR_1000.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Kawasaki_GTR_1000.jpg",
+          "author": "Wolfram Tege",
+          "attribution": "",
+          "creditLine": "http://gtr-1000-online.de",
+          "width": 2048,
+          "height": 1536,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "checkedAt": "2027-01-01T10:23:58.369500+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Kawasaki_GTR_1000.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2027-01-01T10:23:58.369500+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1986-kawasaki-gtr1000-67362ea6be32-480.webp",
+            "800": "/images/1986-kawasaki-gtr1000-67362ea6be32-800.webp",
+            "1600": "/images/1986-kawasaki-gtr1000-67362ea6be32-1600.webp"
+          },
+          "image": "/images/1986-kawasaki-gtr1000-67362ea6be32-1600.webp",
+          "match": "approximate",
+          "reviewNote": "Kawasaki GTR1000 par Wolfram Tege, vue latérale entière, valises absentes de leurs supports. Millésime et marché non fournis : illustration de famille, pas preuve des équipements ou performances initiaux 1986. Pas GPz1000RX ni 1400GTR/Concours14 ; évolutions de roues/freins et accessoires non projetés sur la fiche.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2027-01-01"
+        },
+        "gallery": [],
+        "photoStatus": "approximate",
+        "photoStatusNote": "Kawasaki GTR1000 par Wolfram Tege, vue latérale entière, valises absentes de leurs supports. Millésime et marché non fournis : illustration de famille, pas preuve des équipements ou performances initiaux 1986. Pas GPz1000RX ni 1400GTR/Concours14 ; évolutions de roues/freins et accessoires non projetés sur la fiche."
+      },
+      "historical_manufacturer": null,
+      "documented_construction": {
+        "year": 1986,
+        "earliest": null,
+        "latest": null,
+        "precision": "exact",
+        "source_ids": [
+          "source-dae19d99"
+        ],
+        "confidence": "A",
+        "verified": true,
+        "note": "Modèle de série documenté pour 1986 ; annonce, exposition et prototype distingués."
+      }
     }
   ],
   "manufacturers": [
@@ -193737,6 +195746,234 @@
         "1985-bmw-k75c:media"
       ],
       "notes": "Droits et identification du fichier, pas une preuve des spécifications mécaniques."
+    },
+    {
+      "id": "source-ac451012",
+      "url": "https://global.honda/jp/news/1986/2860320.html",
+      "title": "Honda — VFR750F RC24 japonaise, annonce 20 mars 1986 et vente 1er avril",
+      "organization": "Honda Motor",
+      "author": null,
+      "published_at": "1986-03-20",
+      "consulted_at": "2027-01-01",
+      "reliability": "A",
+      "type": "archive",
+      "confirmed_fields": [
+        "1986-honda-vfr750f:documented_construction",
+        "1986-honda-vfr750f:specializations",
+        "1986-honda-vfr750f:dates.commercialization_year",
+        "1986-honda-vfr750f:technical.displacement_cc",
+        "1986-honda-vfr750f:technical.cylinders",
+        "1986-honda-vfr750f:technical.engine_type",
+        "1986-honda-vfr750f:technical.cooling",
+        "1986-honda-vfr750f:technical.power_hp",
+        "1986-honda-vfr750f:technical.weight_kg",
+        "1986-honda-vfr750f:technical.gears",
+        "1986-honda-vfr750f:technical.starting",
+        "1986-honda-vfr750f:name",
+        "1986-honda-vfr750f:manufacturer_id",
+        "1986-honda-vfr750f:origin_country",
+        "1986-honda-vfr750f:existence_verified",
+        "1986-honda-vfr750f:historical_status",
+        "1986-honda-vfr750f:category",
+        "1986-honda-vfr750f:subcategory",
+        "1986-honda-vfr750f:propulsion"
+      ],
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    {
+      "id": "source-651806c4",
+      "title": "File:Honda VFR750F in the Honda Collection Hall..JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Honda_VFR750F_in_the_Honda_Collection_Hall..JPG",
+      "author": "Rainmaker47",
+      "organization": "Wikimedia Commons",
+      "published_at": null,
+      "consulted_at": "2027-01-01T10:23:58.369500+00:00",
+      "type": "iconographic",
+      "reliability": "C",
+      "confirmed_fields": [
+        "1986-honda-vfr750f:media"
+      ],
+      "notes": "Droits et identification du fichier, pas une preuve des spécifications mécaniques."
+    },
+    {
+      "id": "source-ae2b123c",
+      "title": "File:Honda VFR 750 F 1987.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Honda_VFR_750_F_1987.JPG",
+      "author": "Heineken",
+      "organization": "Wikimedia Commons",
+      "published_at": null,
+      "consulted_at": "2027-01-01T10:23:58.369500+00:00",
+      "type": "iconographic",
+      "reliability": "C",
+      "confirmed_fields": [
+        "1986-honda-vfr750f:media"
+      ],
+      "notes": "Droits et identification du fichier, pas une preuve des spécifications mécaniques."
+    },
+    {
+      "id": "source-8ac9c219",
+      "url": "https://www.globalsuzuki.com/motorcycle/smgs/digital-archive/2_bike/sports_080.php",
+      "title": "Suzuki Digital Archive — seule section GSX-R1100 de 1986, 1052 cm³ SACS",
+      "organization": "Suzuki Motor Corporation",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2027-01-01",
+      "reliability": "A",
+      "type": "archive",
+      "confirmed_fields": [
+        "1986-suzuki-gsxr1100:documented_construction",
+        "1986-suzuki-gsxr1100:specializations",
+        "1986-suzuki-gsxr1100:technical.displacement_cc",
+        "1986-suzuki-gsxr1100:technical.cylinders",
+        "1986-suzuki-gsxr1100:technical.engine_type",
+        "1986-suzuki-gsxr1100:technical.cooling",
+        "1986-suzuki-gsxr1100:technical.power_hp",
+        "1986-suzuki-gsxr1100:technical.power_kw",
+        "1986-suzuki-gsxr1100:technical.torque_nm",
+        "1986-suzuki-gsxr1100:technical.weight_kg",
+        "1986-suzuki-gsxr1100:technical.gears",
+        "1986-suzuki-gsxr1100:name",
+        "1986-suzuki-gsxr1100:manufacturer_id",
+        "1986-suzuki-gsxr1100:origin_country",
+        "1986-suzuki-gsxr1100:existence_verified",
+        "1986-suzuki-gsxr1100:historical_status",
+        "1986-suzuki-gsxr1100:category",
+        "1986-suzuki-gsxr1100:subcategory",
+        "1986-suzuki-gsxr1100:propulsion"
+      ],
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    {
+      "id": "source-a3c5e984",
+      "title": "File:Suzuki GSX-R1100.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Suzuki_GSX-R1100.JPG",
+      "author": "Rainmaker47",
+      "organization": "Wikimedia Commons",
+      "published_at": null,
+      "consulted_at": "2027-01-01T10:23:58.369500+00:00",
+      "type": "iconographic",
+      "reliability": "C",
+      "confirmed_fields": [
+        "1986-suzuki-gsxr1100:media"
+      ],
+      "notes": "Droits et identification du fichier, pas une preuve des spécifications mécaniques."
+    },
+    {
+      "id": "source-346bb9c9",
+      "url": "https://global.yamaha-motor.com/showroom/cp/collection/fzx750/",
+      "title": "Yamaha Communication Plaza — FZX750, année 1986 et exemplaire exposé 1990 distingués",
+      "organization": "Yamaha Motor",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2027-01-01",
+      "reliability": "A",
+      "type": "archive",
+      "confirmed_fields": [
+        "1986-yamaha-fzx750:documented_construction",
+        "1986-yamaha-fzx750:specializations",
+        "1986-yamaha-fzx750:technical.displacement_cc",
+        "1986-yamaha-fzx750:technical.cylinders",
+        "1986-yamaha-fzx750:technical.engine_type",
+        "1986-yamaha-fzx750:technical.cooling",
+        "1986-yamaha-fzx750:technical.gears",
+        "1986-yamaha-fzx750:name",
+        "1986-yamaha-fzx750:manufacturer_id",
+        "1986-yamaha-fzx750:origin_country",
+        "1986-yamaha-fzx750:existence_verified",
+        "1986-yamaha-fzx750:historical_status",
+        "1986-yamaha-fzx750:category",
+        "1986-yamaha-fzx750:subcategory",
+        "1986-yamaha-fzx750:propulsion"
+      ],
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    {
+      "id": "source-6a28346b",
+      "title": "File:YAMAHA FZX750 1987.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:YAMAHA_FZX750_1987.JPG",
+      "author": "Kuro8124",
+      "organization": "Wikimedia Commons",
+      "published_at": null,
+      "consulted_at": "2027-01-01T10:23:58.369500+00:00",
+      "type": "iconographic",
+      "reliability": "C",
+      "confirmed_fields": [
+        "1986-yamaha-fzx750:media"
+      ],
+      "notes": "Droits et identification du fichier, pas une preuve des spécifications mécaniques."
+    },
+    {
+      "id": "source-f171735c",
+      "title": "File:Yamaha FZX Fazer.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Yamaha_FZX_Fazer.JPG",
+      "author": "User:Dédélembrouille",
+      "organization": "Wikimedia Commons",
+      "published_at": null,
+      "consulted_at": "2027-01-01T10:23:58.369500+00:00",
+      "type": "iconographic",
+      "reliability": "C",
+      "confirmed_fields": [
+        "1986-yamaha-fzx750:media"
+      ],
+      "notes": "Droits et identification du fichier, pas une preuve des spécifications mécaniques."
+    },
+    {
+      "id": "source-dae19d99",
+      "url": "https://www.kawasaki.eu/en/about-kawasaki/heritage2.html",
+      "title": "Kawasaki Heritage — section GTR1000 de 1986, tourisme à cardan",
+      "organization": "Kawasaki Motors",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2027-01-01",
+      "reliability": "A",
+      "type": "archive",
+      "review_revision": "historical-1986-gtr1000",
+      "confirmed_fields": [
+        "1986-kawasaki-gtr1000:documented_construction",
+        "1986-kawasaki-gtr1000:specializations",
+        "1986-kawasaki-gtr1000:technical.displacement_cc",
+        "1986-kawasaki-gtr1000:technical.cylinders",
+        "1986-kawasaki-gtr1000:technical.engine_type",
+        "1986-kawasaki-gtr1000:technical.cooling",
+        "1986-kawasaki-gtr1000:technical.gears",
+        "1986-kawasaki-gtr1000:name",
+        "1986-kawasaki-gtr1000:manufacturer_id",
+        "1986-kawasaki-gtr1000:origin_country",
+        "1986-kawasaki-gtr1000:existence_verified",
+        "1986-kawasaki-gtr1000:historical_status",
+        "1986-kawasaki-gtr1000:category",
+        "1986-kawasaki-gtr1000:subcategory",
+        "1986-kawasaki-gtr1000:propulsion"
+      ],
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    {
+      "id": "source-8d0c139d",
+      "url": "https://en.wikipedia.org/wiki/Kawasaki_Concours",
+      "title": "Wikipédia — Concours ZG1000, architecture familiale et révisions distinctes",
+      "organization": "Wikipédia",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2027-01-01",
+      "reliability": "C",
+      "type": "secondary",
+      "confirmed_fields": [],
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    {
+      "id": "source-3905b3e9",
+      "title": "File:Kawasaki GTR 1000.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Kawasaki_GTR_1000.jpg",
+      "author": "Wolfram Tege",
+      "organization": "Wikimedia Commons",
+      "published_at": null,
+      "consulted_at": "2027-01-01T10:23:58.369500+00:00",
+      "type": "iconographic",
+      "reliability": "C",
+      "confirmed_fields": [
+        "1986-kawasaki-gtr1000:media"
+      ],
+      "notes": "Droits et identification du fichier, pas une preuve des spécifications mécaniques."
     }
   ],
   "redirects": {},
@@ -196991,6 +199228,41 @@
         "construction-1985-1983-bmw-k100"
       ],
       "note": "Continuités de construction documentées, sans réécrire les fiches antérieures."
+    },
+    {
+      "at": "2027-01-01T10:24:17.845Z",
+      "action": "insert_vehicle",
+      "vehicle_id": "1986-honda-vfr750f"
+    },
+    {
+      "at": "2027-01-01T10:24:17.900Z",
+      "action": "insert_vehicle",
+      "vehicle_id": "1986-suzuki-gsxr1100"
+    },
+    {
+      "at": "2027-01-01T10:24:17.954Z",
+      "action": "insert_vehicle",
+      "vehicle_id": "1986-yamaha-fzx750"
+    },
+    {
+      "at": "2027-01-01T10:24:18.009Z",
+      "action": "insert_vehicle",
+      "vehicle_id": "1986-kawasaki-gtr1000"
+    },
+    {
+      "at": "2027-01-01",
+      "action": "append_research_batch",
+      "batch_id": "historical-1986-v1",
+      "note": "6 références de travail ; les entrées non documentées sont des candidates séparées, pas des véhicules validés."
+    },
+    {
+      "at": "2027-01-01",
+      "action": "append_annual_construction",
+      "attestation_ids": [
+        "construction-1986-1983-bmw-k100",
+        "construction-1986-1985-bmw-k75c"
+      ],
+      "note": "Continuités de construction documentées, sans réécrire les fiches antérieures."
     }
   ],
   "legacy_archive": [
@@ -198227,7 +200499,7 @@
       "photoStatusNote": "Document ancien du projet Butler, daté vers 1885 par Commons ; variante précoce, à distinguer de la construction documentée en 1888."
     }
   ],
-  "catalogue_release": "historical-1985-v1",
+  "catalogue_release": "historical-1986-v1",
   "research_batches": [
     {
       "id": "historical-1890-1900-v1",
@@ -328458,6 +330730,105 @@
           ]
         }
       ]
+    },
+    {
+      "id": "historical-1986-v1",
+      "title": "Inventaire annuel 1986",
+      "start": 1986,
+      "end": 1986,
+      "consulted_at": "2027-01-01",
+      "references": [
+        {
+          "reference": "001",
+          "name": "Honda VFR750F — première version japonaise RC24",
+          "requested_year": "1986",
+          "region": "Japon",
+          "decision": "added",
+          "assessment": "confirmed",
+          "vehicle_id": "1986-honda-vfr750f",
+          "group": "motorcycle",
+          "note": "La Honda VFR750F arrive au Japon au printemps 1986 avec un V4 de 748 cm³ et un cadre aluminium. Sa distribution par cascade de pignons accompagne un moteur à quatre soupapes par cylindre. Cette RC24 routière est distinguée des VFR400, de la VFR750R RC30 et des générations ultérieures.",
+          "reviewed_at": "2027-01-01",
+          "source_ids": [
+            "source-ac451012"
+          ]
+        },
+        {
+          "reference": "002",
+          "name": "Suzuki GSX-R1100 — première génération 1052 SACS",
+          "requested_year": "1986",
+          "region": "Japon",
+          "decision": "added",
+          "assessment": "confirmed",
+          "vehicle_id": "1986-suzuki-gsxr1100",
+          "group": "motorcycle",
+          "note": "La GSX-R1100 de 1986 prolonge le concept de la GSX-R750 avec un quatre-cylindres de 1052 cm³. Son refroidissement par huile SACS, son cadre aluminium et ses deux phares horizontaux marquent cette première génération. Les versions 1127 cm³ de 1989 et celles à refroidissement liquide sont traitées séparément.",
+          "reviewed_at": "2027-01-01",
+          "source_ids": [
+            "source-8ac9c219"
+          ]
+        },
+        {
+          "reference": "003",
+          "name": "Yamaha FZX750 — première génération à six rapports",
+          "requested_year": "1986",
+          "region": "Japon",
+          "decision": "added",
+          "assessment": "confirmed",
+          "vehicle_id": "1986-yamaha-fzx750",
+          "group": "motorcycle",
+          "note": "La Yamaha FZX750 est documentée comme modèle de série de 1986. Ce performance cruiser reprend une architecture de quatre cylindres à cinq soupapes par cylindre, dans une silhouette basse. Sa première boîte à six rapports est distinguée de la version de 1990 à cinq rapports exposée par Yamaha.",
+          "reviewed_at": "2027-01-01",
+          "source_ids": [
+            "source-346bb9c9"
+          ]
+        },
+        {
+          "reference": "004",
+          "name": "Kawasaki GTR1000 — première famille ZG1000 / Concours",
+          "requested_year": "1986",
+          "region": "Japon",
+          "decision": "added",
+          "assessment": "confirmed",
+          "vehicle_id": "1986-kawasaki-gtr1000",
+          "group": "motorcycle",
+          "note": "La Kawasaki GTR1000 apparaît en 1986 pour le grand tourisme. Son quatre-cylindres refroidi par liquide, sa transmission par arbre et ses valises détachables accompagnent un carénage enveloppant. Cette famille de 997 cm³ reste distincte de la sportive GPz1000RX et de la future 1400GTR.",
+          "reviewed_at": "2027-01-01",
+          "source_ids": [
+            "source-dae19d99"
+          ]
+        },
+        {
+          "reference": "005",
+          "name": "K100 — première génération nue à deux soupapes",
+          "requested_year": "1986",
+          "region": "Allemagne",
+          "decision": "existing",
+          "assessment": "existing",
+          "vehicle_id": "1983-bmw-k100",
+          "group": "motorcycle",
+          "note": "Période vérifiée 1983–1990 comprenant 1986, sans nouvelle fiche ni caractéristiques initiales projetées.",
+          "reviewed_at": "2027-01-01",
+          "source_ids": [
+            "source-fef80d83"
+          ]
+        },
+        {
+          "reference": "006",
+          "name": "K75C — première version à carénage de phare",
+          "requested_year": "1986",
+          "region": "Allemagne",
+          "decision": "existing",
+          "assessment": "existing",
+          "vehicle_id": "1985-bmw-k75c",
+          "group": "motorcycle",
+          "note": "Période vérifiée 1985–1990 comprenant 1986, sans nouvelle fiche ni caractéristiques initiales projetées.",
+          "reviewed_at": "2027-01-01",
+          "source_ids": [
+            "source-b337fa3c"
+          ]
+        }
+      ]
     }
   ],
   "construction_attestations": [
@@ -338960,6 +341331,60 @@
         "road"
       ],
       "note": "Période vérifiée 1983–1990 comprenant 1985, sans nouvelle fiche ni caractéristiques initiales projetées.",
+      "recorded_at": "2027-01-01"
+    },
+    {
+      "id": "construction-1986-1983-bmw-k100",
+      "vehicle_id": "1983-bmw-k100",
+      "verified": true,
+      "date": {
+        "year": 1986,
+        "earliest": null,
+        "latest": null,
+        "precision": "exact",
+        "source_ids": [
+          "source-fef80d83"
+        ],
+        "confidence": "B",
+        "verified": true,
+        "note": "Période vérifiée 1983–1990 comprenant 1986, sans nouvelle fiche ni caractéristiques initiales projetées."
+      },
+      "source_ids": [
+        "source-fef80d83"
+      ],
+      "confidence": "B",
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "Période vérifiée 1983–1990 comprenant 1986, sans nouvelle fiche ni caractéristiques initiales projetées.",
+      "recorded_at": "2027-01-01"
+    },
+    {
+      "id": "construction-1986-1985-bmw-k75c",
+      "vehicle_id": "1985-bmw-k75c",
+      "verified": true,
+      "date": {
+        "year": 1986,
+        "earliest": null,
+        "latest": null,
+        "precision": "exact",
+        "source_ids": [
+          "source-b337fa3c"
+        ],
+        "confidence": "B",
+        "verified": true,
+        "note": "Période vérifiée 1985–1990 comprenant 1986, sans nouvelle fiche ni caractéristiques initiales projetées."
+      },
+      "source_ids": [
+        "source-b337fa3c"
+      ],
+      "confidence": "B",
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "Période vérifiée 1985–1990 comprenant 1986, sans nouvelle fiche ni caractéristiques initiales projetées.",
       "recorded_at": "2027-01-01"
     }
   ]

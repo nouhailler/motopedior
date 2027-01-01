@@ -1,0 +1,2951 @@
+{
+  "provider": "Wikimedia Commons",
+  "generatedAt": "2027-01-01T10:21:57.940352+00:00",
+  "models": [
+    {
+      "modelId": "1986-honda-vfr750f",
+      "queries": [
+        "Honda VFR750F 1986"
+      ],
+      "queryMethod": "categorymembers",
+      "candidates": [
+        {
+          "fileTitle": "File:Honda VFR 750 blue v.jpg",
+          "pageId": 1416238,
+          "query": "Honda VFR750F 1986",
+          "sourceSha1": "9fb7a25f5ef158e48b89d9546d95a4a2505a76d4",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Honda_VFR_750_blue_v.jpg/960px-Honda_VFR_750_blue_v.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Honda_VFR_750_blue_v.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Honda_VFR_750_blue_v.jpg",
+          "author": "",
+          "attribution": "",
+          "creditLine": "",
+          "description": "",
+          "width": 1757,
+          "height": 1796,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "excluded",
+            "reason": "Attribution manquante ou incertaine"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2006-11-29 20:01:15",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Honda VFR 750 blue v",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "GFDL|Files with no machine-readable author|Files with no machine-readable source|Honda VFR750|License migration completed|Media missing infobox template|Motorcycles of the Technik Museum Speyer",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 3.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 3.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "http://creativecommons.org/licenses/by-sa/3.0/",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-3.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2027-01-01T10:21:57.940352+00:00"
+        },
+        {
+          "fileTitle": "File:GaryWebb.jpg",
+          "pageId": 3294246,
+          "query": "Honda VFR750F 1986",
+          "sourceSha1": "f395d6f3cd89e63a4a757344d596ed23841585c0",
+          "thumbnailUrl": "https://upload.wikimedia.org/wikipedia/commons/f/ff/GaryWebb.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/ff/GaryWebb.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:GaryWebb.jpg",
+          "author": "DarkAllianceWebb",
+          "attribution": "",
+          "creditLine": "Own work",
+          "description": "Gary Webb on VFR",
+          "width": 500,
+          "height": 375,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "Public domain",
+            "url": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "shareAlike": false,
+            "attributionRequired": false,
+            "reason": "Domaine public ou CC0 identifié dans extmetadata"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2007-12-29 08:36:04",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "GaryWebb",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Honda VFR750|Self-published work|PD-self",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Gary Webb on VFR",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:DarkAllianceWebb&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:DarkAllianceWebb (page does not exist)\">DarkAllianceWebb</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "Public domain",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Public domain",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "false",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Copyrighted": {
+              "value": "False",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "pd",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2027-01-01T10:21:57.940352+00:00"
+        },
+        {
+          "fileTitle": "File:Honda VFR750 Interceptor.jpg",
+          "pageId": 4347963,
+          "query": "Honda VFR750F 1986",
+          "sourceSha1": "43d3e26dd4fb7ca1e4528c82ea5d891527779dd6",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Honda_VFR750_Interceptor.jpg/960px-Honda_VFR750_Interceptor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/44/Honda_VFR750_Interceptor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Honda_VFR750_Interceptor.jpg",
+          "author": "Mike Schinkel",
+          "attribution": "",
+          "creditLine": "originally posted to Flickr as Barber Motorcycle Museum - Oct 22 2006 (72)",
+          "description": "Barber Motorcycle Museum - Oct 22 2006 (72) Honda VFR750 Interceptor",
+          "width": 1600,
+          "height": 1200,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY 2.0",
+            "url": "https://creativecommons.org/licenses/by/2.0/",
+            "shareAlike": false,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2008-07-09 04:45:31",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Honda VFR750 Interceptor",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Honda VFR750|Flickr images uploaded by Flickr upload bot|Motorcycles in the Barber Vintage Motorsports Museum|Photographs by Mike Schinkel",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "<p>Barber Motorcycle Museum - Oct 22 2006 (72)<br>\n</p>\nHonda VFR750 Interceptor",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2006-10-21 20:52:35",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "originally posted to <b><a href=\"//commons.wikimedia.org/wiki/Flickr\" class=\"mw-redirect\" title=\"Flickr\">Flickr</a></b> as <a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/13838874@N00/280105419\">Barber Motorcycle Museum - Oct 22 2006 (72)</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/13838874@N00\">Mike Schinkel</a>",
+              "source": "commons-desc-page"
+            },
+            "Permission": {
+              "value": "<table id=\"FlickrReview\" style=\"width:100%; margin:0.3em auto; text-align:start; background-color:var(--background-color-success-subtle,#d5fdf4); padding: 3px; border:1px solid var(--border-color-base,#a2a9b1); color:inherit;\" dir=\"ltr\" lang=\"en\">\n\n<tbody><tr>\n<td><span typeof=\"mw:File\"><span><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Checked_copyright_icon.svg/60px-Checked_copyright_icon.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"50\" height=\"48\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Checked_copyright_icon.svg/120px-Checked_copyright_icon.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"160\" data-file-height=\"153\"></span></span>\n</td>\n<td>This image, which was originally posted to <b><a href=\"https://en.wikipedia.org/wiki/Flickr\" class=\"extiw\" title=\"en:Flickr\">Flickr</a></b>, was uploaded to Commons using <b><a href=\"//commons.wikimedia.org/wiki/User:Flickr_upload_bot\" title=\"User:Flickr upload bot\">Flickr upload bot</a></b> on 9 July 2008, 04:45 by <span id=\"flickr_upload_bot_reviewer\"><b><a href=\"//commons.wikimedia.org/wiki/User:Quatro_Valvole\" title=\"User:Quatro Valvole\">Quatro Valvole</a></b></span>. On that date, it was confirmed to be licensed under the terms of the license indicated.\n</td>\n<td><span typeof=\"mw:File\"><span><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Flickr_dots.svg/60px-Flickr_dots.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"50\" height=\"50\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Flickr_dots.svg/120px-Flickr_dots.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"512\" data-file-height=\"512\"></span></span>\n</td></tr></tbody></table>\n<div class=\"responsive-license-cc layouttemplate licensetpl\" dir=\"ltr\" lang=\"en\"><div class=\"rlicense-icons\"><span class=\"skin-invert\" typeof=\"mw:File\"><span title=\"w:en:Creative Commons\"><img alt=\"w:en:Creative Commons\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/CC_some_rights_reserved.svg/120px-CC_some_rights_reserved.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"90\" height=\"36\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/CC_some_rights_reserved.svg/250px-CC_some_rights_reserved.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"744\" data-file-height=\"300\"></span></span><br>\n<span class=\"skin-invert\" typeof=\"mw:File\"><span title=\"attribution\"><img alt=\"attribution\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Cc-by_new_white.svg/40px-Cc-by_new_white.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"24\" height=\"24\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Cc-by_new_white.svg/60px-Cc-by_new_white.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"64\" data-file-height=\"64\"></span></span></div><div class=\"rlicense-text\"><div class=\"rlicense-declaration\">This file is licensed under the <a href=\"https://en.wikipedia.org/wiki/en:Creative_Commons\" class=\"extiw\" title=\"w:en:Creative Commons\">Creative Commons</a> <a href=\"//creativecommons.org/licenses/by/2.0/deed.en\" class=\"extiw\" title=\"creativecommons:by/2.0/deed.en\">Attribution 2.0 Generic</a> license.</div><div class=\"rlicense-desc\" style=\"text-align:start;\" dir=\"ltr\" lang=\"en\">\n<dl><dd>You are free:\n<ul><li><b>to share</b> – to copy, distribute and transmit the work</li>\n<li><b>to remix</b> – to adapt the work</li></ul></dd>\n<dd>Under the following conditions:\n<ul><li><b>attribution</b> – You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use.</li></ul></dd></dl>\n</div><span class=\"licensetpl_link\" style=\"display:none;\">https://creativecommons.org/licenses/by/2.0</span><span class=\"licensetpl_short\" style=\"display:none;\">CC BY 2.0 </span><span class=\"licensetpl_long\" style=\"display:none;\">Creative Commons Attribution 2.0 </span><span class=\"licensetpl_link_req\" style=\"display:none;\">true</span><span class=\"licensetpl_attr_req\" style=\"display:none;\">true</span></div></div>",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseShortName": {
+              "value": "CC BY 2.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution 2.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by/2.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-2.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2027-01-01T10:21:57.940352+00:00"
+        },
+        {
+          "fileTitle": "File:Honda VFR 750 F 1987.JPG",
+          "pageId": 6527001,
+          "query": "Honda VFR750F 1986",
+          "sourceSha1": "bb7cb6a1dfcfc1bebd561dd020e2f997110d1ce8",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Honda_VFR_750_F_1987.JPG/960px-Honda_VFR_750_F_1987.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Honda_VFR_750_F_1987.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Honda_VFR_750_F_1987.JPG",
+          "author": "Heineken",
+          "attribution": "",
+          "creditLine": "Own work",
+          "description": "Year 1987 Honda VFR750F RC24 motorcycle. Aftermarket turning signals and pipes.",
+          "width": 2560,
+          "height": 1920,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2009-04-15 12:50:51",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Honda VFR 750 F 1987",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "GFDL|Taken with Panasonic Lumix DMC-FZ5|Honda VFR750|License migration redundant|Self-published work",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Year 1987 Honda VFR750F RC24 motorcycle. Aftermarket turning signals and pipes.",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2009-04-15",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Heineken&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Heineken (page does not exist)\">Heineken</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 3.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 3.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/3.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-3.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2027-01-01T10:21:57.940352+00:00"
+        },
+        {
+          "fileTitle": "File:Honda VFR 750 RC36 II.jpg",
+          "pageId": 12304927,
+          "query": "Honda VFR750F 1986",
+          "sourceSha1": "80cce38160ba09d81ecd294b110b3dd64819c148",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Honda_VFR_750_RC36_II.jpg/960px-Honda_VFR_750_RC36_II.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Honda_VFR_750_RC36_II.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Honda_VFR_750_RC36_II.jpg",
+          "author": "villemk",
+          "attribution": "",
+          "creditLine": "IMG_1259",
+          "description": "Honda VFR 750 RC36 II",
+          "width": 1024,
+          "height": 683,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY 2.0",
+            "url": "https://creativecommons.org/licenses/by/2.0/",
+            "shareAlike": false,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2010-12-13 06:59:53",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Honda VFR 750 RC36 II",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Honda VFR750|Flickr images reviewed by FlickreviewR",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Honda VFR 750 RC36 II",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2009-07-19 22:04",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/villemk/5244007139/\">IMG_1259</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/54743801@N07\">villemk</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY 2.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution 2.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by/2.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-2.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2027-01-01T10:21:57.940352+00:00"
+        },
+        {
+          "fileTitle": "File:Honda VFR750F in the Honda Collection Hall..JPG",
+          "pageId": 31965113,
+          "query": "Honda VFR750F 1986",
+          "sourceSha1": "a09a299c2d8dc698ac5b7c018b0567d4c1a3c34d",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Honda_VFR750F_in_the_Honda_Collection_Hall..JPG/960px-Honda_VFR750F_in_the_Honda_Collection_Hall..JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Honda_VFR750F_in_the_Honda_Collection_Hall..JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Honda_VFR750F_in_the_Honda_Collection_Hall..JPG",
+          "author": "Rainmaker47",
+          "attribution": "",
+          "creditLine": "Own work",
+          "description": "Honda VFR750F in the Honda Collection Hall.",
+          "width": 3872,
+          "height": 2592,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2014-04-03 05:39:31",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Honda VFR750F in the Honda Collection Hall.",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Taken with Nikon 1 J1|Honda VFR750|Self-published work|1980s Honda motorcycles in the Honda Collection Hall",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Honda VFR750F in the Honda Collection Hall.",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2014-03-31 21:54:02",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:Rainmaker47\" title=\"User:Rainmaker47\">Rainmaker47</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 3.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 3.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/3.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-3.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2027-01-01T10:21:57.940352+00:00"
+        },
+        {
+          "fileTitle": "File:Honda VFR 750 (6938368346).jpg",
+          "pageId": 39512214,
+          "query": "Honda VFR750F 1986",
+          "sourceSha1": "04c2c97aec7114fbcf2f37fc24553b9c10fc8f30",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Honda_VFR_750_%286938368346%29.jpg/960px-Honda_VFR_750_%286938368346%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Honda_VFR_750_%286938368346%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Honda_VFR_750_(6938368346).jpg",
+          "author": "Nacho from Oviedo, España",
+          "attribution": "",
+          "creditLine": "Honda VFR 750",
+          "description": "En 1986 nace la primera VFR 750, que fue desarrollada para reconstruir la reputación de Honda destrozada por su fiabilidad. Los problemas que perseguía a los modelos VF en 1984 y '85 les podría haber hundido. Sin embargo, la moto estaba completamente rediseñada para 1986, y fue puesto mucho esfuerzo en hacer que la VFR se convirtiera en una multitalento. Usaron árboles de levas accionados por engranajes, introducido en el VF1000R. Se buscaba la capacidad de utilización y diversión durante todo el año. La tarea era enorme. Finalmente lograron su objetivo de producir una moto que combinara las cualidades de una máquina divertida y muy práctica además de una alta fiabilidad.",
+          "width": 3000,
+          "height": 4000,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY 2.0",
+            "url": "https://creativecommons.org/licenses/by/2.0/",
+            "shareAlike": false,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2015-04-11 04:35:45",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Honda VFR 750 (6938368346)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Honda VFR750|Flickr images reviewed by FlickreviewR|Photographs by Nacho|Flickr images missing SDC published in",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "En 1986 nace la primera VFR 750, que fue desarrollada para reconstruir la reputación de Honda destrozada por su fiabilidad. Los problemas que perseguía a los modelos VF en 1984 y '85 les podría haber hundido. Sin embargo, la moto estaba completamente rediseñada para 1986, y fue puesto mucho esfuerzo en hacer que la VFR se convirtiera en una multitalento. Usaron árboles de levas accionados por engranajes, introducido en el VF1000R. Se buscaba la capacidad de utilización y diversión durante todo el año. La tarea era enorme. Finalmente lograron su objetivo de producir una moto que combinara las cualidades de una máquina divertida y muy práctica además de una alta fiabilidad.",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2011-12-09 11:48",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/gonmi/6938368346/\">Honda VFR 750</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/44048553@N03\">Nacho</a> from Oviedo, España",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY 2.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution 2.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by/2.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-2.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2027-01-01T10:21:57.940352+00:00"
+        },
+        {
+          "fileTitle": "File:VFR750RC36II 1999.jpg",
+          "pageId": 57424225,
+          "query": "Honda VFR750F 1986",
+          "sourceSha1": "280f234b40fa1b8e3b8052550a43cac9b3422892",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/VFR750RC36II_1999.jpg/960px-VFR750RC36II_1999.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/03/VFR750RC36II_1999.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:VFR750RC36II_1999.jpg",
+          "author": "Patrick Korth",
+          "attribution": "",
+          "creditLine": "Own work",
+          "description": "VFR750 RC36II Seitenansicht",
+          "width": 1799,
+          "height": 1199,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2017-03-26 18:24:26",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "VFR750RC36II 1999",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Honda VFR750|Self-published work|Motorcycles facing right|Green motorcycles",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "VFR750 RC36II Seitenansicht",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "1999",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Pcpanik&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Pcpanik (page does not exist)\">Patrick Korth</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2027-01-01T10:21:57.940352+00:00"
+        },
+        {
+          "fileTitle": "File:1991 VFR 750 in red.jpg",
+          "pageId": 119485138,
+          "query": "Honda VFR750F 1986",
+          "sourceSha1": "fbeebbd631e39a75e5bdfad9d006453fc6dd3646",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/1991_VFR_750_in_red.jpg/960px-1991_VFR_750_in_red.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/97/1991_VFR_750_in_red.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:1991_VFR_750_in_red.jpg",
+          "author": "Slickrider420",
+          "attribution": "",
+          "creditLine": "Own work",
+          "description": "A 1991 VFR 750, in classic red.",
+          "width": 2329,
+          "height": 2226,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2022-06-19 20:04:10",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "1991 VFR 750 in red",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Honda VFR750|Self-published work|Red motorcycles|1991 motorcycles|Men with motorcycles",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "A 1991 VFR 750, in classic red.",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2022-05-20",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Slickrider420&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Slickrider420 (page does not exist)\">Slickrider420</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2027-01-01T10:21:57.940352+00:00"
+        },
+        {
+          "fileTitle": "File:Honda VFR 750 F (1).jpg",
+          "pageId": 195366159,
+          "query": "Honda VFR750F 1986",
+          "sourceSha1": "ec6484b3aae095159f5e71ff0fe012084f452da1",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Honda_VFR_750_F_%281%29.jpg/960px-Honda_VFR_750_F_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Honda_VFR_750_F_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Honda_VFR_750_F_(1).jpg",
+          "author": "Cjp24",
+          "attribution": "",
+          "creditLine": "Own work",
+          "description": "Honda VFR 750 F.",
+          "width": 1881,
+          "height": 1482,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2026-07-09 00:15:41",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Honda VFR 750 F (1)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Honda VFR750|Self-published work|Pictures by Cjp24|Motorcycles in Dordogne|Red and white motorcycles|Honda motorcycles in France|Red Honda vehicles|Motorcycles in motion|LS2 motorcycle helmets",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Honda VFR 750 F.",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2026-06-13 15:52:21",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:Cjp24\" title=\"User:Cjp24\">Cjp24</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2027-01-01T10:21:57.940352+00:00"
+        }
+      ]
+    },
+    {
+      "modelId": "1986-suzuki-gsxr1100",
+      "queries": [
+        "Suzuki GSX-R1100 1986"
+      ],
+      "queryMethod": "search",
+      "candidates": [
+        {
+          "fileTitle": "File:91GSXR1100A.jpg",
+          "pageId": 3111886,
+          "query": "Suzuki GSX-R1100 1986",
+          "sourceSha1": "aee214b75b23157def0b55853ce426f076800642",
+          "thumbnailUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9d/91GSXR1100A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9d/91GSXR1100A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:91GSXR1100A.jpg",
+          "author": "uploader was User:Tmkreutzer at en.wikipedia",
+          "attribution": "",
+          "creditLine": "[1]",
+          "description": "1991 GSXR1100 in team Yoshimura Colors",
+          "width": 686,
+          "height": 582,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "Public domain",
+            "url": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "shareAlike": false,
+            "attributionRequired": false,
+            "reason": "Domaine public ou CC0 identifié dans extmetadata"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2007-11-18 09:48:44",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "91GSXR1100A",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "PD-user|Suzuki GSX-R 1100",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "1991 GSXR1100 in team Yoshimura Colors",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "29 August 2007 (original upload date)",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a class=\"external autonumber\" data-mw-original-href=\"http://en.wikipedia.org/wiki/Image:91GSXR1100A.jpg\" href=\"https://en.wikipedia.org/wiki/Image:91GSXR1100A.jpg\">[1]</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "uploader was <a href=\"https://en.wikipedia.org/wiki/User:Tmkreutzer\" class=\"extiw\" title=\"en:User:Tmkreutzer\">User:Tmkreutzer</a> at <a class=\"external text\" data-mw-original-href=\"http://en.wikipedia.org\" href=\"https://en.wikipedia.org\">en.wikipedia</a>",
+              "source": "commons-desc-page"
+            },
+            "Permission": {
+              "value": "PD-AUTHOR; Released into the public domain (by the author)",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseShortName": {
+              "value": "Public domain",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Public domain",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "false",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Copyrighted": {
+              "value": "False",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "pd",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2027-01-01T10:21:57.940352+00:00"
+        },
+        {
+          "fileTitle": "File:SuzukiGSXR.jpg",
+          "pageId": 6628421,
+          "query": "Suzuki GSX-R1100 1986",
+          "sourceSha1": "59e9c24170b744e7c3cee49c17a8828da70b33c3",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/SuzukiGSXR.jpg/960px-SuzukiGSXR.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0d/SuzukiGSXR.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:SuzukiGSXR.jpg",
+          "author": "Barata Feio",
+          "attribution": "",
+          "creditLine": "Own work",
+          "description": "A Suzuki GSX-R 1100W Moto Superdesportiva com aceleração em alta performance de 3,7 segundos dos 0-100 km/h",
+          "width": 3080,
+          "height": 2300,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2012-11-26 13:27:43",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "SuzukiGSXR",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "GFDL|Taken with Pentax Optio A10|Suzuki GSX-R 1100|License migration redundant|Self-published work",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "A Suzuki GSX-R 1100W Moto Superdesportiva com aceleração em alta performance de 3,7 segundos dos 0-100 km/h",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Barata_Feio&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Barata Feio (page does not exist)\">Barata Feio</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 3.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 3.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/3.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-3.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2027-01-01T10:21:57.940352+00:00"
+        },
+        {
+          "fileTitle": "File:Suzuki GSX-R 1100 Bj. 88.jpg",
+          "pageId": 7229549,
+          "query": "Suzuki GSX-R1100 1986",
+          "sourceSha1": "7f813b37dd4b44e565241af968a6a608e58f8aa4",
+          "thumbnailUrl": "https://upload.wikimedia.org/wikipedia/commons/3/35/Suzuki_GSX-R_1100_Bj._88.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/35/Suzuki_GSX-R_1100_Bj._88.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Suzuki_GSX-R_1100_Bj._88.jpg",
+          "author": "Gaubee 01:01, 2. Jun. 2007 (CEST)",
+          "attribution": "Gaubee",
+          "creditLine": "Self-photographed",
+          "description": "Suzuki GSX-R 1100 Baujahr 1988 (Bezeichnung GU74B)",
+          "width": 640,
+          "height": 512,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2009-07-06 19:39:27",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Suzuki GSX-R 1100 Bj. 88",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "GFDL|User-created GFDL images|Suzuki GSX-R 1100|License migration completed|Self-published work",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Suzuki GSX-R 1100 Baujahr 1988 (Bezeichnung GU74B)",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2006-07",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\">Self-photographed</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"https://de.wikipedia.org/wiki/Benutzer:Gaubee\" class=\"extiw\" title=\"de:Benutzer:Gaubee\">Gaubee</a> 01:01, 2. Jun. 2007 (CEST)",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 3.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 3.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Attribution": {
+              "value": "<a href=\"https://de.wikipedia.org/wiki/User:Gaubee\" class=\"extiw\" title=\"de:User:Gaubee\">Gaubee</a>",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "http://creativecommons.org/licenses/by-sa/3.0/",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-3.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2027-01-01T10:21:57.940352+00:00"
+        },
+        {
+          "fileTitle": "File:GSX-R 1100 1990.jpg",
+          "pageId": 15573248,
+          "query": "Suzuki GSX-R1100 1986",
+          "sourceSha1": "5bd390bf1940bd3d7392b0eec2ebe578e8d1154f",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/GSX-R_1100_1990.jpg/960px-GSX-R_1100_1990.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/01/GSX-R_1100_1990.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:GSX-R_1100_1990.jpg",
+          "author": "Jasper",
+          "attribution": "",
+          "creditLine": "Own work",
+          "description": "GSX-R 1100 modèle 1990",
+          "width": 2592,
+          "height": 1944,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2011-06-21 11:27:22",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "GSX-R 1100 1990",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Suzuki GSX-R 1100|Self-published work|1990 motorcycles|Taken with Nokia N95",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "GSX-R 1100 modèle 1990",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2010-10-24",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Loren11&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Loren11 (page does not exist)\">Jasper</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 3.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 3.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/3.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-3.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2027-01-01T10:21:57.940352+00:00"
+        },
+        {
+          "fileTitle": "File:Suzuki GSX 1100 R Superbike Joe Bar Team.jpg",
+          "pageId": 18741971,
+          "query": "Suzuki GSX-R1100 1986",
+          "sourceSha1": "76bc28d5bc65ccdc81e0891365094f5537f27cea",
+          "thumbnailUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Suzuki_GSX_1100_R_Superbike_Joe_Bar_Team.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Suzuki_GSX_1100_R_Superbike_Joe_Bar_Team.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Suzuki_GSX_1100_R_Superbike_Joe_Bar_Team.jpg",
+          "author": "Dodgeviper",
+          "attribution": "",
+          "creditLine": "Own work",
+          "description": "GIXXER",
+          "width": 500,
+          "height": 333,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2012-03-18 11:14:21",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Suzuki GSX 1100 R Superbike Joe Bar Team",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Taken with Canon EOS 40D|Suzuki GSX-R 1100|Self-published work",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "GIXXER",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2011-11-05",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Dodgeviper&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Dodgeviper (page does not exist)\">Dodgeviper</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 3.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 3.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/3.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-3.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2027-01-01T10:21:57.940352+00:00"
+        },
+        {
+          "fileTitle": "File:Suzuki GSX-R1100.JPG",
+          "pageId": 32089200,
+          "query": "Suzuki GSX-R1100 1986",
+          "sourceSha1": "bebcd0c1e91b4c133866de8b52501dd4375af5a4",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Suzuki_GSX-R1100.JPG/960px-Suzuki_GSX-R1100.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Suzuki_GSX-R1100.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Suzuki_GSX-R1100.JPG",
+          "author": "Rainmaker47",
+          "attribution": "",
+          "creditLine": "Own work",
+          "description": "1987 GSX-R1100 in the Suzuki History Museum.",
+          "width": 3872,
+          "height": 2592,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2014-04-10 09:24:40",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Suzuki GSX-R1100",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Taken with Nikon 1 J1|Suzuki GSX-R 1100|Self-published work|Motorcycles in the Suzuki History Museum",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "1987 GSX-R1100 in the Suzuki History Museum.",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2014-04-08 02:08:03",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:Rainmaker47\" title=\"User:Rainmaker47\">Rainmaker47</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 3.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 3.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/3.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-3.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2027-01-01T10:21:57.940352+00:00"
+        },
+        {
+          "fileTitle": "File:Suzuki GSX-R 1100 - 1989 BOBBER by KMP V2 - Flickr - WillVision Photography.jpg",
+          "pageId": 92404418,
+          "query": "Suzuki GSX-R1100 1986",
+          "sourceSha1": "92254b234dcca8c59091f0580497ddb11718f5a4",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Suzuki_GSX-R_1100_-_1989_BOBBER_by_KMP_V2_-_Flickr_-_WillVision_Photography.jpg/960px-Suzuki_GSX-R_1100_-_1989_BOBBER_by_KMP_V2_-_Flickr_-_WillVision_Photography.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Suzuki_GSX-R_1100_-_1989_BOBBER_by_KMP_V2_-_Flickr_-_WillVision_Photography.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Suzuki_GSX-R_1100_-_1989_BOBBER_by_KMP_V2_-_Flickr_-_WillVision_Photography.jpg",
+          "author": "WillVision from Lyon, France",
+          "attribution": "",
+          "creditLine": "Suzuki GSX-R 1100 - 1989 BOBBER by KMP V2",
+          "description": "FULL SET HERE",
+          "width": 2592,
+          "height": 1944,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY 2.0",
+            "url": "https://creativecommons.org/licenses/by/2.0/",
+            "shareAlike": false,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2020-07-20 02:59:45",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Suzuki GSX-R 1100 - 1989 BOBBER by KMP V2 - Flickr - WillVision Photography",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Suzuki GSX-R 1100|Photographs taken on 2008-04-08|Flickr images reviewed by FlickreviewR 2|Flickr files uploaded by Red panda bot|Photos in Flickr Explore",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" data-mw-original-href=\"http://www.facebook.com/willvisionphotography\" href=\"https://www.facebook.com/willvisionphotography\">FULL SET HERE</a>",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "Taken on 8 April 2008, 20:12",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/willvision/6069630806/\">Suzuki GSX-R 1100 - 1989 BOBBER by KMP V2</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/92048075@N00\">WillVision</a> from Lyon, France",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY 2.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution 2.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by/2.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-2.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2027-01-01T10:21:57.940352+00:00"
+        },
+        {
+          "fileTitle": "File:Suzuki GSX-R1000 police.jpg",
+          "pageId": 109639708,
+          "query": "Suzuki GSX-R1100 1986",
+          "sourceSha1": "b383142faae839721163f7593d06ea41dd110ab6",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Suzuki_GSX-R1000_police.jpg/960px-Suzuki_GSX-R1000_police.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Suzuki_GSX-R1000_police.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Suzuki_GSX-R1000_police.jpg",
+          "author": "Andrej Danković",
+          "attribution": "",
+          "creditLine": "Own work",
+          "description": "Police Suzuki GSX-R1000",
+          "width": 4160,
+          "height": 1920,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY 3.0",
+            "url": "https://creativecommons.org/licenses/by/3.0/",
+            "shareAlike": false,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2021-09-03 12:28:52",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Suzuki GSX-R1000 police",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Suzuki GSX-R 1000|Self-published work|Police motorcycles in Serbia|BMW R1200RT police motorcycles|2 motorcycles|Uploaded with Mobile/Android|Photographs taken on 2021-06-19",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Police Suzuki GSX-R1000",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "19 June 2021 (according to <span lang=\"en\" dir=\"ltr\"><a href=\"https://en.wikipedia.org/wiki/Exif\" class=\"extiw\" title=\"en:Exif\">Exif</a></span> data)",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:Andrej_Dankovi%C4%87\" title=\"User:Andrej Danković\">Andrej Danković</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY 3.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution 3.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by/3.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-3.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2027-01-01T10:21:57.940352+00:00"
+        }
+      ]
+    },
+    {
+      "modelId": "1986-yamaha-fzx750",
+      "queries": [
+        "Yamaha FZX750 1986"
+      ],
+      "queryMethod": "categorymembers",
+      "candidates": [
+        {
+          "fileTitle": "File:Yamaha FZX Fazer.JPG",
+          "pageId": 2050958,
+          "query": "Yamaha FZX750 1986",
+          "sourceSha1": "8e88f21ca2370f9b73e7f4143bcc3ae594659ca5",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Yamaha_FZX_Fazer.JPG/960px-Yamaha_FZX_Fazer.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/09/Yamaha_FZX_Fazer.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Yamaha_FZX_Fazer.JPG",
+          "author": "User:Dédélembrouille",
+          "attribution": "",
+          "creditLine": "Own work",
+          "description": "Yamaha 750 FZX Fazer",
+          "width": 2816,
+          "height": 2112,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY 2.5",
+            "url": "https://creativecommons.org/licenses/by/2.5/",
+            "shareAlike": false,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2007-05-03 15:55:05",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Yamaha FZX Fazer",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "GFDL|License migration redundant|Self-published work|Yamaha FZX 750",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Yamaha 750 FZX Fazer",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "03/05/07",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:D%C3%A9d%C3%A9lembrouille&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Dédélembrouille (page does not exist)\">User:Dédélembrouille</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY 2.5",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution 2.5",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by/2.5",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-2.5",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2027-01-01T10:21:57.940352+00:00"
+        },
+        {
+          "fileTitle": "File:CB400 and FZX750 Motor Cycle001.JPG",
+          "pageId": 9420038,
+          "query": "Yamaha FZX750 1986",
+          "sourceSha1": "fe6550aa6803c77890748f4af62ade5bc4b24427",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/CB400_and_FZX750_Motor_Cycle001.JPG/960px-CB400_and_FZX750_Motor_Cycle001.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/84/CB400_and_FZX750_Motor_Cycle001.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:CB400_and_FZX750_Motor_Cycle001.JPG",
+          "author": "hashi photo",
+          "attribution": "",
+          "creditLine": "hashi photo",
+          "description": "HONDA CB400SF and YAMAHA FZX750",
+          "width": 2592,
+          "height": 1728,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY 3.0",
+            "url": "https://creativecommons.org/licenses/by/3.0/",
+            "shareAlike": false,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2010-02-07 13:28:03",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "CB400 and FZX750 Motor Cycle001",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "GFDL|Taken with Canon Digital IXUS 55|Honda CB400SF|License migration redundant|Self-published work|Motorcycle crash bars|Yamaha FZX 750|Driving school motorcycles",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "HONDA CB400SF and YAMAHA FZX750",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2006-05",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "hashi photo",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "hashi photo",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY 3.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution 3.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by/3.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-3.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2027-01-01T10:21:57.940352+00:00"
+        },
+        {
+          "fileTitle": "File:YAMAHA FZX750 1987.JPG",
+          "pageId": 22320195,
+          "query": "Yamaha FZX750 1986",
+          "sourceSha1": "4e363e88d0bb1f0f6fdf5fdcbd535d6a49fb9d7f",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/YAMAHA_FZX750_1987.JPG/960px-YAMAHA_FZX750_1987.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a7/YAMAHA_FZX750_1987.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:YAMAHA_FZX750_1987.JPG",
+          "author": "Kuro8124",
+          "attribution": "",
+          "creditLine": "Own work",
+          "description": "ヤマハFZX750(2AK)'1987年モデル。",
+          "width": 3072,
+          "height": 2304,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2012-10-24 02:08:33",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "YAMAHA FZX750 1987",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Taken with Canon Digital IXUS 75|Self-published work|Yamaha FZX 750",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "ヤマハFZX750(2AK)'1987年モデル。",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2011-01-30 13:25:26",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:Kuro8124\" title=\"User:Kuro8124\">Kuro8124</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 3.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 3.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/3.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-3.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2027-01-01T10:21:57.940352+00:00"
+        }
+      ]
+    },
+    {
+      "modelId": "1986-kawasaki-gtr1000",
+      "queries": [
+        "Kawasaki GTR1000 1986"
+      ],
+      "queryMethod": "categorymembers",
+      "candidates": [
+        {
+          "fileTitle": "File:Kawasaki gtr1000.jpg",
+          "pageId": 1832489,
+          "query": "category:Kawasaki 1000 GTR",
+          "sourceSha1": "e4b643ab18e1bfce1498c09a39ae18cb8132751e",
+          "thumbnailUrl": "https://upload.wikimedia.org/wikipedia/commons/0/00/Kawasaki_gtr1000.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/00/Kawasaki_gtr1000.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Kawasaki_gtr1000.jpg",
+          "author": "Kawacees at Dutch Wikipedia",
+          "attribution": "",
+          "creditLine": "Transferred from nl.wikipedia to Commons.",
+          "description": "Kawasaki GTR 1000.",
+          "width": 600,
+          "height": 450,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "Public domain",
+            "url": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "shareAlike": false,
+            "attributionRequired": false,
+            "reason": "Domaine public ou CC0 identifié dans extmetadata"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2007-03-24 09:17:58",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Kawasaki gtr1000",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "PD-user|Kawasaki 1000 GTR",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Kawasaki GTR 1000.",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "25 July 2006 (original upload date)",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<bdi lang=\"en\" dir=\"ltr\">Transferred from <span class=\"plainlinks\"><a class=\"external text\" data-mw-original-href=\"//nl.wikipedia.org\" href=\"https://nl.wikipedia.org\">nl.wikipedia</a></span> to Commons.</bdi>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"https://en.wikipedia.org/wiki/nl:User:Kawacees\" class=\"extiw\" title=\"w:nl:User:Kawacees\">Kawacees</a> at <a href=\"https://en.wikipedia.org/wiki/nl:\" class=\"extiw\" title=\"w:nl:\">Dutch Wikipedia</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "Public domain",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Public domain",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "false",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Copyrighted": {
+              "value": "False",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "pd",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2027-01-01T10:22:55.996332+00:00"
+        },
+        {
+          "fileTitle": "File:Kofferset02.JPG",
+          "pageId": 1834854,
+          "query": "category:Kawasaki 1000 GTR",
+          "sourceSha1": "2bf0d8761ea244c7203090423a776143873e416a",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Kofferset02.JPG/960px-Kofferset02.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Kofferset02.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Kofferset02.JPG",
+          "author": "Piero at Dutch Wikipedia",
+          "attribution": "Piero",
+          "creditLine": "Transferred from nl.wikipedia to Commons.",
+          "description": "Kofferset on Kawasaki GTR 1000",
+          "width": 1536,
+          "height": 2048,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2007-03-24 19:21:14",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Kofferset02",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "GFDL|User-created GFDL images|License migration completed|Kawasaki 1000 GTR|Self-published work|Rear views of motorcycles|Motorcycle suitcases|Motorcycle topcases",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Kofferset on Kawasaki GTR 1000",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "12 November 2005 (original upload date)",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<bdi lang=\"en\" dir=\"ltr\">Transferred from <span class=\"plainlinks\"><a class=\"external text\" data-mw-original-href=\"//nl.wikipedia.org\" href=\"https://nl.wikipedia.org\">nl.wikipedia</a></span> to Commons.</bdi>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"https://en.wikipedia.org/wiki/nl:User:Piero\" class=\"extiw\" title=\"w:nl:User:Piero\">Piero</a> at <a href=\"https://en.wikipedia.org/wiki/nl:\" class=\"extiw\" title=\"w:nl:\">Dutch Wikipedia</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 3.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 3.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Attribution": {
+              "value": "<a href=\"https://nl.wikipedia.org/wiki/User:Piero\" class=\"extiw\" title=\"nl:User:Piero\">Piero</a>",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "http://creativecommons.org/licenses/by-sa/3.0/",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-3.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2027-01-01T10:22:55.996332+00:00"
+        },
+        {
+          "fileTitle": "File:Kawasaki GTR 1000.jpg",
+          "pageId": 4401945,
+          "query": "category:Kawasaki 1000 GTR",
+          "sourceSha1": "1cbc00f78a0f86cefe30820637d8ff30315cfab6",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Kawasaki_GTR_1000.jpg/960px-Kawasaki_GTR_1000.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Kawasaki_GTR_1000.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Kawasaki_GTR_1000.jpg",
+          "author": "Wolfram Tege",
+          "attribution": "",
+          "creditLine": "http://gtr-1000-online.de",
+          "description": "Kawasaki GTR 1000",
+          "width": 2048,
+          "height": 1536,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2008-07-18 15:31:12",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Kawasaki GTR 1000",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "GFDL|License migration completed|Kawasaki 1000 GTR",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Kawasaki GTR 1000",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "<p>30 September 2007 (original upload date)<br>\n</p>\n(<span lang=\"en\" dir=\"ltr\">Original text: <i><bdi lang=\"\">2000</bdi></i></span>)",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external free\" href=\"http://gtr-1000-online.de\">http://gtr-1000-online.de</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "Wolfram Tege",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 3.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 3.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "http://creativecommons.org/licenses/by-sa/3.0/",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-3.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2027-01-01T10:22:55.996332+00:00"
+        },
+        {
+          "fileTitle": "File:2004Concours.jpg",
+          "pageId": 6982638,
+          "query": "category:Kawasaki 1000 GTR",
+          "sourceSha1": "08cfff60ac96d5fd0020ea723f5374dcc25bd1bd",
+          "thumbnailUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e8/2004Concours.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e8/2004Concours.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:2004Concours.jpg",
+          "author": "Geo alger at English Wikipedia",
+          "attribution": "",
+          "creditLine": "Transferred from en.wikipedia to Commons by Common Good using CommonsHelper .",
+          "description": "2004 Kawasaki Concours. Photo taken by George Alger.",
+          "width": 448,
+          "height": 336,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "Public domain",
+            "url": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "shareAlike": false,
+            "attributionRequired": false,
+            "reason": "Domaine public ou CC0 identifié dans extmetadata"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2009-06-09 19:29:41",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "2004Concours",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "PD-user|Kawasaki 1000 GTR",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "2004 Kawasaki Concours.  Photo taken by George Alger.",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "13 December 2005 (original upload date)",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<bdi lang=\"en\" dir=\"ltr\">Transferred from <span class=\"plainlinks\"><a class=\"external text\" data-mw-original-href=\"//en.wikipedia.org\" href=\"https://en.wikipedia.org\">en.wikipedia</a></span> to Commons by <a href=\"//commons.wikimedia.org/wiki/User:Common_Good\" title=\"User:Common Good\">Common Good</a> using <a href=\"https://iw.toolforge.org/commonshelper/\" class=\"extiw\" title=\"toollabs:commonshelper/\">CommonsHelper</a>.</bdi>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"https://en.wikipedia.org/wiki/User:Geo_alger\" class=\"extiw\" title=\"wikipedia:User:Geo alger\">Geo alger</a> at <a href=\"https://en.wikipedia.org/wiki/\" class=\"extiw\" title=\"wikipedia:\">English Wikipedia</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "Public domain",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Public domain",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "false",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Copyrighted": {
+              "value": "False",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "pd",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2027-01-01T10:22:55.996332+00:00"
+        },
+        {
+          "fileTitle": "File:1996 Kawasaki ZG1000 Concours 1983 Honda CB550 Nighthawk 2001 Aprilia Futura NMUSAF 26Sept09 (14598284114).jpg",
+          "pageId": 36340402,
+          "query": "category:Kawasaki 1000 GTR",
+          "sourceSha1": "b9e76dc8a9cfeded6334d5d629e44bc79d5fbb1e",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/1996_Kawasaki_ZG1000_Concours_1983_Honda_CB550_Nighthawk_2001_Aprilia_Futura_NMUSAF_26Sept09_%2814598284114%29.jpg/960px-1996_Kawasaki_ZG1000_Concours_1983_Honda_CB550_Nighthawk_2001_Aprilia_Futura_NMUSAF_26Sept09_%2814598284114%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f4/1996_Kawasaki_ZG1000_Concours_1983_Honda_CB550_Nighthawk_2001_Aprilia_Futura_NMUSAF_26Sept09_%2814598284114%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:1996_Kawasaki_ZG1000_Concours_1983_Honda_CB550_Nighthawk_2001_Aprilia_Futura_NMUSAF_26Sept09_(14598284114).jpg",
+          "author": "Valder137",
+          "attribution": "",
+          "creditLine": "1996_Kawasaki_ZG1000_Concours_1983_Honda_CB550_Nighthawk_2001_Aprilia_Futura_NMUSAF_26Sept09",
+          "description": "SONY DSC",
+          "width": 1200,
+          "height": 803,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY 2.0",
+            "url": "https://creativecommons.org/licenses/by/2.0/",
+            "shareAlike": false,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2014-10-23 16:21:08",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "1996 Kawasaki ZG1000 Concours 1983 Honda CB550 Nighthawk 2001 Aprilia Futura NMUSAF 26Sept09 (14598284114)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Taken with Sony DSLR-A200|Honda CB550|Kawasaki 1000 GTR|Aprilia RST 1000 Futura|Flickr images reviewed by FlickreviewR|Images by Valder137|Flickr images missing SDC published in",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "SONY DSC",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2009-09-26 11:07",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/brikupfer/14598284114/\">1996_Kawasaki_ZG1000_Concours_1983_Honda_CB550_Nighthawk_2001_Aprilia_Futura_NMUSAF_26Sept09</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/122521784@N04\">Valder137</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY 2.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution 2.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by/2.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-2.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2027-01-01T10:22:55.996332+00:00"
+        },
+        {
+          "fileTitle": "File:Kawasaki 1000 GTR.jpg",
+          "pageId": 42112328,
+          "query": "category:Kawasaki 1000 GTR",
+          "sourceSha1": "11ff7b71cdca9916d05aaf26390b247582a302ab",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Kawasaki_1000_GTR.jpg/960px-Kawasaki_1000_GTR.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Kawasaki_1000_GTR.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Kawasaki_1000_GTR.jpg",
+          "author": "Cjp24",
+          "attribution": "",
+          "creditLine": "Own work",
+          "description": "Kawasaki 1000 GTR rouge équipée d'un top case assorti.",
+          "width": 2304,
+          "height": 1872,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2015-08-05 18:23:28",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Kawasaki 1000 GTR",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Kawasaki 1000 GTR|Self-published work|Pictures by Cjp24|Motorcycles facing right|Red motorcycles|Panniers (motorcycle)|Motorcycles in Cosne-Cours-sur-Loire",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "<a href=\"https://fr.wikipedia.org/wiki/Kawasaki_1000_GTR\" class=\"extiw\" title=\"fr:Kawasaki 1000 GTR\">Kawasaki 1000 GTR</a> rouge équipée d'un <a href=\"https://fr.wikipedia.org/wiki/top_case\" class=\"extiw\" title=\"fr:top case\">top case</a> assorti.",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2015-08-02",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:Cjp24\" title=\"User:Cjp24\">Cjp24</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2027-01-01T10:22:55.996332+00:00"
+        },
+        {
+          "fileTitle": "File:- panoramio - augi AtTroy (1).jpg",
+          "pageId": 52902364,
+          "query": "category:Kawasaki 1000 GTR",
+          "sourceSha1": "96fd6a6c22bec1c668d89be3b810b7b3f588c4d3",
+          "thumbnailUrl": "https://upload.wikimedia.org/wikipedia/commons/5/53/-_panoramio_-_augi_AtTroy_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/53/-_panoramio_-_augi_AtTroy_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:-_panoramio_-_augi_AtTroy_(1).jpg",
+          "author": "augi AtTroy",
+          "attribution": "augi AtTroy",
+          "creditLine": "https://web.archive.org/web/20161015144404/http://www.panoramio.com/photo/34302017",
+          "description": "",
+          "width": 400,
+          "height": 265,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY 3.0",
+            "url": "https://creativecommons.org/licenses/by/3.0/",
+            "shareAlike": false,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "metadata": {
+            "DateTime": {
+              "value": "2016-11-07 03:31:53",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "- panoramio - augi AtTroy (1)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Media lacking a description|Kawasaki 1000 GTR|Panoramio files uploaded by Panoramio upload bot|Panoramio images reviewed by trusted users|Photos from Panoramio|Images from Panoramio with bad file names",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "DateTimeOriginal": {
+              "value": "12 April 2010 (original upload date)",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://web.archive.org/web/20161015144404/http://www.panoramio.com/photo/34302017\">https://web.archive.org/web/20161015144404/http://www.panoramio.com/photo/34302017</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://web.archive.org/web/20161015144406/http://www.panoramio.com/user/4380022?with_photo_id=34302017\">augi AtTroy</a>",
+              "source": "commons-desc-page"
+            },
+            "Permission": {
+              "value": "<div class=\"responsive-license-cc layouttemplate licensetpl\" dir=\"ltr\" lang=\"en\"><div class=\"rlicense-icons\"><span class=\"skin-invert\" typeof=\"mw:File\"><span title=\"w:en:Creative Commons\"><img alt=\"w:en:Creative Commons\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/CC_some_rights_reserved.svg/120px-CC_some_rights_reserved.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"90\" height=\"36\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/CC_some_rights_reserved.svg/250px-CC_some_rights_reserved.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"744\" data-file-height=\"300\"></span></span><br>\n<span class=\"skin-invert\" typeof=\"mw:File\"><span title=\"attribution\"><img alt=\"attribution\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Cc-by_new_white.svg/40px-Cc-by_new_white.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"24\" height=\"24\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Cc-by_new_white.svg/60px-Cc-by_new_white.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"64\" data-file-height=\"64\"></span></span></div><div class=\"rlicense-text\"><div class=\"rlicense-declaration\">This file is licensed under the <a href=\"https://en.wikipedia.org/wiki/en:Creative_Commons\" class=\"extiw\" title=\"w:en:Creative Commons\">Creative Commons</a> <a href=\"//creativecommons.org/licenses/by/3.0/deed.en\" class=\"extiw\" title=\"creativecommons:by/3.0/deed.en\">Attribution 3.0 Unported</a> license.</div><div class=\"rlicense-attr\" style=\"font-weight: bold;\">Attribution: <div style=\"display:inline;font-size:larger;\" class=\"licensetpl_attr\">augi AtTroy</div></div><div class=\"rlicense-desc\" style=\"text-align:start;\" dir=\"ltr\" lang=\"en\">\n<dl><dd>You are free:\n<ul><li><b>to share</b> – to copy, distribute and transmit the work</li>\n<li><b>to remix</b> – to adapt the work</li></ul></dd>\n<dd>Under the following conditions:\n<ul><li><b>attribution</b> – You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use.</li></ul></dd></dl>\n</div><span class=\"licensetpl_link\" style=\"display:none;\">https://creativecommons.org/licenses/by/3.0</span><span class=\"licensetpl_short\" style=\"display:none;\">CC BY 3.0 </span><span class=\"licensetpl_long\" style=\"display:none;\">Creative Commons Attribution 3.0 </span><span class=\"licensetpl_link_req\" style=\"display:none;\">true</span><span class=\"licensetpl_attr_req\" style=\"display:none;\">true</span></div></div>\n<style data-mw-deduplicate=\"TemplateStyles:r901585720\">.mw-parser-output .panoramioreview{width:100%;margin:0.5em 0;background-color:var(--background-color-warning-subtle,#fffff0);padding:5px;border:1px solid var(--border-color-warning,#aa8);color:inherit}.mw-parser-output .panoramioreview-failed{background-color:var(--background-color-error-subtle,#fcc);color:inherit}.mw-parser-output .panoramioreview-passed{background-color:var(--background-color-success-subtle,#efe);color:inherit}</style>\n<table class=\"panoramioreview panoramioreview-passed\" lang=\"en\" dir=\"ltr\">\n\n<tbody><tr>\n<td><span typeof=\"mw:File\"><span><img alt=\"\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Checked_copyright_icon.svg/60px-Checked_copyright_icon.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"50\" height=\"48\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Checked_copyright_icon.svg/120px-Checked_copyright_icon.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"160\" data-file-height=\"153\"></span></span>\n</td>\n<td>This image, which was originally posted to <b><span lang=\"en\" dir=\"ltr\"><a href=\"https://en.wikipedia.org/wiki/Panoramio\" class=\"extiw\" title=\"en:Panoramio\">Panoramio</a></span></b>, was automatically reviewed on 7 November 2016 by <b><a href=\"//commons.wikimedia.org/wiki/User:Panoramio_upload_bot\" title=\"User:Panoramio upload bot\">Panoramio upload bot</a></b>, who confirmed that it was available on Panoramio under the above license on that date.\n</td>\n<td><span typeof=\"mw:File\"><a href=\"//commons.wikimedia.org/wiki/File:Star_and_ring.svg\" class=\"mw-file-description\"><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Star_and_ring.svg/60px-Star_and_ring.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"50\" height=\"50\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Star_and_ring.svg/120px-Star_and_ring.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"75\" data-file-height=\"75\"></a></span>\n</td></tr></tbody></table>",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseShortName": {
+              "value": "CC BY 3.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution 3.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Attribution": {
+              "value": "augi AtTroy",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by/3.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-3.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          },
+          "checkedAt": "2027-01-01T10:22:55.996332+00:00"
+        }
+      ]
+    }
+  ],
+  "editorialDecisions": [
+    {
+      "modelId": "1986-honda-vfr750f",
+      "fileTitle": "File:Honda VFR750F in the Honda Collection Hall..JPG",
+      "approved": true,
+      "match": "approximate",
+      "note": "Honda VFR750F de première famille RC24 au Honda Collection Hall, par Rainmaker47. Vue entière de trois quarts, autres machines en bordure ; millésime et marché précis non certifiés par la description Commons. Ne prouve pas la configuration japonaise 1986 ni ses 77 PS. Pas VFR400, RC30 ou RC36 à monobras."
+    },
+    {
+      "modelId": "1986-honda-vfr750f",
+      "fileTitle": "File:Honda VFR 750 F 1987.JPG",
+      "approved": true,
+      "match": "approximate",
+      "note": "VFR750F RC24 donnée 1987, par Heineken, vue latérale entière. Clignotants et échappements adaptables déclarés ; autre millésime que 1986, marché non certifié. Galerie familiale, sans transférer cet équipement à la version initiale japonaise."
+    },
+    {
+      "modelId": "1986-honda-vfr750f",
+      "fileTitle": "File:1991 VFR 750 in red.jpg",
+      "approved": false,
+      "match": "none",
+      "note": "VFR750 de 1991 RC36, autre génération que RC24 initiale."
+    },
+    {
+      "modelId": "1986-honda-vfr750f",
+      "fileTitle": "File:Honda VFR 750 blue v.jpg",
+      "approved": false,
+      "match": "none",
+      "note": "Métadonnées de licence et attribution absentes dans la réponse API : exclue."
+    },
+    {
+      "modelId": "1986-suzuki-gsxr1100",
+      "fileTitle": "File:Suzuki GSX-R1100.JPG",
+      "approved": true,
+      "match": "approximate",
+      "note": "GSX-R1100 donnée 1987 au Suzuki History Museum, par Rainmaker47 ; vue de trois quarts avec panneau devant la bulle et petite barrière basse. Première famille SACS, autre millésime que 1986 ; chaque détail de restauration et marché non certifiés. Pas génération 1127 de 1989, GSX-R1100W à liquide ou GSX-R1000."
+    },
+    {
+      "modelId": "1986-suzuki-gsxr1100",
+      "fileTitle": "File:SuzukiGSXR.jpg",
+      "approved": false,
+      "match": "none",
+      "note": "GSX-R1100W à liquide, autre génération."
+    },
+    {
+      "modelId": "1986-suzuki-gsxr1100",
+      "fileTitle": "File:Suzuki GSX-R1000 police.jpg",
+      "approved": false,
+      "match": "none",
+      "note": "GSX-R1000 policière, autre modèle et génération."
+    },
+    {
+      "modelId": "1986-suzuki-gsxr1100",
+      "fileTitle": "File:91GSXR1100A.jpg",
+      "approved": false,
+      "match": "none",
+      "note": "GSX-R1100 1991 avec couleurs Yoshimura, autre génération que première 1052."
+    },
+    {
+      "modelId": "1986-yamaha-fzx750",
+      "fileTitle": "File:YAMAHA FZX750 1987.JPG",
+      "approved": true,
+      "match": "approximate",
+      "note": "Yamaha FZX750 2AK donnée 1987, par Kuro8124, vue latérale entière. Autre millésime que 1986 ; ne certifie ni chiffres de la notice export, ni rapports internes de l’exemplaire. Pas FZX700, FZ750 sportive, V-Max ou tableau du modèle exposé 1990."
+    },
+    {
+      "modelId": "1986-yamaha-fzx750",
+      "fileTitle": "File:Yamaha FZX Fazer.JPG",
+      "approved": true,
+      "match": "approximate",
+      "note": "FZX750 Fazer par User:Dédélembrouille, vue entière de trois quarts. Millésime, marché, peinture et équipement précis non certifiés ; galerie de la famille, sans prétendre prouver la première version 1986 ni boîte six rapports."
+    },
+    {
+      "modelId": "1986-yamaha-fzx750",
+      "fileTitle": "File:CB400 and FZX750 Motor Cycle001.JPG",
+      "approved": false,
+      "match": "none",
+      "note": "Groupe CB400 et FZX750 moins lisible que vues dédiées ; non sélectionné."
+    },
+    {
+      "modelId": "1986-kawasaki-gtr1000",
+      "fileTitle": "File:Kawasaki GTR 1000.jpg",
+      "approved": true,
+      "match": "approximate",
+      "note": "Kawasaki GTR1000 par Wolfram Tege, vue latérale entière, valises absentes de leurs supports. Millésime et marché non fournis : illustration de famille, pas preuve des équipements ou performances initiaux 1986. Pas GPz1000RX ni 1400GTR/Concours14 ; évolutions de roues/freins et accessoires non projetés sur la fiche."
+    },
+    {
+      "modelId": "1986-kawasaki-gtr1000",
+      "fileTitle": "File:2004Concours.jpg",
+      "approved": false,
+      "match": "none",
+      "note": "Concours donnée 2004 : illustration possible de famille mais tardive, non retenue pour la première version."
+    },
+    {
+      "modelId": "1986-kawasaki-gtr1000",
+      "fileTitle": "File:Kofferset02.JPG",
+      "approved": false,
+      "match": "none",
+      "note": "Vue des seules valises, ne montre pas la moto entière ; non retenue."
+    }
+  ],
+  "additionalLookups": [
+    {
+      "method": "allcategories",
+      "prefix": "Honda VFR"
+    },
+    {
+      "method": "allcategories",
+      "prefix": "Yamaha FZX"
+    },
+    {
+      "method": "allcategories",
+      "prefix": "Kawasaki GTR"
+    },
+    {
+      "method": "allcategories",
+      "prefix": "Kawasaki 1000"
+    },
+    {
+      "method": "allcategories",
+      "prefix": "Kawasaki Concours"
+    },
+    {
+      "method": "categorymembers",
+      "category": "Kawasaki 1000 GTR",
+      "note": "Catégorie de fichiers effective ; GTR 1000 et Concours sans résultats directs."
+    }
+  ]
+}

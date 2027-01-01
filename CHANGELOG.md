@@ -2,6 +2,12 @@
 
 Ce journal décrit les livraisons du dépôt. Les dates sont celles des changements logiciels, pas les années de construction des motos. Les sources, décisions par modèle et validations historiques restent dans [le journal des inventaires](docs/INVENTORY-CHANGES.md), les [rapports annuels](docs/inventories/) et [CONTEXT.md](CONTEXT.md).
 
+## 2027-01-01 — Lot 1986
+
+- **Honda VFR750F RC24, Suzuki GSX-R1100, Yamaha FZX750 et Kawasaki GTR1000** ; six photos créditées, 18 WebP, deux continuités et **421 véhicules**. VFR750F japonaise distincte des colonnes VFR400 ; GSX-R1100 1052 SACS à cinq rapports séparée des 1127 et versions à liquide ; FZX initiale à six rapports distinguée du modèle exposé 1990 ; GTR1000 à cardan distincte de GPz1000RX et 1400GTR.
+- Snapshot 417, test 1985 figé ; anciennes données/médias et pistes préservés. **488 tests JavaScript + cinq Python**, 73 modules sans double comptage du test ciblé. Build et restitution intégrale de **7 893 999 octets**, quatre parties précachées, maximum **2 322 284 octets** sous 6 Mio par ressource. Métadonnées v1.1.0 / 421 motos. Pas de nouvelle recette navigateur/mobile/Lighthouse ni score annoncé.
+- **1985 commité et poussé sur main dans [720c7d8](https://github.com/nouhailler/motopedior/commit/720c7d8) avant 1986**. Ajouts **1986, initialement locaux, inclus dans la livraison Git avant 1987**. Aucun déploiement annoncé. [Rapport](docs/inventories/1986.md).
+
 ## 2027-01-01 — Lot 1985
 
 - **Honda Rebel 250, Suzuki GSX-R750, Yamaha V-Max 1200 et BMW K75C** ; six photos créditées, 18 WebP, une continuité et **417 véhicules**. Rebel japonaise MC13 233 cm³ distincte de la MC32 photographiée ; GSX-R japonaise SACS, présentation 1984/vente 1985 séparées ; V-Max américain initial sans chiffres des tableaux 1990/2009 ; K75C distinguée de S/RT/K100 et données de famille contextualisées.
