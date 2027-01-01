@@ -1,0 +1,254 @@
+{
+  "sources": {
+    "rc30": {
+      "url": "https://global.honda/jp/news/1987/2870724.html",
+      "title": "Honda — VFR750R RC30 japonaise, annonce 24 juillet 1987 et vente 31 août",
+      "organization": "Honda Motor",
+      "author": null,
+      "published_at": "1987-07-24",
+      "consulted_at": "2027-01-01",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "gsxr250": {
+      "url": "https://www.globalsuzuki.com/motorcycle/smgs/digital-archive/2_bike/sports_084.php",
+      "title": "Suzuki Digital Archive — seule section GSX-R250 de 1987, 248 cm³ quatre cylindres",
+      "organization": "Suzuki Motor Corporation",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2027-01-01",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "fzr1000": {
+      "url": "https://global.yamaha-motor.com/showroom/cp/collection/fzr1000/",
+      "title": "Yamaha Communication Plaza — FZR1000 de série 1987, notice de modèle export",
+      "organization": "Yamaha Motor",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2027-01-01",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "klr650": {
+      "url": "https://www.kawasaki.eu/en/about-kawasaki/heritage2.html",
+      "title": "Kawasaki Heritage — section KLR650 de 1987, première famille à carburateur",
+      "organization": "Kawasaki Motors",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2027-01-01",
+      "reliability": "A",
+      "type": "archive",
+      "review_revision": "historical-1987-klr650"
+    },
+    "klr650-wiki": {
+      "url": "https://en.wikipedia.org/wiki/Kawasaki_KLR650",
+      "title": "Wikipédia — KLR650, première famille A et évolutions distinguées",
+      "organization": "Wikipédia",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2027-01-01",
+      "reliability": "C",
+      "type": "secondary"
+    },
+    "continued-source-fef80d83": {
+      "url": "https://vintagebmw.org/model-lookup/?model=K100&model_info=BMW+K100+documentation+and+specifications",
+      "title": "Vintage BMW Motorcycle Owners — K100 nue deux soupapes, production 1983–1990",
+      "organization": "Vintage BMW Motorcycle Owners",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-31",
+      "reliability": "B",
+      "type": "secondary",
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    "continued-source-b337fa3c": {
+      "url": "https://vintagebmw.org/resources/bmw-model-info/",
+      "title": "Vintage BMW Motorcycle Owners — lignes K75C 1985–1990, trois cylindres 740 cm³",
+      "organization": "Vintage BMW Motorcycle Owners",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2027-01-01",
+      "reliability": "B",
+      "type": "secondary",
+      "review_revision": "historical-1985-k75c",
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    }
+  },
+  "models": [
+    {
+      "id": "1987-honda-vfr750r",
+      "manufacturer": "Honda",
+      "brand": "Honda",
+      "name": "VFR750R RC30 — première version japonaise",
+      "origin_country": "Japon",
+      "status": "production",
+      "description": "La Honda VFR750R RC30 est commercialisée au Japon en août 1987. Son V4 de 748 cm³ à distribution par pignons et son monobras Pro-Arm mettent des solutions issues de la compétition au service d’une moto de série. Elle reste distincte de la VFR750F RC24, de la RVF750 de course et de la future RVF750R RC45.",
+      "construction": {
+        "year": 1987,
+        "precision": "exact",
+        "note": "Modèle de série documenté pour 1987 ; lancement, prototype et millésime photographié indépendants."
+      },
+      "sources": [
+        "rc30"
+      ],
+      "technical": {
+        "displacement_cc": 748,
+        "cylinders": 4,
+        "engine_type": "V4 quatre-temps DOHC quatre soupapes, cascade de pignons",
+        "cooling": "Liquide",
+        "power_hp": 77,
+        "weight_kg": 180,
+        "gears": 6,
+        "starting": "Démarreur électrique"
+      },
+      "aliases": [
+        "RC30",
+        "VFR 750 R"
+      ],
+      "specializations": [
+        "road"
+      ],
+      "technical_notes": "Communiqué Honda japonais du 24 juillet : vente 31 août 1987, RC30 routière, V4 748 cm³ quatre-temps DOHC quatre soupapes à liquide, cascade de pignons, bielles titane, cadre aluminium et monobras Pro-Arm. 77 PS à 9500 tr/min, six rapports, 180 kg À SEC distincts des 201 kg véhicule ; couple 7,1 kg-m à 7000 non converti, kW inconnus. Plan annuel japonais 1000 unités, pas total mondial de production. Pas puissance export ou kit course, VFR750F RC24, RVF750 usine 1985–1986 ou RC45 à injection. Prototype, première présentation et bornes exactes de fabrication inconnus.",
+      "dates": {
+        "commercialization_year": 1987
+      },
+      "date_sources": {
+        "commercialization_year": "rc30"
+      }
+    },
+    {
+      "id": "1987-suzuki-gsxr250",
+      "manufacturer": "Suzuki",
+      "brand": "Suzuki",
+      "name": "GSX-R250 — première génération quatre cylindres",
+      "origin_country": "Japon",
+      "status": "production",
+      "description": "La Suzuki GSX-R250 de 1987 applique l’allure GSX-R à une petite cylindrée de 248 cm³. Son moteur quatre cylindres à refroidissement liquide et son double phare accompagnent un carénage intégral. Elle ne doit être confondue ni avec la GSX-R250R de 1989, ni avec la GSX250R bicylindre moderne.",
+      "construction": {
+        "year": 1987,
+        "precision": "exact",
+        "note": "Modèle de série documenté pour 1987 ; lancement, prototype et millésime photographié indépendants."
+      },
+      "sources": [
+        "gsxr250"
+      ],
+      "technical": {
+        "displacement_cc": 248,
+        "cylinders": 4,
+        "engine_type": "Quatre cylindres quatre-temps DOHC quatre soupapes",
+        "cooling": "Liquide",
+        "power_hp": 45,
+        "power_kw": 33.1,
+        "torque_nm": 24.5,
+        "weight_kg": 138,
+        "gears": 6
+      },
+      "aliases": [
+        "GSX-R 250 1987",
+        "GJ72A première génération"
+      ],
+      "specializations": [
+        "road"
+      ],
+      "technical_notes": "Section 1987 uniquement : cylindrée réelle 248 cm³, quatre cylindres DOHC quatre soupapes à liquide, 45 PS/33,1 kW à 14500, 24,5 Nm à 10500, 138 kg À SEC, six rapports et échappement SPES. 250 est nominal. Ne pas transférer 143 kg, 25,5 Nm, cadre ALBOX/roue arrière 18 pouces ou version SP de la GSX-R250R 1989 ; pas GSX250R 2017 bicylindre ni GSX-R400. Prototype, présentation, jour de vente et bornes exactes inconnus."
+    },
+    {
+      "id": "1987-yamaha-fzr1000",
+      "manufacturer": "Yamaha",
+      "brand": "Yamaha",
+      "name": "FZR1000 Genesis — première génération 989",
+      "origin_country": "Japon",
+      "status": "production",
+      "description": "La Yamaha FZR1000 apparaît en 1987 comme une grande sportive de la génération Genesis. Son quatre-cylindres de 989 cm³ incliné à 45 degrés s’associe à un cadre aluminium Deltabox. Cette première version est séparée des évolutions EXUP et des machines à fourche inversée ultérieures.",
+      "construction": {
+        "year": 1987,
+        "precision": "exact",
+        "note": "Modèle de série documenté pour 1987 ; lancement, prototype et millésime photographié indépendants."
+      },
+      "sources": [
+        "fzr1000"
+      ],
+      "technical": {
+        "displacement_cc": 989,
+        "cylinders": 4,
+        "engine_type": "Quatre cylindres en ligne quatre-temps DOHC cinq soupapes",
+        "cooling": "Liquide",
+        "power_hp": 135,
+        "power_kw": 99.3,
+        "torque_nm": 102,
+        "weight_kg": 229
+      },
+      "aliases": [
+        "FZR 1000 Genesis",
+        "FZR1000 2LA"
+      ],
+      "specializations": [
+        "road"
+      ],
+      "technical_notes": "Notice Yamaha : 1987 / Production Model, version export, 989 cm³, quatre cylindres quatre-temps DOHC cinq soupapes à liquide, 135 PS/99,3 kW à 10000 et 102 Nm à 8500. Masse 229 kg NON QUALIFIÉE par la notice : ne pas présenter comme poids à sec ni la remplacer par un chiffre d’autre configuration. Architecture Genesis à 45°, cadre Deltabox et admission FAIS. Pas évolutions EXUP 1989, fourche inversée 1991 ou FZR750, et pas FZ750 à cadre acier. Rapports, prototype, première présentation et bornes de fabrication inconnus avant document précis."
+    },
+    {
+      "id": "1987-kawasaki-klr650",
+      "manufacturer": "Kawasaki",
+      "brand": "Kawasaki",
+      "name": "KLR650 — première famille A à carburateur",
+      "origin_country": "Japon",
+      "status": "production",
+      "description": "La Kawasaki KLR650 est introduite en 1987 pour associer route et chemins. Son monocylindre de 652 cm³ refroidi par liquide et sa position de conduite haute en font une machine de voyage polyvalente. Cette première famille à carburateur reste distincte de la Tengai, des versions militaires diesel et des générations modernes à injection.",
+      "construction": {
+        "year": 1987,
+        "precision": "exact",
+        "note": "Modèle de série documenté pour 1987 ; lancement, prototype et millésime photographié indépendants."
+      },
+      "sources": [
+        "klr650",
+        "klr650-wiki"
+      ],
+      "technical": {
+        "displacement_cc": 652,
+        "cylinders": 1,
+        "engine_type": "Monocylindre quatre-temps DOHC quatre soupapes, carburateur",
+        "cooling": "Liquide",
+        "gears": 5
+      },
+      "aliases": [
+        "KLR 650 A",
+        "KL650A première génération"
+      ],
+      "specializations": [
+        "road",
+        "off_road"
+      ],
+      "technical_notes": "Kawasaki Heritage, section 1987 : introduction KLR650, 652 cm³ monocylindre DOHC à liquide et double balancier, carburateur initial distinct de l’injection ultérieure. Wikipédia C complète quatre-temps, quatre soupapes et cinq rapports de première famille A ; ses tableaux de famille ne certifient pas puissance, couple ou masse 1987, laissés inconnus. Ne pas copier Tengai B, C, diesel militaire M1030, refonte 2008 ou injection/ABS millésime 2022. Période 1987–2007 de Wikipédia C non promue seule en bornes A/B de fabrication. Prototype, premier jour de vente et bornes exactes inconnus."
+    }
+  ],
+  "attestations": [
+    {
+      "id": "construction-1987-1983-bmw-k100",
+      "vehicle_id": "1983-bmw-k100",
+      "year": 1987,
+      "sources": [
+        "continued-source-fef80d83"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "Période vérifiée 1983–1990 comprenant 1987, sans nouvelle fiche ni caractéristiques initiales projetées."
+    },
+    {
+      "id": "construction-1987-1985-bmw-k75c",
+      "vehicle_id": "1985-bmw-k75c",
+      "year": 1987,
+      "sources": [
+        "continued-source-b337fa3c"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "Période vérifiée 1985–1990 comprenant 1987, sans nouvelle fiche ni caractéristiques initiales projetées."
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "id": "historical-1987-v1",
+  "title": "Inventaire annuel 1987",
+  "start": 1987,
+  "end": 1987,
+  "consulted_at": "2027-01-01",
+  "references": [
+    {
+      "reference": "001",
+      "name": "Honda VFR750R RC30 — première version japonaise",
+      "requested_year": "1987",
+      "region": "Japon",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1987-honda-vfr750r",
+      "group": "motorcycle",
+      "source_keys": [
+        "rc30"
+      ],
+      "note": "La Honda VFR750R RC30 est commercialisée au Japon en août 1987. Son V4 de 748 cm³ à distribution par pignons et son monobras Pro-Arm mettent des solutions issues de la compétition au service d’une moto de série. Elle reste distincte de la VFR750F RC24, de la RVF750 de course et de la future RVF750R RC45.",
+      "reviewed_at": "2027-01-01"
+    },
+    {
+      "reference": "002",
+      "name": "Suzuki GSX-R250 — première génération quatre cylindres",
+      "requested_year": "1987",
+      "region": "Japon",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1987-suzuki-gsxr250",
+      "group": "motorcycle",
+      "source_keys": [
+        "gsxr250"
+      ],
+      "note": "La Suzuki GSX-R250 de 1987 applique l’allure GSX-R à une petite cylindrée de 248 cm³. Son moteur quatre cylindres à refroidissement liquide et son double phare accompagnent un carénage intégral. Elle ne doit être confondue ni avec la GSX-R250R de 1989, ni avec la GSX250R bicylindre moderne.",
+      "reviewed_at": "2027-01-01"
+    },
+    {
+      "reference": "003",
+      "name": "Yamaha FZR1000 Genesis — première génération 989",
+      "requested_year": "1987",
+      "region": "Japon",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1987-yamaha-fzr1000",
+      "group": "motorcycle",
+      "source_keys": [
+        "fzr1000"
+      ],
+      "note": "La Yamaha FZR1000 apparaît en 1987 comme une grande sportive de la génération Genesis. Son quatre-cylindres de 989 cm³ incliné à 45 degrés s’associe à un cadre aluminium Deltabox. Cette première version est séparée des évolutions EXUP et des machines à fourche inversée ultérieures.",
+      "reviewed_at": "2027-01-01"
+    },
+    {
+      "reference": "004",
+      "name": "Kawasaki KLR650 — première famille A à carburateur",
+      "requested_year": "1987",
+      "region": "Japon",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1987-kawasaki-klr650",
+      "group": "motorcycle",
+      "source_keys": [
+        "klr650"
+      ],
+      "note": "La Kawasaki KLR650 est introduite en 1987 pour associer route et chemins. Son monocylindre de 652 cm³ refroidi par liquide et sa position de conduite haute en font une machine de voyage polyvalente. Cette première famille à carburateur reste distincte de la Tengai, des versions militaires diesel et des générations modernes à injection.",
+      "reviewed_at": "2027-01-01"
+    },
+    {
+      "reference": "005",
+      "name": "K100 — première génération nue à deux soupapes",
+      "requested_year": "1987",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1983-bmw-k100",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-fef80d83"
+      ],
+      "note": "Période vérifiée 1983–1990 comprenant 1987, sans nouvelle fiche ni caractéristiques initiales projetées.",
+      "reviewed_at": "2027-01-01"
+    },
+    {
+      "reference": "006",
+      "name": "K75C — première version à carénage de phare",
+      "requested_year": "1987",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1985-bmw-k75c",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-b337fa3c"
+      ],
+      "note": "Période vérifiée 1985–1990 comprenant 1987, sans nouvelle fiche ni caractéristiques initiales projetées.",
+      "reviewed_at": "2027-01-01"
+    }
+  ]
+}

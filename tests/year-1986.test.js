@@ -8,7 +8,7 @@ import {attestedVehicle} from '../src/history/attestations.js';
 import {appendSeedAdditions} from '../src/history/seed-update.js';
 import {exportJSON,parseInventoryJSON,exportCSV,parseInventoryCSV} from '../src/history/serialization.js';
 const read=async p=>JSON.parse(await readFile(new URL(p,import.meta.url),'utf8'));
-const [before,actual,c,b,photos]=await Promise.all(['../data/migrations/catalogue-417-before-1986.json','../public/inventory.json','../data/verified-1986.json','../data/research-1986.json','../public/motos.json'].map(read));
+const [before,actual,c,b,photos]=await Promise.all(['../data/migrations/catalogue-417-before-1986.json','../data/migrations/catalogue-421-before-1987.json','../data/verified-1986.json','../data/research-1986.json','../public/motos.json'].map(read));
 const v=id=>actual.vehicles.find(v=>v.id===id);
 test('1986 preserves existing records, source assertions and idempotence',()=>{
  for(const table of ['vehicles','manufacturers','brands'])assert.deepEqual(actual[table].slice(0,before[table].length),before[table]);

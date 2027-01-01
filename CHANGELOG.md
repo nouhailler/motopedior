@@ -2,6 +2,12 @@
 
 Ce journal décrit les livraisons du dépôt. Les dates sont celles des changements logiciels, pas les années de construction des motos. Les sources, décisions par modèle et validations historiques restent dans [le journal des inventaires](docs/INVENTORY-CHANGES.md), les [rapports annuels](docs/inventories/) et [CONTEXT.md](CONTEXT.md).
 
+## 2027-01-01 — Lot 1987
+
+- **Honda VFR750R RC30, Suzuki GSX-R250, Yamaha FZR1000 Genesis et Kawasaki KLR650** ; six photos créditées, 18 WebP, deux continuités et **425 véhicules**. RC30 japonaise à 77 PS distincte des versions export/course ; GSX-R250 quatre cylindres distincte de la 250R 1989 et du bicylindre moderne ; FZR Genesis 989 séparée des EXUP ultérieures ; KLR650A à carburateur distinguée de Tengai, diesel et injection.
+- Snapshot 421, test 1986 figé ; anciennes données/médias et pistes préservés. **494 tests JavaScript + cinq Python**, 74 modules sans double comptage du test ciblé. Build et restitution intégrale de **7 963 477 octets**, quatre parties précachées, maximum **2 322 284 octets** sous 6 Mio par ressource. Métadonnées v1.1.0 / 425 motos. Pas de nouvelle recette navigateur/mobile/Lighthouse ni score annoncé.
+- **1986 commité et poussé sur main dans [998f5eb](https://github.com/nouhailler/motopedior/commit/998f5eb) avant 1987**. Ajouts **1987, initialement locaux, inclus dans la livraison Git avant 1988**. Aucun déploiement annoncé. [Rapport](docs/inventories/1987.md).
+
 ## 2027-01-01 — Lot 1986
 
 - **Honda VFR750F RC24, Suzuki GSX-R1100, Yamaha FZX750 et Kawasaki GTR1000** ; six photos créditées, 18 WebP, deux continuités et **421 véhicules**. VFR750F japonaise distincte des colonnes VFR400 ; GSX-R1100 1052 SACS à cinq rapports séparée des 1127 et versions à liquide ; FZX initiale à six rapports distinguée du modèle exposé 1990 ; GTR1000 à cardan distincte de GPz1000RX et 1400GTR.
