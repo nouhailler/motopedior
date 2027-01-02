@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T19:51:33.725122+00:00",
+  "generatedAt": "2027-01-02T12:35:23.178912+00:00",
   "models": [
     {
       "modelId": "1",
@@ -70294,6 +70294,1302 @@
               }
             },
             "checkedAt": "2027-01-01T19:51:33.725122+00:00"
+          }
+        }
+      ]
+    },
+    {
+      "modelId": "1989-honda-cb1",
+      "brand": "Honda",
+      "model": "CB-1 — première version japonaise NC27",
+      "status": "approximate",
+      "note": "Honda CB-1 NC27 par JuliusRoch, domaine public explicite. Échappement et poignées adaptés visibles ; année, marché et état de chaque pièce non certifiés, vue de famille, sans prétendre prouver les équipements japonais 1989. Pas CB1 125 ou CB400 Super Four.",
+      "reviewedAt": "2027-01-01",
+      "files": [
+        {
+          "fileTitle": "File:Honda CB-1.JPG",
+          "match": "approximate",
+          "approved": true,
+          "reviewNote": "Honda CB-1 NC27 par JuliusRoch, domaine public explicite. Échappement et poignées adaptés visibles ; année, marché et état de chaque pièce non certifiés, vue de famille, sans prétendre prouver les équipements japonais 1989. Pas CB1 125 ou CB400 Super Four.",
+          "reason": "Domaine public ou CC0 identifié dans extmetadata",
+          "photo": {
+            "fileTitle": "File:Honda CB-1.JPG",
+            "pageId": 4344809,
+            "query": null,
+            "sourceSha1": "701b577e75997c59d63e188a7dff448dd7bb06c6",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Honda_CB-1.JPG/960px-Honda_CB-1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Honda_CB-1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:Honda_CB-1.JPG",
+            "author": "JuliusRoch",
+            "attribution": "",
+            "creditLine": "Own work",
+            "description": "Honda CB-1 NC27",
+            "width": 2032,
+            "height": 1524,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "Public domain",
+              "url": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+              "shareAlike": false,
+              "attributionRequired": false,
+              "reason": "Domaine public ou CC0 identifié dans extmetadata"
+            },
+            "metadata": {
+              "DateTime": {
+                "value": "2008-07-08 16:32:17",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Honda CB-1",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Honda CB1|Self-published work|PD-self",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Honda CB-1 NC27",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:JuliusRoch&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:JuliusRoch (page does not exist)\">JuliusRoch</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "checkedAt": "2027-01-02T12:35:23.178912+00:00"
+          }
+        },
+        {
+          "fileTitle": "File:CB1.JPG",
+          "match": "approximate",
+          "approved": true,
+          "reviewNote": "CB-1 donnée 1990 USA par Parrotboy8, vue latérale droite. Autre année et marché que la version japonaise 1989 ; équipement et performances non transférés.",
+          "reason": "Licence et auteur identifiés dans extmetadata",
+          "photo": {
+            "fileTitle": "File:CB1.JPG",
+            "pageId": 10346639,
+            "query": null,
+            "sourceSha1": "db85f7bed8225ddab1236053e093dc92c122cd00",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/CB1.JPG/960px-CB1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/63/CB1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:CB1.JPG",
+            "author": "Parrotboy8",
+            "attribution": "",
+            "creditLine": "Own work",
+            "description": "1990 Honda CB-1, CB1, CB400F USA - Right side view.",
+            "width": 1600,
+            "height": 1200,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY-SA 3.0",
+              "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+              "shareAlike": true,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "metadata": {
+              "DateTime": {
+                "value": "2010-05-16 00:03:42",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "CB1",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "GFDL|Honda CB1|License migration redundant|Self-published work",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "1990 Honda CB-1, CB1, CB400F USA - Right side view.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2006-12-20",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Parrotboy8&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Parrotboy8 (page does not exist)\">Parrotboy8</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 3.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-3.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "checkedAt": "2027-01-02T12:35:23.178912+00:00"
+          }
+        },
+        {
+          "fileTitle": "File:Honda CB1-125.jpg",
+          "match": "none",
+          "approved": false,
+          "reviewNote": "CB1 de 125 cm³, autre modèle.",
+          "reason": "Correspondance non validée",
+          "photo": {
+            "fileTitle": "File:Honda CB1-125.jpg",
+            "pageId": 32112617,
+            "query": null,
+            "sourceSha1": "dae4106ebced1e3898a3def1e0cb2152323e2850",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Honda_CB1-125.jpg/960px-Honda_CB1-125.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/58/Honda_CB1-125.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:Honda_CB1-125.jpg",
+            "author": "Adrruiz",
+            "attribution": "",
+            "creditLine": "Own work",
+            "description": "Motocicleta Honda CB1 125, color azul.",
+            "width": 1144,
+            "height": 756,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY-SA 3.0",
+              "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+              "shareAlike": true,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "metadata": {
+              "DateTime": {
+                "value": "2014-04-11 18:53:58",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Honda CB1-125",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Honda CB1|Self-published work|Blue motorcycles",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Motocicleta Honda CB1 125, color azul.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2014-04-11 15:51:41",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Adrruiz\" title=\"User:Adrruiz\">Adrruiz</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 3.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-3.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "checkedAt": "2027-01-02T12:35:23.178912+00:00"
+          }
+        }
+      ]
+    },
+    {
+      "modelId": "1989-suzuki-bandit400",
+      "brand": "Suzuki",
+      "model": "Bandit 400 — première génération japonaise",
+      "status": "approximate",
+      "note": "Bandit 400 donnée 1992 par Amignec, propriétaire/photographe, domaine public explicite. Autre millésime que 1989, échappement/accessoires adaptés visibles, détails de version non certifiés. Pas preuve d’une première configuration japonaise, ni substitution d’une 250/600/1200 ou 400V 1995.",
+      "reviewedAt": "2027-01-01",
+      "files": [
+        {
+          "fileTitle": "File:B4-Amignec1992.jpg",
+          "match": "approximate",
+          "approved": true,
+          "reviewNote": "Bandit 400 donnée 1992 par Amignec, propriétaire/photographe, domaine public explicite. Autre millésime que 1989, échappement/accessoires adaptés visibles, détails de version non certifiés. Pas preuve d’une première configuration japonaise, ni substitution d’une 250/600/1200 ou 400V 1995.",
+          "reason": "Domaine public ou CC0 identifié dans extmetadata",
+          "photo": {
+            "fileTitle": "File:B4-Amignec1992.jpg",
+            "pageId": 35234894,
+            "query": null,
+            "sourceSha1": "fe2bbe1ad2e27bc3aebdccafe76e60462944ee65",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/B4-Amignec1992.jpg/960px-B4-Amignec1992.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4d/B4-Amignec1992.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:B4-Amignec1992.jpg",
+            "author": "Amignec",
+            "attribution": "",
+            "creditLine": "Own work",
+            "description": "photo of my Suzuki Bandit 400 1992",
+            "width": 1280,
+            "height": 960,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "Public domain",
+              "url": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+              "shareAlike": false,
+              "attributionRequired": false,
+              "reason": "Domaine public ou CC0 identifié dans extmetadata"
+            },
+            "metadata": {
+              "DateTime": {
+                "value": "2014-09-08 16:40:56",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "B4-Amignec1992",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Taken with Konica Minolta Dimage Z3|Self-published work|PD-self|Motorcycles facing right|Black motorcycles|Suzuki GSF 400",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "photo of my Suzuki Bandit 400 1992",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2009-12-26 05:03:30",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Amignec&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Amignec (page does not exist)\">Amignec</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "checkedAt": "2027-01-02T12:35:23.178912+00:00"
+          }
+        },
+        {
+          "fileTitle": "File:400V.jpg",
+          "match": "none",
+          "approved": false,
+          "reviewNote": "Version V, équipement/distribution différents ; non retenue pour première 400 sans VC.",
+          "reason": "Correspondance non validée",
+          "photo": {
+            "fileTitle": "File:400V.jpg",
+            "pageId": 57345485,
+            "query": null,
+            "sourceSha1": "ca41ecba042f05d5620f76a07667f394d91b54fa",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/400V.jpg/960px-400V.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b0/400V.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:400V.jpg",
+            "author": "LOLIONI",
+            "attribution": "",
+            "creditLine": "Own work",
+            "description": "My bike",
+            "width": 3264,
+            "height": 1840,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY-SA 4.0",
+              "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+              "shareAlike": true,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "metadata": {
+              "DateTime": {
+                "value": "2017-03-24 00:33:32",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "400V",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Taken with HTC J|Self-published work|Suzuki GSF 400",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "My bike",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2015-02-01 17:03:34",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:LOLIONI&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:LOLIONI (page does not exist)\">LOLIONI</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "checkedAt": "2027-01-02T12:35:23.178912+00:00"
+          }
+        },
+        {
+          "fileTitle": "File:Suzi gsf400 015.jpg",
+          "match": "none",
+          "approved": false,
+          "reviewNote": "Licence CC SA 1.0 non prise en charge par le pipeline, exclue.",
+          "reason": "Correspondance non validée",
+          "photo": {
+            "fileTitle": "File:Suzi gsf400 015.jpg",
+            "pageId": 1958678,
+            "query": null,
+            "sourceSha1": "5457fc62dda1c4f591c9075ea8aff64c8501e1be",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Suzi_gsf400_015.jpg/960px-Suzi_gsf400_015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Suzi_gsf400_015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:Suzi_gsf400_015.jpg",
+            "author": "User:Bernd_vdB",
+            "attribution": "",
+            "creditLine": "Own work",
+            "description": "1991 Suzuki GSF 400 Bandit",
+            "width": 1200,
+            "height": 806,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "excluded",
+              "reason": "Licence absente ou non prise en charge : CC SA 1.0"
+            },
+            "metadata": {
+              "DateTime": {
+                "value": "2007-04-16 18:06:35",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Suzi gsf400 015",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Taken with Ricoh Caplio GX|Suzuki GSF 400",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "1991 Suzuki GSF 400 Bandit",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Bernd_vdB\" title=\"User:Bernd vdB\">User:Bernd_vdB</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC SA 1.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons ShareAlike 1.0 Generic",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "http://creativecommons.org/licenses/sa/1.0/",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-sa-1.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "checkedAt": "2027-01-02T12:35:23.178912+00:00"
+          }
+        },
+        {
+          "fileTitle": "File:Suzuki Bandit 400V in the Suzuki History Museum..JPG",
+          "match": "none",
+          "approved": false,
+          "reviewNote": "400V donnée 1995, autre évolution.",
+          "reason": "Correspondance non validée",
+          "photo": {
+            "fileTitle": "File:Suzuki Bandit 400V in the Suzuki History Museum..JPG",
+            "pageId": 32071270,
+            "query": null,
+            "sourceSha1": "49937e53189314124b3073309ffc621f07505a39",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Suzuki_Bandit_400V_in_the_Suzuki_History_Museum..JPG/960px-Suzuki_Bandit_400V_in_the_Suzuki_History_Museum..JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/55/Suzuki_Bandit_400V_in_the_Suzuki_History_Museum..JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:Suzuki_Bandit_400V_in_the_Suzuki_History_Museum..JPG",
+            "author": "Rainmaker47",
+            "attribution": "",
+            "creditLine": "Own work",
+            "description": "1995 Bandit 400V in the Suzuki History Museum.",
+            "width": 3872,
+            "height": 2592,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY-SA 3.0",
+              "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+              "shareAlike": true,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "metadata": {
+              "DateTime": {
+                "value": "2014-04-09 10:09:00",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Suzuki Bandit 400V in the Suzuki History Museum.",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Taken with Nikon 1 J1|Self-published work|Motorcycles in the Suzuki History Museum|Suzuki GSF 400",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "1995 Bandit 400V in the Suzuki History Museum.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2014-04-08 02:12:18",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Rainmaker47\" title=\"User:Rainmaker47\">Rainmaker47</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 3.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-3.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "checkedAt": "2027-01-02T12:35:23.178912+00:00"
+          }
+        }
+      ]
+    },
+    {
+      "modelId": "1989-yamaha-xtz750",
+      "brand": "Yamaha",
+      "model": "XTZ750 Super Ténéré — première génération export",
+      "status": "approximate",
+      "note": "XTZ750 Super Ténéré donnée 1989 au Yamaha Communication Plaza par Rainmaker47. Modèle et année déclarés ; marché précis et chaque accessoire/restauration non certifiés. Pas YZE de rallye, XT monocylindre ni XT1200Z ; ne prouve pas la qualification des 195 kg de la notice.",
+      "reviewedAt": "2027-01-01",
+      "files": [
+        {
+          "fileTitle": "File:1989 Yamaha XTZ750 Super Ténéré.JPG",
+          "match": "approximate",
+          "approved": true,
+          "reviewNote": "XTZ750 Super Ténéré donnée 1989 au Yamaha Communication Plaza par Rainmaker47. Modèle et année déclarés ; marché précis et chaque accessoire/restauration non certifiés. Pas YZE de rallye, XT monocylindre ni XT1200Z ; ne prouve pas la qualification des 195 kg de la notice.",
+          "reason": "Licence et auteur identifiés dans extmetadata",
+          "photo": {
+            "fileTitle": "File:1989 Yamaha XTZ750 Super Ténéré.JPG",
+            "pageId": 44271101,
+            "query": null,
+            "sourceSha1": "6839167401d5ddbb1fe50a0a7164427b012b9c54",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/1989_Yamaha_XTZ750_Super_T%C3%A9n%C3%A9r%C3%A9.JPG/960px-1989_Yamaha_XTZ750_Super_T%C3%A9n%C3%A9r%C3%A9.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/95/1989_Yamaha_XTZ750_Super_T%C3%A9n%C3%A9r%C3%A9.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:1989_Yamaha_XTZ750_Super_T%C3%A9n%C3%A9r%C3%A9.JPG",
+            "author": "Rainmaker47",
+            "attribution": "",
+            "creditLine": "Own work",
+            "description": "1989 Yamaha XTZ750 Super Ténéré in the Yamaha Communication Plaza.",
+            "width": 3872,
+            "height": 2592,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY-SA 4.0",
+              "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+              "shareAlike": true,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "metadata": {
+              "DateTime": {
+                "value": "2015-10-16 13:24:49",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "1989 Yamaha XTZ750 Super Ténéré",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Yamaha XT750|Self-published work|1980s motorcycles in the Yamaha Communication Plaza",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "1989 Yamaha XTZ750 Super Ténéré in the Yamaha Communication Plaza.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2011-01-01 09:00:00",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Rainmaker47\" title=\"User:Rainmaker47\">Rainmaker47</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "checkedAt": "2027-01-02T12:35:23.178912+00:00"
+          }
+        },
+        {
+          "fileTitle": "File:Xtz-750.jpg",
+          "match": "none",
+          "approved": false,
+          "reviewNote": "Exemplaire 1993, 350 px et échappement adapté : vue plus lisible retenue.",
+          "reason": "Correspondance non validée",
+          "photo": {
+            "fileTitle": "File:Xtz-750.jpg",
+            "pageId": 1484333,
+            "query": null,
+            "sourceSha1": "dae923a574e37d6902477c9bd097aecaf1c8442e",
+            "thumbnailUrl": "https://upload.wikimedia.org/wikipedia/commons/3/30/Xtz-750.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/30/Xtz-750.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:Xtz-750.jpg",
+            "author": "Hannington at German Wikipedia Later versions were uploaded by Tomcat0815 at de.wikipedia .",
+            "attribution": "",
+            "creditLine": "Transferred from de.wikipedia to Commons.",
+            "description": "Dies ist eine Yamaha XTZ 750 Baujahr 1993 vom Typ 3LD mit einem Sebring Edelstahlauspuff. Das Bild wurde vom Besitzer selbst aufgenommen und zeigt seine XTZ 750 im Frühjahr 2005.",
+            "width": 350,
+            "height": 249,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "Public domain",
+              "url": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+              "shareAlike": false,
+              "attributionRequired": false,
+              "reason": "Domaine public ou CC0 identifié dans extmetadata"
+            },
+            "metadata": {
+              "DateTime": {
+                "value": "2006-12-22 15:51:57",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Xtz-750",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "PD-user|Yamaha XT750",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Dies ist eine Yamaha XTZ 750 Baujahr 1993 vom Typ 3LD mit einem Sebring Edelstahlauspuff. Das Bild wurde vom Besitzer selbst aufgenommen und zeigt seine XTZ 750 im Frühjahr 2005.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "13 March 2006 (original upload date)",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<bdi lang=\"en\" dir=\"ltr\">Transferred from <span class=\"plainlinks\"><a class=\"external text\" data-mw-original-href=\"//de.wikipedia.org\" href=\"https://de.wikipedia.org\">de.wikipedia</a></span> to Commons.</bdi>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<p><a href=\"https://en.wikipedia.org/wiki/de:User:Hannington\" class=\"extiw\" title=\"w:de:User:Hannington\">Hannington</a> at <a href=\"https://en.wikipedia.org/wiki/de:\" class=\"extiw\" title=\"w:de:\">German Wikipedia</a>\n</p>\nLater versions were uploaded by <a href=\"https://de.wikipedia.org/wiki/User:Tomcat0815\" class=\"extiw\" title=\"de:User:Tomcat0815\">Tomcat0815</a> at <a class=\"external text\" data-mw-original-href=\"http://de.wikipedia.org\" href=\"https://de.wikipedia.org\">de.wikipedia</a>.",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "checkedAt": "2027-01-02T12:35:23.178912+00:00"
+          }
+        }
+      ]
+    },
+    {
+      "modelId": "1989-bmw-k1",
+      "brand": "BMW",
+      "model": "K1 — exemplaire BMW NA Classic de 1989",
+      "status": "approximate",
+      "note": "BMW K1 donnée 1991, par Jill Frechie, vue de famille. Autre millésime que l’exemplaire 1989 ; pas sa propre photo ni preuve de ses chiffres. Version originale retenue plutôt que détourage/retouche noBG.",
+      "reviewedAt": "2027-01-01",
+      "files": [
+        {
+          "fileTitle": "File:Bike K1 1991.jpg",
+          "match": "approximate",
+          "approved": true,
+          "reviewNote": "BMW K1 donnée 1991, par Jill Frechie, vue de famille. Autre millésime que l’exemplaire 1989 ; pas sa propre photo ni preuve de ses chiffres. Version originale retenue plutôt que détourage/retouche noBG.",
+          "reason": "Licence et auteur identifiés dans extmetadata",
+          "photo": {
+            "fileTitle": "File:Bike K1 1991.jpg",
+            "pageId": 68624444,
+            "query": null,
+            "sourceSha1": "9257e47958bcb4d8bd8830a10be87e2e32e872e1",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Bike_K1_1991.jpg/960px-Bike_K1_1991.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Bike_K1_1991.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:Bike_K1_1991.jpg",
+            "author": "Jill Frechie",
+            "attribution": "",
+            "creditLine": "Own work",
+            "description": "BMW KI 1991",
+            "width": 2997,
+            "height": 1704,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY-SA 4.0",
+              "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+              "shareAlike": true,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "metadata": {
+              "DateTime": {
+                "value": "2018-04-28 13:32:49",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Bike K1 1991",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "BMW K1|Self-published work",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "BMW KI 1991",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2017-04-15 14:44:52",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Pjfrechie&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Pjfrechie (page does not exist)\">Jill Frechie</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "checkedAt": "2027-01-02T12:35:23.178912+00:00"
+          }
+        },
+        {
+          "fileTitle": "File:BMW K1 Fall 1989.jpg",
+          "match": "approximate",
+          "approved": true,
+          "reviewNote": "K1 photographiée à Francfort, titre daté automne 1989, par Adler 71, domaine public explicite. Illustration de famille ; pas identification de l’exemplaire musée BMW NA numéro 6365053 ni certification de marché/équipement. Aucun droit déduit de l’âge de la photo.",
+          "reason": "Domaine public ou CC0 identifié dans extmetadata",
+          "photo": {
+            "fileTitle": "File:BMW K1 Fall 1989.jpg",
+            "pageId": 1896098,
+            "query": null,
+            "sourceSha1": "e7515092400ccfdf8f433231be3371de144cb4d8",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/BMW_K1_Fall_1989.jpg/960px-BMW_K1_Fall_1989.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/38/BMW_K1_Fall_1989.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:BMW_K1_Fall_1989.jpg",
+            "author": "Adler 71",
+            "attribution": "",
+            "creditLine": "Own work",
+            "description": "BMW K1 at Frankfurt am Main airport in Germany, BMW K1 auf dem Flughafen in Frankfurt am Main, Deutschland",
+            "width": 1526,
+            "height": 1016,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "Public domain",
+              "url": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+              "shareAlike": false,
+              "attributionRequired": false,
+              "reason": "Domaine public ou CC0 identifié dans extmetadata"
+            },
+            "metadata": {
+              "DateTime": {
+                "value": "2007-04-05 16:05:10",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "BMW K1 Fall 1989",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "PD-user|BMW K1",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "BMW K1 at Frankfurt am Main airport in Germany, BMW K1 auf dem Flughafen in Frankfurt am Main, Deutschland",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "Autumn 1989<div style=\"display: none;\">date QS:P,+1989-00-00T00:00:00Z/9,P4241,Q40720568</div>, Herbst 1989",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Adler_71\" title=\"User:Adler 71\">Adler 71</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "checkedAt": "2027-01-02T12:35:23.178912+00:00"
+          }
+        },
+        {
+          "fileTitle": "File:Bike K1 1991 noBG.jpg",
+          "match": "none",
+          "approved": false,
+          "reviewNote": "Détourage/retouche dérivé ; original sans détourage retenu.",
+          "reason": "Correspondance non validée",
+          "photo": {
+            "fileTitle": "File:Bike K1 1991 noBG.jpg",
+            "pageId": 155768718,
+            "query": null,
+            "sourceSha1": "f23e09985fe33f6ac22098296adf39aa42fcbc40",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Bike_K1_1991_noBG.jpg/960px-Bike_K1_1991_noBG.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Bike_K1_1991_noBG.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:Bike_K1_1991_noBG.jpg",
+            "author": "Quelle: Jill Frechie / Freisteller, Bildbearbeitung & Retusche von Auge=mit",
+            "attribution": "",
+            "creditLine": "Own work",
+            "description": "BMW KI 1991",
+            "width": 3200,
+            "height": 1900,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY-SA 4.0",
+              "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+              "shareAlike": true,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "metadata": {
+              "DateTime": {
+                "value": "2024-11-25 15:26:10",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Bike K1 1991 noBG",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Retouched pictures|BMW K1|Motorcycle fairings|Self-published work|Red motorcycles|Motorcycles on white background",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "BMW KI 1991",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2024-11-25",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "Quelle: \tJill Frechie       /   Freisteller, Bildbearbeitung &amp; Retusche von <a href=\"//commons.wikimedia.org/wiki/User:Auge%3Dmit\" title=\"User:Auge=mit\">Auge=mit</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "checkedAt": "2027-01-02T12:35:23.178912+00:00"
           }
         }
       ]

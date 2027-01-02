@@ -2,6 +2,12 @@
 
 Ce journal décrit les livraisons du dépôt. Les dates sont celles des changements logiciels, pas les années de construction des motos. Les sources, décisions par modèle et validations historiques restent dans [le journal des inventaires](docs/INVENTORY-CHANGES.md), les [rapports annuels](docs/inventories/) et [CONTEXT.md](CONTEXT.md).
 
+## 2027-01-01 — Lot 1989
+
+- **Honda CB-1, Suzuki Bandit 400, Yamaha XTZ750 Super Ténéré, BMW K1** ; 6 photos créditées, 18 WebP, 2 continuités et 433 véhicules.
+- **506 tests JavaScript + cinq Python**, 76 modules sans double comptage du test ciblé. Build et restitution intégrale de **8 103 132 octets**, 4 parties précachées, maximum **2 322 284 octets** sous 6 Mio par ressource. Métadonnées v1.1.0 / 433 motos. Pas de nouvelle recette navigateur/mobile/Lighthouse ni score annoncé.
+- **1988 commité et poussé sur main dans [8039a2d](https://github.com/nouhailler/motopedior/commit/8039a2d) avant 1989**. Ajouts **1989, initialement locaux, inclus dans la livraison Git avant 1990**. Aucun déploiement annoncé. [Rapport](docs/inventories/1989.md).
+
 ## 2027-01-01 — Lot 1988
 
 - **Honda Africa Twin XRV650, Honda Gold Wing GL1500, Suzuki RGV250 Gamma et Yamaha TDR250** ; six photos créditées, 18 WebP, deux continuités et **429 véhicules**. XRV650 RD03 distincte de la XRV750 existante ; GL1500 six cylindres fabriquée en Ohio avec chiffres de l’import japonais ; RGV VJ21 à 90° séparée des RG parallèles et VJ23 ; TDR de série distincte du prototype de rallye.

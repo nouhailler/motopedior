@@ -1,0 +1,99 @@
+{
+  "id": "historical-1989-v1",
+  "title": "Inventaire annuel 1989",
+  "start": 1989,
+  "end": 1989,
+  "consulted_at": "2027-01-01",
+  "references": [
+    {
+      "reference": "001",
+      "name": "Honda CB-1 — première version japonaise NC27",
+      "requested_year": "1989",
+      "region": "Japon",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1989-honda-cb1",
+      "group": "motorcycle",
+      "source_keys": [
+        "cb1"
+      ],
+      "note": "La Honda CB-1 est lancée au Japon en mars 1989 comme une sportive dépourvue de carénage. Son quatre-cylindres de 399 cm³ refroidi par liquide est installé dans un cadre tubulaire en acier. Cette NC27 reste distincte de la Type II ultérieure, de la CB400 Super Four et des CB1 de 125 cm³.",
+      "reviewed_at": "2027-01-01"
+    },
+    {
+      "reference": "002",
+      "name": "Suzuki Bandit 400 — première génération japonaise",
+      "requested_year": "1989",
+      "region": "Japon",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1989-suzuki-bandit400",
+      "group": "motorcycle",
+      "source_keys": [
+        "bandit400"
+      ],
+      "note": "La Suzuki Bandit 400 de 1989 associe un quatre-cylindres de 398 cm³ à un cadre tubulaire apparent. Son dessin arrondi et son moteur refroidi par liquide participent au retour des roadsters japonais. Cette première version à carburateurs se distingue de la Bandit 400V à distribution variable et des autres cylindrées de la famille.",
+      "reviewed_at": "2027-01-01"
+    },
+    {
+      "reference": "003",
+      "name": "Yamaha XTZ750 Super Ténéré — première génération export",
+      "requested_year": "1989",
+      "region": "Japon",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1989-yamaha-xtz750",
+      "group": "motorcycle",
+      "source_keys": [
+        "xtz750"
+      ],
+      "note": "La Yamaha XTZ750 Super Ténéré de 1989 prolonge l’expérience des rallyes dans une grande moto de voyage. Son bicylindre parallèle de 749 cm³ à cinq soupapes par cylindre s’associe à un cadre double berceau en acier. Elle reste distincte des YZE de compétition, des XT monocylindres et de la Super Ténéré 1200 moderne.",
+      "reviewed_at": "2027-01-01"
+    },
+    {
+      "reference": "004",
+      "name": "BMW K1 — exemplaire BMW NA Classic de 1989",
+      "requested_year": "1989",
+      "region": "Allemagne",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1989-bmw-k1",
+      "group": "motorcycle",
+      "source_keys": [
+        "k1-museum"
+      ],
+      "note": "La BMW K1 est documentée en 1989 par un exemplaire de l’ancienne flotte de presse de BMW North America. Son carénage enveloppant et son quatre-cylindres de 987 cm³ à quatre soupapes par cylindre marquent une évolution de la famille K. La date de cet exemplaire est distinguée de la présentation publique antérieure et de la première fabrication exacte.",
+      "reviewed_at": "2027-01-01"
+    },
+    {
+      "reference": "005",
+      "name": "K100 — première génération nue à deux soupapes",
+      "requested_year": "1989",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1983-bmw-k100",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-fef80d83"
+      ],
+      "note": "Période vérifiée 1983–1990 comprenant 1989, sans nouvelle fiche ni caractéristiques initiales projetées.",
+      "reviewed_at": "2027-01-01"
+    },
+    {
+      "reference": "006",
+      "name": "K75C — première version à carénage de phare",
+      "requested_year": "1989",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1985-bmw-k75c",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-b337fa3c"
+      ],
+      "note": "Période vérifiée 1985–1990 comprenant 1989, sans nouvelle fiche ni caractéristiques initiales projetées.",
+      "reviewed_at": "2027-01-01"
+    }
+  ]
+}

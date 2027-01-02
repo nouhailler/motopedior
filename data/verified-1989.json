@@ -1,0 +1,258 @@
+{
+  "sources": {
+    "cb1": {
+      "url": "https://global.honda/jp/news/1989/2890306.html",
+      "title": "Honda — CB-1 NC27 japonaise, annonce 6 mars 1989 et vente 10 mars",
+      "organization": "Honda Motor",
+      "author": null,
+      "published_at": "1989-03-06",
+      "consulted_at": "2027-01-01",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "bandit400": {
+      "url": "https://www.globalsuzuki.com/motorcycle/smgs/digital-archive/2_bike/ss4_052.php",
+      "title": "Suzuki Digital Archive — seule section Bandit 400 japonaise de 1989, sans VC",
+      "organization": "Suzuki Motor Corporation",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2027-01-01",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "xtz750": {
+      "url": "https://global.yamaha-motor.com/showroom/cp/collection/xtz750supertenere/",
+      "title": "Yamaha Communication Plaza — XTZ750 Super Ténéré de série 1989, modèle export",
+      "organization": "Yamaha Motor",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2027-01-01",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "k1-museum": {
+      "url": "https://theultimatedrivingmuseum.org/exhibits/motorcycles/k1-bmw-na-classic/",
+      "title": "The Ultimate Driving Museum — BMW NA Classic K1 de 1989, numéro 6365053",
+      "organization": "BMW CCA Foundation — The Ultimate Driving Museum",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2027-01-01",
+      "reliability": "B",
+      "type": "museum"
+    },
+    "k1-motorrad": {
+      "url": "https://www.motorradonline.de/tourer/impressionen-bmw-k1-und-ploetzlich-bist-du-wer/",
+      "title": "MOTORRAD — Michael Schröder, rétrospective K1 et présentation IFMA antérieure",
+      "organization": "Motor Presse Stuttgart",
+      "author": "Michael Schröder",
+      "published_at": "2004-06-16",
+      "consulted_at": "2027-01-01",
+      "reliability": "B",
+      "type": "specialist_press"
+    },
+    "continued-source-fef80d83": {
+      "url": "https://vintagebmw.org/model-lookup/?model=K100&model_info=BMW+K100+documentation+and+specifications",
+      "title": "Vintage BMW Motorcycle Owners — K100 nue deux soupapes, production 1983–1990",
+      "organization": "Vintage BMW Motorcycle Owners",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-31",
+      "reliability": "B",
+      "type": "secondary",
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    "continued-source-b337fa3c": {
+      "url": "https://vintagebmw.org/resources/bmw-model-info/",
+      "title": "Vintage BMW Motorcycle Owners — lignes K75C 1985–1990, trois cylindres 740 cm³",
+      "organization": "Vintage BMW Motorcycle Owners",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2027-01-01",
+      "reliability": "B",
+      "type": "secondary",
+      "review_revision": "historical-1985-k75c",
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    }
+  },
+  "models": [
+    {
+      "id": "1989-honda-cb1",
+      "manufacturer": "Honda",
+      "brand": "Honda",
+      "name": "CB-1 — première version japonaise NC27",
+      "origin_country": "Japon",
+      "status": "production",
+      "description": "La Honda CB-1 est lancée au Japon en mars 1989 comme une sportive dépourvue de carénage. Son quatre-cylindres de 399 cm³ refroidi par liquide est installé dans un cadre tubulaire en acier. Cette NC27 reste distincte de la Type II ultérieure, de la CB400 Super Four et des CB1 de 125 cm³.",
+      "construction": {
+        "year": 1989,
+        "precision": "exact",
+        "note": "Présence d’un modèle de série ou exemplaire daté documentée pour 1989, pas automatiquement la première fabrication."
+      },
+      "sources": [
+        "cb1"
+      ],
+      "technical": {
+        "displacement_cc": 399,
+        "cylinders": 4,
+        "engine_type": "Quatre cylindres en ligne quatre-temps DOHC quatre soupapes",
+        "cooling": "Liquide",
+        "power_hp": 57,
+        "weight_kg": 168,
+        "gears": 6,
+        "starting": "Démarreur électrique"
+      },
+      "aliases": [
+        "CB1 400 NC27",
+        "CB 1 japonaise 1989"
+      ],
+      "specializations": [
+        "road"
+      ],
+      "technical_notes": "Communiqué 6 mars, vente 10 mars 1989 au Japon : type NC27, moteur NC23E, 399 cm³ quatre cylindres quatre-temps DOHC quatre soupapes à liquide, 57 PS à 11500, six rapports, 168 kg À SEC distincts des 183 kg véhicule. Couple 4,0 kg-m à 9500 non converti, kW inconnus. Plan annuel japonais 10000, pas production mondiale totale. Pas chiffres Type II 1991, CB400 Super Four 1992, CBR400 de course ou Honda CB1 125. Premier prototype, présentation et bornes exactes de fabrication inconnus.",
+      "dates": {
+        "commercialization_year": 1989
+      },
+      "date_sources": {
+        "commercialization_year": "cb1"
+      }
+    },
+    {
+      "id": "1989-suzuki-bandit400",
+      "manufacturer": "Suzuki",
+      "brand": "Suzuki",
+      "name": "Bandit 400 — première génération japonaise",
+      "origin_country": "Japon",
+      "status": "production",
+      "description": "La Suzuki Bandit 400 de 1989 associe un quatre-cylindres de 398 cm³ à un cadre tubulaire apparent. Son dessin arrondi et son moteur refroidi par liquide participent au retour des roadsters japonais. Cette première version à carburateurs se distingue de la Bandit 400V à distribution variable et des autres cylindrées de la famille.",
+      "construction": {
+        "year": 1989,
+        "precision": "exact",
+        "note": "Présence d’un modèle de série ou exemplaire daté documentée pour 1989, pas automatiquement la première fabrication."
+      },
+      "sources": [
+        "bandit400"
+      ],
+      "technical": {
+        "displacement_cc": 398,
+        "cylinders": 4,
+        "engine_type": "Quatre cylindres quatre-temps DOHC à carburateurs",
+        "cooling": "Liquide",
+        "power_hp": 59,
+        "power_kw": 43.4,
+        "torque_nm": 38.2,
+        "weight_kg": 168,
+        "gears": 6
+      },
+      "aliases": [
+        "GSF400 Bandit",
+        "Bandit 400 1989"
+      ],
+      "specializations": [
+        "road"
+      ],
+      "technical_notes": "Seule section 1989 : 398 cm³, quatre cylindres quatre-temps DOHC/liquide, carburateurs Slingshot, 59 PS/43,4 kW à 12000, 38,2 Nm à 10500, 168 kg À SEC et six rapports. Ne pas transférer VC et 172 kg de 400V 1991, 165/167 kg et 53 PS/39 kW de 1995, injection GSR400 ou chiffres Bandit 250/600/1200. Version japonaise de l’archive, pas généralisation aux homologations export. Premier prototype, jour de vente, présentation et bornes exactes inconnus."
+    },
+    {
+      "id": "1989-yamaha-xtz750",
+      "manufacturer": "Yamaha",
+      "brand": "Yamaha",
+      "name": "XTZ750 Super Ténéré — première génération export",
+      "origin_country": "Japon",
+      "status": "production",
+      "description": "La Yamaha XTZ750 Super Ténéré de 1989 prolonge l’expérience des rallyes dans une grande moto de voyage. Son bicylindre parallèle de 749 cm³ à cinq soupapes par cylindre s’associe à un cadre double berceau en acier. Elle reste distincte des YZE de compétition, des XT monocylindres et de la Super Ténéré 1200 moderne.",
+      "construction": {
+        "year": 1989,
+        "precision": "exact",
+        "note": "Présence d’un modèle de série ou exemplaire daté documentée pour 1989, pas automatiquement la première fabrication."
+      },
+      "sources": [
+        "xtz750"
+      ],
+      "technical": {
+        "displacement_cc": 749,
+        "cylinders": 2,
+        "engine_type": "Bicylindre parallèle quatre-temps DOHC cinq soupapes, vilebrequin 360°",
+        "cooling": "Liquide",
+        "power_hp": 70,
+        "power_kw": 51.5,
+        "torque_nm": 66.7,
+        "weight_kg": 195
+      },
+      "aliases": [
+        "XTZ 750 Super Tenere",
+        "Super Ténéré 750"
+      ],
+      "specializations": [
+        "road",
+        "off_road"
+      ],
+      "technical_notes": "Notice 1989 / Production Model, modèle export : 749 cm³, bicylindre parallèle quatre-temps DOHC cinq soupapes à liquide, vilebrequin 360°, 70 PS/51,5 kW à 7500, 66,7 Nm à 6750, masse 195 kg NON QUALIFIÉE par la notice anglaise. Ne pas certifier poids sec ou équipé sur ce seul texte. Pas XT600/XTZ660 monocylindres, YZE750 de rallye, YZE850 ou XT1200Z moderne. Rapports, premier prototype, première présentation et bornes de fabrication inconnus avant document précis."
+    },
+    {
+      "id": "1989-bmw-k1",
+      "manufacturer": "BMW",
+      "brand": "BMW",
+      "name": "K1 — exemplaire BMW NA Classic de 1989",
+      "origin_country": "Allemagne",
+      "status": "production",
+      "description": "La BMW K1 est documentée en 1989 par un exemplaire de l’ancienne flotte de presse de BMW North America. Son carénage enveloppant et son quatre-cylindres de 987 cm³ à quatre soupapes par cylindre marquent une évolution de la famille K. La date de cet exemplaire est distinguée de la présentation publique antérieure et de la première fabrication exacte.",
+      "construction": {
+        "year": 1989,
+        "precision": "exact",
+        "note": "Présence d’un modèle de série ou exemplaire daté documentée pour 1989, pas automatiquement la première fabrication."
+      },
+      "sources": [
+        "k1-museum",
+        "k1-motorrad"
+      ],
+      "technical": {
+        "displacement_cc": 987,
+        "cylinders": 4,
+        "engine_type": "Quatre cylindres quatre-temps, quatre soupapes par cylindre, injection",
+        "cooling": "Liquide"
+      },
+      "aliases": [
+        "K 1 BMW",
+        "K1 987 seize soupapes"
+      ],
+      "specializations": [
+        "road"
+      ],
+      "technical_notes": "Musée B : exemplaire 1989 numéro 6365053, quatre cylindres 987 cm³, culasse quatre soupapes et électronique moteur ; 100 hp à 8000 et 570 lb curb conservés ici sans conversion ni généralisation à toutes les homologations. MOTORRAD B complète architecture quatre-temps/liquide et présentation IFMA en 1988, distincte de l’exemplaire 1989 ; son tableau rétrospectif concerne une machine essayée en 1990 (100 PS à 7500, masse 259 kg plein), pas certification de cet exemplaire. Puissance, kW, couple, masse et rapports structurés inconnus avant brochure de marché précise. Pas données K100 deux soupapes/90 hp/LE-Jetronic/Monolever affichées dans une fiche club K1 incohérente. Bornes exactes et premier prototype inconnus ; dessin Racer 1984 ne devient pas date de prototype construit.",
+      "technical_sources": {
+        "engine_type": "k1-motorrad",
+        "cooling": "k1-motorrad"
+      },
+      "presentation_year": 1988,
+      "presentation_source_key": "k1-motorrad"
+    }
+  ],
+  "attestations": [
+    {
+      "id": "construction-1989-1983-bmw-k100",
+      "vehicle_id": "1983-bmw-k100",
+      "year": 1989,
+      "sources": [
+        "continued-source-fef80d83"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "Période vérifiée 1983–1990 comprenant 1989, sans nouvelle fiche ni caractéristiques initiales projetées."
+    },
+    {
+      "id": "construction-1989-1985-bmw-k75c",
+      "vehicle_id": "1985-bmw-k75c",
+      "year": 1989,
+      "sources": [
+        "continued-source-b337fa3c"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "Période vérifiée 1985–1990 comprenant 1989, sans nouvelle fiche ni caractéristiques initiales projetées."
+    }
+  ]
+}

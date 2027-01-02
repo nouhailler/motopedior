@@ -6043,5 +6043,101 @@
         "note": "TDR250 donnée 1990 par Il cacciatore, propriétaire et photographe déclaré. Autre millésime que 1988 ; vue entière de trois quarts, équipement et pneumatiques actuels non certifiés comme originaux. Galerie de famille, image 1103 × 965 px non agrandie."
       }
     ]
+  },
+  "1989-honda-cb1": {
+    "reviewedAt": "2027-01-01",
+    "note": "Honda CB-1 NC27 par JuliusRoch, domaine public explicite. Échappement et poignées adaptés visibles ; année, marché et état de chaque pièce non certifiés, vue de famille, sans prétendre prouver les équipements japonais 1989. Pas CB1 125 ou CB400 Super Four.",
+    "photos": [
+      {
+        "fileTitle": "File:Honda CB-1.JPG",
+        "approved": true,
+        "match": "approximate",
+        "note": "Honda CB-1 NC27 par JuliusRoch, domaine public explicite. Échappement et poignées adaptés visibles ; année, marché et état de chaque pièce non certifiés, vue de famille, sans prétendre prouver les équipements japonais 1989. Pas CB1 125 ou CB400 Super Four."
+      },
+      {
+        "fileTitle": "File:CB1.JPG",
+        "approved": true,
+        "match": "approximate",
+        "note": "CB-1 donnée 1990 USA par Parrotboy8, vue latérale droite. Autre année et marché que la version japonaise 1989 ; équipement et performances non transférés."
+      },
+      {
+        "fileTitle": "File:Honda CB1-125.jpg",
+        "approved": false,
+        "match": "none",
+        "note": "CB1 de 125 cm³, autre modèle."
+      }
+    ]
+  },
+  "1989-suzuki-bandit400": {
+    "reviewedAt": "2027-01-01",
+    "note": "Bandit 400 donnée 1992 par Amignec, propriétaire/photographe, domaine public explicite. Autre millésime que 1989, échappement/accessoires adaptés visibles, détails de version non certifiés. Pas preuve d’une première configuration japonaise, ni substitution d’une 250/600/1200 ou 400V 1995.",
+    "photos": [
+      {
+        "fileTitle": "File:B4-Amignec1992.jpg",
+        "approved": true,
+        "match": "approximate",
+        "note": "Bandit 400 donnée 1992 par Amignec, propriétaire/photographe, domaine public explicite. Autre millésime que 1989, échappement/accessoires adaptés visibles, détails de version non certifiés. Pas preuve d’une première configuration japonaise, ni substitution d’une 250/600/1200 ou 400V 1995."
+      },
+      {
+        "fileTitle": "File:400V.jpg",
+        "approved": false,
+        "match": "none",
+        "note": "Version V, équipement/distribution différents ; non retenue pour première 400 sans VC."
+      },
+      {
+        "fileTitle": "File:Suzi gsf400 015.jpg",
+        "approved": false,
+        "match": "none",
+        "note": "Licence CC SA 1.0 non prise en charge par le pipeline, exclue."
+      },
+      {
+        "fileTitle": "File:Suzuki Bandit 400V in the Suzuki History Museum..JPG",
+        "approved": false,
+        "match": "none",
+        "note": "400V donnée 1995, autre évolution."
+      }
+    ]
+  },
+  "1989-yamaha-xtz750": {
+    "reviewedAt": "2027-01-01",
+    "note": "XTZ750 Super Ténéré donnée 1989 au Yamaha Communication Plaza par Rainmaker47. Modèle et année déclarés ; marché précis et chaque accessoire/restauration non certifiés. Pas YZE de rallye, XT monocylindre ni XT1200Z ; ne prouve pas la qualification des 195 kg de la notice.",
+    "photos": [
+      {
+        "fileTitle": "File:1989 Yamaha XTZ750 Super Ténéré.JPG",
+        "approved": true,
+        "match": "approximate",
+        "note": "XTZ750 Super Ténéré donnée 1989 au Yamaha Communication Plaza par Rainmaker47. Modèle et année déclarés ; marché précis et chaque accessoire/restauration non certifiés. Pas YZE de rallye, XT monocylindre ni XT1200Z ; ne prouve pas la qualification des 195 kg de la notice."
+      },
+      {
+        "fileTitle": "File:Xtz-750.jpg",
+        "approved": false,
+        "match": "none",
+        "note": "Exemplaire 1993, 350 px et échappement adapté : vue plus lisible retenue."
+      }
+    ]
+  },
+  "1989-bmw-k1": {
+    "reviewedAt": "2027-01-01",
+    "note": "BMW K1 donnée 1991, par Jill Frechie, vue de famille. Autre millésime que l’exemplaire 1989 ; pas sa propre photo ni preuve de ses chiffres. Version originale retenue plutôt que détourage/retouche noBG.",
+    "photos": [
+      {
+        "fileTitle": "File:Bike K1 1991.jpg",
+        "approved": true,
+        "match": "approximate",
+        "note": "BMW K1 donnée 1991, par Jill Frechie, vue de famille. Autre millésime que l’exemplaire 1989 ; pas sa propre photo ni preuve de ses chiffres. Version originale retenue plutôt que détourage/retouche noBG."
+      },
+      {
+        "fileTitle": "File:BMW K1 Fall 1989.jpg",
+        "approved": true,
+        "match": "approximate",
+        "note": "K1 photographiée à Francfort, titre daté automne 1989, par Adler 71, domaine public explicite. Illustration de famille ; pas identification de l’exemplaire musée BMW NA numéro 6365053 ni certification de marché/équipement. Aucun droit déduit de l’âge de la photo."
+      },
+      {
+        "fileTitle": "File:Bike K1 1991 noBG.jpg",
+        "approved": false,
+        "match": "none",
+        "note": "Détourage/retouche dérivé ; original sans détourage retenu."
+      }
+    ]
   }
 }

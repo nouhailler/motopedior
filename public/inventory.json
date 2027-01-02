@@ -176294,6 +176294,2068 @@
         "verified": true,
         "note": "Modèle de série documenté pour 1988 ; premier prototype, vente et date de photo distingués."
       }
+    },
+    {
+      "id": "1989-honda-cb1",
+      "name": "CB-1 — première version japonaise NC27",
+      "aliases": [
+        "CB1 400 NC27",
+        "CB 1 japonaise 1989",
+        "Honda CB-1 — première version japonaise NC27"
+      ],
+      "manufacturer_id": "manufacturer-bb251b59",
+      "brand_id": "brand-bb251b59",
+      "origin_country": "Japon",
+      "category": "motorcycle",
+      "subcategory": "gasoline",
+      "propulsion": "gasoline",
+      "specializations": [
+        "road"
+      ],
+      "historical_status": "production",
+      "existence_verified": true,
+      "variant": null,
+      "edition": null,
+      "description": "La Honda CB-1 est lancée au Japon en mars 1989 comme une sportive dépourvue de carénage. Son quatre-cylindres de 399 cm³ refroidi par liquide est installé dans un cadre tubulaire en acier. Cette NC27 reste distincte de la Type II ultérieure, de la CB400 Super Four et des CB1 de 125 cm³.",
+      "dates": {
+        "design_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "patent_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "prototype_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "production_start_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "production_end_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "commercialization_year": {
+          "year": 1989,
+          "earliest": null,
+          "latest": null,
+          "precision": "exact",
+          "source_ids": [
+            "source-a232f382"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "Date de commercialisation indépendante de la construction de cet exemplaire."
+        }
+      },
+      "technical": {
+        "engine_type": "Quatre cylindres en ligne quatre-temps DOHC quatre soupapes",
+        "cylinders": 4,
+        "displacement_cc": 399,
+        "power_hp": 57,
+        "power_kw": null,
+        "torque_nm": null,
+        "cooling": "Liquide",
+        "transmission": null,
+        "gears": 6,
+        "starting": "Démarreur électrique",
+        "top_speed_kmh": null,
+        "weight_kg": 168,
+        "chassis": null,
+        "brakes": null,
+        "length_mm": null,
+        "width_mm": null,
+        "height_mm": null,
+        "wheelbase_mm": null
+      },
+      "production": {
+        "units_built": null,
+        "manufacturing_countries": [],
+        "type": null,
+        "period_note": null,
+        "notes": null
+      },
+      "source_ids": [
+        "source-a232f382",
+        "source-b3e618b9",
+        "source-3b69a445"
+      ],
+      "evidence": [
+        {
+          "id": "evidence-563bf905",
+          "field_path": "documented_construction",
+          "value": {
+            "year": 1989,
+            "earliest": null,
+            "latest": null,
+            "precision": "exact"
+          },
+          "source_ids": [
+            "source-a232f382"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-47d79c16",
+          "field_path": "specializations",
+          "value": [
+            "road"
+          ],
+          "source_ids": [
+            "source-a232f382"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-cea1ebe8",
+          "field_path": "dates.commercialization_year",
+          "value": {
+            "year": 1989,
+            "precision": "exact"
+          },
+          "source_ids": [
+            "source-a232f382"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-57b8d50e",
+          "field_path": "technical.displacement_cc",
+          "value": 399,
+          "source_ids": [
+            "source-a232f382"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-89a71a90",
+          "field_path": "technical.cylinders",
+          "value": 4,
+          "source_ids": [
+            "source-a232f382"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-bba87839",
+          "field_path": "technical.engine_type",
+          "value": "Quatre cylindres en ligne quatre-temps DOHC quatre soupapes",
+          "source_ids": [
+            "source-a232f382"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-a37347d1",
+          "field_path": "technical.cooling",
+          "value": "Liquide",
+          "source_ids": [
+            "source-a232f382"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-f2f9b109",
+          "field_path": "technical.power_hp",
+          "value": 57,
+          "source_ids": [
+            "source-a232f382"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-81a37585",
+          "field_path": "technical.weight_kg",
+          "value": 168,
+          "source_ids": [
+            "source-a232f382"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-2dc3f7a9",
+          "field_path": "technical.gears",
+          "value": 6,
+          "source_ids": [
+            "source-a232f382"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-fe644531",
+          "field_path": "technical.starting",
+          "value": "Démarreur électrique",
+          "source_ids": [
+            "source-a232f382"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-471a1672",
+          "field_path": "name",
+          "value": "CB-1 — première version japonaise NC27",
+          "source_ids": [
+            "source-a232f382"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-ab438cc9",
+          "field_path": "manufacturer_id",
+          "value": "manufacturer-bb251b59",
+          "source_ids": [
+            "source-a232f382"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-220a8bdb",
+          "field_path": "origin_country",
+          "value": "Japon",
+          "source_ids": [
+            "source-a232f382"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-c2b916b9",
+          "field_path": "existence_verified",
+          "value": true,
+          "source_ids": [
+            "source-a232f382"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-bce18b5e",
+          "field_path": "historical_status",
+          "value": "production",
+          "source_ids": [
+            "source-a232f382"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-fe423eb5",
+          "field_path": "category",
+          "value": "motorcycle",
+          "source_ids": [
+            "source-a232f382"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-248f7644",
+          "field_path": "subcategory",
+          "value": "gasoline",
+          "source_ids": [
+            "source-a232f382"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-6f863eb5",
+          "field_path": "propulsion",
+          "value": "gasoline",
+          "source_ids": [
+            "source-a232f382"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        }
+      ],
+      "contradictions": [],
+      "justifications": [
+        {
+          "code": "scope_of_specifications",
+          "note": "Communiqué 6 mars, vente 10 mars 1989 au Japon : type NC27, moteur NC23E, 399 cm³ quatre cylindres quatre-temps DOHC quatre soupapes à liquide, 57 PS à 11500, six rapports, 168 kg À SEC distincts des 183 kg véhicule. Couple 4,0 kg-m à 9500 non converti, kW inconnus. Plan annuel japonais 10000, pas production mondiale totale. Pas chiffres Type II 1991, CB400 Super Four 1992, CBR400 de course ou Honda CB1 125. Premier prototype, présentation et bornes exactes de fabrication inconnus.",
+          "source_ids": [
+            "source-a232f382"
+          ]
+        }
+      ],
+      "relationships": [],
+      "confidence": {
+        "global": "A",
+        "dates": "A",
+        "technical": "A",
+        "production": "A"
+      },
+      "review": {
+        "status": "verified",
+        "reviewed_at": "2027-01-01",
+        "note": "Validation limitée aux faits renseignés et à l’identité de la version ; valeurs inconnues nulles, sources et dates indépendantes conservées."
+      },
+      "history": [
+        {
+          "at": "2027-01-01",
+          "action": "integrate_1989_1989",
+          "note": "Existence et version documentées avant insertion. Les fiches antérieures ne sont pas réécrites."
+        }
+      ],
+      "legacy": {
+        "id": "1989-honda-cb1",
+        "brand": "Honda",
+        "model": "CB-1 — première version japonaise NC27",
+        "year": null,
+        "endYear": null,
+        "country": "Japon",
+        "category": "Vintage",
+        "description": "La Honda CB-1 est lancée au Japon en mars 1989 comme une sportive dépourvue de carénage. Son quatre-cylindres de 399 cm³ refroidi par liquide est installé dans un cadre tubulaire en acier. Cette NC27 reste distincte de la Type II ultérieure, de la CB400 Super Four et des CB1 de 125 cm³.",
+        "sourcePage": "https://global.honda/jp/news/1989/2890306.html",
+        "photo": {
+          "fileTitle": "File:Honda CB-1.JPG",
+          "pageId": 4344809,
+          "sourceSha1": "701b577e75997c59d63e188a7dff448dd7bb06c6",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Honda_CB-1.JPG/960px-Honda_CB-1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Honda_CB-1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Honda_CB-1.JPG",
+          "author": "JuliusRoch",
+          "attribution": "",
+          "creditLine": "Own work",
+          "width": 2032,
+          "height": 1524,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "Public domain",
+            "url": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "shareAlike": false,
+            "attributionRequired": false,
+            "reason": "Domaine public ou CC0 identifié dans extmetadata"
+          },
+          "checkedAt": "2027-01-02T12:35:23.178912+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Honda_CB-1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2027-01-02T12:35:23.178912+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1989-honda-cb1-900d8be70d7f-480.webp",
+            "800": "/images/1989-honda-cb1-900d8be70d7f-800.webp",
+            "1600": "/images/1989-honda-cb1-900d8be70d7f-1600.webp"
+          },
+          "image": "/images/1989-honda-cb1-900d8be70d7f-1600.webp",
+          "match": "approximate",
+          "reviewNote": "Honda CB-1 NC27 par JuliusRoch, domaine public explicite. Échappement et poignées adaptés visibles ; année, marché et état de chaque pièce non certifiés, vue de famille, sans prétendre prouver les équipements japonais 1989. Pas CB1 125 ou CB400 Super Four.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2027-01-01"
+        },
+        "image": "/images/1989-honda-cb1-900d8be70d7f-1600.webp",
+        "gallery": [
+          {
+            "fileTitle": "File:CB1.JPG",
+            "pageId": 10346639,
+            "sourceSha1": "db85f7bed8225ddab1236053e093dc92c122cd00",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/CB1.JPG/960px-CB1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/63/CB1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:CB1.JPG",
+            "author": "Parrotboy8",
+            "attribution": "",
+            "creditLine": "Own work",
+            "width": 1600,
+            "height": 1200,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY-SA 3.0",
+              "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+              "shareAlike": true,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "checkedAt": "2027-01-02T12:35:23.178912+00:00",
+            "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/6/63/CB1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "originalImportedAt": "2027-01-02T12:35:23.178912+00:00",
+            "mediaKind": "photo",
+            "local": {
+              "480": "/images/1989-honda-cb1-584884c48903-480.webp",
+              "800": "/images/1989-honda-cb1-584884c48903-800.webp",
+              "1600": "/images/1989-honda-cb1-584884c48903-1600.webp"
+            },
+            "image": "/images/1989-honda-cb1-584884c48903-1600.webp",
+            "match": "approximate",
+            "reviewNote": "CB-1 donnée 1990 USA par Parrotboy8, vue latérale droite. Autre année et marché que la version japonaise 1989 ; équipement et performances non transférés.",
+            "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+            "reviewedAt": "2027-01-01"
+          }
+        ],
+        "photoStatus": "approximate",
+        "photoStatusNote": "Honda CB-1 NC27 par JuliusRoch, domaine public explicite. Échappement et poignées adaptés visibles ; année, marché et état de chaque pièce non certifiés, vue de famille, sans prétendre prouver les équipements japonais 1989. Pas CB1 125 ou CB400 Super Four."
+      },
+      "media": {
+        "photo": {
+          "fileTitle": "File:Honda CB-1.JPG",
+          "pageId": 4344809,
+          "sourceSha1": "701b577e75997c59d63e188a7dff448dd7bb06c6",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Honda_CB-1.JPG/960px-Honda_CB-1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Honda_CB-1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Honda_CB-1.JPG",
+          "author": "JuliusRoch",
+          "attribution": "",
+          "creditLine": "Own work",
+          "width": 2032,
+          "height": 1524,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "Public domain",
+            "url": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "shareAlike": false,
+            "attributionRequired": false,
+            "reason": "Domaine public ou CC0 identifié dans extmetadata"
+          },
+          "checkedAt": "2027-01-02T12:35:23.178912+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Honda_CB-1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2027-01-02T12:35:23.178912+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1989-honda-cb1-900d8be70d7f-480.webp",
+            "800": "/images/1989-honda-cb1-900d8be70d7f-800.webp",
+            "1600": "/images/1989-honda-cb1-900d8be70d7f-1600.webp"
+          },
+          "image": "/images/1989-honda-cb1-900d8be70d7f-1600.webp",
+          "match": "approximate",
+          "reviewNote": "Honda CB-1 NC27 par JuliusRoch, domaine public explicite. Échappement et poignées adaptés visibles ; année, marché et état de chaque pièce non certifiés, vue de famille, sans prétendre prouver les équipements japonais 1989. Pas CB1 125 ou CB400 Super Four.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2027-01-01"
+        },
+        "gallery": [
+          {
+            "fileTitle": "File:CB1.JPG",
+            "pageId": 10346639,
+            "sourceSha1": "db85f7bed8225ddab1236053e093dc92c122cd00",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/CB1.JPG/960px-CB1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/63/CB1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:CB1.JPG",
+            "author": "Parrotboy8",
+            "attribution": "",
+            "creditLine": "Own work",
+            "width": 1600,
+            "height": 1200,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY-SA 3.0",
+              "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+              "shareAlike": true,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "checkedAt": "2027-01-02T12:35:23.178912+00:00",
+            "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/6/63/CB1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "originalImportedAt": "2027-01-02T12:35:23.178912+00:00",
+            "mediaKind": "photo",
+            "local": {
+              "480": "/images/1989-honda-cb1-584884c48903-480.webp",
+              "800": "/images/1989-honda-cb1-584884c48903-800.webp",
+              "1600": "/images/1989-honda-cb1-584884c48903-1600.webp"
+            },
+            "image": "/images/1989-honda-cb1-584884c48903-1600.webp",
+            "match": "approximate",
+            "reviewNote": "CB-1 donnée 1990 USA par Parrotboy8, vue latérale droite. Autre année et marché que la version japonaise 1989 ; équipement et performances non transférés.",
+            "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+            "reviewedAt": "2027-01-01"
+          }
+        ],
+        "photoStatus": "approximate",
+        "photoStatusNote": "Honda CB-1 NC27 par JuliusRoch, domaine public explicite. Échappement et poignées adaptés visibles ; année, marché et état de chaque pièce non certifiés, vue de famille, sans prétendre prouver les équipements japonais 1989. Pas CB1 125 ou CB400 Super Four."
+      },
+      "historical_manufacturer": null,
+      "documented_construction": {
+        "year": 1989,
+        "earliest": null,
+        "latest": null,
+        "precision": "exact",
+        "source_ids": [
+          "source-a232f382"
+        ],
+        "confidence": "A",
+        "verified": true,
+        "note": "Présence d’un modèle de série ou exemplaire daté documentée pour 1989, pas automatiquement la première fabrication."
+      }
+    },
+    {
+      "id": "1989-suzuki-bandit400",
+      "name": "Bandit 400 — première génération japonaise",
+      "aliases": [
+        "GSF400 Bandit",
+        "Bandit 400 1989",
+        "Suzuki Bandit 400 — première génération japonaise"
+      ],
+      "manufacturer_id": "manufacturer-61894fc0",
+      "brand_id": "brand-61894fc0",
+      "origin_country": "Japon",
+      "category": "motorcycle",
+      "subcategory": "gasoline",
+      "propulsion": "gasoline",
+      "specializations": [
+        "road"
+      ],
+      "historical_status": "production",
+      "existence_verified": true,
+      "variant": null,
+      "edition": null,
+      "description": "La Suzuki Bandit 400 de 1989 associe un quatre-cylindres de 398 cm³ à un cadre tubulaire apparent. Son dessin arrondi et son moteur refroidi par liquide participent au retour des roadsters japonais. Cette première version à carburateurs se distingue de la Bandit 400V à distribution variable et des autres cylindrées de la famille.",
+      "dates": {
+        "design_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "patent_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "prototype_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "production_start_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "production_end_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "commercialization_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        }
+      },
+      "technical": {
+        "engine_type": "Quatre cylindres quatre-temps DOHC à carburateurs",
+        "cylinders": 4,
+        "displacement_cc": 398,
+        "power_hp": 59,
+        "power_kw": 43.4,
+        "torque_nm": 38.2,
+        "cooling": "Liquide",
+        "transmission": null,
+        "gears": 6,
+        "starting": null,
+        "top_speed_kmh": null,
+        "weight_kg": 168,
+        "chassis": null,
+        "brakes": null,
+        "length_mm": null,
+        "width_mm": null,
+        "height_mm": null,
+        "wheelbase_mm": null
+      },
+      "production": {
+        "units_built": null,
+        "manufacturing_countries": [],
+        "type": null,
+        "period_note": null,
+        "notes": null
+      },
+      "source_ids": [
+        "source-b2644fc9",
+        "source-dac4deeb"
+      ],
+      "evidence": [
+        {
+          "id": "evidence-7d028752",
+          "field_path": "documented_construction",
+          "value": {
+            "year": 1989,
+            "earliest": null,
+            "latest": null,
+            "precision": "exact"
+          },
+          "source_ids": [
+            "source-b2644fc9"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-4ee3b86f",
+          "field_path": "specializations",
+          "value": [
+            "road"
+          ],
+          "source_ids": [
+            "source-b2644fc9"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-33be1576",
+          "field_path": "technical.displacement_cc",
+          "value": 398,
+          "source_ids": [
+            "source-b2644fc9"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-5a4098cb",
+          "field_path": "technical.cylinders",
+          "value": 4,
+          "source_ids": [
+            "source-b2644fc9"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-db547591",
+          "field_path": "technical.engine_type",
+          "value": "Quatre cylindres quatre-temps DOHC à carburateurs",
+          "source_ids": [
+            "source-b2644fc9"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-d6fca9a",
+          "field_path": "technical.cooling",
+          "value": "Liquide",
+          "source_ids": [
+            "source-b2644fc9"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-4a0ec61c",
+          "field_path": "technical.power_hp",
+          "value": 59,
+          "source_ids": [
+            "source-b2644fc9"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-50dba2f3",
+          "field_path": "technical.power_kw",
+          "value": 43.4,
+          "source_ids": [
+            "source-b2644fc9"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-9fa5037d",
+          "field_path": "technical.torque_nm",
+          "value": 38.2,
+          "source_ids": [
+            "source-b2644fc9"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-e14aa066",
+          "field_path": "technical.weight_kg",
+          "value": 168,
+          "source_ids": [
+            "source-b2644fc9"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-17c49dda",
+          "field_path": "technical.gears",
+          "value": 6,
+          "source_ids": [
+            "source-b2644fc9"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-c685e204",
+          "field_path": "name",
+          "value": "Bandit 400 — première génération japonaise",
+          "source_ids": [
+            "source-b2644fc9"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-2548556b",
+          "field_path": "manufacturer_id",
+          "value": "manufacturer-61894fc0",
+          "source_ids": [
+            "source-b2644fc9"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-22b4f896",
+          "field_path": "origin_country",
+          "value": "Japon",
+          "source_ids": [
+            "source-b2644fc9"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-39c67c6a",
+          "field_path": "existence_verified",
+          "value": true,
+          "source_ids": [
+            "source-b2644fc9"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-370610e3",
+          "field_path": "historical_status",
+          "value": "production",
+          "source_ids": [
+            "source-b2644fc9"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-756e43fe",
+          "field_path": "category",
+          "value": "motorcycle",
+          "source_ids": [
+            "source-b2644fc9"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-e44aca61",
+          "field_path": "subcategory",
+          "value": "gasoline",
+          "source_ids": [
+            "source-b2644fc9"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-963a884e",
+          "field_path": "propulsion",
+          "value": "gasoline",
+          "source_ids": [
+            "source-b2644fc9"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        }
+      ],
+      "contradictions": [],
+      "justifications": [
+        {
+          "code": "scope_of_specifications",
+          "note": "Seule section 1989 : 398 cm³, quatre cylindres quatre-temps DOHC/liquide, carburateurs Slingshot, 59 PS/43,4 kW à 12000, 38,2 Nm à 10500, 168 kg À SEC et six rapports. Ne pas transférer VC et 172 kg de 400V 1991, 165/167 kg et 53 PS/39 kW de 1995, injection GSR400 ou chiffres Bandit 250/600/1200. Version japonaise de l’archive, pas généralisation aux homologations export. Premier prototype, jour de vente, présentation et bornes exactes inconnus.",
+          "source_ids": [
+            "source-b2644fc9"
+          ]
+        }
+      ],
+      "relationships": [],
+      "confidence": {
+        "global": "A",
+        "dates": "A",
+        "technical": "A",
+        "production": "A"
+      },
+      "review": {
+        "status": "verified",
+        "reviewed_at": "2027-01-01",
+        "note": "Validation limitée aux faits renseignés et à l’identité de la version ; valeurs inconnues nulles, sources et dates indépendantes conservées."
+      },
+      "history": [
+        {
+          "at": "2027-01-01",
+          "action": "integrate_1989_1989",
+          "note": "Existence et version documentées avant insertion. Les fiches antérieures ne sont pas réécrites."
+        }
+      ],
+      "legacy": {
+        "id": "1989-suzuki-bandit400",
+        "brand": "Suzuki",
+        "model": "Bandit 400 — première génération japonaise",
+        "year": null,
+        "endYear": null,
+        "country": "Japon",
+        "category": "Vintage",
+        "description": "La Suzuki Bandit 400 de 1989 associe un quatre-cylindres de 398 cm³ à un cadre tubulaire apparent. Son dessin arrondi et son moteur refroidi par liquide participent au retour des roadsters japonais. Cette première version à carburateurs se distingue de la Bandit 400V à distribution variable et des autres cylindrées de la famille.",
+        "sourcePage": "https://www.globalsuzuki.com/motorcycle/smgs/digital-archive/2_bike/ss4_052.php",
+        "photo": {
+          "fileTitle": "File:B4-Amignec1992.jpg",
+          "pageId": 35234894,
+          "sourceSha1": "fe2bbe1ad2e27bc3aebdccafe76e60462944ee65",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/B4-Amignec1992.jpg/960px-B4-Amignec1992.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4d/B4-Amignec1992.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:B4-Amignec1992.jpg",
+          "author": "Amignec",
+          "attribution": "",
+          "creditLine": "Own work",
+          "width": 1280,
+          "height": 960,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "Public domain",
+            "url": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "shareAlike": false,
+            "attributionRequired": false,
+            "reason": "Domaine public ou CC0 identifié dans extmetadata"
+          },
+          "checkedAt": "2027-01-02T12:35:23.178912+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4d/B4-Amignec1992.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2027-01-02T12:35:23.178912+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1989-suzuki-bandit400-ca1f9cf72d9d-480.webp",
+            "800": "/images/1989-suzuki-bandit400-ca1f9cf72d9d-800.webp",
+            "1600": "/images/1989-suzuki-bandit400-ca1f9cf72d9d-1600.webp"
+          },
+          "image": "/images/1989-suzuki-bandit400-ca1f9cf72d9d-1600.webp",
+          "match": "approximate",
+          "reviewNote": "Bandit 400 donnée 1992 par Amignec, propriétaire/photographe, domaine public explicite. Autre millésime que 1989, échappement/accessoires adaptés visibles, détails de version non certifiés. Pas preuve d’une première configuration japonaise, ni substitution d’une 250/600/1200 ou 400V 1995.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2027-01-01"
+        },
+        "image": "/images/1989-suzuki-bandit400-ca1f9cf72d9d-1600.webp",
+        "gallery": [],
+        "photoStatus": "approximate",
+        "photoStatusNote": "Bandit 400 donnée 1992 par Amignec, propriétaire/photographe, domaine public explicite. Autre millésime que 1989, échappement/accessoires adaptés visibles, détails de version non certifiés. Pas preuve d’une première configuration japonaise, ni substitution d’une 250/600/1200 ou 400V 1995."
+      },
+      "media": {
+        "photo": {
+          "fileTitle": "File:B4-Amignec1992.jpg",
+          "pageId": 35234894,
+          "sourceSha1": "fe2bbe1ad2e27bc3aebdccafe76e60462944ee65",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/B4-Amignec1992.jpg/960px-B4-Amignec1992.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4d/B4-Amignec1992.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:B4-Amignec1992.jpg",
+          "author": "Amignec",
+          "attribution": "",
+          "creditLine": "Own work",
+          "width": 1280,
+          "height": 960,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "Public domain",
+            "url": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "shareAlike": false,
+            "attributionRequired": false,
+            "reason": "Domaine public ou CC0 identifié dans extmetadata"
+          },
+          "checkedAt": "2027-01-02T12:35:23.178912+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4d/B4-Amignec1992.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2027-01-02T12:35:23.178912+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1989-suzuki-bandit400-ca1f9cf72d9d-480.webp",
+            "800": "/images/1989-suzuki-bandit400-ca1f9cf72d9d-800.webp",
+            "1600": "/images/1989-suzuki-bandit400-ca1f9cf72d9d-1600.webp"
+          },
+          "image": "/images/1989-suzuki-bandit400-ca1f9cf72d9d-1600.webp",
+          "match": "approximate",
+          "reviewNote": "Bandit 400 donnée 1992 par Amignec, propriétaire/photographe, domaine public explicite. Autre millésime que 1989, échappement/accessoires adaptés visibles, détails de version non certifiés. Pas preuve d’une première configuration japonaise, ni substitution d’une 250/600/1200 ou 400V 1995.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2027-01-01"
+        },
+        "gallery": [],
+        "photoStatus": "approximate",
+        "photoStatusNote": "Bandit 400 donnée 1992 par Amignec, propriétaire/photographe, domaine public explicite. Autre millésime que 1989, échappement/accessoires adaptés visibles, détails de version non certifiés. Pas preuve d’une première configuration japonaise, ni substitution d’une 250/600/1200 ou 400V 1995."
+      },
+      "historical_manufacturer": null,
+      "documented_construction": {
+        "year": 1989,
+        "earliest": null,
+        "latest": null,
+        "precision": "exact",
+        "source_ids": [
+          "source-b2644fc9"
+        ],
+        "confidence": "A",
+        "verified": true,
+        "note": "Présence d’un modèle de série ou exemplaire daté documentée pour 1989, pas automatiquement la première fabrication."
+      }
+    },
+    {
+      "id": "1989-yamaha-xtz750",
+      "name": "XTZ750 Super Ténéré — première génération export",
+      "aliases": [
+        "XTZ 750 Super Tenere",
+        "Super Ténéré 750",
+        "Yamaha XTZ750 Super Ténéré — première génération export"
+      ],
+      "manufacturer_id": "manufacturer-46c37742",
+      "brand_id": "brand-46c37742",
+      "origin_country": "Japon",
+      "category": "motorcycle",
+      "subcategory": "gasoline",
+      "propulsion": "gasoline",
+      "specializations": [
+        "road",
+        "off_road"
+      ],
+      "historical_status": "production",
+      "existence_verified": true,
+      "variant": null,
+      "edition": null,
+      "description": "La Yamaha XTZ750 Super Ténéré de 1989 prolonge l’expérience des rallyes dans une grande moto de voyage. Son bicylindre parallèle de 749 cm³ à cinq soupapes par cylindre s’associe à un cadre double berceau en acier. Elle reste distincte des YZE de compétition, des XT monocylindres et de la Super Ténéré 1200 moderne.",
+      "dates": {
+        "design_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "patent_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "prototype_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "production_start_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "production_end_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "commercialization_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        }
+      },
+      "technical": {
+        "engine_type": "Bicylindre parallèle quatre-temps DOHC cinq soupapes, vilebrequin 360°",
+        "cylinders": 2,
+        "displacement_cc": 749,
+        "power_hp": 70,
+        "power_kw": 51.5,
+        "torque_nm": 66.7,
+        "cooling": "Liquide",
+        "transmission": null,
+        "gears": null,
+        "starting": null,
+        "top_speed_kmh": null,
+        "weight_kg": 195,
+        "chassis": null,
+        "brakes": null,
+        "length_mm": null,
+        "width_mm": null,
+        "height_mm": null,
+        "wheelbase_mm": null
+      },
+      "production": {
+        "units_built": null,
+        "manufacturing_countries": [],
+        "type": null,
+        "period_note": null,
+        "notes": null
+      },
+      "source_ids": [
+        "source-10cdfd97",
+        "source-1f62d8bc"
+      ],
+      "evidence": [
+        {
+          "id": "evidence-7cee16ae",
+          "field_path": "documented_construction",
+          "value": {
+            "year": 1989,
+            "earliest": null,
+            "latest": null,
+            "precision": "exact"
+          },
+          "source_ids": [
+            "source-10cdfd97"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-777991df",
+          "field_path": "specializations",
+          "value": [
+            "road",
+            "off_road"
+          ],
+          "source_ids": [
+            "source-10cdfd97"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-7e98f938",
+          "field_path": "technical.displacement_cc",
+          "value": 749,
+          "source_ids": [
+            "source-10cdfd97"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-db67e459",
+          "field_path": "technical.cylinders",
+          "value": 2,
+          "source_ids": [
+            "source-10cdfd97"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-9bb9e621",
+          "field_path": "technical.engine_type",
+          "value": "Bicylindre parallèle quatre-temps DOHC cinq soupapes, vilebrequin 360°",
+          "source_ids": [
+            "source-10cdfd97"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-233664e",
+          "field_path": "technical.cooling",
+          "value": "Liquide",
+          "source_ids": [
+            "source-10cdfd97"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-5c90a729",
+          "field_path": "technical.power_hp",
+          "value": 70,
+          "source_ids": [
+            "source-10cdfd97"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-14918813",
+          "field_path": "technical.power_kw",
+          "value": 51.5,
+          "source_ids": [
+            "source-10cdfd97"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-6ed44f41",
+          "field_path": "technical.torque_nm",
+          "value": 66.7,
+          "source_ids": [
+            "source-10cdfd97"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-977651e6",
+          "field_path": "technical.weight_kg",
+          "value": 195,
+          "source_ids": [
+            "source-10cdfd97"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-4dbb9cdc",
+          "field_path": "name",
+          "value": "XTZ750 Super Ténéré — première génération export",
+          "source_ids": [
+            "source-10cdfd97"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-3ef3a012",
+          "field_path": "manufacturer_id",
+          "value": "manufacturer-46c37742",
+          "source_ids": [
+            "source-10cdfd97"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-c332c642",
+          "field_path": "origin_country",
+          "value": "Japon",
+          "source_ids": [
+            "source-10cdfd97"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-6319314e",
+          "field_path": "existence_verified",
+          "value": true,
+          "source_ids": [
+            "source-10cdfd97"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-3373d287",
+          "field_path": "historical_status",
+          "value": "production",
+          "source_ids": [
+            "source-10cdfd97"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-88b454d2",
+          "field_path": "category",
+          "value": "motorcycle",
+          "source_ids": [
+            "source-10cdfd97"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-592ac78d",
+          "field_path": "subcategory",
+          "value": "gasoline",
+          "source_ids": [
+            "source-10cdfd97"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-a9942662",
+          "field_path": "propulsion",
+          "value": "gasoline",
+          "source_ids": [
+            "source-10cdfd97"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        }
+      ],
+      "contradictions": [],
+      "justifications": [
+        {
+          "code": "scope_of_specifications",
+          "note": "Notice 1989 / Production Model, modèle export : 749 cm³, bicylindre parallèle quatre-temps DOHC cinq soupapes à liquide, vilebrequin 360°, 70 PS/51,5 kW à 7500, 66,7 Nm à 6750, masse 195 kg NON QUALIFIÉE par la notice anglaise. Ne pas certifier poids sec ou équipé sur ce seul texte. Pas XT600/XTZ660 monocylindres, YZE750 de rallye, YZE850 ou XT1200Z moderne. Rapports, premier prototype, première présentation et bornes de fabrication inconnus avant document précis.",
+          "source_ids": [
+            "source-10cdfd97"
+          ]
+        }
+      ],
+      "relationships": [],
+      "confidence": {
+        "global": "A",
+        "dates": "A",
+        "technical": "A",
+        "production": "A"
+      },
+      "review": {
+        "status": "verified",
+        "reviewed_at": "2027-01-01",
+        "note": "Validation limitée aux faits renseignés et à l’identité de la version ; valeurs inconnues nulles, sources et dates indépendantes conservées."
+      },
+      "history": [
+        {
+          "at": "2027-01-01",
+          "action": "integrate_1989_1989",
+          "note": "Existence et version documentées avant insertion. Les fiches antérieures ne sont pas réécrites."
+        }
+      ],
+      "legacy": {
+        "id": "1989-yamaha-xtz750",
+        "brand": "Yamaha",
+        "model": "XTZ750 Super Ténéré — première génération export",
+        "year": null,
+        "endYear": null,
+        "country": "Japon",
+        "category": "Vintage",
+        "description": "La Yamaha XTZ750 Super Ténéré de 1989 prolonge l’expérience des rallyes dans une grande moto de voyage. Son bicylindre parallèle de 749 cm³ à cinq soupapes par cylindre s’associe à un cadre double berceau en acier. Elle reste distincte des YZE de compétition, des XT monocylindres et de la Super Ténéré 1200 moderne.",
+        "sourcePage": "https://global.yamaha-motor.com/showroom/cp/collection/xtz750supertenere/",
+        "photo": {
+          "fileTitle": "File:1989 Yamaha XTZ750 Super Ténéré.JPG",
+          "pageId": 44271101,
+          "sourceSha1": "6839167401d5ddbb1fe50a0a7164427b012b9c54",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/1989_Yamaha_XTZ750_Super_T%C3%A9n%C3%A9r%C3%A9.JPG/960px-1989_Yamaha_XTZ750_Super_T%C3%A9n%C3%A9r%C3%A9.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/95/1989_Yamaha_XTZ750_Super_T%C3%A9n%C3%A9r%C3%A9.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:1989_Yamaha_XTZ750_Super_T%C3%A9n%C3%A9r%C3%A9.JPG",
+          "author": "Rainmaker47",
+          "attribution": "",
+          "creditLine": "Own work",
+          "width": 3872,
+          "height": 2592,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "checkedAt": "2027-01-02T12:35:23.178912+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/9/95/1989_Yamaha_XTZ750_Super_T%C3%A9n%C3%A9r%C3%A9.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2027-01-02T12:35:23.178912+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1989-yamaha-xtz750-74bbc9b0d725-480.webp",
+            "800": "/images/1989-yamaha-xtz750-74bbc9b0d725-800.webp",
+            "1600": "/images/1989-yamaha-xtz750-74bbc9b0d725-1600.webp"
+          },
+          "image": "/images/1989-yamaha-xtz750-74bbc9b0d725-1600.webp",
+          "match": "approximate",
+          "reviewNote": "XTZ750 Super Ténéré donnée 1989 au Yamaha Communication Plaza par Rainmaker47. Modèle et année déclarés ; marché précis et chaque accessoire/restauration non certifiés. Pas YZE de rallye, XT monocylindre ni XT1200Z ; ne prouve pas la qualification des 195 kg de la notice.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2027-01-01"
+        },
+        "image": "/images/1989-yamaha-xtz750-74bbc9b0d725-1600.webp",
+        "gallery": [],
+        "photoStatus": "approximate",
+        "photoStatusNote": "XTZ750 Super Ténéré donnée 1989 au Yamaha Communication Plaza par Rainmaker47. Modèle et année déclarés ; marché précis et chaque accessoire/restauration non certifiés. Pas YZE de rallye, XT monocylindre ni XT1200Z ; ne prouve pas la qualification des 195 kg de la notice."
+      },
+      "media": {
+        "photo": {
+          "fileTitle": "File:1989 Yamaha XTZ750 Super Ténéré.JPG",
+          "pageId": 44271101,
+          "sourceSha1": "6839167401d5ddbb1fe50a0a7164427b012b9c54",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/1989_Yamaha_XTZ750_Super_T%C3%A9n%C3%A9r%C3%A9.JPG/960px-1989_Yamaha_XTZ750_Super_T%C3%A9n%C3%A9r%C3%A9.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/95/1989_Yamaha_XTZ750_Super_T%C3%A9n%C3%A9r%C3%A9.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:1989_Yamaha_XTZ750_Super_T%C3%A9n%C3%A9r%C3%A9.JPG",
+          "author": "Rainmaker47",
+          "attribution": "",
+          "creditLine": "Own work",
+          "width": 3872,
+          "height": 2592,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "checkedAt": "2027-01-02T12:35:23.178912+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/9/95/1989_Yamaha_XTZ750_Super_T%C3%A9n%C3%A9r%C3%A9.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2027-01-02T12:35:23.178912+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1989-yamaha-xtz750-74bbc9b0d725-480.webp",
+            "800": "/images/1989-yamaha-xtz750-74bbc9b0d725-800.webp",
+            "1600": "/images/1989-yamaha-xtz750-74bbc9b0d725-1600.webp"
+          },
+          "image": "/images/1989-yamaha-xtz750-74bbc9b0d725-1600.webp",
+          "match": "approximate",
+          "reviewNote": "XTZ750 Super Ténéré donnée 1989 au Yamaha Communication Plaza par Rainmaker47. Modèle et année déclarés ; marché précis et chaque accessoire/restauration non certifiés. Pas YZE de rallye, XT monocylindre ni XT1200Z ; ne prouve pas la qualification des 195 kg de la notice.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2027-01-01"
+        },
+        "gallery": [],
+        "photoStatus": "approximate",
+        "photoStatusNote": "XTZ750 Super Ténéré donnée 1989 au Yamaha Communication Plaza par Rainmaker47. Modèle et année déclarés ; marché précis et chaque accessoire/restauration non certifiés. Pas YZE de rallye, XT monocylindre ni XT1200Z ; ne prouve pas la qualification des 195 kg de la notice."
+      },
+      "historical_manufacturer": null,
+      "documented_construction": {
+        "year": 1989,
+        "earliest": null,
+        "latest": null,
+        "precision": "exact",
+        "source_ids": [
+          "source-10cdfd97"
+        ],
+        "confidence": "A",
+        "verified": true,
+        "note": "Présence d’un modèle de série ou exemplaire daté documentée pour 1989, pas automatiquement la première fabrication."
+      }
+    },
+    {
+      "id": "1989-bmw-k1",
+      "name": "K1 — exemplaire BMW NA Classic de 1989",
+      "aliases": [
+        "K 1 BMW",
+        "K1 987 seize soupapes",
+        "BMW K1 — exemplaire BMW NA Classic de 1989"
+      ],
+      "manufacturer_id": "manufacturer-b877221d",
+      "brand_id": "brand-b877221d",
+      "origin_country": "Allemagne",
+      "category": "motorcycle",
+      "subcategory": "gasoline",
+      "propulsion": "gasoline",
+      "specializations": [
+        "road"
+      ],
+      "historical_status": "production",
+      "existence_verified": true,
+      "variant": null,
+      "edition": null,
+      "description": "La BMW K1 est documentée en 1989 par un exemplaire de l’ancienne flotte de presse de BMW North America. Son carénage enveloppant et son quatre-cylindres de 987 cm³ à quatre soupapes par cylindre marquent une évolution de la famille K. La date de cet exemplaire est distinguée de la présentation publique antérieure et de la première fabrication exacte.",
+      "dates": {
+        "design_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "patent_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "prototype_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "production_start_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "production_end_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "commercialization_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        }
+      },
+      "technical": {
+        "engine_type": "Quatre cylindres quatre-temps, quatre soupapes par cylindre, injection",
+        "cylinders": 4,
+        "displacement_cc": 987,
+        "power_hp": null,
+        "power_kw": null,
+        "torque_nm": null,
+        "cooling": "Liquide",
+        "transmission": null,
+        "gears": null,
+        "starting": null,
+        "top_speed_kmh": null,
+        "weight_kg": null,
+        "chassis": null,
+        "brakes": null,
+        "length_mm": null,
+        "width_mm": null,
+        "height_mm": null,
+        "wheelbase_mm": null
+      },
+      "production": {
+        "units_built": null,
+        "manufacturing_countries": [],
+        "type": null,
+        "period_note": null,
+        "notes": null
+      },
+      "source_ids": [
+        "source-ba51219",
+        "source-f71efdb4",
+        "source-27269e96",
+        "source-c8ad0286"
+      ],
+      "evidence": [
+        {
+          "id": "evidence-91221621",
+          "field_path": "documented_construction",
+          "value": {
+            "year": 1989,
+            "earliest": null,
+            "latest": null,
+            "precision": "exact"
+          },
+          "source_ids": [
+            "source-ba51219"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-9a18bf62",
+          "field_path": "specializations",
+          "value": [
+            "road"
+          ],
+          "source_ids": [
+            "source-ba51219"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-70206d7f",
+          "field_path": "presentation_date",
+          "value": {
+            "year": 1988,
+            "precision": "exact"
+          },
+          "source_ids": [
+            "source-f71efdb4"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-dcddf29b",
+          "field_path": "technical.displacement_cc",
+          "value": 987,
+          "source_ids": [
+            "source-ba51219"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-c733c454",
+          "field_path": "technical.cylinders",
+          "value": 4,
+          "source_ids": [
+            "source-ba51219"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-74ab38b",
+          "field_path": "technical.engine_type",
+          "value": "Quatre cylindres quatre-temps, quatre soupapes par cylindre, injection",
+          "source_ids": [
+            "source-f71efdb4"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-ad9ed765",
+          "field_path": "technical.cooling",
+          "value": "Liquide",
+          "source_ids": [
+            "source-f71efdb4"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-2b279716",
+          "field_path": "name",
+          "value": "K1 — exemplaire BMW NA Classic de 1989",
+          "source_ids": [
+            "source-ba51219"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-36231032",
+          "field_path": "manufacturer_id",
+          "value": "manufacturer-b877221d",
+          "source_ids": [
+            "source-ba51219"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-749ffc29",
+          "field_path": "origin_country",
+          "value": "Allemagne",
+          "source_ids": [
+            "source-ba51219"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-1f35abcd",
+          "field_path": "existence_verified",
+          "value": true,
+          "source_ids": [
+            "source-ba51219"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-932f3042",
+          "field_path": "historical_status",
+          "value": "production",
+          "source_ids": [
+            "source-ba51219"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-664663a9",
+          "field_path": "category",
+          "value": "motorcycle",
+          "source_ids": [
+            "source-ba51219"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-bdf21700",
+          "field_path": "subcategory",
+          "value": "gasoline",
+          "source_ids": [
+            "source-ba51219"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        },
+        {
+          "id": "evidence-c8c01a49",
+          "field_path": "propulsion",
+          "value": "gasoline",
+          "source_ids": [
+            "source-ba51219"
+          ],
+          "confidence": "B",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-01"
+        }
+      ],
+      "contradictions": [],
+      "justifications": [
+        {
+          "code": "scope_of_specifications",
+          "note": "Musée B : exemplaire 1989 numéro 6365053, quatre cylindres 987 cm³, culasse quatre soupapes et électronique moteur ; 100 hp à 8000 et 570 lb curb conservés ici sans conversion ni généralisation à toutes les homologations. MOTORRAD B complète architecture quatre-temps/liquide et présentation IFMA en 1988, distincte de l’exemplaire 1989 ; son tableau rétrospectif concerne une machine essayée en 1990 (100 PS à 7500, masse 259 kg plein), pas certification de cet exemplaire. Puissance, kW, couple, masse et rapports structurés inconnus avant brochure de marché précise. Pas données K100 deux soupapes/90 hp/LE-Jetronic/Monolever affichées dans une fiche club K1 incohérente. Bornes exactes et premier prototype inconnus ; dessin Racer 1984 ne devient pas date de prototype construit.",
+          "source_ids": [
+            "source-ba51219",
+            "source-f71efdb4"
+          ]
+        }
+      ],
+      "relationships": [],
+      "confidence": {
+        "global": "B",
+        "dates": "B",
+        "technical": "B",
+        "production": "B"
+      },
+      "review": {
+        "status": "verified",
+        "reviewed_at": "2027-01-01",
+        "note": "Validation limitée aux faits renseignés et à l’identité de la version ; valeurs inconnues nulles, sources et dates indépendantes conservées."
+      },
+      "history": [
+        {
+          "at": "2027-01-01",
+          "action": "integrate_1989_1989",
+          "note": "Existence et version documentées avant insertion. Les fiches antérieures ne sont pas réécrites."
+        }
+      ],
+      "legacy": {
+        "id": "1989-bmw-k1",
+        "brand": "BMW",
+        "model": "K1 — exemplaire BMW NA Classic de 1989",
+        "year": null,
+        "endYear": null,
+        "country": "Allemagne",
+        "category": "Vintage",
+        "description": "La BMW K1 est documentée en 1989 par un exemplaire de l’ancienne flotte de presse de BMW North America. Son carénage enveloppant et son quatre-cylindres de 987 cm³ à quatre soupapes par cylindre marquent une évolution de la famille K. La date de cet exemplaire est distinguée de la présentation publique antérieure et de la première fabrication exacte.",
+        "sourcePage": "https://theultimatedrivingmuseum.org/exhibits/motorcycles/k1-bmw-na-classic/",
+        "photo": {
+          "fileTitle": "File:Bike K1 1991.jpg",
+          "pageId": 68624444,
+          "sourceSha1": "9257e47958bcb4d8bd8830a10be87e2e32e872e1",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Bike_K1_1991.jpg/960px-Bike_K1_1991.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Bike_K1_1991.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Bike_K1_1991.jpg",
+          "author": "Jill Frechie",
+          "attribution": "",
+          "creditLine": "Own work",
+          "width": 2997,
+          "height": 1704,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "checkedAt": "2027-01-02T12:35:23.178912+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Bike_K1_1991.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2027-01-02T12:35:23.178912+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1989-bmw-k1-9284f6378e58-480.webp",
+            "800": "/images/1989-bmw-k1-9284f6378e58-800.webp",
+            "1600": "/images/1989-bmw-k1-9284f6378e58-1600.webp"
+          },
+          "image": "/images/1989-bmw-k1-9284f6378e58-1600.webp",
+          "match": "approximate",
+          "reviewNote": "BMW K1 donnée 1991, par Jill Frechie, vue de famille. Autre millésime que l’exemplaire 1989 ; pas sa propre photo ni preuve de ses chiffres. Version originale retenue plutôt que détourage/retouche noBG.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2027-01-01"
+        },
+        "image": "/images/1989-bmw-k1-9284f6378e58-1600.webp",
+        "gallery": [
+          {
+            "fileTitle": "File:BMW K1 Fall 1989.jpg",
+            "pageId": 1896098,
+            "sourceSha1": "e7515092400ccfdf8f433231be3371de144cb4d8",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/BMW_K1_Fall_1989.jpg/960px-BMW_K1_Fall_1989.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/38/BMW_K1_Fall_1989.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:BMW_K1_Fall_1989.jpg",
+            "author": "Adler 71",
+            "attribution": "",
+            "creditLine": "Own work",
+            "width": 1526,
+            "height": 1016,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "Public domain",
+              "url": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+              "shareAlike": false,
+              "attributionRequired": false,
+              "reason": "Domaine public ou CC0 identifié dans extmetadata"
+            },
+            "checkedAt": "2027-01-02T12:35:23.178912+00:00",
+            "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/3/38/BMW_K1_Fall_1989.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "originalImportedAt": "2027-01-02T12:35:23.178912+00:00",
+            "mediaKind": "photo",
+            "local": {
+              "480": "/images/1989-bmw-k1-eadca3a6332c-480.webp",
+              "800": "/images/1989-bmw-k1-eadca3a6332c-800.webp",
+              "1600": "/images/1989-bmw-k1-eadca3a6332c-1600.webp"
+            },
+            "image": "/images/1989-bmw-k1-eadca3a6332c-1600.webp",
+            "match": "approximate",
+            "reviewNote": "K1 photographiée à Francfort, titre daté automne 1989, par Adler 71, domaine public explicite. Illustration de famille ; pas identification de l’exemplaire musée BMW NA numéro 6365053 ni certification de marché/équipement. Aucun droit déduit de l’âge de la photo.",
+            "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+            "reviewedAt": "2027-01-01"
+          }
+        ],
+        "photoStatus": "approximate",
+        "photoStatusNote": "BMW K1 donnée 1991, par Jill Frechie, vue de famille. Autre millésime que l’exemplaire 1989 ; pas sa propre photo ni preuve de ses chiffres. Version originale retenue plutôt que détourage/retouche noBG."
+      },
+      "media": {
+        "photo": {
+          "fileTitle": "File:Bike K1 1991.jpg",
+          "pageId": 68624444,
+          "sourceSha1": "9257e47958bcb4d8bd8830a10be87e2e32e872e1",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Bike_K1_1991.jpg/960px-Bike_K1_1991.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Bike_K1_1991.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Bike_K1_1991.jpg",
+          "author": "Jill Frechie",
+          "attribution": "",
+          "creditLine": "Own work",
+          "width": 2997,
+          "height": 1704,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "checkedAt": "2027-01-02T12:35:23.178912+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Bike_K1_1991.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2027-01-02T12:35:23.178912+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1989-bmw-k1-9284f6378e58-480.webp",
+            "800": "/images/1989-bmw-k1-9284f6378e58-800.webp",
+            "1600": "/images/1989-bmw-k1-9284f6378e58-1600.webp"
+          },
+          "image": "/images/1989-bmw-k1-9284f6378e58-1600.webp",
+          "match": "approximate",
+          "reviewNote": "BMW K1 donnée 1991, par Jill Frechie, vue de famille. Autre millésime que l’exemplaire 1989 ; pas sa propre photo ni preuve de ses chiffres. Version originale retenue plutôt que détourage/retouche noBG.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2027-01-01"
+        },
+        "gallery": [
+          {
+            "fileTitle": "File:BMW K1 Fall 1989.jpg",
+            "pageId": 1896098,
+            "sourceSha1": "e7515092400ccfdf8f433231be3371de144cb4d8",
+            "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/BMW_K1_Fall_1989.jpg/960px-BMW_K1_Fall_1989.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/38/BMW_K1_Fall_1989.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:BMW_K1_Fall_1989.jpg",
+            "author": "Adler 71",
+            "attribution": "",
+            "creditLine": "Own work",
+            "width": 1526,
+            "height": 1016,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "Public domain",
+              "url": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+              "shareAlike": false,
+              "attributionRequired": false,
+              "reason": "Domaine public ou CC0 identifié dans extmetadata"
+            },
+            "checkedAt": "2027-01-02T12:35:23.178912+00:00",
+            "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/3/38/BMW_K1_Fall_1989.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "originalImportedAt": "2027-01-02T12:35:23.178912+00:00",
+            "mediaKind": "photo",
+            "local": {
+              "480": "/images/1989-bmw-k1-eadca3a6332c-480.webp",
+              "800": "/images/1989-bmw-k1-eadca3a6332c-800.webp",
+              "1600": "/images/1989-bmw-k1-eadca3a6332c-1600.webp"
+            },
+            "image": "/images/1989-bmw-k1-eadca3a6332c-1600.webp",
+            "match": "approximate",
+            "reviewNote": "K1 photographiée à Francfort, titre daté automne 1989, par Adler 71, domaine public explicite. Illustration de famille ; pas identification de l’exemplaire musée BMW NA numéro 6365053 ni certification de marché/équipement. Aucun droit déduit de l’âge de la photo.",
+            "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+            "reviewedAt": "2027-01-01"
+          }
+        ],
+        "photoStatus": "approximate",
+        "photoStatusNote": "BMW K1 donnée 1991, par Jill Frechie, vue de famille. Autre millésime que l’exemplaire 1989 ; pas sa propre photo ni preuve de ses chiffres. Version originale retenue plutôt que détourage/retouche noBG."
+      },
+      "historical_manufacturer": null,
+      "documented_construction": {
+        "year": 1989,
+        "earliest": null,
+        "latest": null,
+        "precision": "exact",
+        "source_ids": [
+          "source-ba51219"
+        ],
+        "confidence": "B",
+        "verified": true,
+        "note": "Présence d’un modèle de série ou exemplaire daté documentée pour 1989, pas automatiquement la première fabrication."
+      },
+      "presentation_date": {
+        "year": 1988,
+        "earliest": null,
+        "latest": null,
+        "precision": "exact",
+        "source_ids": [
+          "source-f71efdb4"
+        ],
+        "confidence": "B",
+        "verified": true,
+        "note": "Présentation publique distincte de la date de fabrication de l’exemplaire."
+      }
     }
   ],
   "manufacturers": [
@@ -200574,6 +202636,237 @@
         "1988-yamaha-tdr250:media"
       ],
       "notes": "Droits et identification du fichier, pas une preuve des spécifications mécaniques."
+    },
+    {
+      "id": "source-a232f382",
+      "url": "https://global.honda/jp/news/1989/2890306.html",
+      "title": "Honda — CB-1 NC27 japonaise, annonce 6 mars 1989 et vente 10 mars",
+      "organization": "Honda Motor",
+      "author": null,
+      "published_at": "1989-03-06",
+      "consulted_at": "2027-01-01",
+      "reliability": "A",
+      "type": "archive",
+      "confirmed_fields": [
+        "1989-honda-cb1:documented_construction",
+        "1989-honda-cb1:specializations",
+        "1989-honda-cb1:dates.commercialization_year",
+        "1989-honda-cb1:technical.displacement_cc",
+        "1989-honda-cb1:technical.cylinders",
+        "1989-honda-cb1:technical.engine_type",
+        "1989-honda-cb1:technical.cooling",
+        "1989-honda-cb1:technical.power_hp",
+        "1989-honda-cb1:technical.weight_kg",
+        "1989-honda-cb1:technical.gears",
+        "1989-honda-cb1:technical.starting",
+        "1989-honda-cb1:name",
+        "1989-honda-cb1:manufacturer_id",
+        "1989-honda-cb1:origin_country",
+        "1989-honda-cb1:existence_verified",
+        "1989-honda-cb1:historical_status",
+        "1989-honda-cb1:category",
+        "1989-honda-cb1:subcategory",
+        "1989-honda-cb1:propulsion"
+      ],
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    {
+      "id": "source-b3e618b9",
+      "title": "File:Honda CB-1.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Honda_CB-1.JPG",
+      "author": "JuliusRoch",
+      "organization": "Wikimedia Commons",
+      "published_at": null,
+      "consulted_at": "2027-01-02T12:35:23.178912+00:00",
+      "type": "iconographic",
+      "reliability": "C",
+      "confirmed_fields": [
+        "1989-honda-cb1:media"
+      ],
+      "notes": "Droits et identification du fichier, pas une preuve des spécifications mécaniques."
+    },
+    {
+      "id": "source-3b69a445",
+      "title": "File:CB1.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:CB1.JPG",
+      "author": "Parrotboy8",
+      "organization": "Wikimedia Commons",
+      "published_at": null,
+      "consulted_at": "2027-01-02T12:35:23.178912+00:00",
+      "type": "iconographic",
+      "reliability": "C",
+      "confirmed_fields": [
+        "1989-honda-cb1:media"
+      ],
+      "notes": "Droits et identification du fichier, pas une preuve des spécifications mécaniques."
+    },
+    {
+      "id": "source-b2644fc9",
+      "url": "https://www.globalsuzuki.com/motorcycle/smgs/digital-archive/2_bike/ss4_052.php",
+      "title": "Suzuki Digital Archive — seule section Bandit 400 japonaise de 1989, sans VC",
+      "organization": "Suzuki Motor Corporation",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2027-01-01",
+      "reliability": "A",
+      "type": "archive",
+      "confirmed_fields": [
+        "1989-suzuki-bandit400:documented_construction",
+        "1989-suzuki-bandit400:specializations",
+        "1989-suzuki-bandit400:technical.displacement_cc",
+        "1989-suzuki-bandit400:technical.cylinders",
+        "1989-suzuki-bandit400:technical.engine_type",
+        "1989-suzuki-bandit400:technical.cooling",
+        "1989-suzuki-bandit400:technical.power_hp",
+        "1989-suzuki-bandit400:technical.power_kw",
+        "1989-suzuki-bandit400:technical.torque_nm",
+        "1989-suzuki-bandit400:technical.weight_kg",
+        "1989-suzuki-bandit400:technical.gears",
+        "1989-suzuki-bandit400:name",
+        "1989-suzuki-bandit400:manufacturer_id",
+        "1989-suzuki-bandit400:origin_country",
+        "1989-suzuki-bandit400:existence_verified",
+        "1989-suzuki-bandit400:historical_status",
+        "1989-suzuki-bandit400:category",
+        "1989-suzuki-bandit400:subcategory",
+        "1989-suzuki-bandit400:propulsion"
+      ],
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    {
+      "id": "source-dac4deeb",
+      "title": "File:B4-Amignec1992.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:B4-Amignec1992.jpg",
+      "author": "Amignec",
+      "organization": "Wikimedia Commons",
+      "published_at": null,
+      "consulted_at": "2027-01-02T12:35:23.178912+00:00",
+      "type": "iconographic",
+      "reliability": "C",
+      "confirmed_fields": [
+        "1989-suzuki-bandit400:media"
+      ],
+      "notes": "Droits et identification du fichier, pas une preuve des spécifications mécaniques."
+    },
+    {
+      "id": "source-10cdfd97",
+      "url": "https://global.yamaha-motor.com/showroom/cp/collection/xtz750supertenere/",
+      "title": "Yamaha Communication Plaza — XTZ750 Super Ténéré de série 1989, modèle export",
+      "organization": "Yamaha Motor",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2027-01-01",
+      "reliability": "A",
+      "type": "archive",
+      "confirmed_fields": [
+        "1989-yamaha-xtz750:documented_construction",
+        "1989-yamaha-xtz750:specializations",
+        "1989-yamaha-xtz750:technical.displacement_cc",
+        "1989-yamaha-xtz750:technical.cylinders",
+        "1989-yamaha-xtz750:technical.engine_type",
+        "1989-yamaha-xtz750:technical.cooling",
+        "1989-yamaha-xtz750:technical.power_hp",
+        "1989-yamaha-xtz750:technical.power_kw",
+        "1989-yamaha-xtz750:technical.torque_nm",
+        "1989-yamaha-xtz750:technical.weight_kg",
+        "1989-yamaha-xtz750:name",
+        "1989-yamaha-xtz750:manufacturer_id",
+        "1989-yamaha-xtz750:origin_country",
+        "1989-yamaha-xtz750:existence_verified",
+        "1989-yamaha-xtz750:historical_status",
+        "1989-yamaha-xtz750:category",
+        "1989-yamaha-xtz750:subcategory",
+        "1989-yamaha-xtz750:propulsion"
+      ],
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    {
+      "id": "source-1f62d8bc",
+      "title": "File:1989 Yamaha XTZ750 Super Ténéré.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:1989_Yamaha_XTZ750_Super_T%C3%A9n%C3%A9r%C3%A9.JPG",
+      "author": "Rainmaker47",
+      "organization": "Wikimedia Commons",
+      "published_at": null,
+      "consulted_at": "2027-01-02T12:35:23.178912+00:00",
+      "type": "iconographic",
+      "reliability": "C",
+      "confirmed_fields": [
+        "1989-yamaha-xtz750:media"
+      ],
+      "notes": "Droits et identification du fichier, pas une preuve des spécifications mécaniques."
+    },
+    {
+      "id": "source-ba51219",
+      "url": "https://theultimatedrivingmuseum.org/exhibits/motorcycles/k1-bmw-na-classic/",
+      "title": "The Ultimate Driving Museum — BMW NA Classic K1 de 1989, numéro 6365053",
+      "organization": "BMW CCA Foundation — The Ultimate Driving Museum",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2027-01-01",
+      "reliability": "B",
+      "type": "museum",
+      "confirmed_fields": [
+        "1989-bmw-k1:documented_construction",
+        "1989-bmw-k1:specializations",
+        "1989-bmw-k1:technical.displacement_cc",
+        "1989-bmw-k1:technical.cylinders",
+        "1989-bmw-k1:name",
+        "1989-bmw-k1:manufacturer_id",
+        "1989-bmw-k1:origin_country",
+        "1989-bmw-k1:existence_verified",
+        "1989-bmw-k1:historical_status",
+        "1989-bmw-k1:category",
+        "1989-bmw-k1:subcategory",
+        "1989-bmw-k1:propulsion"
+      ],
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    {
+      "id": "source-f71efdb4",
+      "url": "https://www.motorradonline.de/tourer/impressionen-bmw-k1-und-ploetzlich-bist-du-wer/",
+      "title": "MOTORRAD — Michael Schröder, rétrospective K1 et présentation IFMA antérieure",
+      "organization": "Motor Presse Stuttgart",
+      "author": "Michael Schröder",
+      "published_at": "2004-06-16",
+      "consulted_at": "2027-01-01",
+      "reliability": "B",
+      "type": "specialist_press",
+      "confirmed_fields": [
+        "1989-bmw-k1:presentation_date",
+        "1989-bmw-k1:technical.engine_type",
+        "1989-bmw-k1:technical.cooling"
+      ],
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    {
+      "id": "source-27269e96",
+      "title": "File:Bike K1 1991.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Bike_K1_1991.jpg",
+      "author": "Jill Frechie",
+      "organization": "Wikimedia Commons",
+      "published_at": null,
+      "consulted_at": "2027-01-02T12:35:23.178912+00:00",
+      "type": "iconographic",
+      "reliability": "C",
+      "confirmed_fields": [
+        "1989-bmw-k1:media"
+      ],
+      "notes": "Droits et identification du fichier, pas une preuve des spécifications mécaniques."
+    },
+    {
+      "id": "source-c8ad0286",
+      "title": "File:BMW K1 Fall 1989.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:BMW_K1_Fall_1989.jpg",
+      "author": "Adler 71",
+      "organization": "Wikimedia Commons",
+      "published_at": null,
+      "consulted_at": "2027-01-02T12:35:23.178912+00:00",
+      "type": "iconographic",
+      "reliability": "C",
+      "confirmed_fields": [
+        "1989-bmw-k1:media"
+      ],
+      "notes": "Droits et identification du fichier, pas une preuve des spécifications mécaniques."
     }
   ],
   "redirects": {},
@@ -203933,6 +206226,41 @@
         "construction-1988-1985-bmw-k75c"
       ],
       "note": "Continuités de construction documentées, sans réécrire les fiches antérieures."
+    },
+    {
+      "at": "2027-01-02T12:36:39.176Z",
+      "action": "insert_vehicle",
+      "vehicle_id": "1989-honda-cb1"
+    },
+    {
+      "at": "2027-01-02T12:36:39.239Z",
+      "action": "insert_vehicle",
+      "vehicle_id": "1989-suzuki-bandit400"
+    },
+    {
+      "at": "2027-01-02T12:36:39.303Z",
+      "action": "insert_vehicle",
+      "vehicle_id": "1989-yamaha-xtz750"
+    },
+    {
+      "at": "2027-01-02T12:36:39.361Z",
+      "action": "insert_vehicle",
+      "vehicle_id": "1989-bmw-k1"
+    },
+    {
+      "at": "2027-01-01",
+      "action": "append_research_batch",
+      "batch_id": "historical-1989-v1",
+      "note": "6 références de travail ; les entrées non documentées sont des candidates séparées, pas des véhicules validés."
+    },
+    {
+      "at": "2027-01-01",
+      "action": "append_annual_construction",
+      "attestation_ids": [
+        "construction-1989-1983-bmw-k100",
+        "construction-1989-1985-bmw-k75c"
+      ],
+      "note": "Continuités de construction documentées, sans réécrire les fiches antérieures."
     }
   ],
   "legacy_archive": [
@@ -205169,7 +207497,7 @@
       "photoStatusNote": "Document ancien du projet Butler, daté vers 1885 par Commons ; variante précoce, à distinguer de la construction documentée en 1888."
     }
   ],
-  "catalogue_release": "historical-1988-v1",
+  "catalogue_release": "historical-1989-v1",
   "research_batches": [
     {
       "id": "historical-1890-1900-v1",
@@ -335697,6 +338025,105 @@
           ]
         }
       ]
+    },
+    {
+      "id": "historical-1989-v1",
+      "title": "Inventaire annuel 1989",
+      "start": 1989,
+      "end": 1989,
+      "consulted_at": "2027-01-01",
+      "references": [
+        {
+          "reference": "001",
+          "name": "Honda CB-1 — première version japonaise NC27",
+          "requested_year": "1989",
+          "region": "Japon",
+          "decision": "added",
+          "assessment": "confirmed",
+          "vehicle_id": "1989-honda-cb1",
+          "group": "motorcycle",
+          "note": "La Honda CB-1 est lancée au Japon en mars 1989 comme une sportive dépourvue de carénage. Son quatre-cylindres de 399 cm³ refroidi par liquide est installé dans un cadre tubulaire en acier. Cette NC27 reste distincte de la Type II ultérieure, de la CB400 Super Four et des CB1 de 125 cm³.",
+          "reviewed_at": "2027-01-01",
+          "source_ids": [
+            "source-a232f382"
+          ]
+        },
+        {
+          "reference": "002",
+          "name": "Suzuki Bandit 400 — première génération japonaise",
+          "requested_year": "1989",
+          "region": "Japon",
+          "decision": "added",
+          "assessment": "confirmed",
+          "vehicle_id": "1989-suzuki-bandit400",
+          "group": "motorcycle",
+          "note": "La Suzuki Bandit 400 de 1989 associe un quatre-cylindres de 398 cm³ à un cadre tubulaire apparent. Son dessin arrondi et son moteur refroidi par liquide participent au retour des roadsters japonais. Cette première version à carburateurs se distingue de la Bandit 400V à distribution variable et des autres cylindrées de la famille.",
+          "reviewed_at": "2027-01-01",
+          "source_ids": [
+            "source-b2644fc9"
+          ]
+        },
+        {
+          "reference": "003",
+          "name": "Yamaha XTZ750 Super Ténéré — première génération export",
+          "requested_year": "1989",
+          "region": "Japon",
+          "decision": "added",
+          "assessment": "confirmed",
+          "vehicle_id": "1989-yamaha-xtz750",
+          "group": "motorcycle",
+          "note": "La Yamaha XTZ750 Super Ténéré de 1989 prolonge l’expérience des rallyes dans une grande moto de voyage. Son bicylindre parallèle de 749 cm³ à cinq soupapes par cylindre s’associe à un cadre double berceau en acier. Elle reste distincte des YZE de compétition, des XT monocylindres et de la Super Ténéré 1200 moderne.",
+          "reviewed_at": "2027-01-01",
+          "source_ids": [
+            "source-10cdfd97"
+          ]
+        },
+        {
+          "reference": "004",
+          "name": "BMW K1 — exemplaire BMW NA Classic de 1989",
+          "requested_year": "1989",
+          "region": "Allemagne",
+          "decision": "added",
+          "assessment": "confirmed",
+          "vehicle_id": "1989-bmw-k1",
+          "group": "motorcycle",
+          "note": "La BMW K1 est documentée en 1989 par un exemplaire de l’ancienne flotte de presse de BMW North America. Son carénage enveloppant et son quatre-cylindres de 987 cm³ à quatre soupapes par cylindre marquent une évolution de la famille K. La date de cet exemplaire est distinguée de la présentation publique antérieure et de la première fabrication exacte.",
+          "reviewed_at": "2027-01-01",
+          "source_ids": [
+            "source-ba51219"
+          ]
+        },
+        {
+          "reference": "005",
+          "name": "K100 — première génération nue à deux soupapes",
+          "requested_year": "1989",
+          "region": "Allemagne",
+          "decision": "existing",
+          "assessment": "existing",
+          "vehicle_id": "1983-bmw-k100",
+          "group": "motorcycle",
+          "note": "Période vérifiée 1983–1990 comprenant 1989, sans nouvelle fiche ni caractéristiques initiales projetées.",
+          "reviewed_at": "2027-01-01",
+          "source_ids": [
+            "source-fef80d83"
+          ]
+        },
+        {
+          "reference": "006",
+          "name": "K75C — première version à carénage de phare",
+          "requested_year": "1989",
+          "region": "Allemagne",
+          "decision": "existing",
+          "assessment": "existing",
+          "vehicle_id": "1985-bmw-k75c",
+          "group": "motorcycle",
+          "note": "Période vérifiée 1985–1990 comprenant 1989, sans nouvelle fiche ni caractéristiques initiales projetées.",
+          "reviewed_at": "2027-01-01",
+          "source_ids": [
+            "source-b337fa3c"
+          ]
+        }
+      ]
     }
   ],
   "construction_attestations": [
@@ -346361,6 +348788,60 @@
         "road"
       ],
       "note": "Période vérifiée 1985–1990 comprenant 1988, sans nouvelle fiche ni caractéristiques initiales projetées.",
+      "recorded_at": "2027-01-01"
+    },
+    {
+      "id": "construction-1989-1983-bmw-k100",
+      "vehicle_id": "1983-bmw-k100",
+      "verified": true,
+      "date": {
+        "year": 1989,
+        "earliest": null,
+        "latest": null,
+        "precision": "exact",
+        "source_ids": [
+          "source-fef80d83"
+        ],
+        "confidence": "B",
+        "verified": true,
+        "note": "Période vérifiée 1983–1990 comprenant 1989, sans nouvelle fiche ni caractéristiques initiales projetées."
+      },
+      "source_ids": [
+        "source-fef80d83"
+      ],
+      "confidence": "B",
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "Période vérifiée 1983–1990 comprenant 1989, sans nouvelle fiche ni caractéristiques initiales projetées.",
+      "recorded_at": "2027-01-01"
+    },
+    {
+      "id": "construction-1989-1985-bmw-k75c",
+      "vehicle_id": "1985-bmw-k75c",
+      "verified": true,
+      "date": {
+        "year": 1989,
+        "earliest": null,
+        "latest": null,
+        "precision": "exact",
+        "source_ids": [
+          "source-b337fa3c"
+        ],
+        "confidence": "B",
+        "verified": true,
+        "note": "Période vérifiée 1985–1990 comprenant 1989, sans nouvelle fiche ni caractéristiques initiales projetées."
+      },
+      "source_ids": [
+        "source-b337fa3c"
+      ],
+      "confidence": "B",
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "Période vérifiée 1985–1990 comprenant 1989, sans nouvelle fiche ni caractéristiques initiales projetées.",
       "recorded_at": "2027-01-01"
     }
   ]
