@@ -2,6 +2,12 @@
 
 Ce journal décrit les livraisons du dépôt. Les dates sont celles des changements logiciels, pas les années de construction des motos. Les sources, décisions par modèle et validations historiques restent dans [le journal des inventaires](docs/INVENTORY-CHANGES.md), les [rapports annuels](docs/inventories/) et [CONTEXT.md](CONTEXT.md).
 
+## 2027-01-02 — Lot 1990
+
+- **Honda NSR250R, Suzuki VX800, Yamaha R1-Z, Kawasaki ZZR1100** ; 6 photos créditées, 18 WebP, 2 continuités et 437 véhicules.
+- **512 tests JavaScript + cinq Python**, 77 modules sans double comptage du test ciblé. Build et restitution intégrale de **8 171 020 octets**, 4 parties précachées, maximum **2 322 284 octets** sous 6 Mio par ressource. Métadonnées v1.1.0 / 437 motos. Pas de nouvelle recette navigateur/mobile/Lighthouse ni score annoncé.
+- **1989 commité et poussé sur main dans [938ec5e](https://github.com/nouhailler/motopedior/commit/938ec5e) avant 1990**. Ajouts **1990, initialement locaux, inclus dans la livraison Git avant 1991**. Aucun déploiement annoncé. [Rapport](docs/inventories/1990.md).
+
 ## 2027-01-01 — Lot 1989
 
 - **Honda CB-1, Suzuki Bandit 400, Yamaha XTZ750 Super Ténéré, BMW K1** ; 6 photos créditées, 18 WebP, 2 continuités et 433 véhicules.

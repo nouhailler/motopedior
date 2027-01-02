@@ -310,3 +310,8 @@ Honda Africa Twin XRV650, Honda Gold Wing GL1500, Suzuki RGV250 Gamma et Yamaha 
 ## 1989 — 1er janvier 2027
 
 Honda CB-1, Suzuki Bandit 400, Yamaha XTZ750 Super Ténéré, BMW K1 ; 6 photos créditées, 2 continuités, 433 véhicules. Snapshot 429, test 1988 figé ; anciens modèles/sources/médias et pistes préservés. **506 tests JavaScript + cinq Python**, 76 modules sans double comptage du test ciblé. Build et restitution intégrale de **8 103 132 octets**, 4 parties précachées, maximum **2 322 284 octets** sous 6 Mio par ressource. Métadonnées v1.1.0 / 433 motos. Pas de nouvelle recette navigateur/mobile/Lighthouse ni score annoncé. **1988 commité et poussé sur main dans [8039a2d](https://github.com/nouhailler/motopedior/commit/8039a2d) avant 1989**. Ajouts **1989, initialement locaux, inclus dans la livraison Git avant 1990**. Aucun déploiement annoncé. [Rapport](inventories/1989.md).
+
+
+## 1990 — 2 janvier 2027
+
+Honda NSR250R, Suzuki VX800, Yamaha R1-Z, Kawasaki ZZR1100 ; 6 photos créditées, 2 continuités, 437 véhicules. Snapshot 433, test 1989 figé ; anciens modèles/sources/médias et pistes préservés. **512 tests JavaScript + cinq Python**, 77 modules sans double comptage du test ciblé. Build et restitution intégrale de **8 171 020 octets**, 4 parties précachées, maximum **2 322 284 octets** sous 6 Mio par ressource. Métadonnées v1.1.0 / 437 motos. Pas de nouvelle recette navigateur/mobile/Lighthouse ni score annoncé. **1989 commité et poussé sur main dans [938ec5e](https://github.com/nouhailler/motopedior/commit/938ec5e) avant 1990**. Ajouts **1990, initialement locaux, inclus dans la livraison Git avant 1991**. Aucun déploiement annoncé. [Rapport](inventories/1990.md).

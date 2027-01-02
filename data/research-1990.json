@@ -1,0 +1,99 @@
+{
+  "id": "historical-1990-v1",
+  "title": "Inventaire annuel 1990",
+  "start": 1990,
+  "end": 1990,
+  "consulted_at": "2027-01-02",
+  "references": [
+    {
+      "reference": "001",
+      "name": "Honda NSR250R — MC21 standard japonaise de 1990",
+      "requested_year": "1990",
+      "region": "Japon",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1990-honda-nsr250r",
+      "group": "motorcycle",
+      "source_keys": [
+        "nsr250r"
+      ],
+      "note": "La Honda NSR250R MC21 de 1990 associe un V-twin deux-temps de 249 cm³ à un cadre aluminium. Son bras oscillant en forme d’aile et sa gestion PGM-III participent à l’identité de cette génération routière. La version standard à embrayage humide reste distincte des SP, SE et des NSR250 de Grand Prix.",
+      "reviewed_at": "2027-01-02"
+    },
+    {
+      "reference": "002",
+      "name": "Suzuki VX800 — première version documentée par Suzuki",
+      "requested_year": "1990",
+      "region": "Japon",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1990-suzuki-vx800",
+      "group": "motorcycle",
+      "source_keys": [
+        "vx800"
+      ],
+      "note": "La Suzuki VX800 de 1990 associe une présentation de roadster à un V-twin de 805 cm³. Malgré ses ailettes apparentes, son moteur est refroidi par liquide et entraîne la roue arrière par arbre. Elle reste distincte des customs Intruder dont certaines architectures sont apparentées.",
+      "reviewed_at": "2027-01-02"
+    },
+    {
+      "reference": "003",
+      "name": "Yamaha R1-Z — première génération deux-temps",
+      "requested_year": "1990",
+      "region": "Japon",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1990-yamaha-r1z",
+      "group": "motorcycle",
+      "source_keys": [
+        "r1z"
+      ],
+      "note": "La Yamaha R1-Z de 1990 propose une silhouette dépouillée autour d’un bicylindre deux-temps de 249 cm³. Son cadre treillis et ses deux silencieux du côté droit la distinguent des sportives carénées. Elle ne doit pas être confondue avec la YZF-R1 à quatre cylindres apparue plus tard.",
+      "reviewed_at": "2027-01-02"
+    },
+    {
+      "reference": "004",
+      "name": "Kawasaki ZZR1100 — première génération C / Ninja ZX-11",
+      "requested_year": "1990",
+      "region": "Japon",
+      "decision": "added",
+      "assessment": "confirmed",
+      "vehicle_id": "1990-kawasaki-zzr1100",
+      "group": "motorcycle",
+      "source_keys": [
+        "zzr1100"
+      ],
+      "note": "La Kawasaki ZZR1100 apparaît en 1990 comme une grande sportive de route à carénage intégral. Son quatre-cylindres de 1052 cm³ refroidi par liquide est associé à une admission Ram-Air. La première famille C reste distincte de l’évolution D, de la ZZR1200 et de la ZZR1400.",
+      "reviewed_at": "2027-01-02"
+    },
+    {
+      "reference": "005",
+      "name": "K100 — première génération nue à deux soupapes",
+      "requested_year": "1990",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1983-bmw-k100",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-fef80d83"
+      ],
+      "note": "Période vérifiée 1983–1990 comprenant 1990, sans nouvelle fiche ni caractéristiques initiales projetées.",
+      "reviewed_at": "2027-01-02"
+    },
+    {
+      "reference": "006",
+      "name": "K75C — première version à carénage de phare",
+      "requested_year": "1990",
+      "region": "Allemagne",
+      "decision": "existing",
+      "assessment": "existing",
+      "vehicle_id": "1985-bmw-k75c",
+      "group": "motorcycle",
+      "source_keys": [
+        "continued-source-b337fa3c"
+      ],
+      "note": "Période vérifiée 1985–1990 comprenant 1990, sans nouvelle fiche ni caractéristiques initiales projetées.",
+      "reviewed_at": "2027-01-02"
+    }
+  ]
+}

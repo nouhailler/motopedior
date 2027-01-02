@@ -178356,6 +178356,2049 @@
         "verified": true,
         "note": "Présentation publique distincte de la date de fabrication de l’exemplaire."
       }
+    },
+    {
+      "id": "1990-honda-nsr250r",
+      "name": "NSR250R — MC21 standard japonaise de 1990",
+      "aliases": [
+        "NSR250R MC21",
+        "NSR 250 R 1990",
+        "Honda NSR250R — MC21 standard japonaise de 1990"
+      ],
+      "manufacturer_id": "manufacturer-bb251b59",
+      "brand_id": "brand-bb251b59",
+      "origin_country": "Japon",
+      "category": "motorcycle",
+      "subcategory": "gasoline",
+      "propulsion": "gasoline",
+      "specializations": [
+        "road"
+      ],
+      "historical_status": "production",
+      "existence_verified": true,
+      "variant": null,
+      "edition": null,
+      "description": "La Honda NSR250R MC21 de 1990 associe un V-twin deux-temps de 249 cm³ à un cadre aluminium. Son bras oscillant en forme d’aile et sa gestion PGM-III participent à l’identité de cette génération routière. La version standard à embrayage humide reste distincte des SP, SE et des NSR250 de Grand Prix.",
+      "dates": {
+        "design_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "patent_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "prototype_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "production_start_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "production_end_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "commercialization_year": {
+          "year": 1990,
+          "earliest": null,
+          "latest": null,
+          "precision": "exact",
+          "source_ids": [
+            "source-32468c04"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "Date de commercialisation indépendante de la construction de cet exemplaire."
+        }
+      },
+      "technical": {
+        "engine_type": "V-twin à 90° deux-temps à carburateurs, PGM-III",
+        "cylinders": 2,
+        "displacement_cc": 249,
+        "power_hp": 45,
+        "power_kw": null,
+        "torque_nm": null,
+        "cooling": "Liquide",
+        "transmission": null,
+        "gears": 6,
+        "starting": "Kick",
+        "top_speed_kmh": null,
+        "weight_kg": 132,
+        "chassis": null,
+        "brakes": null,
+        "length_mm": null,
+        "width_mm": null,
+        "height_mm": null,
+        "wheelbase_mm": null
+      },
+      "production": {
+        "units_built": null,
+        "manufacturing_countries": [],
+        "type": null,
+        "period_note": null,
+        "notes": null
+      },
+      "source_ids": [
+        "source-32468c04",
+        "source-a296c577",
+        "source-dabb9e68"
+      ],
+      "evidence": [
+        {
+          "id": "evidence-e2f4e811",
+          "field_path": "documented_construction",
+          "value": {
+            "year": 1990,
+            "earliest": null,
+            "latest": null,
+            "precision": "exact"
+          },
+          "source_ids": [
+            "source-32468c04"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-02"
+        },
+        {
+          "id": "evidence-181faa5c",
+          "field_path": "specializations",
+          "value": [
+            "road"
+          ],
+          "source_ids": [
+            "source-32468c04"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-02"
+        },
+        {
+          "id": "evidence-68b42e10",
+          "field_path": "dates.commercialization_year",
+          "value": {
+            "year": 1990,
+            "precision": "exact"
+          },
+          "source_ids": [
+            "source-32468c04"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-02"
+        },
+        {
+          "id": "evidence-e77dc8b6",
+          "field_path": "technical.displacement_cc",
+          "value": 249,
+          "source_ids": [
+            "source-32468c04"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-02"
+        },
+        {
+          "id": "evidence-f768dd0c",
+          "field_path": "technical.cylinders",
+          "value": 2,
+          "source_ids": [
+            "source-32468c04"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-02"
+        },
+        {
+          "id": "evidence-610c2565",
+          "field_path": "technical.engine_type",
+          "value": "V-twin à 90° deux-temps à carburateurs, PGM-III",
+          "source_ids": [
+            "source-32468c04"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-02"
+        },
+        {
+          "id": "evidence-4d421a93",
+          "field_path": "technical.cooling",
+          "value": "Liquide",
+          "source_ids": [
+            "source-32468c04"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-02"
+        },
+        {
+          "id": "evidence-21c064f4",
+          "field_path": "technical.power_hp",
+          "value": 45,
+          "source_ids": [
+            "source-32468c04"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-02"
+        },
+        {
+          "id": "evidence-ed0c170",
+          "field_path": "technical.weight_kg",
+          "value": 132,
+          "source_ids": [
+            "source-32468c04"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-02"
+        },
+        {
+          "id": "evidence-3491f6af",
+          "field_path": "technical.gears",
+          "value": 6,
+          "source_ids": [
+            "source-32468c04"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-02"
+        },
+        {
+          "id": "evidence-687f916f",
+          "field_path": "technical.starting",
+          "value": "Kick",
+          "source_ids": [
+            "source-32468c04"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-02"
+        },
+        {
+          "id": "evidence-83359037",
+          "field_path": "name",
+          "value": "NSR250R — MC21 standard japonaise de 1990",
+          "source_ids": [
+            "source-32468c04"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-02"
+        },
+        {
+          "id": "evidence-ac8b9ea3",
+          "field_path": "manufacturer_id",
+          "value": "manufacturer-bb251b59",
+          "source_ids": [
+            "source-32468c04"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-02"
+        },
+        {
+          "id": "evidence-3988750d",
+          "field_path": "origin_country",
+          "value": "Japon",
+          "source_ids": [
+            "source-32468c04"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-02"
+        },
+        {
+          "id": "evidence-d0c2b5ef",
+          "field_path": "existence_verified",
+          "value": true,
+          "source_ids": [
+            "source-32468c04"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-02"
+        },
+        {
+          "id": "evidence-69d75e00",
+          "field_path": "historical_status",
+          "value": "production",
+          "source_ids": [
+            "source-32468c04"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-02"
+        },
+        {
+          "id": "evidence-f04d16df",
+          "field_path": "category",
+          "value": "motorcycle",
+          "source_ids": [
+            "source-32468c04"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-02"
+        },
+        {
+          "id": "evidence-c1c97e6",
+          "field_path": "subcategory",
+          "value": "gasoline",
+          "source_ids": [
+            "source-32468c04"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-02"
+        },
+        {
+          "id": "evidence-47add33f",
+          "field_path": "propulsion",
+          "value": "gasoline",
+          "source_ids": [
+            "source-32468c04"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-02"
+        }
+      ],
+      "contradictions": [],
+      "justifications": [
+        {
+          "code": "scope_of_specifications",
+          "note": "Communiqué japonais 19 janvier, vente 13 février 1990 : MC21 standard, moteur MC16E 249 cm³ V2 90° deux-temps à liquide, carburateurs TA22/gestion PGM-III, 45 PS à 9500, six rapports, kick, embrayage HUMIDE, 132 kg À SEC contre 151 kg véhicule. Couple 3,7 kg-m à 8500 non converti et kW inconnus. Ne pas lire PGM-III comme injection. Pas MC16/MC18 antérieures, SP 1990 à embrayage sec/roues magnésium, SE 1991, MC28 à monobras/carte PGM-IV ou moto NSR250 GP. Premier prototype et bornes exactes de fabrication inconnus.",
+          "source_ids": [
+            "source-32468c04"
+          ]
+        }
+      ],
+      "relationships": [],
+      "confidence": {
+        "global": "A",
+        "dates": "A",
+        "technical": "A",
+        "production": "A"
+      },
+      "review": {
+        "status": "verified",
+        "reviewed_at": "2027-01-02",
+        "note": "Validation limitée aux faits renseignés et à l’identité de la version ; valeurs inconnues nulles, sources et dates indépendantes conservées."
+      },
+      "history": [
+        {
+          "at": "2027-01-02",
+          "action": "integrate_1990_1990",
+          "note": "Existence et version documentées avant insertion. Les fiches antérieures ne sont pas réécrites."
+        }
+      ],
+      "legacy": {
+        "id": "1990-honda-nsr250r",
+        "brand": "Honda",
+        "model": "NSR250R — MC21 standard japonaise de 1990",
+        "year": null,
+        "endYear": null,
+        "country": "Japon",
+        "category": "Vintage",
+        "description": "La Honda NSR250R MC21 de 1990 associe un V-twin deux-temps de 249 cm³ à un cadre aluminium. Son bras oscillant en forme d’aile et sa gestion PGM-III participent à l’identité de cette génération routière. La version standard à embrayage humide reste distincte des SP, SE et des NSR250 de Grand Prix.",
+        "sourcePage": "https://global.honda/jp/news/1990/2900119.html",
+        "photo": {
+          "fileTitle": "File:1991年式 NSR250R SE.JPG",
+          "pageId": 30255642,
+          "sourceSha1": "e10bc3e8ddd723cf78413368705e55aa96ac260f",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/1991%E5%B9%B4%E5%BC%8F_NSR250R_SE.JPG/960px-1991%E5%B9%B4%E5%BC%8F_NSR250R_SE.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/15/1991%E5%B9%B4%E5%BC%8F_NSR250R_SE.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:1991%E5%B9%B4%E5%BC%8F_NSR250R_SE.JPG",
+          "author": "Y Sekiai",
+          "attribution": "",
+          "creditLine": "Own work",
+          "width": 1920,
+          "height": 1080,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "checkedAt": "2027-01-02T12:42:30.384243+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/1/15/1991%E5%B9%B4%E5%BC%8F_NSR250R_SE.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2027-01-02T12:42:30.384243+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1990-honda-nsr250r-0639cdf365b7-480.webp",
+            "800": "/images/1990-honda-nsr250r-0639cdf365b7-800.webp",
+            "1600": "/images/1990-honda-nsr250r-0639cdf365b7-1600.webp"
+          },
+          "image": "/images/1990-honda-nsr250r-0639cdf365b7-1600.webp",
+          "match": "approximate",
+          "reviewNote": "NSR250R MC21 SE donnée 1991 par Y Sekiai. Vue de la même génération routière mais version SE à embrayage sec et autre année : ne représente pas les équipements de la standard japonaise 1990 à embrayage humide. Pas MC18, MC28 ou NSR250 de Grand Prix.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2027-01-02"
+        },
+        "image": "/images/1990-honda-nsr250r-0639cdf365b7-1600.webp",
+        "gallery": [
+          {
+            "fileTitle": "File:MC21.jpg",
+            "pageId": 5261536,
+            "sourceSha1": "3273bfab9c9be131b2e314a6367d6eb9fa2b7215",
+            "thumbnailUrl": "https://upload.wikimedia.org/wikipedia/commons/0/04/MC21.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/04/MC21.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:MC21.jpg",
+            "author": "mekadon3xvtzr",
+            "attribution": "",
+            "creditLine": "自己撮影",
+            "width": 692,
+            "height": 519,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY-SA 3.0",
+              "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+              "shareAlike": true,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "checkedAt": "2027-01-02T12:42:30.384243+00:00",
+            "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/0/04/MC21.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "originalImportedAt": "2027-01-02T12:42:30.384243+00:00",
+            "mediaKind": "photo",
+            "local": {
+              "480": "/images/1990-honda-nsr250r-4fbe96ae3627-480.webp",
+              "800": "/images/1990-honda-nsr250r-4fbe96ae3627-800.webp",
+              "1600": "/images/1990-honda-nsr250r-4fbe96ae3627-1600.webp"
+            },
+            "image": "/images/1990-honda-nsr250r-4fbe96ae3627-1600.webp",
+            "match": "approximate",
+            "reviewNote": "NSR250R MC21 par mekadon3xvtzr. Décoration Pentax, échappement et accessoires adaptés visibles ; sous-version et année non certifiées, pas garantie d’une standard japonaise 1990. Original limité à 692 × 519 px, sans agrandissement.",
+            "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+            "reviewedAt": "2027-01-02"
+          }
+        ],
+        "photoStatus": "approximate",
+        "photoStatusNote": "NSR250R MC21 SE donnée 1991 par Y Sekiai. Vue de la même génération routière mais version SE à embrayage sec et autre année : ne représente pas les équipements de la standard japonaise 1990 à embrayage humide. Pas MC18, MC28 ou NSR250 de Grand Prix."
+      },
+      "media": {
+        "photo": {
+          "fileTitle": "File:1991年式 NSR250R SE.JPG",
+          "pageId": 30255642,
+          "sourceSha1": "e10bc3e8ddd723cf78413368705e55aa96ac260f",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/1991%E5%B9%B4%E5%BC%8F_NSR250R_SE.JPG/960px-1991%E5%B9%B4%E5%BC%8F_NSR250R_SE.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/15/1991%E5%B9%B4%E5%BC%8F_NSR250R_SE.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:1991%E5%B9%B4%E5%BC%8F_NSR250R_SE.JPG",
+          "author": "Y Sekiai",
+          "attribution": "",
+          "creditLine": "Own work",
+          "width": 1920,
+          "height": 1080,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "checkedAt": "2027-01-02T12:42:30.384243+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/1/15/1991%E5%B9%B4%E5%BC%8F_NSR250R_SE.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2027-01-02T12:42:30.384243+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1990-honda-nsr250r-0639cdf365b7-480.webp",
+            "800": "/images/1990-honda-nsr250r-0639cdf365b7-800.webp",
+            "1600": "/images/1990-honda-nsr250r-0639cdf365b7-1600.webp"
+          },
+          "image": "/images/1990-honda-nsr250r-0639cdf365b7-1600.webp",
+          "match": "approximate",
+          "reviewNote": "NSR250R MC21 SE donnée 1991 par Y Sekiai. Vue de la même génération routière mais version SE à embrayage sec et autre année : ne représente pas les équipements de la standard japonaise 1990 à embrayage humide. Pas MC18, MC28 ou NSR250 de Grand Prix.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2027-01-02"
+        },
+        "gallery": [
+          {
+            "fileTitle": "File:MC21.jpg",
+            "pageId": 5261536,
+            "sourceSha1": "3273bfab9c9be131b2e314a6367d6eb9fa2b7215",
+            "thumbnailUrl": "https://upload.wikimedia.org/wikipedia/commons/0/04/MC21.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/04/MC21.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:MC21.jpg",
+            "author": "mekadon3xvtzr",
+            "attribution": "",
+            "creditLine": "自己撮影",
+            "width": 692,
+            "height": 519,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "CC BY-SA 3.0",
+              "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+              "shareAlike": true,
+              "attributionRequired": true,
+              "reason": "Licence et auteur identifiés dans extmetadata"
+            },
+            "checkedAt": "2027-01-02T12:42:30.384243+00:00",
+            "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/0/04/MC21.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "originalImportedAt": "2027-01-02T12:42:30.384243+00:00",
+            "mediaKind": "photo",
+            "local": {
+              "480": "/images/1990-honda-nsr250r-4fbe96ae3627-480.webp",
+              "800": "/images/1990-honda-nsr250r-4fbe96ae3627-800.webp",
+              "1600": "/images/1990-honda-nsr250r-4fbe96ae3627-1600.webp"
+            },
+            "image": "/images/1990-honda-nsr250r-4fbe96ae3627-1600.webp",
+            "match": "approximate",
+            "reviewNote": "NSR250R MC21 par mekadon3xvtzr. Décoration Pentax, échappement et accessoires adaptés visibles ; sous-version et année non certifiées, pas garantie d’une standard japonaise 1990. Original limité à 692 × 519 px, sans agrandissement.",
+            "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+            "reviewedAt": "2027-01-02"
+          }
+        ],
+        "photoStatus": "approximate",
+        "photoStatusNote": "NSR250R MC21 SE donnée 1991 par Y Sekiai. Vue de la même génération routière mais version SE à embrayage sec et autre année : ne représente pas les équipements de la standard japonaise 1990 à embrayage humide. Pas MC18, MC28 ou NSR250 de Grand Prix."
+      },
+      "historical_manufacturer": null,
+      "documented_construction": {
+        "year": 1990,
+        "earliest": null,
+        "latest": null,
+        "precision": "exact",
+        "source_ids": [
+          "source-32468c04"
+        ],
+        "confidence": "A",
+        "verified": true,
+        "note": "Modèle de série documenté pour 1990 ; première construction, commercialisation et photo restent distinctes."
+      }
+    },
+    {
+      "id": "1990-suzuki-vx800",
+      "name": "VX800 — première version documentée par Suzuki",
+      "aliases": [
+        "VX 800",
+        "VX800 1990",
+        "Suzuki VX800 — première version documentée par Suzuki"
+      ],
+      "manufacturer_id": "manufacturer-61894fc0",
+      "brand_id": "brand-61894fc0",
+      "origin_country": "Japon",
+      "category": "motorcycle",
+      "subcategory": "gasoline",
+      "propulsion": "gasoline",
+      "specializations": [
+        "road"
+      ],
+      "historical_status": "production",
+      "existence_verified": true,
+      "variant": null,
+      "edition": null,
+      "description": "La Suzuki VX800 de 1990 associe une présentation de roadster à un V-twin de 805 cm³. Malgré ses ailettes apparentes, son moteur est refroidi par liquide et entraîne la roue arrière par arbre. Elle reste distincte des customs Intruder dont certaines architectures sont apparentées.",
+      "dates": {
+        "design_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "patent_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "prototype_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "production_start_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "production_end_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "commercialization_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        }
+      },
+      "technical": {
+        "engine_type": "V-twin quatre-temps SOHC",
+        "cylinders": 2,
+        "displacement_cc": 805,
+        "power_hp": 57,
+        "power_kw": 41.9,
+        "torque_nm": 68.6,
+        "cooling": "Liquide",
+        "transmission": null,
+        "gears": 5,
+        "starting": null,
+        "top_speed_kmh": null,
+        "weight_kg": 213,
+        "chassis": null,
+        "brakes": null,
+        "length_mm": null,
+        "width_mm": null,
+        "height_mm": null,
+        "wheelbase_mm": null
+      },
+      "production": {
+        "units_built": null,
+        "manufacturing_countries": [],
+        "type": null,
+        "period_note": null,
+        "notes": null
+      },
+      "source_ids": [
+        "source-20ccb4bd",
+        "source-70d6bdab"
+      ],
+      "evidence": [
+        {
+          "id": "evidence-c302f416",
+          "field_path": "documented_construction",
+          "value": {
+            "year": 1990,
+            "earliest": null,
+            "latest": null,
+            "precision": "exact"
+          },
+          "source_ids": [
+            "source-20ccb4bd"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-02"
+        },
+        {
+          "id": "evidence-7461709",
+          "field_path": "specializations",
+          "value": [
+            "road"
+          ],
+          "source_ids": [
+            "source-20ccb4bd"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-02"
+        },
+        {
+          "id": "evidence-6212e3ab",
+          "field_path": "technical.displacement_cc",
+          "value": 805,
+          "source_ids": [
+            "source-20ccb4bd"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-02"
+        },
+        {
+          "id": "evidence-8a8fbd93",
+          "field_path": "technical.cylinders",
+          "value": 2,
+          "source_ids": [
+            "source-20ccb4bd"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-02"
+        },
+        {
+          "id": "evidence-d90d02c7",
+          "field_path": "technical.engine_type",
+          "value": "V-twin quatre-temps SOHC",
+          "source_ids": [
+            "source-20ccb4bd"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-02"
+        },
+        {
+          "id": "evidence-402e9a08",
+          "field_path": "technical.cooling",
+          "value": "Liquide",
+          "source_ids": [
+            "source-20ccb4bd"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-02"
+        },
+        {
+          "id": "evidence-d27545cc",
+          "field_path": "technical.power_hp",
+          "value": 57,
+          "source_ids": [
+            "source-20ccb4bd"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-02"
+        },
+        {
+          "id": "evidence-7dbbc3b8",
+          "field_path": "technical.power_kw",
+          "value": 41.9,
+          "source_ids": [
+            "source-20ccb4bd"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-02"
+        },
+        {
+          "id": "evidence-38ac8182",
+          "field_path": "technical.torque_nm",
+          "value": 68.6,
+          "source_ids": [
+            "source-20ccb4bd"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-02"
+        },
+        {
+          "id": "evidence-5c5c0177",
+          "field_path": "technical.weight_kg",
+          "value": 213,
+          "source_ids": [
+            "source-20ccb4bd"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-02"
+        },
+        {
+          "id": "evidence-3f29719d",
+          "field_path": "technical.gears",
+          "value": 5,
+          "source_ids": [
+            "source-20ccb4bd"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-02"
+        },
+        {
+          "id": "evidence-e33facdf",
+          "field_path": "name",
+          "value": "VX800 — première version documentée par Suzuki",
+          "source_ids": [
+            "source-20ccb4bd"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-02"
+        },
+        {
+          "id": "evidence-a0f35925",
+          "field_path": "manufacturer_id",
+          "value": "manufacturer-61894fc0",
+          "source_ids": [
+            "source-20ccb4bd"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-02"
+        },
+        {
+          "id": "evidence-269be254",
+          "field_path": "origin_country",
+          "value": "Japon",
+          "source_ids": [
+            "source-20ccb4bd"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-02"
+        },
+        {
+          "id": "evidence-610eb67c",
+          "field_path": "existence_verified",
+          "value": true,
+          "source_ids": [
+            "source-20ccb4bd"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-02"
+        },
+        {
+          "id": "evidence-2153ee9",
+          "field_path": "historical_status",
+          "value": "production",
+          "source_ids": [
+            "source-20ccb4bd"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-02"
+        },
+        {
+          "id": "evidence-5a8983b4",
+          "field_path": "category",
+          "value": "motorcycle",
+          "source_ids": [
+            "source-20ccb4bd"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-02"
+        },
+        {
+          "id": "evidence-d9fd67cf",
+          "field_path": "subcategory",
+          "value": "gasoline",
+          "source_ids": [
+            "source-20ccb4bd"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-02"
+        },
+        {
+          "id": "evidence-143fd7cc",
+          "field_path": "propulsion",
+          "value": "gasoline",
+          "source_ids": [
+            "source-20ccb4bd"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-02"
+        }
+      ],
+      "contradictions": [],
+      "justifications": [
+        {
+          "code": "scope_of_specifications",
+          "note": "Archive 1990 : cylindrée réelle 805 cm³, V2 quatre-temps SOHC à liquide malgré ailettes décoratives, 57 PS/41,9 kW à 6500, 68,6 Nm à 4500, 213 kg À SEC et cinq rapports, transmission finale par arbre. Valeurs du tableau de l’archive japonaise, pas chiffres universels de tous les marchés. Ne pas copier puissance export, moteur Intruder/VS ou refroidissement à air déduit de l’aspect. Premier prototype, jour de vente et bornes exactes inconnus.",
+          "source_ids": [
+            "source-20ccb4bd"
+          ]
+        }
+      ],
+      "relationships": [],
+      "confidence": {
+        "global": "A",
+        "dates": "A",
+        "technical": "A",
+        "production": "A"
+      },
+      "review": {
+        "status": "verified",
+        "reviewed_at": "2027-01-02",
+        "note": "Validation limitée aux faits renseignés et à l’identité de la version ; valeurs inconnues nulles, sources et dates indépendantes conservées."
+      },
+      "history": [
+        {
+          "at": "2027-01-02",
+          "action": "integrate_1990_1990",
+          "note": "Existence et version documentées avant insertion. Les fiches antérieures ne sont pas réécrites."
+        }
+      ],
+      "legacy": {
+        "id": "1990-suzuki-vx800",
+        "brand": "Suzuki",
+        "model": "VX800 — première version documentée par Suzuki",
+        "year": null,
+        "endYear": null,
+        "country": "Japon",
+        "category": "Vintage",
+        "description": "La Suzuki VX800 de 1990 associe une présentation de roadster à un V-twin de 805 cm³. Malgré ses ailettes apparentes, son moteur est refroidi par liquide et entraîne la roue arrière par arbre. Elle reste distincte des customs Intruder dont certaines architectures sont apparentées.",
+        "sourcePage": "https://www.globalsuzuki.com/motorcycle/smgs/digital-archive/2_bike/ss4_038.php",
+        "photo": {
+          "fileTitle": "File:VX800-01.jpg",
+          "pageId": 1321430,
+          "sourceSha1": "d7a78ccb0daf6ed0879a85cd85842cd95e8dd7ad",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/VX800-01.jpg/960px-VX800-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1e/VX800-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:VX800-01.jpg",
+          "author": "Shotgun",
+          "attribution": "",
+          "creditLine": "Own photo work",
+          "width": 1024,
+          "height": 768,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "checkedAt": "2027-01-02T12:42:30.384243+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1e/VX800-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2027-01-02T12:42:30.384243+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1990-suzuki-vx800-82d36fa5a540-480.webp",
+            "800": "/images/1990-suzuki-vx800-82d36fa5a540-800.webp",
+            "1600": "/images/1990-suzuki-vx800-82d36fa5a540-1600.webp"
+          },
+          "image": "/images/1990-suzuki-vx800-82d36fa5a540-1600.webp",
+          "match": "approximate",
+          "reviewNote": "Suzuki VX800 par Shotgun, vue latérale du V-twin à transmission par arbre. Millésime, marché et état de chaque équipement non certifiés ; illustration de famille, pas preuve du tableau japonais 1990. Original 1024 × 768 px, sans agrandissement.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2027-01-02"
+        },
+        "image": "/images/1990-suzuki-vx800-82d36fa5a540-1600.webp",
+        "gallery": [],
+        "photoStatus": "approximate",
+        "photoStatusNote": "Suzuki VX800 par Shotgun, vue latérale du V-twin à transmission par arbre. Millésime, marché et état de chaque équipement non certifiés ; illustration de famille, pas preuve du tableau japonais 1990. Original 1024 × 768 px, sans agrandissement."
+      },
+      "media": {
+        "photo": {
+          "fileTitle": "File:VX800-01.jpg",
+          "pageId": 1321430,
+          "sourceSha1": "d7a78ccb0daf6ed0879a85cd85842cd95e8dd7ad",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/VX800-01.jpg/960px-VX800-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1e/VX800-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:VX800-01.jpg",
+          "author": "Shotgun",
+          "attribution": "",
+          "creditLine": "Own photo work",
+          "width": 1024,
+          "height": 768,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "checkedAt": "2027-01-02T12:42:30.384243+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1e/VX800-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2027-01-02T12:42:30.384243+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1990-suzuki-vx800-82d36fa5a540-480.webp",
+            "800": "/images/1990-suzuki-vx800-82d36fa5a540-800.webp",
+            "1600": "/images/1990-suzuki-vx800-82d36fa5a540-1600.webp"
+          },
+          "image": "/images/1990-suzuki-vx800-82d36fa5a540-1600.webp",
+          "match": "approximate",
+          "reviewNote": "Suzuki VX800 par Shotgun, vue latérale du V-twin à transmission par arbre. Millésime, marché et état de chaque équipement non certifiés ; illustration de famille, pas preuve du tableau japonais 1990. Original 1024 × 768 px, sans agrandissement.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2027-01-02"
+        },
+        "gallery": [],
+        "photoStatus": "approximate",
+        "photoStatusNote": "Suzuki VX800 par Shotgun, vue latérale du V-twin à transmission par arbre. Millésime, marché et état de chaque équipement non certifiés ; illustration de famille, pas preuve du tableau japonais 1990. Original 1024 × 768 px, sans agrandissement."
+      },
+      "historical_manufacturer": null,
+      "documented_construction": {
+        "year": 1990,
+        "earliest": null,
+        "latest": null,
+        "precision": "exact",
+        "source_ids": [
+          "source-20ccb4bd"
+        ],
+        "confidence": "A",
+        "verified": true,
+        "note": "Modèle de série documenté pour 1990 ; première construction, commercialisation et photo restent distinctes."
+      }
+    },
+    {
+      "id": "1990-yamaha-r1z",
+      "name": "R1-Z — première génération deux-temps",
+      "aliases": [
+        "R1Z 250",
+        "R 1 Z",
+        "Yamaha R1-Z — première génération deux-temps"
+      ],
+      "manufacturer_id": "manufacturer-46c37742",
+      "brand_id": "brand-46c37742",
+      "origin_country": "Japon",
+      "category": "motorcycle",
+      "subcategory": "gasoline",
+      "propulsion": "gasoline",
+      "specializations": [
+        "road"
+      ],
+      "historical_status": "production",
+      "existence_verified": true,
+      "variant": null,
+      "edition": null,
+      "description": "La Yamaha R1-Z de 1990 propose une silhouette dépouillée autour d’un bicylindre deux-temps de 249 cm³. Son cadre treillis et ses deux silencieux du côté droit la distinguent des sportives carénées. Elle ne doit pas être confondue avec la YZF-R1 à quatre cylindres apparue plus tard.",
+      "dates": {
+        "design_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "patent_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "prototype_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "production_start_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "production_end_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "commercialization_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        }
+      },
+      "technical": {
+        "engine_type": "Bicylindre parallèle deux-temps",
+        "cylinders": 2,
+        "displacement_cc": 249,
+        "power_hp": 45,
+        "power_kw": 33.1,
+        "torque_nm": 36.3,
+        "cooling": "Liquide",
+        "transmission": null,
+        "gears": null,
+        "starting": null,
+        "top_speed_kmh": null,
+        "weight_kg": 133,
+        "chassis": null,
+        "brakes": null,
+        "length_mm": null,
+        "width_mm": null,
+        "height_mm": null,
+        "wheelbase_mm": null
+      },
+      "production": {
+        "units_built": null,
+        "manufacturing_countries": [],
+        "type": null,
+        "period_note": null,
+        "notes": null
+      },
+      "source_ids": [
+        "source-63b2dbc7",
+        "source-236f5c4b"
+      ],
+      "evidence": [
+        {
+          "id": "evidence-ca40bc07",
+          "field_path": "documented_construction",
+          "value": {
+            "year": 1990,
+            "earliest": null,
+            "latest": null,
+            "precision": "exact"
+          },
+          "source_ids": [
+            "source-63b2dbc7"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-02"
+        },
+        {
+          "id": "evidence-5737ccbe",
+          "field_path": "specializations",
+          "value": [
+            "road"
+          ],
+          "source_ids": [
+            "source-63b2dbc7"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-02"
+        },
+        {
+          "id": "evidence-445fe714",
+          "field_path": "technical.displacement_cc",
+          "value": 249,
+          "source_ids": [
+            "source-63b2dbc7"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-02"
+        },
+        {
+          "id": "evidence-6277c7ca",
+          "field_path": "technical.cylinders",
+          "value": 2,
+          "source_ids": [
+            "source-63b2dbc7"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-02"
+        },
+        {
+          "id": "evidence-aa7a16d8",
+          "field_path": "technical.engine_type",
+          "value": "Bicylindre parallèle deux-temps",
+          "source_ids": [
+            "source-63b2dbc7"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-02"
+        },
+        {
+          "id": "evidence-457a6cb9",
+          "field_path": "technical.cooling",
+          "value": "Liquide",
+          "source_ids": [
+            "source-63b2dbc7"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-02"
+        },
+        {
+          "id": "evidence-e451923e",
+          "field_path": "technical.power_hp",
+          "value": 45,
+          "source_ids": [
+            "source-63b2dbc7"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-02"
+        },
+        {
+          "id": "evidence-7308f93c",
+          "field_path": "technical.power_kw",
+          "value": 33.1,
+          "source_ids": [
+            "source-63b2dbc7"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-02"
+        },
+        {
+          "id": "evidence-c909f36d",
+          "field_path": "technical.torque_nm",
+          "value": 36.3,
+          "source_ids": [
+            "source-63b2dbc7"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-02"
+        },
+        {
+          "id": "evidence-24abf4f1",
+          "field_path": "technical.weight_kg",
+          "value": 133,
+          "source_ids": [
+            "source-63b2dbc7"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-02"
+        },
+        {
+          "id": "evidence-6990393d",
+          "field_path": "name",
+          "value": "R1-Z — première génération deux-temps",
+          "source_ids": [
+            "source-63b2dbc7"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-02"
+        },
+        {
+          "id": "evidence-a81ae0ed",
+          "field_path": "manufacturer_id",
+          "value": "manufacturer-46c37742",
+          "source_ids": [
+            "source-63b2dbc7"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-02"
+        },
+        {
+          "id": "evidence-af8c2253",
+          "field_path": "origin_country",
+          "value": "Japon",
+          "source_ids": [
+            "source-63b2dbc7"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-02"
+        },
+        {
+          "id": "evidence-fd671671",
+          "field_path": "existence_verified",
+          "value": true,
+          "source_ids": [
+            "source-63b2dbc7"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-02"
+        },
+        {
+          "id": "evidence-661373a6",
+          "field_path": "historical_status",
+          "value": "production",
+          "source_ids": [
+            "source-63b2dbc7"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-02"
+        },
+        {
+          "id": "evidence-61f735dd",
+          "field_path": "category",
+          "value": "motorcycle",
+          "source_ids": [
+            "source-63b2dbc7"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-02"
+        },
+        {
+          "id": "evidence-708c60c",
+          "field_path": "subcategory",
+          "value": "gasoline",
+          "source_ids": [
+            "source-63b2dbc7"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-02"
+        },
+        {
+          "id": "evidence-82d894bd",
+          "field_path": "propulsion",
+          "value": "gasoline",
+          "source_ids": [
+            "source-63b2dbc7"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-02"
+        }
+      ],
+      "contradictions": [],
+      "justifications": [
+        {
+          "code": "scope_of_specifications",
+          "note": "Notice 1990 / Production Model : 249 cm³, bicylindre parallèle deux-temps à liquide, 45 PS/33,1 kW à 9500, 36,3 Nm à 8500, masse 133 kg NON QUALIFIÉE dans la notice anglaise. Ne pas la présenter comme poids sec/équipé sur ce seul texte. Cadre treillis et deux silencieux à droite ; moteur de base TZR adapté à la route. Pas YZF-R1 quatre-temps quatre cylindres, RZ250R ou TZR carénée. Rapports, premier prototype et bornes exactes inconnus ; longévité de plus de dix ans non transformée en bornes de production.",
+          "source_ids": [
+            "source-63b2dbc7"
+          ]
+        }
+      ],
+      "relationships": [],
+      "confidence": {
+        "global": "A",
+        "dates": "A",
+        "technical": "A",
+        "production": "A"
+      },
+      "review": {
+        "status": "verified",
+        "reviewed_at": "2027-01-02",
+        "note": "Validation limitée aux faits renseignés et à l’identité de la version ; valeurs inconnues nulles, sources et dates indépendantes conservées."
+      },
+      "history": [
+        {
+          "at": "2027-01-02",
+          "action": "integrate_1990_1990",
+          "note": "Existence et version documentées avant insertion. Les fiches antérieures ne sont pas réécrites."
+        }
+      ],
+      "legacy": {
+        "id": "1990-yamaha-r1z",
+        "brand": "Yamaha",
+        "model": "R1-Z — première génération deux-temps",
+        "year": null,
+        "endYear": null,
+        "country": "Japon",
+        "category": "Vintage",
+        "description": "La Yamaha R1-Z de 1990 propose une silhouette dépouillée autour d’un bicylindre deux-temps de 249 cm³. Son cadre treillis et ses deux silencieux du côté droit la distinguent des sportives carénées. Elle ne doit pas être confondue avec la YZF-R1 à quatre cylindres apparue plus tard.",
+        "sourcePage": "https://global.yamaha-motor.com/showroom/cp/collection/r1-z/",
+        "photo": {
+          "fileTitle": "File:Yamaha R1-Z.jpg",
+          "pageId": 12183075,
+          "sourceSha1": "4da722aff8e4de166a75c0f13e501787fb6a8c04",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Yamaha_R1-Z.jpg/960px-Yamaha_R1-Z.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Yamaha_R1-Z.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Yamaha_R1-Z.jpg",
+          "author": "Rikita",
+          "attribution": "",
+          "creditLine": "Own work",
+          "width": 1024,
+          "height": 750,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "checkedAt": "2027-01-02T12:42:30.384243+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Yamaha_R1-Z.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2027-01-02T12:42:30.384243+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1990-yamaha-r1z-3c7c600c853d-480.webp",
+            "800": "/images/1990-yamaha-r1z-3c7c600c853d-800.webp",
+            "1600": "/images/1990-yamaha-r1z-3c7c600c853d-1600.webp"
+          },
+          "image": "/images/1990-yamaha-r1z-3c7c600c853d-1600.webp",
+          "match": "approximate",
+          "reviewNote": "Yamaha R1-Z au musée, par Rikita. Famille routière deux-temps avec cadre treillis, pas YZF-R1 quatre-temps. Année, sous-version, marché et accessoires non certifiés ; ne prouve ni un premier exemplaire 1990 ni la qualification des 133 kg. Original 1024 × 750 px, sans agrandissement.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2027-01-02"
+        },
+        "image": "/images/1990-yamaha-r1z-3c7c600c853d-1600.webp",
+        "gallery": [],
+        "photoStatus": "approximate",
+        "photoStatusNote": "Yamaha R1-Z au musée, par Rikita. Famille routière deux-temps avec cadre treillis, pas YZF-R1 quatre-temps. Année, sous-version, marché et accessoires non certifiés ; ne prouve ni un premier exemplaire 1990 ni la qualification des 133 kg. Original 1024 × 750 px, sans agrandissement."
+      },
+      "media": {
+        "photo": {
+          "fileTitle": "File:Yamaha R1-Z.jpg",
+          "pageId": 12183075,
+          "sourceSha1": "4da722aff8e4de166a75c0f13e501787fb6a8c04",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Yamaha_R1-Z.jpg/960px-Yamaha_R1-Z.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Yamaha_R1-Z.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Yamaha_R1-Z.jpg",
+          "author": "Rikita",
+          "attribution": "",
+          "creditLine": "Own work",
+          "width": 1024,
+          "height": 750,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "checkedAt": "2027-01-02T12:42:30.384243+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Yamaha_R1-Z.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2027-01-02T12:42:30.384243+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1990-yamaha-r1z-3c7c600c853d-480.webp",
+            "800": "/images/1990-yamaha-r1z-3c7c600c853d-800.webp",
+            "1600": "/images/1990-yamaha-r1z-3c7c600c853d-1600.webp"
+          },
+          "image": "/images/1990-yamaha-r1z-3c7c600c853d-1600.webp",
+          "match": "approximate",
+          "reviewNote": "Yamaha R1-Z au musée, par Rikita. Famille routière deux-temps avec cadre treillis, pas YZF-R1 quatre-temps. Année, sous-version, marché et accessoires non certifiés ; ne prouve ni un premier exemplaire 1990 ni la qualification des 133 kg. Original 1024 × 750 px, sans agrandissement.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2027-01-02"
+        },
+        "gallery": [],
+        "photoStatus": "approximate",
+        "photoStatusNote": "Yamaha R1-Z au musée, par Rikita. Famille routière deux-temps avec cadre treillis, pas YZF-R1 quatre-temps. Année, sous-version, marché et accessoires non certifiés ; ne prouve ni un premier exemplaire 1990 ni la qualification des 133 kg. Original 1024 × 750 px, sans agrandissement."
+      },
+      "historical_manufacturer": null,
+      "documented_construction": {
+        "year": 1990,
+        "earliest": null,
+        "latest": null,
+        "precision": "exact",
+        "source_ids": [
+          "source-63b2dbc7"
+        ],
+        "confidence": "A",
+        "verified": true,
+        "note": "Modèle de série documenté pour 1990 ; première construction, commercialisation et photo restent distinctes."
+      }
+    },
+    {
+      "id": "1990-kawasaki-zzr1100",
+      "name": "ZZR1100 — première génération C / Ninja ZX-11",
+      "aliases": [
+        "ZZ-R1100 C",
+        "Ninja ZX-11 première génération",
+        "Kawasaki ZZR1100 — première génération C / Ninja ZX-11"
+      ],
+      "manufacturer_id": "manufacturer-bae46131",
+      "brand_id": "brand-bae46131",
+      "origin_country": "Japon",
+      "category": "motorcycle",
+      "subcategory": "gasoline",
+      "propulsion": "gasoline",
+      "specializations": [
+        "road"
+      ],
+      "historical_status": "production",
+      "existence_verified": true,
+      "variant": null,
+      "edition": null,
+      "description": "La Kawasaki ZZR1100 apparaît en 1990 comme une grande sportive de route à carénage intégral. Son quatre-cylindres de 1052 cm³ refroidi par liquide est associé à une admission Ram-Air. La première famille C reste distincte de l’évolution D, de la ZZR1200 et de la ZZR1400.",
+      "dates": {
+        "design_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "patent_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "prototype_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "production_start_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "production_end_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        },
+        "commercialization_year": {
+          "year": null,
+          "earliest": null,
+          "latest": null,
+          "precision": "unknown",
+          "source_ids": [],
+          "confidence": "D",
+          "verified": false,
+          "note": ""
+        }
+      },
+      "technical": {
+        "engine_type": "Quatre cylindres en ligne quatre-temps seize soupapes",
+        "cylinders": 4,
+        "displacement_cc": 1052,
+        "power_hp": null,
+        "power_kw": 97,
+        "torque_nm": null,
+        "cooling": "Liquide",
+        "transmission": null,
+        "gears": null,
+        "starting": null,
+        "top_speed_kmh": null,
+        "weight_kg": null,
+        "chassis": null,
+        "brakes": null,
+        "length_mm": null,
+        "width_mm": null,
+        "height_mm": null,
+        "wheelbase_mm": null
+      },
+      "production": {
+        "units_built": null,
+        "manufacturing_countries": [],
+        "type": null,
+        "period_note": null,
+        "notes": null
+      },
+      "source_ids": [
+        "source-62439700",
+        "source-8dea5891",
+        "source-4f883bd2"
+      ],
+      "evidence": [
+        {
+          "id": "evidence-44bf4495",
+          "field_path": "documented_construction",
+          "value": {
+            "year": 1990,
+            "earliest": null,
+            "latest": null,
+            "precision": "exact"
+          },
+          "source_ids": [
+            "source-62439700"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-02"
+        },
+        {
+          "id": "evidence-1b29fc60",
+          "field_path": "specializations",
+          "value": [
+            "road"
+          ],
+          "source_ids": [
+            "source-62439700"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-02"
+        },
+        {
+          "id": "evidence-7c15e39f",
+          "field_path": "technical.displacement_cc",
+          "value": 1052,
+          "source_ids": [
+            "source-62439700"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-02"
+        },
+        {
+          "id": "evidence-3703b6d2",
+          "field_path": "technical.cylinders",
+          "value": 4,
+          "source_ids": [
+            "source-62439700"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-02"
+        },
+        {
+          "id": "evidence-9f1cd0b3",
+          "field_path": "technical.engine_type",
+          "value": "Quatre cylindres en ligne quatre-temps seize soupapes",
+          "source_ids": [
+            "source-62439700"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-02"
+        },
+        {
+          "id": "evidence-4f0a73cf",
+          "field_path": "technical.cooling",
+          "value": "Liquide",
+          "source_ids": [
+            "source-62439700"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-02"
+        },
+        {
+          "id": "evidence-2a3c9f09",
+          "field_path": "technical.power_kw",
+          "value": 97,
+          "source_ids": [
+            "source-62439700"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-02"
+        },
+        {
+          "id": "evidence-4176fbb0",
+          "field_path": "name",
+          "value": "ZZR1100 — première génération C / Ninja ZX-11",
+          "source_ids": [
+            "source-62439700"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-02"
+        },
+        {
+          "id": "evidence-cdfefc88",
+          "field_path": "manufacturer_id",
+          "value": "manufacturer-bae46131",
+          "source_ids": [
+            "source-62439700"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-02"
+        },
+        {
+          "id": "evidence-fd094431",
+          "field_path": "origin_country",
+          "value": "Japon",
+          "source_ids": [
+            "source-62439700"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-02"
+        },
+        {
+          "id": "evidence-88b941b",
+          "field_path": "existence_verified",
+          "value": true,
+          "source_ids": [
+            "source-62439700"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-02"
+        },
+        {
+          "id": "evidence-88119c7c",
+          "field_path": "historical_status",
+          "value": "production",
+          "source_ids": [
+            "source-62439700"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-02"
+        },
+        {
+          "id": "evidence-77effd7b",
+          "field_path": "category",
+          "value": "motorcycle",
+          "source_ids": [
+            "source-62439700"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-02"
+        },
+        {
+          "id": "evidence-d90724aa",
+          "field_path": "subcategory",
+          "value": "gasoline",
+          "source_ids": [
+            "source-62439700"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-02"
+        },
+        {
+          "id": "evidence-2059d2b",
+          "field_path": "propulsion",
+          "value": "gasoline",
+          "source_ids": [
+            "source-62439700"
+          ],
+          "confidence": "A",
+          "verified": true,
+          "note": "",
+          "recorded_at": "2027-01-02"
+        }
+      ],
+      "contradictions": [],
+      "justifications": [
+        {
+          "code": "scope_of_specifications",
+          "note": "Kawasaki Heritage, section 1990 : 1052 cm³, quatre cylindres en ligne quatre-temps seize soupapes à liquide, admission Ram-Air, puissance indiquée 97 kW au lancement. Marché/homologation non détaillés : conserver cette portée, ne pas imposer une valeur universelle ni convertir arbitrairement en 145/147 ch. Puissance ch, couple, masse et rapports inconnus avant brochure précise. Ne pas copier ZZR1100D 1993, ZZR1200/1400, GPz1000RX ou GTR1000 à cardan. Premier prototype, présentation précise et bornes exactes inconnus.",
+          "source_ids": [
+            "source-62439700"
+          ]
+        }
+      ],
+      "relationships": [],
+      "confidence": {
+        "global": "A",
+        "dates": "A",
+        "technical": "A",
+        "production": "A"
+      },
+      "review": {
+        "status": "verified",
+        "reviewed_at": "2027-01-02",
+        "note": "Validation limitée aux faits renseignés et à l’identité de la version ; valeurs inconnues nulles, sources et dates indépendantes conservées."
+      },
+      "history": [
+        {
+          "at": "2027-01-02",
+          "action": "integrate_1990_1990",
+          "note": "Existence et version documentées avant insertion. Les fiches antérieures ne sont pas réécrites."
+        }
+      ],
+      "legacy": {
+        "id": "1990-kawasaki-zzr1100",
+        "brand": "Kawasaki",
+        "model": "ZZR1100 — première génération C / Ninja ZX-11",
+        "year": null,
+        "endYear": null,
+        "country": "Japon",
+        "category": "Vintage",
+        "description": "La Kawasaki ZZR1100 apparaît en 1990 comme une grande sportive de route à carénage intégral. Son quatre-cylindres de 1052 cm³ refroidi par liquide est associé à une admission Ram-Air. La première famille C reste distincte de l’évolution D, de la ZZR1200 et de la ZZR1400.",
+        "sourcePage": "https://www.kawasaki.eu/en/about-kawasaki/heritage2.html",
+        "photo": {
+          "fileTitle": "File:Kawasaki Ninja ZX-11 1990 2007KGTW.jpg",
+          "pageId": 22608492,
+          "sourceSha1": "3eead60b9cb7ac881b89ddaa8068cd393d4bc57e",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Kawasaki_Ninja_ZX-11_1990_2007KGTW.jpg/960px-Kawasaki_Ninja_ZX-11_1990_2007KGTW.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/98/Kawasaki_Ninja_ZX-11_1990_2007KGTW.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Kawasaki_Ninja_ZX-11_1990_2007KGTW.jpg",
+          "author": "PekePON",
+          "attribution": "",
+          "creditLine": "Own work",
+          "width": 2560,
+          "height": 1712,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "checkedAt": "2027-01-02T12:42:30.384243+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/9/98/Kawasaki_Ninja_ZX-11_1990_2007KGTW.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2027-01-02T12:42:30.384243+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1990-kawasaki-zzr1100-1e1bb9b22ebf-480.webp",
+            "800": "/images/1990-kawasaki-zzr1100-1e1bb9b22ebf-800.webp",
+            "1600": "/images/1990-kawasaki-zzr1100-1e1bb9b22ebf-1600.webp"
+          },
+          "image": "/images/1990-kawasaki-zzr1100-1e1bb9b22ebf-1600.webp",
+          "match": "approximate",
+          "reviewNote": "ZZR1100 donnée 1990, appellation nord-américaine Ninja ZX-11, au Kawasaki Good Times World, par PekePON. Famille C identifiée ; équipements, restauration et homologation de cet exemplaire ne certifient pas le marché correspondant aux 97 kW de la notice européenne. Pas génération D ou ZZR1200/1400.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2027-01-02"
+        },
+        "image": "/images/1990-kawasaki-zzr1100-1e1bb9b22ebf-1600.webp",
+        "gallery": [
+          {
+            "fileTitle": "File:1992ZX11C3.jpg",
+            "pageId": 2849929,
+            "sourceSha1": "6db2fa7029cde3ffcd14f2a8e50dc6b3c817ab80",
+            "thumbnailUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b2/1992ZX11C3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b2/1992ZX11C3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:1992ZX11C3.jpg",
+            "author": "Autobahn jon at English Wikipedia",
+            "attribution": "",
+            "creditLine": "Transferred from en.wikipedia to Commons.",
+            "width": 384,
+            "height": 288,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "Public domain",
+              "url": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+              "shareAlike": false,
+              "attributionRequired": false,
+              "reason": "Domaine public ou CC0 identifié dans extmetadata"
+            },
+            "checkedAt": "2027-01-02T12:42:30.384243+00:00",
+            "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b2/1992ZX11C3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "originalImportedAt": "2027-01-02T12:42:30.384243+00:00",
+            "mediaKind": "photo",
+            "local": {
+              "480": "/images/1990-kawasaki-zzr1100-f42b0ed6fccd-480.webp",
+              "800": "/images/1990-kawasaki-zzr1100-f42b0ed6fccd-800.webp",
+              "1600": "/images/1990-kawasaki-zzr1100-f42b0ed6fccd-1600.webp"
+            },
+            "image": "/images/1990-kawasaki-zzr1100-f42b0ed6fccd-1600.webp",
+            "match": "approximate",
+            "reviewNote": "Ninja ZX-11 C3 donnée 1992 ; Jonathan Harvey (Autobahn jon), domaine public explicitement déclaré. Autre millésime de la famille C que 1990, sans transfert de caractéristiques. Petite vue complémentaire native 384 × 288 px conservée sans agrandissement ; aucun droit déduit de son âge.",
+            "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+            "reviewedAt": "2027-01-02"
+          }
+        ],
+        "photoStatus": "approximate",
+        "photoStatusNote": "ZZR1100 donnée 1990, appellation nord-américaine Ninja ZX-11, au Kawasaki Good Times World, par PekePON. Famille C identifiée ; équipements, restauration et homologation de cet exemplaire ne certifient pas le marché correspondant aux 97 kW de la notice européenne. Pas génération D ou ZZR1200/1400."
+      },
+      "media": {
+        "photo": {
+          "fileTitle": "File:Kawasaki Ninja ZX-11 1990 2007KGTW.jpg",
+          "pageId": 22608492,
+          "sourceSha1": "3eead60b9cb7ac881b89ddaa8068cd393d4bc57e",
+          "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Kawasaki_Ninja_ZX-11_1990_2007KGTW.jpg/960px-Kawasaki_Ninja_ZX-11_1990_2007KGTW.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/98/Kawasaki_Ninja_ZX-11_1990_2007KGTW.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Kawasaki_Ninja_ZX-11_1990_2007KGTW.jpg",
+          "author": "PekePON",
+          "attribution": "",
+          "creditLine": "Own work",
+          "width": 2560,
+          "height": 1712,
+          "mime": "image/jpeg",
+          "license": {
+            "status": "allowed",
+            "name": "CC BY-SA 3.0",
+            "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "shareAlike": true,
+            "attributionRequired": true,
+            "reason": "Licence et auteur identifiés dans extmetadata"
+          },
+          "checkedAt": "2027-01-02T12:42:30.384243+00:00",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/9/98/Kawasaki_Ninja_ZX-11_1990_2007KGTW.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "originalImportedAt": "2027-01-02T12:42:30.384243+00:00",
+          "mediaKind": "photo",
+          "local": {
+            "480": "/images/1990-kawasaki-zzr1100-1e1bb9b22ebf-480.webp",
+            "800": "/images/1990-kawasaki-zzr1100-1e1bb9b22ebf-800.webp",
+            "1600": "/images/1990-kawasaki-zzr1100-1e1bb9b22ebf-1600.webp"
+          },
+          "image": "/images/1990-kawasaki-zzr1100-1e1bb9b22ebf-1600.webp",
+          "match": "approximate",
+          "reviewNote": "ZZR1100 donnée 1990, appellation nord-américaine Ninja ZX-11, au Kawasaki Good Times World, par PekePON. Famille C identifiée ; équipements, restauration et homologation de cet exemplaire ne certifient pas le marché correspondant aux 97 kW de la notice européenne. Pas génération D ou ZZR1200/1400.",
+          "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+          "reviewedAt": "2027-01-02"
+        },
+        "gallery": [
+          {
+            "fileTitle": "File:1992ZX11C3.jpg",
+            "pageId": 2849929,
+            "sourceSha1": "6db2fa7029cde3ffcd14f2a8e50dc6b3c817ab80",
+            "thumbnailUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b2/1992ZX11C3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b2/1992ZX11C3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourcePage": "https://commons.wikimedia.org/wiki/File:1992ZX11C3.jpg",
+            "author": "Autobahn jon at English Wikipedia",
+            "attribution": "",
+            "creditLine": "Transferred from en.wikipedia to Commons.",
+            "width": 384,
+            "height": 288,
+            "mime": "image/jpeg",
+            "license": {
+              "status": "allowed",
+              "name": "Public domain",
+              "url": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+              "shareAlike": false,
+              "attributionRequired": false,
+              "reason": "Domaine public ou CC0 identifié dans extmetadata"
+            },
+            "checkedAt": "2027-01-02T12:42:30.384243+00:00",
+            "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b2/1992ZX11C3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "originalImportedAt": "2027-01-02T12:42:30.384243+00:00",
+            "mediaKind": "photo",
+            "local": {
+              "480": "/images/1990-kawasaki-zzr1100-f42b0ed6fccd-480.webp",
+              "800": "/images/1990-kawasaki-zzr1100-f42b0ed6fccd-800.webp",
+              "1600": "/images/1990-kawasaki-zzr1100-f42b0ed6fccd-1600.webp"
+            },
+            "image": "/images/1990-kawasaki-zzr1100-f42b0ed6fccd-1600.webp",
+            "match": "approximate",
+            "reviewNote": "Ninja ZX-11 C3 donnée 1992 ; Jonathan Harvey (Autobahn jon), domaine public explicitement déclaré. Autre millésime de la famille C que 1990, sans transfert de caractéristiques. Petite vue complémentaire native 384 × 288 px conservée sans agrandissement ; aucun droit déduit de son âge.",
+            "changes": "Conversion WebP et redimensionnement ; affichage recadré selon la vue.",
+            "reviewedAt": "2027-01-02"
+          }
+        ],
+        "photoStatus": "approximate",
+        "photoStatusNote": "ZZR1100 donnée 1990, appellation nord-américaine Ninja ZX-11, au Kawasaki Good Times World, par PekePON. Famille C identifiée ; équipements, restauration et homologation de cet exemplaire ne certifient pas le marché correspondant aux 97 kW de la notice européenne. Pas génération D ou ZZR1200/1400."
+      },
+      "historical_manufacturer": null,
+      "documented_construction": {
+        "year": 1990,
+        "earliest": null,
+        "latest": null,
+        "precision": "exact",
+        "source_ids": [
+          "source-62439700"
+        ],
+        "confidence": "A",
+        "verified": true,
+        "note": "Modèle de série documenté pour 1990 ; première construction, commercialisation et photo restent distinctes."
+      }
     }
   ],
   "manufacturers": [
@@ -202867,6 +204910,224 @@
         "1989-bmw-k1:media"
       ],
       "notes": "Droits et identification du fichier, pas une preuve des spécifications mécaniques."
+    },
+    {
+      "id": "source-32468c04",
+      "url": "https://global.honda/jp/news/1990/2900119.html",
+      "title": "Honda — NSR250R MC21 standard, annonce 19 janvier et vente 13 février 1990 au Japon",
+      "organization": "Honda Motor",
+      "author": null,
+      "published_at": "1990-01-19",
+      "consulted_at": "2027-01-02",
+      "reliability": "A",
+      "type": "archive",
+      "confirmed_fields": [
+        "1990-honda-nsr250r:documented_construction",
+        "1990-honda-nsr250r:specializations",
+        "1990-honda-nsr250r:dates.commercialization_year",
+        "1990-honda-nsr250r:technical.displacement_cc",
+        "1990-honda-nsr250r:technical.cylinders",
+        "1990-honda-nsr250r:technical.engine_type",
+        "1990-honda-nsr250r:technical.cooling",
+        "1990-honda-nsr250r:technical.power_hp",
+        "1990-honda-nsr250r:technical.weight_kg",
+        "1990-honda-nsr250r:technical.gears",
+        "1990-honda-nsr250r:technical.starting",
+        "1990-honda-nsr250r:name",
+        "1990-honda-nsr250r:manufacturer_id",
+        "1990-honda-nsr250r:origin_country",
+        "1990-honda-nsr250r:existence_verified",
+        "1990-honda-nsr250r:historical_status",
+        "1990-honda-nsr250r:category",
+        "1990-honda-nsr250r:subcategory",
+        "1990-honda-nsr250r:propulsion"
+      ],
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    {
+      "id": "source-a296c577",
+      "title": "File:1991年式 NSR250R SE.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:1991%E5%B9%B4%E5%BC%8F_NSR250R_SE.JPG",
+      "author": "Y Sekiai",
+      "organization": "Wikimedia Commons",
+      "published_at": null,
+      "consulted_at": "2027-01-02T12:42:30.384243+00:00",
+      "type": "iconographic",
+      "reliability": "C",
+      "confirmed_fields": [
+        "1990-honda-nsr250r:media"
+      ],
+      "notes": "Droits et identification du fichier, pas une preuve des spécifications mécaniques."
+    },
+    {
+      "id": "source-dabb9e68",
+      "title": "File:MC21.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:MC21.jpg",
+      "author": "mekadon3xvtzr",
+      "organization": "Wikimedia Commons",
+      "published_at": null,
+      "consulted_at": "2027-01-02T12:42:30.384243+00:00",
+      "type": "iconographic",
+      "reliability": "C",
+      "confirmed_fields": [
+        "1990-honda-nsr250r:media"
+      ],
+      "notes": "Droits et identification du fichier, pas une preuve des spécifications mécaniques."
+    },
+    {
+      "id": "source-20ccb4bd",
+      "url": "https://www.globalsuzuki.com/motorcycle/smgs/digital-archive/2_bike/ss4_038.php",
+      "title": "Suzuki Digital Archive — VX800 de 1990, valeurs du tableau japonais",
+      "organization": "Suzuki Motor Corporation",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2027-01-02",
+      "reliability": "A",
+      "type": "archive",
+      "confirmed_fields": [
+        "1990-suzuki-vx800:documented_construction",
+        "1990-suzuki-vx800:specializations",
+        "1990-suzuki-vx800:technical.displacement_cc",
+        "1990-suzuki-vx800:technical.cylinders",
+        "1990-suzuki-vx800:technical.engine_type",
+        "1990-suzuki-vx800:technical.cooling",
+        "1990-suzuki-vx800:technical.power_hp",
+        "1990-suzuki-vx800:technical.power_kw",
+        "1990-suzuki-vx800:technical.torque_nm",
+        "1990-suzuki-vx800:technical.weight_kg",
+        "1990-suzuki-vx800:technical.gears",
+        "1990-suzuki-vx800:name",
+        "1990-suzuki-vx800:manufacturer_id",
+        "1990-suzuki-vx800:origin_country",
+        "1990-suzuki-vx800:existence_verified",
+        "1990-suzuki-vx800:historical_status",
+        "1990-suzuki-vx800:category",
+        "1990-suzuki-vx800:subcategory",
+        "1990-suzuki-vx800:propulsion"
+      ],
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    {
+      "id": "source-70d6bdab",
+      "title": "File:VX800-01.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:VX800-01.jpg",
+      "author": "Shotgun",
+      "organization": "Wikimedia Commons",
+      "published_at": null,
+      "consulted_at": "2027-01-02T12:42:30.384243+00:00",
+      "type": "iconographic",
+      "reliability": "C",
+      "confirmed_fields": [
+        "1990-suzuki-vx800:media"
+      ],
+      "notes": "Droits et identification du fichier, pas une preuve des spécifications mécaniques."
+    },
+    {
+      "id": "source-63b2dbc7",
+      "url": "https://global.yamaha-motor.com/showroom/cp/collection/r1-z/",
+      "title": "Yamaha Communication Plaza — R1-Z de série 1990, bicylindre deux-temps",
+      "organization": "Yamaha Motor",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2027-01-02",
+      "reliability": "A",
+      "type": "archive",
+      "confirmed_fields": [
+        "1990-yamaha-r1z:documented_construction",
+        "1990-yamaha-r1z:specializations",
+        "1990-yamaha-r1z:technical.displacement_cc",
+        "1990-yamaha-r1z:technical.cylinders",
+        "1990-yamaha-r1z:technical.engine_type",
+        "1990-yamaha-r1z:technical.cooling",
+        "1990-yamaha-r1z:technical.power_hp",
+        "1990-yamaha-r1z:technical.power_kw",
+        "1990-yamaha-r1z:technical.torque_nm",
+        "1990-yamaha-r1z:technical.weight_kg",
+        "1990-yamaha-r1z:name",
+        "1990-yamaha-r1z:manufacturer_id",
+        "1990-yamaha-r1z:origin_country",
+        "1990-yamaha-r1z:existence_verified",
+        "1990-yamaha-r1z:historical_status",
+        "1990-yamaha-r1z:category",
+        "1990-yamaha-r1z:subcategory",
+        "1990-yamaha-r1z:propulsion"
+      ],
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    {
+      "id": "source-236f5c4b",
+      "title": "File:Yamaha R1-Z.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Yamaha_R1-Z.jpg",
+      "author": "Rikita",
+      "organization": "Wikimedia Commons",
+      "published_at": null,
+      "consulted_at": "2027-01-02T12:42:30.384243+00:00",
+      "type": "iconographic",
+      "reliability": "C",
+      "confirmed_fields": [
+        "1990-yamaha-r1z:media"
+      ],
+      "notes": "Droits et identification du fichier, pas une preuve des spécifications mécaniques."
+    },
+    {
+      "id": "source-62439700",
+      "url": "https://www.kawasaki.eu/en/about-kawasaki/heritage2.html",
+      "title": "Kawasaki Heritage — seule section ZZR1100 de 1990",
+      "organization": "Kawasaki Motors",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2027-01-02",
+      "reliability": "A",
+      "type": "archive",
+      "review_revision": "historical-1990-zzr1100",
+      "confirmed_fields": [
+        "1990-kawasaki-zzr1100:documented_construction",
+        "1990-kawasaki-zzr1100:specializations",
+        "1990-kawasaki-zzr1100:technical.displacement_cc",
+        "1990-kawasaki-zzr1100:technical.cylinders",
+        "1990-kawasaki-zzr1100:technical.engine_type",
+        "1990-kawasaki-zzr1100:technical.cooling",
+        "1990-kawasaki-zzr1100:technical.power_kw",
+        "1990-kawasaki-zzr1100:name",
+        "1990-kawasaki-zzr1100:manufacturer_id",
+        "1990-kawasaki-zzr1100:origin_country",
+        "1990-kawasaki-zzr1100:existence_verified",
+        "1990-kawasaki-zzr1100:historical_status",
+        "1990-kawasaki-zzr1100:category",
+        "1990-kawasaki-zzr1100:subcategory",
+        "1990-kawasaki-zzr1100:propulsion"
+      ],
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    {
+      "id": "source-8dea5891",
+      "title": "File:Kawasaki Ninja ZX-11 1990 2007KGTW.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Kawasaki_Ninja_ZX-11_1990_2007KGTW.jpg",
+      "author": "PekePON",
+      "organization": "Wikimedia Commons",
+      "published_at": null,
+      "consulted_at": "2027-01-02T12:42:30.384243+00:00",
+      "type": "iconographic",
+      "reliability": "C",
+      "confirmed_fields": [
+        "1990-kawasaki-zzr1100:media"
+      ],
+      "notes": "Droits et identification du fichier, pas une preuve des spécifications mécaniques."
+    },
+    {
+      "id": "source-4f883bd2",
+      "title": "File:1992ZX11C3.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:1992ZX11C3.jpg",
+      "author": "Autobahn jon at English Wikipedia",
+      "organization": "Wikimedia Commons",
+      "published_at": null,
+      "consulted_at": "2027-01-02T12:42:30.384243+00:00",
+      "type": "iconographic",
+      "reliability": "C",
+      "confirmed_fields": [
+        "1990-kawasaki-zzr1100:media"
+      ],
+      "notes": "Droits et identification du fichier, pas une preuve des spécifications mécaniques."
     }
   ],
   "redirects": {},
@@ -206261,6 +208522,41 @@
         "construction-1989-1985-bmw-k75c"
       ],
       "note": "Continuités de construction documentées, sans réécrire les fiches antérieures."
+    },
+    {
+      "at": "2027-01-02T12:42:53.166Z",
+      "action": "insert_vehicle",
+      "vehicle_id": "1990-honda-nsr250r"
+    },
+    {
+      "at": "2027-01-02T12:42:53.225Z",
+      "action": "insert_vehicle",
+      "vehicle_id": "1990-suzuki-vx800"
+    },
+    {
+      "at": "2027-01-02T12:42:53.289Z",
+      "action": "insert_vehicle",
+      "vehicle_id": "1990-yamaha-r1z"
+    },
+    {
+      "at": "2027-01-02T12:42:53.349Z",
+      "action": "insert_vehicle",
+      "vehicle_id": "1990-kawasaki-zzr1100"
+    },
+    {
+      "at": "2027-01-02",
+      "action": "append_research_batch",
+      "batch_id": "historical-1990-v1",
+      "note": "6 références de travail ; les entrées non documentées sont des candidates séparées, pas des véhicules validés."
+    },
+    {
+      "at": "2027-01-02",
+      "action": "append_annual_construction",
+      "attestation_ids": [
+        "construction-1990-1983-bmw-k100",
+        "construction-1990-1985-bmw-k75c"
+      ],
+      "note": "Continuités de construction documentées, sans réécrire les fiches antérieures."
     }
   ],
   "legacy_archive": [
@@ -207497,7 +209793,7 @@
       "photoStatusNote": "Document ancien du projet Butler, daté vers 1885 par Commons ; variante précoce, à distinguer de la construction documentée en 1888."
     }
   ],
-  "catalogue_release": "historical-1989-v1",
+  "catalogue_release": "historical-1990-v1",
   "research_batches": [
     {
       "id": "historical-1890-1900-v1",
@@ -338124,6 +340420,105 @@
           ]
         }
       ]
+    },
+    {
+      "id": "historical-1990-v1",
+      "title": "Inventaire annuel 1990",
+      "start": 1990,
+      "end": 1990,
+      "consulted_at": "2027-01-02",
+      "references": [
+        {
+          "reference": "001",
+          "name": "Honda NSR250R — MC21 standard japonaise de 1990",
+          "requested_year": "1990",
+          "region": "Japon",
+          "decision": "added",
+          "assessment": "confirmed",
+          "vehicle_id": "1990-honda-nsr250r",
+          "group": "motorcycle",
+          "note": "La Honda NSR250R MC21 de 1990 associe un V-twin deux-temps de 249 cm³ à un cadre aluminium. Son bras oscillant en forme d’aile et sa gestion PGM-III participent à l’identité de cette génération routière. La version standard à embrayage humide reste distincte des SP, SE et des NSR250 de Grand Prix.",
+          "reviewed_at": "2027-01-02",
+          "source_ids": [
+            "source-32468c04"
+          ]
+        },
+        {
+          "reference": "002",
+          "name": "Suzuki VX800 — première version documentée par Suzuki",
+          "requested_year": "1990",
+          "region": "Japon",
+          "decision": "added",
+          "assessment": "confirmed",
+          "vehicle_id": "1990-suzuki-vx800",
+          "group": "motorcycle",
+          "note": "La Suzuki VX800 de 1990 associe une présentation de roadster à un V-twin de 805 cm³. Malgré ses ailettes apparentes, son moteur est refroidi par liquide et entraîne la roue arrière par arbre. Elle reste distincte des customs Intruder dont certaines architectures sont apparentées.",
+          "reviewed_at": "2027-01-02",
+          "source_ids": [
+            "source-20ccb4bd"
+          ]
+        },
+        {
+          "reference": "003",
+          "name": "Yamaha R1-Z — première génération deux-temps",
+          "requested_year": "1990",
+          "region": "Japon",
+          "decision": "added",
+          "assessment": "confirmed",
+          "vehicle_id": "1990-yamaha-r1z",
+          "group": "motorcycle",
+          "note": "La Yamaha R1-Z de 1990 propose une silhouette dépouillée autour d’un bicylindre deux-temps de 249 cm³. Son cadre treillis et ses deux silencieux du côté droit la distinguent des sportives carénées. Elle ne doit pas être confondue avec la YZF-R1 à quatre cylindres apparue plus tard.",
+          "reviewed_at": "2027-01-02",
+          "source_ids": [
+            "source-63b2dbc7"
+          ]
+        },
+        {
+          "reference": "004",
+          "name": "Kawasaki ZZR1100 — première génération C / Ninja ZX-11",
+          "requested_year": "1990",
+          "region": "Japon",
+          "decision": "added",
+          "assessment": "confirmed",
+          "vehicle_id": "1990-kawasaki-zzr1100",
+          "group": "motorcycle",
+          "note": "La Kawasaki ZZR1100 apparaît en 1990 comme une grande sportive de route à carénage intégral. Son quatre-cylindres de 1052 cm³ refroidi par liquide est associé à une admission Ram-Air. La première famille C reste distincte de l’évolution D, de la ZZR1200 et de la ZZR1400.",
+          "reviewed_at": "2027-01-02",
+          "source_ids": [
+            "source-62439700"
+          ]
+        },
+        {
+          "reference": "005",
+          "name": "K100 — première génération nue à deux soupapes",
+          "requested_year": "1990",
+          "region": "Allemagne",
+          "decision": "existing",
+          "assessment": "existing",
+          "vehicle_id": "1983-bmw-k100",
+          "group": "motorcycle",
+          "note": "Période vérifiée 1983–1990 comprenant 1990, sans nouvelle fiche ni caractéristiques initiales projetées.",
+          "reviewed_at": "2027-01-02",
+          "source_ids": [
+            "source-fef80d83"
+          ]
+        },
+        {
+          "reference": "006",
+          "name": "K75C — première version à carénage de phare",
+          "requested_year": "1990",
+          "region": "Allemagne",
+          "decision": "existing",
+          "assessment": "existing",
+          "vehicle_id": "1985-bmw-k75c",
+          "group": "motorcycle",
+          "note": "Période vérifiée 1985–1990 comprenant 1990, sans nouvelle fiche ni caractéristiques initiales projetées.",
+          "reviewed_at": "2027-01-02",
+          "source_ids": [
+            "source-b337fa3c"
+          ]
+        }
+      ]
     }
   ],
   "construction_attestations": [
@@ -348843,6 +351238,60 @@
       ],
       "note": "Période vérifiée 1985–1990 comprenant 1989, sans nouvelle fiche ni caractéristiques initiales projetées.",
       "recorded_at": "2027-01-01"
+    },
+    {
+      "id": "construction-1990-1983-bmw-k100",
+      "vehicle_id": "1983-bmw-k100",
+      "verified": true,
+      "date": {
+        "year": 1990,
+        "earliest": null,
+        "latest": null,
+        "precision": "exact",
+        "source_ids": [
+          "source-fef80d83"
+        ],
+        "confidence": "B",
+        "verified": true,
+        "note": "Période vérifiée 1983–1990 comprenant 1990, sans nouvelle fiche ni caractéristiques initiales projetées."
+      },
+      "source_ids": [
+        "source-fef80d83"
+      ],
+      "confidence": "B",
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "Période vérifiée 1983–1990 comprenant 1990, sans nouvelle fiche ni caractéristiques initiales projetées.",
+      "recorded_at": "2027-01-02"
+    },
+    {
+      "id": "construction-1990-1985-bmw-k75c",
+      "vehicle_id": "1985-bmw-k75c",
+      "verified": true,
+      "date": {
+        "year": 1990,
+        "earliest": null,
+        "latest": null,
+        "precision": "exact",
+        "source_ids": [
+          "source-b337fa3c"
+        ],
+        "confidence": "B",
+        "verified": true,
+        "note": "Période vérifiée 1985–1990 comprenant 1990, sans nouvelle fiche ni caractéristiques initiales projetées."
+      },
+      "source_ids": [
+        "source-b337fa3c"
+      ],
+      "confidence": "B",
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "Période vérifiée 1985–1990 comprenant 1990, sans nouvelle fiche ni caractéristiques initiales projetées.",
+      "recorded_at": "2027-01-02"
     }
   ]
 }

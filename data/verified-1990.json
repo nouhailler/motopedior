@@ -1,0 +1,242 @@
+{
+  "sources": {
+    "nsr250r": {
+      "url": "https://global.honda/jp/news/1990/2900119.html",
+      "title": "Honda — NSR250R MC21 standard, annonce 19 janvier et vente 13 février 1990 au Japon",
+      "organization": "Honda Motor",
+      "author": null,
+      "published_at": "1990-01-19",
+      "consulted_at": "2027-01-02",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "vx800": {
+      "url": "https://www.globalsuzuki.com/motorcycle/smgs/digital-archive/2_bike/ss4_038.php",
+      "title": "Suzuki Digital Archive — VX800 de 1990, valeurs du tableau japonais",
+      "organization": "Suzuki Motor Corporation",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2027-01-02",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "r1z": {
+      "url": "https://global.yamaha-motor.com/showroom/cp/collection/r1-z/",
+      "title": "Yamaha Communication Plaza — R1-Z de série 1990, bicylindre deux-temps",
+      "organization": "Yamaha Motor",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2027-01-02",
+      "reliability": "A",
+      "type": "archive"
+    },
+    "zzr1100": {
+      "url": "https://www.kawasaki.eu/en/about-kawasaki/heritage2.html",
+      "title": "Kawasaki Heritage — seule section ZZR1100 de 1990",
+      "organization": "Kawasaki Motors",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2027-01-02",
+      "reliability": "A",
+      "type": "archive",
+      "review_revision": "historical-1990-zzr1100"
+    },
+    "continued-source-fef80d83": {
+      "url": "https://vintagebmw.org/model-lookup/?model=K100&model_info=BMW+K100+documentation+and+specifications",
+      "title": "Vintage BMW Motorcycle Owners — K100 nue deux soupapes, production 1983–1990",
+      "organization": "Vintage BMW Motorcycle Owners",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2026-12-31",
+      "reliability": "B",
+      "type": "secondary",
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    },
+    "continued-source-b337fa3c": {
+      "url": "https://vintagebmw.org/resources/bmw-model-info/",
+      "title": "Vintage BMW Motorcycle Owners — lignes K75C 1985–1990, trois cylindres 740 cm³",
+      "organization": "Vintage BMW Motorcycle Owners",
+      "author": null,
+      "published_at": null,
+      "consulted_at": "2027-01-01",
+      "reliability": "B",
+      "type": "secondary",
+      "review_revision": "historical-1985-k75c",
+      "notes": "Source réellement consultée ; seuls les faits explicitement rattachés sont confirmés. Niveau B pour les notices de musée et ouvrages spécialisés de ce lot."
+    }
+  },
+  "models": [
+    {
+      "id": "1990-honda-nsr250r",
+      "manufacturer": "Honda",
+      "brand": "Honda",
+      "name": "NSR250R — MC21 standard japonaise de 1990",
+      "origin_country": "Japon",
+      "status": "production",
+      "description": "La Honda NSR250R MC21 de 1990 associe un V-twin deux-temps de 249 cm³ à un cadre aluminium. Son bras oscillant en forme d’aile et sa gestion PGM-III participent à l’identité de cette génération routière. La version standard à embrayage humide reste distincte des SP, SE et des NSR250 de Grand Prix.",
+      "construction": {
+        "year": 1990,
+        "precision": "exact",
+        "note": "Modèle de série documenté pour 1990 ; première construction, commercialisation et photo restent distinctes."
+      },
+      "sources": [
+        "nsr250r"
+      ],
+      "technical": {
+        "displacement_cc": 249,
+        "cylinders": 2,
+        "engine_type": "V-twin à 90° deux-temps à carburateurs, PGM-III",
+        "cooling": "Liquide",
+        "power_hp": 45,
+        "weight_kg": 132,
+        "gears": 6,
+        "starting": "Kick"
+      },
+      "aliases": [
+        "NSR250R MC21",
+        "NSR 250 R 1990"
+      ],
+      "specializations": [
+        "road"
+      ],
+      "technical_notes": "Communiqué japonais 19 janvier, vente 13 février 1990 : MC21 standard, moteur MC16E 249 cm³ V2 90° deux-temps à liquide, carburateurs TA22/gestion PGM-III, 45 PS à 9500, six rapports, kick, embrayage HUMIDE, 132 kg À SEC contre 151 kg véhicule. Couple 3,7 kg-m à 8500 non converti et kW inconnus. Ne pas lire PGM-III comme injection. Pas MC16/MC18 antérieures, SP 1990 à embrayage sec/roues magnésium, SE 1991, MC28 à monobras/carte PGM-IV ou moto NSR250 GP. Premier prototype et bornes exactes de fabrication inconnus.",
+      "dates": {
+        "commercialization_year": 1990
+      },
+      "date_sources": {
+        "commercialization_year": "nsr250r"
+      }
+    },
+    {
+      "id": "1990-suzuki-vx800",
+      "manufacturer": "Suzuki",
+      "brand": "Suzuki",
+      "name": "VX800 — première version documentée par Suzuki",
+      "origin_country": "Japon",
+      "status": "production",
+      "description": "La Suzuki VX800 de 1990 associe une présentation de roadster à un V-twin de 805 cm³. Malgré ses ailettes apparentes, son moteur est refroidi par liquide et entraîne la roue arrière par arbre. Elle reste distincte des customs Intruder dont certaines architectures sont apparentées.",
+      "construction": {
+        "year": 1990,
+        "precision": "exact",
+        "note": "Modèle de série documenté pour 1990 ; première construction, commercialisation et photo restent distinctes."
+      },
+      "sources": [
+        "vx800"
+      ],
+      "technical": {
+        "displacement_cc": 805,
+        "cylinders": 2,
+        "engine_type": "V-twin quatre-temps SOHC",
+        "cooling": "Liquide",
+        "power_hp": 57,
+        "power_kw": 41.9,
+        "torque_nm": 68.6,
+        "weight_kg": 213,
+        "gears": 5
+      },
+      "aliases": [
+        "VX 800",
+        "VX800 1990"
+      ],
+      "specializations": [
+        "road"
+      ],
+      "technical_notes": "Archive 1990 : cylindrée réelle 805 cm³, V2 quatre-temps SOHC à liquide malgré ailettes décoratives, 57 PS/41,9 kW à 6500, 68,6 Nm à 4500, 213 kg À SEC et cinq rapports, transmission finale par arbre. Valeurs du tableau de l’archive japonaise, pas chiffres universels de tous les marchés. Ne pas copier puissance export, moteur Intruder/VS ou refroidissement à air déduit de l’aspect. Premier prototype, jour de vente et bornes exactes inconnus."
+    },
+    {
+      "id": "1990-yamaha-r1z",
+      "manufacturer": "Yamaha",
+      "brand": "Yamaha",
+      "name": "R1-Z — première génération deux-temps",
+      "origin_country": "Japon",
+      "status": "production",
+      "description": "La Yamaha R1-Z de 1990 propose une silhouette dépouillée autour d’un bicylindre deux-temps de 249 cm³. Son cadre treillis et ses deux silencieux du côté droit la distinguent des sportives carénées. Elle ne doit pas être confondue avec la YZF-R1 à quatre cylindres apparue plus tard.",
+      "construction": {
+        "year": 1990,
+        "precision": "exact",
+        "note": "Modèle de série documenté pour 1990 ; première construction, commercialisation et photo restent distinctes."
+      },
+      "sources": [
+        "r1z"
+      ],
+      "technical": {
+        "displacement_cc": 249,
+        "cylinders": 2,
+        "engine_type": "Bicylindre parallèle deux-temps",
+        "cooling": "Liquide",
+        "power_hp": 45,
+        "power_kw": 33.1,
+        "torque_nm": 36.3,
+        "weight_kg": 133
+      },
+      "aliases": [
+        "R1Z 250",
+        "R 1 Z"
+      ],
+      "specializations": [
+        "road"
+      ],
+      "technical_notes": "Notice 1990 / Production Model : 249 cm³, bicylindre parallèle deux-temps à liquide, 45 PS/33,1 kW à 9500, 36,3 Nm à 8500, masse 133 kg NON QUALIFIÉE dans la notice anglaise. Ne pas la présenter comme poids sec/équipé sur ce seul texte. Cadre treillis et deux silencieux à droite ; moteur de base TZR adapté à la route. Pas YZF-R1 quatre-temps quatre cylindres, RZ250R ou TZR carénée. Rapports, premier prototype et bornes exactes inconnus ; longévité de plus de dix ans non transformée en bornes de production."
+    },
+    {
+      "id": "1990-kawasaki-zzr1100",
+      "manufacturer": "Kawasaki",
+      "brand": "Kawasaki",
+      "name": "ZZR1100 — première génération C / Ninja ZX-11",
+      "origin_country": "Japon",
+      "status": "production",
+      "description": "La Kawasaki ZZR1100 apparaît en 1990 comme une grande sportive de route à carénage intégral. Son quatre-cylindres de 1052 cm³ refroidi par liquide est associé à une admission Ram-Air. La première famille C reste distincte de l’évolution D, de la ZZR1200 et de la ZZR1400.",
+      "construction": {
+        "year": 1990,
+        "precision": "exact",
+        "note": "Modèle de série documenté pour 1990 ; première construction, commercialisation et photo restent distinctes."
+      },
+      "sources": [
+        "zzr1100"
+      ],
+      "technical": {
+        "displacement_cc": 1052,
+        "cylinders": 4,
+        "engine_type": "Quatre cylindres en ligne quatre-temps seize soupapes",
+        "cooling": "Liquide",
+        "power_kw": 97
+      },
+      "aliases": [
+        "ZZ-R1100 C",
+        "Ninja ZX-11 première génération"
+      ],
+      "specializations": [
+        "road"
+      ],
+      "technical_notes": "Kawasaki Heritage, section 1990 : 1052 cm³, quatre cylindres en ligne quatre-temps seize soupapes à liquide, admission Ram-Air, puissance indiquée 97 kW au lancement. Marché/homologation non détaillés : conserver cette portée, ne pas imposer une valeur universelle ni convertir arbitrairement en 145/147 ch. Puissance ch, couple, masse et rapports inconnus avant brochure précise. Ne pas copier ZZR1100D 1993, ZZR1200/1400, GPz1000RX ou GTR1000 à cardan. Premier prototype, présentation précise et bornes exactes inconnus."
+    }
+  ],
+  "attestations": [
+    {
+      "id": "construction-1990-1983-bmw-k100",
+      "vehicle_id": "1983-bmw-k100",
+      "year": 1990,
+      "sources": [
+        "continued-source-fef80d83"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "Période vérifiée 1983–1990 comprenant 1990, sans nouvelle fiche ni caractéristiques initiales projetées."
+    },
+    {
+      "id": "construction-1990-1985-bmw-k75c",
+      "vehicle_id": "1985-bmw-k75c",
+      "year": 1990,
+      "sources": [
+        "continued-source-b337fa3c"
+      ],
+      "historical_status": "production",
+      "specializations": [
+        "road"
+      ],
+      "note": "Période vérifiée 1985–1990 comprenant 1990, sans nouvelle fiche ni caractéristiques initiales projetées."
+    }
+  ]
+}
